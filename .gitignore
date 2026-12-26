@@ -1,0 +1,10 @@
+.godot/
+.import/
+*.tmp
+*.log
+Thumbs.db
+.stage-open
+__pycache__/
+*.pyc
+/build/
+/captures/

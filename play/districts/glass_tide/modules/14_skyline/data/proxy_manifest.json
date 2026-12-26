@@ -1,0 +1,74 @@
+[
+  {
+    "id": "14_skyline_02_dengsui_port",
+    "name": "02_dengsui_port",
+    "biome": "harbor",
+    "position": [0, 0, 0],
+    "scale": [1860, 190, 1580],
+    "features": ["tower_tip", "harbor_eaves"]
+  },
+  {
+    "id": "14_skyline_05_qingci_ting",
+    "name": "05_qingci_ting",
+    "biome": "celadon",
+    "position": [-10240, 0, 0],
+    "scale": [2200, 175, 1300],
+    "features": ["white_shoal", "orchard"]
+  },
+  {
+    "id": "14_skyline_06_yunsun_xiu",
+    "name": "06_yunsun_xiu",
+    "biome": "bamboo",
+    "position": [-9472, 0, -10240],
+    "scale": [2500, 620, 2100],
+    "features": ["terrace_ridge", "needle_peaks"]
+  },
+  {
+    "id": "14_skyline_07_ninglao_xia",
+    "name": "07_ninglao_xia",
+    "biome": "ice",
+    "position": [0, 0, -9728],
+    "scale": [1850, 490, 1500],
+    "features": ["ice_layer", "ice_falls"]
+  },
+  {
+    "id": "14_skyline_08_chiyou_huan",
+    "name": "08_chiyou_huan",
+    "biome": "volcanic",
+    "position": [10496, 0, -10496],
+    "scale": [3000, 780, 2400],
+    "features": ["volcanic_notch", "kiln_rim"]
+  },
+  {
+    "id": "14_skyline_09_jingming_shimen",
+    "name": "09_jingming_shimen",
+    "biome": "sea_cliff",
+    "position": [10240, 0, 512],
+    "scale": [2400, 455, 1160],
+    "features": ["sea_arch", "tower_tip"]
+  },
+  {
+    "id": "14_skyline_10_xingyan_yuan",
+    "name": "10_xingyan_yuan",
+    "biome": "abyss",
+    "position": [9472, 0, 10240],
+    "scale": [2700, 370, 2200],
+    "features": ["tide_cleft", "salt_crystals"]
+  },
+  {
+    "id": "14_skyline_11_liantang_wan",
+    "name": "11_liantang_wan",
+    "biome": "lagoon",
+    "position": [-512, 0, 9984],
+    "scale": [2050, 145, 1900],
+    "features": ["root_islets", "stilt_roofs"]
+  },
+  {
+    "id": "14_skyline_12_guimi_tai",
+    "name": "12_guimi_tai",
+    "biome": "salt_basin",
+    "position": [-10150, 0, 10150],
+    "scale": [2300, 430, 1800],
+    "features": ["terrace_ridge", "salt_reflect", "windmill"]
+  }
+]

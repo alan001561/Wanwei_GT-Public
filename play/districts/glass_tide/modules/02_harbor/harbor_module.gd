@@ -1,0 +1,173 @@
+extends Node3D
+
+const Profile = preload("res://districts/glass_tide/modules/02_harbor/terrain_profile.gd")
+
+const GROUND_SHADER = preload("res://districts/glass_tide/modules/02_harbor/tidal_stone.gdshader")
+const WATER_SHADER = preload("res://districts/glass_tide/modules/02_harbor/cove_water.gdshader")
+
+@export_enum("4:4","8:8","16:16") var terrain_step_m: int = 8
+@export var build_runtime_mesh := true
+
+var focus := Vector3.ZERO
+var night_amount := 0.0
+var low_detail := false
+var _terrain_material: ShaderMaterial
+var _water_material: ShaderMaterial
+var _grids := {}
+
+func _ready() -> void:
+	if build_runtime_mesh:
+		_build_module()
+
+func set_focus(p: Vector3) -> void:
+	focus = p
+	if _terrain_material:
+		_terrain_material.set_shader_parameter("focus_xz", Vector2(p.x,p.z))
+
+func set_night(amount: float) -> void:
+	night_amount = clampf(amount, 0.0, 1.0)
+	for material in [_terrain_material, _water_material]:
+		if material:
+			material.set_shader_parameter("night", night_amount)
+
+func set_low_detail(enabled: bool) -> void:
+	low_detail = enabled
+	for material in [_terrain_material, _water_material]:
+		if material:
+			material.set_shader_parameter("low_detail", enabled)
+
+func floor_height(p: Vector3) -> float:
+	if not Profile.in_bounds(p):
+		return -INF
+	var key := Vector2i(floori(p.x / 256.0) + 64, floori(p.z / 256.0) + 64)
+	if not _grids.has(key):
+		return Profile.floor_height(p)
+	# 使用碰撞网格的同一条对角线插值，石阶边缘与查询脚底重合。
+	var grid: Dictionary = _grids[key]
+	var xs: PackedFloat32Array = grid.xs
+	var zs: PackedFloat32Array = grid.zs
+	var v: PackedVector3Array = grid.vertices
+	var col := maxi(0, xs.bsearch(p.x) - 1)
+	var row := maxi(0, zs.bsearch(p.z) - 1)
+	var tx := inverse_lerp(xs[col], xs[col+1], p.x)
+	var tz := inverse_lerp(zs[row], zs[row+1], p.z)
+	var i := row * xs.size() + col
+	var j := i + xs.size()
+	if tx + tz <= 1.0:
+		return v[i].y * (1.0-tx-tz) + v[i+1].y * tx + v[j].y * tz
+	return v[j+1].y * (tx+tz-1.0) + v[j].y * (1.0-tx) + v[i+1].y * (1.0-tz)
+
+func blocked(p: Vector3) -> bool:
+	return Profile.blocked(p)
+
+func anchors() -> Array:
+	return Profile.anchors()
+
+func use_shared_ocean(shared: bool) -> void:
+	if _water_material:
+		_water_material.set_shader_parameter("river_only",shared)
+
+func _init_materials() -> void:
+	_terrain_material = ShaderMaterial.new()
+	_terrain_material.shader = GROUND_SHADER
+	_water_material = ShaderMaterial.new()
+	_water_material.shader = WATER_SHADER
+	set_night(night_amount)
+	set_low_detail(low_detail)
+	set_focus(focus)
+
+func _build_module() -> void:
+	_init_materials()
+	for ix in range(Profile.TILE_FIRST, Profile.TILE_LAST + 1):
+		for iz in range(Profile.TILE_FIRST, Profile.TILE_LAST + 1):
+			var tile := _build_tile(ix, iz)
+			add_child(tile)
+
+# 同轴相邻块始终使用同一排顶点；细分不依赖相机位置，不产生 T 形裂缝。
+func _axis(tile: int, east: bool) -> PackedFloat32Array:
+	var coords := PackedFloat32Array()
+	var start := int(tile * Profile.TILE_SIZE_M + Profile.TILE_ORIGIN_M)
+	for m in range(start,start + 256):
+		var fine := (m >= -176 and m <= 104) if east else (m >= -16 and m <= 128)
+		var upper := (m >= 120 and m <= 224) if east else (m >= -180 and m <= -24)
+		if fine or (upper and m % 2 == 0) or m % terrain_step_m == 0:
+			coords.append(m)
+		if east and m >= -82 and m < -66:
+			coords.append(m + 0.25)
+		if east and m == -71:
+			coords.append(-70.25)
+	coords.append(start + 256)
+	return coords
+
+func _build_tile(ix: int, iz: int) -> Node3D:
+	var root := Node3D.new()
+	root.name = "Tile_%03d_%03d" % [ix, iz]
+	var xs := _axis(ix,true)
+	var zs := _axis(iz,false)
+	var stride := xs.size()
+	var vertices := PackedVector3Array()
+	var water := PackedVector3Array()
+	var normals := PackedVector3Array()
+	var paving := PackedVector2Array()
+	var depths := PackedVector2Array()
+	var indices := PackedInt32Array()
+	var wet := PackedInt32Array()
+	for z in zs:
+		for x in xs:
+			var s := Profile.surface(Vector2(x,z))
+			vertices.append(Vector3(x,s.x,z))
+			water.append(Vector3(x,s.y,z))
+			paving.append(Vector2(s.z,s.w))
+			depths.append(Vector2(s.y - s.x,s.w))
+	for row in zs.size():
+		for col in stride:
+			var i := row * stride + col
+			var j := i + stride
+			if col == 0 or row == 0 or col == stride - 1 or row == zs.size() - 1:
+				normals.append(Profile.normal_at(vertices[i]))
+			else:
+				var dx := vertices[i+1] - vertices[i-1]
+				var dz := vertices[j] - vertices[i-stride]
+				normals.append(dz.cross(dx).normalized())
+			if col == stride - 1 or row == zs.size() - 1:
+				continue
+			# Godot 正面顺时针；可见表面与单面碰撞共享同一索引。
+			var cell := PackedInt32Array([i,i+1,j, i+1,j+1,j])
+			indices.append_array(cell)
+			if depths[i].x > 0 or depths[i+1].x > 0 or depths[j].x > 0 or depths[j+1].x > 0:
+				wet.append_array(cell)
+	_grids[Vector2i(ix,iz)] = {"xs":xs, "zs":zs, "vertices":vertices}
+	var ground := _mesh(vertices,normals,paving,depths,indices,_terrain_material)
+	ground.name = "Ground"
+	root.add_child(ground)
+	var body := StaticBody3D.new()
+	body.name = "Collision"
+	var collision := CollisionShape3D.new()
+	collision.shape = ground.mesh.create_trimesh_shape()
+	body.add_child(collision)
+	root.add_child(body)
+	if not wet.is_empty():
+		var up := PackedVector3Array()
+		up.resize(water.size())
+		up.fill(Vector3.UP)
+		var tide := _mesh(water,up,depths,paving,wet,_water_material)
+		tide.name = "TidalWater"
+		tide.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		root.add_child(tide)
+	return root
+
+func _mesh(points: PackedVector3Array, normals: PackedVector3Array, uv: PackedVector2Array,
+		uv2: PackedVector2Array, indices: PackedInt32Array, material: Material) -> MeshInstance3D:
+	var arrays := []
+	arrays.resize(Mesh.ARRAY_MAX)
+	arrays[Mesh.ARRAY_VERTEX] = points
+	arrays[Mesh.ARRAY_NORMAL] = normals
+	arrays[Mesh.ARRAY_TEX_UV] = uv
+	arrays[Mesh.ARRAY_TEX_UV2] = uv2
+	arrays[Mesh.ARRAY_INDEX] = indices
+	var mesh := ArrayMesh.new()
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arrays)
+	mesh.surface_set_material(0,material)
+	var instance := MeshInstance3D.new()
+	instance.mesh = mesh
+	return instance

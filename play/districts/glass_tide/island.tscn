@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_tide/glass_tide_island.gd" id="1_island"]
+[ext_resource type="Script" path="res://districts/glass_tide/glass_tide_streamer.gd" id="2_streamer"]
+
+[node name="GlassTideIsland" type="Node3D"]
+script = ExtResource("1_island")
+
+[node name="Dock" type="Marker3D" parent="."]
+position = Vector3(-96, 0, 64)
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-66, 0, 64)
+
+[node name="Summit" type="Marker3D" parent="."]
+position = Vector3(736, 0, -736)
+
+[node name="StreamLoader" type="Node3D" parent="."]
+script = ExtResource("2_streamer")

@@ -1,0 +1,21 @@
+[
+  {"id": "14_skyline_anchor_dock", "kind": "route", "position": [-96, 1.25, 64]},
+  {"id": "14_skyline_anchor_spawn", "kind": "route", "position": [-66, 2.4, 64]},
+  {"id": "14_skyline_anchor_summit", "kind": "viewpoint", "position": [736, 190, -736]},
+  {"id": "14_skyline_anchor_W0", "kind": "water_gate", "position": [-16384, 0, -1024]},
+  {"id": "14_skyline_anchor_WC", "kind": "water_gate", "position": [-4096, 0, -768]},
+  {"id": "14_skyline_anchor_NW", "kind": "water_gate", "position": [-10048, 0, -4096]},
+  {"id": "14_skyline_anchor_NN", "kind": "water_gate", "position": [-4096, 0, -8704]},
+  {"id": "14_skyline_anchor_NE", "kind": "water_gate", "position": [4096, 0, -9600]},
+  {"id": "14_skyline_anchor_EN", "kind": "water_gate", "position": [10496, 0, -4096]},
+  {"id": "14_skyline_anchor_CE", "kind": "water_gate", "position": [4096, 0, 896]},
+  {"id": "14_skyline_anchor_ES", "kind": "water_gate", "position": [10496, 0, 4096]},
+  {"id": "14_skyline_anchor_SE", "kind": "water_gate", "position": [4096, 0, 9984]},
+  {"id": "14_skyline_anchor_CS", "kind": "water_gate", "position": [-768, 0, 4096]},
+  {"id": "14_skyline_anchor_SW", "kind": "water_gate", "position": [-4096, 0, 10496]},
+  {"id": "14_skyline_anchor_WS", "kind": "water_gate", "position": [-9344, 0, 4096]},
+  {"id": "14_skyline_anchor_CN", "kind": "water_gate", "position": [1152, 0, -4096]},
+  {"id": "14_skyline_lantern_dock", "kind": "lantern", "position": [-96, 4.4, 64]},
+  {"id": "14_skyline_lantern_spawn", "kind": "lantern", "position": [-66, 5.55, 64]},
+  {"id": "14_skyline_lantern_summit", "kind": "lantern", "position": [736, 193.15, -736]}
+]

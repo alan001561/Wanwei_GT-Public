@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "module": "11_lagoon",
+  "coordinate_space": "island_local",
+  "anchors": [
+    {"id":"11_lagoon_gate_cs","kind":"gate","gate_id":"gt_gate_CS","width_m":128,"position":[-768,0,4096]},
+    {"id":"11_lagoon_gate_se","kind":"gate","gate_id":"gt_gate_SE","width_m":128,"position":[4096,0,9984]},
+    {"id":"11_lagoon_gate_sw","kind":"gate","gate_id":"gt_gate_SW","width_m":128,"position":[-4096,0,10496]},
+    {"id": "11_lagoon_meeting_water", "kind": "water_meeting", "position": [-425.0, 0.0, 9980.0]},
+    {"id": "11_lagoon_disembark_a", "kind": "disembark", "position": [-422.0, 1.7, 9954.0]},
+    {"id": "11_lagoon_disembark_b", "kind": "disembark", "position": [-380.0, 1.7, 9954.0]},
+    {"id":"11_lagoon_lotus_pond_a","kind":"resource_lotus","position":[-622,1.7,10008]},
+    {"id":"11_lagoon_lotus_pond_b","kind":"resource_lotus","position":[-664,1.7,10049]},
+    {"id":"11_lagoon_seed_market","kind":"trade","position":[-467,1.7,9995]},
+    {"id":"11_lagoon_sugar_workshop","kind":"workshop","position":[-480,1.7,10032]},
+    {"id":"11_lagoon_public_stove","kind":"public_stove","position":[-513,1.7,10072]},
+    {"id":"11_lagoon_shared_meal","kind":"social_seat","position":[-482,1.7,10096]},
+    {"id":"11_lagoon_seat_east","kind":"social_seat","position":[-479.6,1.7,10098.4]},
+    {"id":"11_lagoon_seat_west","kind":"social_seat","position":[-484.4,1.7,10098.4]},
+    {"id":"11_lagoon_camp","kind":"camp","position":[-478,1.7,10108]},
+    {"id":"11_lagoon_honey_hide","kind":"resource_honey","position":[-285,1.7,10139]},
+    {"id":"11_lagoon_tide_crossing","kind":"adventure_route","position":[-300,0.95,10104]}
+  ]
+}
+
