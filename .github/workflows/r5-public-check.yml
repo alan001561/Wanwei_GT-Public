@@ -1,0 +1,43 @@
+name: R5 release verification
+
+on:
+  push:
+    branches: ['ci/wanwei-r5-20261227']
+
+permissions: {}
+
+jobs:
+  check-release:
+    if: github.event.repository.private == false && github.event.repository.fork == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+    steps:
+      - name: Read only the public game and its verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init --quiet
+          git fetch --quiet --no-tags --depth=1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse FETCH_HEAD:play)" = 9e9d12f088990459b9a3ff97ef0dad00bde62396
+          git -c core.autocrlf=false restore --source=FETCH_HEAD --worktree -- play tools/r5_smoke.py
+      - name: Verify the official Godot 4.8 stable Linux build
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          exe='Godot_v4.8-stable_linux.x86_64'
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --retry 2 --max-time 90 --output engine.zip \
+            "https://github.com/godotengine/godot/releases/download/4.8-stable/$exe.zip"
+          echo 'df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893  engine.zip' | sha256sum -c -
+          unzip -p engine.zip "$exe" > godot
+          chmod 700 godot
+          ./godot --version
+      - name: Cold import, voyage, journey, sea trial and recovery
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I -B tools/r5_smoke.py "$RUNNER_TEMP/godot" play "$RUNNER_TEMP/r5-check"
