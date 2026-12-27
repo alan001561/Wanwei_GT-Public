@@ -155,7 +155,7 @@ func nearest_door(p: Vector3) -> String:
 
 func interact_nearest(p: Vector3) -> bool:
 	var nearest := nearest_door(p)
-	if nearest.is_empty():
+	if nearest.is_empty() or _motion.has(nearest):
 		return false
 	return toggle_door(nearest)
 

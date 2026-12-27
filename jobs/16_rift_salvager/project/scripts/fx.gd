@@ -11,7 +11,7 @@ func setup(kind: String, tint: Color, duration := 0.28) -> void:
 	color = tint
 	life = duration
 	max_life = duration
-	seed_angle = randf() * TAU
+	z_index = 11
 	scale = Vector2.ONE * 0.7
 	queue_redraw()
 

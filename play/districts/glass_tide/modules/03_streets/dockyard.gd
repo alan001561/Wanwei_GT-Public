@@ -61,10 +61,56 @@ func _beacon(host: Node3D,network: Node3D,p: Vector3,side: float) -> void:
 	rod(p+Vector3.UP*.91,p+Vector3.UP*4.35,.19,CEDAR,WOOD,10,.125)
 	bar(hook,p+Vector3(0,4,side*.54),.18,.19,INK)
 	bar(p+Vector3.UP*3.26,hook+Vector3.BACK*side*.18,.12,.13,CEDAR)
-	hang(hook-Vector3.UP*1.09,1.32)
-	lathe(p,[4.25,.19,4.36,.52,4.53,.26,4.86,.025],JADE,TILE,8)
+	_tide_lamp(hook-Vector3.UP*1.09,1.32)
+	lathe(p,[4.25,.19,4.34,.5,4.37,.54,4.39,.5,4.43,.38,4.53,.26,4.72,.09,4.86,.025],JADE,TILE,16)
+	lathe(p,[4.345,.507,4.364,.545,4.378,.539],GOLD,BRASS,16)
+	for y in [.92,1.08,3.84,4.18]:
+		var r:=.197 if y<2. else .139
+		lathe(p,[y,r,y+.02,r+.011,y+.048,r+.011,y+.058,r],GOLD,BRASS,16)
 	host.wall(network,"Beacon",p+Vector3.UP*2.1,Vector3(.63,4.2,.63))
 	host.add_lantern_light(hook-Vector3.UP*1.18)
+
+
+func _tide_lamp(p:Vector3,k:float) -> void:
+	# 椭圆纸腹，十六根竹篾成瓣。首末经线共用法线，各自保存 0/1 纹理坐标。
+	const N:=64
+	const BANDS:=20
+	var stride:=BANDS+1
+	var base:=points.size()
+	for i in N+1:
+		var a:=TAU*float(i)/N
+		var radial:=Vector3(cos(a),0,sin(a))
+		var seam:=cos(16.*a)
+		for j in stride:
+			var b:=lerpf(-1.03,1.03,float(j)/BANDS)
+			var h:=.491*sin(b)
+			var r:=(.355-.004*seam)*cos(b)
+			var n:=(radial*cos(b)+Vector3.UP*.72*sin(b)).normalized()
+			points.append(p+k*(radial*r+Vector3.UP*h))
+			normals.append(n)
+			colors.append(PAPER)
+			uv.append(Vector2(float(i)/N,h))
+			craft.append(Vector2(BEACON,0))
+			if i<N and j<BANDS:
+				var at:=base+i*stride+j
+				indices.append_array([at,at+stride+1,at+1,at,at+stride,at+stride+1])
+	rod(p+Vector3.UP*.824*k,p+Vector3.UP*.46*k,.018*k,INK,LINEN,8)
+	for sign_y:float in [-1.,1.]:
+		var axis:=Vector3.UP*sign_y*k
+		rod(p+axis*.40,p+axis*.488,.213*k,RED,WOOD,32,.179*k)
+		for rim:Vector2 in [Vector2(.399,.214),Vector2(.428,.211),Vector2(.482,.19)]:
+			rod(p+axis*rim.x,p+axis*(rim.x+.011),rim.y*k,GOLD,BRASS,32)
+		for j in 16:
+			var offset:=Vector3.RIGHT.rotated(Vector3.UP,j*TAU/16.)*.196*k
+			rod(p+axis*.44+offset,p+axis*.454+offset,.008*k,GOLD,BRASS,5)
+	for i in 16:
+		var axis:=Vector3.RIGHT.rotated(Vector3.UP,i*TAU/16.)
+		var tail:=p-Vector3.UP*.405*k
+		var end:=p-Vector3.UP*(.813+.017*sin(i*3.1))*k
+		rod(tail+axis*.031*k,end+axis*.077*k,.008*k,RED.lerp(INK,.13*(i%3)),LINEN,5,.014*k)
+	rod(p-Vector3.UP*.48*k,p-Vector3.UP*.82*k,.033*k,RED,LINEN,12,.06*k)
+	lathe(p,[-.61*k,.053*k,-.578*k,.066*k,-.544*k,.049*k,-.53*k,.055*k],GOLD,BRASS,24)
+	lathe(p,[-.547*k,.041*k,-.518*k,.059*k,-.484*k,.029*k],JADE,GLAZE,20)
 
 
 func _gallery(host: Node3D,network: Node3D) -> void:

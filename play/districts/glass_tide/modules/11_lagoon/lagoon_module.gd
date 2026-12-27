@@ -19,10 +19,15 @@ var _walks: Array[Dictionary] = []
 var _obstacles: Array[Rect2] = []
 var _tide := Node3D.new()
 var _detail := Node3D.new()
+var _afloat_detail: MeshInstance3D
 var _lights: Array[OmniLight3D] = []
 var _paper := StandardMaterial3D.new()
 var _stain := StandardMaterial3D.new()
+var _cabin := StandardMaterial3D.new()
 var _water := ShaderMaterial.new()
+var _wood := ShaderMaterial.new()
+var _lace := ShaderMaterial.new()
+var _shared_ocean := false
 var _ripples := StandardMaterial3D.new()
 var _solid := StaticBody3D.new()
 
@@ -37,6 +42,7 @@ func _ready() -> void:
 	_village(art)
 	_landscape(art)
 	_finish(art)
+	use_shared_ocean(_shared_ocean)
 	set_night(_night)
 	set_tide(_tide_level)
 	_quality()
@@ -51,24 +57,41 @@ func set_low_detail(enabled: bool) -> void:
 
 func _quality() -> void:
 	_detail.visible = not _low_detail and _focus.distance_squared_to(FOCUS) < 410.0*410.0
+	if _afloat_detail:
+		_afloat_detail.visible = _detail.visible
 	for light in _lights:
 		light.visible = not _low_detail and light.position.distance_squared_to(_focus) < 140.0*140.0
 	if _water.shader:
 		_water.set_shader_parameter("moving",not _low_detail)
+	if _wood.shader:
+		_wood.set_shader_parameter("fine",_detail.visible)
+	if _lace.shader:
+		_lace.set_shader_parameter("moving",_detail.visible)
+		if _detail.visible:
+			_lace.set_shader_parameter("focus_local",_focus)
 
 func set_night(amount: float) -> void:
 	_night = clampf(amount,0,1)
 	_stain.albedo_color = Color.WHITE.lerp(Color("a5bcd2"),_night)
+	_cabin.albedo_color = _stain.albedo_color
 	_paper.emission_energy_multiplier = lerpf(0.35,2.05,_night)
 	_ripples.albedo_color = Color(1,1,1,lerpf(0.22,0.97,_night))
 	for lamp in _lights:
 		lamp.light_energy = lerpf(0.28,2.4,_night)
 	if _water.shader:
 		_water.set_shader_parameter("night",_night)
+	if _wood.shader:
+		_wood.set_shader_parameter("night",_night)
+	if _lace.shader:
+		_lace.set_shader_parameter("night",_night)
 
 func set_tide(level: float) -> void:
 	_tide_level = clampf(level,TIDES.data.water_level_m.ebb,TIDES.data.water_level_m.flood)
 	_tide.position.y = _tide_level
+	if _wood.shader:
+		_wood.set_shader_parameter("tide_height",_tide_level)
+	if _lace.shader:
+		_lace.set_shader_parameter("tide_height",_tide_level)
 
 func tide_level() -> float:
 	return _tide_level
@@ -77,6 +100,7 @@ func water_surface_height() -> float:
 	return _tide_level
 
 func use_shared_ocean(shared: bool) -> void:
+	_shared_ocean = shared
 	var water := _tide.get_node_or_null("浅海潟湖") as Node3D
 	if water:
 		water.visible = not shared
@@ -103,6 +127,18 @@ func _terrain_height(x: float, z: float) -> float:
 	var roots := exp(-((x+245)**2/18000+(z-10110)**2/30000))*4.6
 	var sand := exp(-((x+405)**2/9000+(z-9970)**2/3000))*3.2
 	return -12.0+village+roots+sand
+
+# 仅供木脚、树根收底。与 _landscape 的 8 m a–c 对角一致，不重写 GT 高程或航深。
+func _bed_face(p: Vector3) -> float:
+	var x := floorf(p.x/8.0)*8.0
+	var z := floorf(p.z/8.0)*8.0
+	var s := (p.x-x)/8.0
+	var t := (p.z-z)/8.0
+	var a := _terrain_height(x,z)
+	var c := _terrain_height(x+8.0,z+8.0)
+	if t <= s:
+		return a*(1.0-s)+_terrain_height(x+8.0,z)*(s-t)+c*t
+	return a*(1.0-t)+_terrain_height(x,z+8.0)*(t-s)+c*s
 
 func floor_height(p: Vector3) -> float:
 	var xz := Vector2(p.x,p.z)
@@ -167,6 +203,7 @@ func _gap(p: Vector3) -> float:
 	return 2.85
 
 func _village(art: Art) -> void:
+	art.bed_face = _bed_face
 	for deck in LAYOUT.data.decks_xz_width_length:
 		var center := Vector3(deck[0],1.7,deck[1])
 		var end: Vector3 = Z*deck[3]*0.5
@@ -181,14 +218,24 @@ func _village(art: Art) -> void:
 			var a := _point(route.points[j-1])
 			var b := _point(route.points[j])
 			_walk(a,b,route.width_m)
-			art.span(a,b,route.width_m,_gap(a),_gap(b),route.id.contains("root"))
+			art.span(a,b,route.width_m,_gap(a),_gap(b),route.id.contains("root"),route.id.ends_with("return"))
 			for pivot in [a,b]:
 				if _gap(pivot) > 2.86 or joints.has(pivot):
 					continue
 				joints[pivot] = true
-				var reach: float = minf(0.82,route.width_m*0.5)
+				# 根林两侧留足 0.625 m 偏移加 0.45 m 肩宽，板与碰撞采用同一尺寸。
+				var reach := 0.82
+				if route.id.contains("root") and pivot==b and j+1<route.points.size():
+					var approach := (b-a).slide(U).normalized()
+					var exit := (_point(route.points[j+1])-b).slide(U).normalized()
+					# 仅补前后两段外侧的空扇区；直坡平榫不遮住最后一段斜板。
+					if not approach.is_equal_approx(exit):
+						var outer_z := maxf(absf(approach.x),absf(exit.x))
+						if approach.z*exit.z <= 0:
+							outer_z = 1.0
+						reach = maxf(reach,outer_z*route.width_m*0.5)
 				_walk(pivot-Z*reach,pivot+Z*reach,route.width_m)
-				art.planks(pivot-Z*reach-U*0.012,pivot+Z*reach-U*0.012,route.width_m)
+				art.planks(pivot-Z*reach-U*0.012,pivot+Z*reach-U*0.012,route.width_m,false,3)
 	for item in LAYOUT.data.obstacles_xz_width_length_height.values():
 		var size := Vector2(item[2],item[3])
 		_obstacles.append(Rect2(Vector2(item[0],item[1])-size*0.5,size))
@@ -213,9 +260,10 @@ func _landscape(art: Art) -> void:
 			var d := Vector3(x,_terrain_height(x,z+8),z+8)
 			bed.face(a,b,c,d,Art.INK.lerp(Art.REED,(a.y+12)*0.1),Art.INK.lerp(Art.REED,(d.y+12)*0.1))
 	bed.commit(self,"浅滩与海床",_stain)
-	art.tarn(Vector3(-624,0.98,10001),Vector3(22,1,16))
-	art.tarn(Vector3(-669,1.08,10054),Vector3(17,1,14))
-	art.tarn(Vector3(-514,0.94,10022),Vector3(15,1,11))
+	art.tarn(Vector3(-624,0.98,10001),Vector3(22,1,16),_walks)
+	art.tarn(Vector3(-669,1.08,10054),Vector3(17,1,14),_walks)
+	# 村心塘仅收束水缘以外的东西岸坡，给两侧筏底留出水缝。
+	art.tarn(Vector3(-514,0.94,10022),Vector3(15,1,11),_walks,0.16)
 	for p in [Vector3(-321,0,10077),Vector3(-332,0,10054),Vector3(-316,0,10090),
 			Vector3(-287,0,10097),Vector3(-287,0,10108),Vector3(-311,0,10109),
 			Vector3(-333,0,10109),Vector3(-350,0,10121),Vector3(-371,0,10093),
@@ -231,7 +279,13 @@ func _surface(mat: StandardMaterial3D, rough: float) -> void:
 
 func _finish(art: Art) -> void:
 	_surface(_stain,0.78)
+	_surface(_cabin,0.69)
 	_surface(_paper,0.38)
+	# 只在镜头贴近浮屋与灯罩时逐像素退隐，栈道与可行走地面始终实绘。
+	for mat in [_cabin,_paper]:
+		mat.distance_fade_mode = BaseMaterial3D.DISTANCE_FADE_PIXEL_DITHER
+		mat.distance_fade_min_distance = 0.42
+		mat.distance_fade_max_distance = 1.32
 	_paper.emission_enabled = true
 	_paper.emission_operator = BaseMaterial3D.EMISSION_OP_MULTIPLY
 	_paper.emission = Color.WHITE
@@ -240,12 +294,14 @@ func _finish(art: Art) -> void:
 	_ripples.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	_ripples.blend_mode = BaseMaterial3D.BLEND_MODE_ADD
 	_ripples.render_priority = 3
-	art.timber.commit(self,"栈道与瓦作",_stain)
+	_wood.shader = preload("soaked_wood.gdshader")
+	art.timber.commit(self,"栈道与瓦作",_wood)
 	art.glow.commit(self,"灯笼与灶火",_paper)
-	art.floating.commit(_tide,"浮屋船舫与浮环",_stain)
+	art.floating.commit(_tide,"浮屋船舫与浮环",_cabin)
 	art.afloat_glow.commit(_tide,"舷窗与水标",_paper)
 	art.gleam.commit(_tide,"碎金灯影",_ripples).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	art.fine.commit(_detail,"木纹与绳结",_stain)
+	_afloat_detail = art.afloat_fine.commit(_tide,"瓦垄与灯骨",_cabin)
 	art.veins.commit(_detail,"叶脉与细根",_stain)
 	art.garden.commit(self,"泉岸莲荷与根林",_stain)
 	var spring := StandardMaterial3D.new()
@@ -253,6 +309,11 @@ func _finish(art: Art) -> void:
 	spring.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	spring.albedo_color = Color(1,1,1,0.84)
 	art.pond_water.commit(self,"淡水泉眼",spring)
+	_lace.shader = preload("water_lace.gdshader")
+	_lace.render_priority = 2
+	var contacts := art.lace.commit(_detail,"叶沿与舷边水迹",_lace)
+	contacts.extra_cull_margin = 0.55
+	contacts.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	_water.shader = preload("lagoon_water.gdshader")
 	_water.render_priority = -8
 	var surface := Art.Batch.new()

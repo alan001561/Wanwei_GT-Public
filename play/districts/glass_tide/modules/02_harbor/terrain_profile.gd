@@ -179,6 +179,16 @@ static func surface(p: Vector2) -> Vector4:
 			h = lerpf(front.y - 0.028, h, smoothstep(2.25,7.0,front.x))
 			stone = minf(stone,front.x - 2.25)
 		h = _forecourt(p,h)
+		# 03 的石基上铺有 04 的 22 mm 面板。室外网格不可与板顶共面。
+		# 沿客栈门槛的原始高程不变，向内首米收低 72 mm；后墙外两米收口。
+		if p.x>=-24. and p.x<=-8. and p.y>=27. and p.y<40.:
+			var rim:=maxf(absf(p.x+16.)-5.,30.-p.y)
+			var inner:=smoothstep(0.,1.,40.-p.y)*(1.-smoothstep(.05,2.,rim))
+			h=lerpf(h,minf(h,2.728),inner)
+		# 浴房外缘为半米坐标，给 1 米三角面再留半格，避免插值削穿青石。
+		if p.x>=-68. and p.x<=-52. and p.y>=9. and p.y<=25.:
+			var rim:=maxf(absf(p.x+60.)-4.5,absf(p.y-17.)-5.)
+			h=lerpf(minf(h,2.928),h,smoothstep(.55,2.35,rim))
 		if p.x < -35 and absf(p.y - 64) < 25:
 			var radial := p.distance_to(SPAWN)
 			h = lerpf(2.4,h,smoothstep(5.5,10.0,radial))

@@ -1,6 +1,7 @@
 """Blender 4.5 LTS, metres, right-handed Z up. Export one mesh per finish."""
 import bpy
 import bmesh
+import os
 from math import pi, sin, cos
 from mathutils import Matrix, Vector
 from pathlib import Path
@@ -9,11 +10,17 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 out = Path(__file__).resolve().parents[1] / "jobs/01_assembly/project/voyage/art"
 if not out.is_dir():
     out = Path(__file__).resolve().parents[1] / "play/voyage/art"
+if os.environ.get("WANWEI_FEAST_REVIEW"):
+    out=Path(os.environ["WANWEI_FEAST_REVIEW"]).resolve()
+    out.mkdir(parents=True,exist_ok=False)
 palette = {
     "Cedar": ("A66542", .52, 0), "Lacquer": ("642C17", .32, 0),
     "Brass": ("E99D3C", .29, .68), "Jade": ("197678", .21, .05),
-    "Silk": ("11626B", .76, 0), "Paper": ("FFE19B", .56, 0),
-    "Coral": ("C74820", .43, 0), "Rice": ("FFF0D3", .54, 0)
+    "Silk": ("11626B", .76, 0), "Paper": ("FFBA5B", .74, 0),
+    "Coral": ("C74820", .43, 0), "Rice": ("F1D8AB", .51, 0),
+    "Weft": ("EBC691", .78, 0), "Squash": ("FFA644", .48, 0),
+    "Glaze": ("97D1BC", .23, .08), "Soup": ("A84818", .15, .06),
+    "Chive": ("4A862D", .49, 0), "Chopstick": ("572B1C", .33, 0)
 }
 meshes = {name:bmesh.new() for name in palette}
 tau = 2*pi
@@ -57,6 +64,17 @@ def ring(mat,x,y,z,r,width):
     tube(mat,[(x+r*cos(t*tau/40),y+r*sin(t*tau/40),z) for t in range(40)],width,True)
 
 
+def pottery(mat,x,profile):
+    bm=meshes[mat]
+    last=None
+    for r,z in profile:
+        rim=[bm.verts.new((x+r*cos(i*tau/64),r*sin(i*tau/64),z)) for i in range(64)]
+        if last is not None:
+            for i in range(64):
+                bm.faces.new((last[i-1],last[i],rim[i],rim[i-1])).smooth=True
+        last=rim
+
+
 # Curved copper-edged awning, tensioned silk, exposed joinery and six drawers.
 for x in (-1.12,1.12):
     for y in (-.41,.41):
@@ -86,9 +104,15 @@ for i in range(7):
     piece("Silk",(x,-.804,2.21),(.377,.026,.33))
     piece("Brass",(x,-.822,2.085),(.376,.012,.017))
     for r in (.067,.086):
-        tube("Paper",[(x+r*cos(j*tau/32),-.825,2.217+r*sin(j*tau/32)) for j in range(32)],.0045,True)
-    for a in (0,pi/3,2*pi/3):
-        tube("Paper",[(x-.049*cos(a),-.825,2.217-.049*sin(a)),(x+.049*cos(a),-.825,2.217+.049*sin(a))],.005)
+        tube("Weft",[(x+r*cos(j*tau/32),-.825,2.217+r*sin(j*tau/32)) for j in range(32)],.0045,True)
+    for a in (0,pi/3,2*pi/3,pi,4*pi/3,5*pi/3):
+        path=[]
+        for j in range(12):
+            theta=j*tau/12
+            r=.031+.023*cos(theta)
+            b=.011*sin(theta)
+            path.append((x+r*cos(a)-b*sin(a),-.826,2.217+r*sin(a)+b*cos(a)))
+        tube("Weft",path,.0032,True)
 for x in (-1.13,1.13):
     y=-.64
     piece("Paper",(x,y,1.803),(.35,.35,.484),"round")
@@ -104,15 +128,33 @@ for x in (-1.13,1.13):
         ring("Brass",x,y,1.805+(j-1)*.101,.177 if j==1 else .161,.005)
 for i in range(3):
     x=(i-1)*.62
-    piece("Jade",(x,0,1.138),(.504,.504,.261),"round")
-    ring("Brass",x,0,1.204,.232,.014)
-    ring("Brass",x,0,1.02,.136,.012)
-    for j in range(29):
-        a=2.4*j
-        r=.032*j**.5
-        piece(("Rice","Coral","Paper")[(i+j//12)%3],(x+r*cos(a),r*sin(a),1.31-r*.38),(.083,.064,.052),"round",a)
+    # Foot seats on the counter at 0.94+0.105/2. Distinct inner glaze, meniscus and rim.
+    pottery("Jade",x,[(.001,1.012),(.11,1.012),(.112,.9925),(.128,.9925),(.133,1.02),
+                       (.174,1.048),(.211,1.095),(.238,1.151),(.247,1.189),(.253,1.212)])
+    pottery("Glaze",x,[(.253,1.212),(.251,1.222),(.24,1.225),(.232,1.218),(.226,1.162),
+                        (.196,1.097),(.146,1.048),(.001,1.042)])
+    ring("Brass",x,0,1.21,.252,.004)
+    ring("Brass",x,0,1.036,.158,.003)
+    piece("Soup",(x,0,1.18),(.463,.463,.02),"cylinder",bevel=.002)
+    ring("Soup",x,0,1.19,.227,.0038)
+    for j in range(22):
+        a=2.4*j+i*.61
+        r=.041*j**.5
+        z=1.214-.021*r/.2+.006*cos(a)
+        piece(("Rice","Coral","Squash")[(i+j//5)%3],(x+r*cos(a),r*sin(a),z),(.083,.064,.056),"round",a)
+        if j%2:
+            piece("Chive",(x+r*cos(a),r*sin(a),z+.026),(.044,.012,.007),"box",a*.71,.002)
+    for j in range(16):
+        a=tau*j/16
+        tube("Glaze",[(x+.233*cos(a-.095),.233*sin(a-.095),1.141),
+                      (x+.246*cos(a),.246*sin(a),1.18),
+                      (x+.233*cos(a+.095),.233*sin(a+.095),1.141)],.0028)
     for sign in (-1,1):
-        tube("Lacquer",[(x+.052*sign,.086,1.235),(x+.088*sign,.265,1.54)],.011)
+        tip=(x+.04*sign,.086,1.116)
+        head=(x+.086*sign,.265,1.51)
+        tube("Chopstick",[tip,head],.009)
+        for offset in (.04,.067):
+            tube("Brass",[Vector(head).lerp(Vector(tip),offset+t) for t in [0,.012]],.0096)
 
 for name,(hexcolor,rough,metal) in palette.items():
     mat=bpy.data.materials.new(name)
@@ -124,7 +166,7 @@ for name,(hexcolor,rough,metal) in palette.items():
     shader.inputs["Metallic"].default_value=metal
     if name=="Paper":
         shader.inputs["Emission Color"].default_value=(*rgb,1)
-        shader.inputs["Emission Strength"].default_value=1.55
+        shader.inputs["Emission Strength"].default_value=.28
     bm=meshes[name]
     bm.normal_update()
     mesh=bpy.data.meshes.new(name)

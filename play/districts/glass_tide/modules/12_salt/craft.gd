@@ -4,6 +4,8 @@ extends RefCounted
 var points := PackedVector3Array()
 var normals := PackedVector3Array()
 var colors := PackedColorArray()
+## 只有水面和窗纸需要独立的局部坐标；其余批次不分配 UV 通道。
+var uv := PackedVector2Array()
 var indices := PackedInt32Array()
 
 func face(a: Vector3, b: Vector3, c: Vector3, d: Vector3, col: Color, outside: Vector3) -> void:
@@ -31,7 +33,8 @@ func beam(a: Vector3, b: Vector3, width: float, depth: float, col: Color) -> voi
 	face(a-u-v,a+u-v,a+u+v,a-u+v,col.darkened(0.15),-axis)
 	face(b-u-v,b+u-v,b+u+v,b-u+v,col,axis)
 
-func spindle(a: Vector3, b: Vector3, foot: float, tip: float, col: Color, sides := 10) -> void:
+func spindle(a: Vector3, b: Vector3, foot: float, tip: float, col: Color, sides := 10,
+		cap_foot := true, cap_tip := true) -> void:
 	var axis := (b-a).normalized()
 	var u := axis.cross(Vector3.UP if absf(axis.y) < 0.99 else Vector3.BACK).normalized()
 	var v := u.cross(axis)
@@ -41,8 +44,10 @@ func spindle(a: Vector3, b: Vector3, foot: float, tip: float, col: Color, sides 
 		var s := cos(t) * u + sin(t) * v
 		face(a+r*foot,a+s*foot,b+s*tip,b+r*tip,col.darkened(0.035 * (i%3)),r+s)
 		if i > 0 and i < sides-1:
-			triangle(a+u*foot,a+r*foot,a+s*foot,col.darkened(0.1),-axis)
-			triangle(b+u*tip,b+r*tip,b+s*tip,col,axis)
+			if cap_foot:
+				triangle(a+u*foot,a+r*foot,a+s*foot,col.darkened(0.1),-axis)
+			if cap_tip:
+				triangle(b+u*tip,b+r*tip,b+s*tip,col,axis)
 		r = s
 
 func triangle(a: Vector3, b: Vector3, c: Vector3, col: Color, outside: Vector3) -> void:
@@ -80,6 +85,9 @@ func finish(parent: Node3D, label: String, mat: Material) -> MeshInstance3D:
 	arrays[Mesh.ARRAY_VERTEX] = points
 	arrays[Mesh.ARRAY_NORMAL] = normals
 	arrays[Mesh.ARRAY_COLOR] = colors
+	if not uv.is_empty():
+		assert(uv.size() == points.size(), "Incomplete UV batch: " + label)
+		arrays[Mesh.ARRAY_TEX_UV] = uv
 	arrays[Mesh.ARRAY_INDEX] = indices
 	var mesh := ArrayMesh.new()
 	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays)
@@ -91,5 +99,6 @@ func finish(parent: Node3D, label: String, mat: Material) -> MeshInstance3D:
 	points = PackedVector3Array()
 	normals = PackedVector3Array()
 	colors = PackedColorArray()
+	uv = PackedVector2Array()
 	indices = PackedInt32Array()
 	return item

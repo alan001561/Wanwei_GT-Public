@@ -5,7 +5,6 @@ var speed := 920.0
 var damage := 22
 var life := 0.8
 var owner_node: Node
-var trail: Line2D
 
 func setup(start_position: Vector2, shot_direction: Vector2, shot_damage: int, source: Node) -> void:
 	global_position = start_position
@@ -25,23 +24,23 @@ func _ready() -> void:
 	shape.radius = 7.0
 	collider.shape = shape
 	add_child(collider)
-	trail = Line2D.new()
-	trail.width = 3.0
-	trail.default_color = Color(0.55, 0.98, 1.0, 0.55)
-	trail.add_point(Vector2(-22, 0))
-	trail.add_point(Vector2.ZERO)
-	add_child(trail)
 	body_entered.connect(_on_body_entered)
+
+func _draw() -> void:
+	draw_line(Vector2(-31, 0), Vector2.ZERO, Color("#46dbfa50"), 5.0, true)
+	draw_line(Vector2(-17, 0), Vector2(3, 0), Color("#a0f8fa"), 2.0, true)
+	draw_circle(Vector2.ZERO, 7.0, Color("#63ffff44"), true, -1, true)
+	draw_circle(Vector2.ZERO, 3.0, Color("#fcffff"), true, -1, true)
 
 func _physics_process(delta: float) -> void:
 	position += direction * speed * delta
 	life -= delta
-	trail.modulate.a = clamp(life / 0.8, 0.0, 1.0)
+	modulate.a = clampf(life / 0.2, 0.0, 1.0)
 	if life <= 0.0:
 		queue_free()
 
 func _on_body_entered(body: Node) -> void:
-	if body == owner_node or is_queued_for_deletion():
+	if body == owner_node or is_queued_for_deletion() or get_parent().run_ended:
 		return
 	if body.has_method("take_damage"):
 		body.take_damage(damage)

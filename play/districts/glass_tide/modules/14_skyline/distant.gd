@@ -45,12 +45,14 @@ func build(records: Array) -> void:
 func colorize(profile: Dictionary, low: bool, amber: Color) -> void:
 	_last_clip = -1.0
 	_low = low
-	_density = profile.fog_density
+	# 远岛按真实航程单独着雾，不能套用近岸几百米范围的雾密度。
+	_density = profile.proxy_density
 	for site in _sites:
 		var mat: ShaderMaterial = site.material
 		mat.set_shader_parameter("haze", profile.fog_color)
+		mat.set_shader_parameter("horizon", profile.sky_horizon_color)
 		mat.set_shader_parameter("lantern", amber)
-		mat.set_shader_parameter("lamp_power", profile.lantern_boost*1.65)
+		mat.set_shader_parameter("lamp_power", profile.lantern_boost*1.16)
 		mat.set_shader_parameter("cloud_shadow", profile.cloud_shadow)
 
 
@@ -86,6 +88,8 @@ func track(focus: Vector3, eye: Vector3, far_limit: float) -> void:
 		node.position = eye.lerp(center, scale_factor)
 		node.scale = Vector3.ONE*scale_factor
 		var mat: ShaderMaterial = site.material
-		var fade := smoothstep(NEAR, NEAR + 360.0, distance)*(1.0 - smoothstep(FAR, END, distance))
+		var fade := smoothstep(NEAR, NEAR + 360.0, distance)
+		var far_fade := smoothstep(FAR, END, distance)
 		mat.set_shader_parameter("visibility", fade)
-		mat.set_shader_parameter("veil", clampf(1.0 - exp(-distance*_density), 0.0, 0.84))
+		mat.set_shader_parameter("veil", minf(1.0 - exp(-distance*_density), 0.78))
+		mat.set_shader_parameter("retire", far_fade)

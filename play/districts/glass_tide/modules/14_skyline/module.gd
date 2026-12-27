@@ -244,6 +244,7 @@ func _weather(rain: float, route: float) -> Dictionary:
 		state = _blend(state, cloudy, weight)
 	state.night = n
 	state.fog_density *= lerpf(1.10, 0.9, route)
+	state.proxy_density *= lerpf(1.10, 0.9, route)
 	state.fog_color = state.fog_color.lerp(SEA_COLOR.lerp(SEA_DARK_COLOR, n), 0.11*route)
 	return state
 
@@ -267,17 +268,25 @@ func _apply_state() -> void:
 	_last_route = _route(_focus)
 	_shower = _rain_at(_focus)
 	_profile = _weather(_shower, _last_route)
-	if _air.is_node_ready():
-		_air.colorize(_profile, _low_detail, _shower)
-		_distant.colorize(_profile, _low_detail, AMBER_COLOR)
-		_distant.move_clouds(_drift, _effective_wetness(_focus))
-		_track_view()
 	if is_instance_valid(_sun):
 		_sun.light_color = _profile.sun_color
 		_sun.rotation_degrees = Vector3(_profile.sun_pitch, _profile.sun_yaw, 0)
+		_sun.light_specular = lerpf(0.34, 0.14, smoothstep(0.0, 0.4, _night_amount))
 		_sun.shadow_enabled = true
 		_sun.directional_shadow_max_distance = 72.0 if _low_detail else 188.0
 		_modulate_sun()
+	if _air.is_node_ready():
+		# 所有云边和水汽都认宿主主光的实际方位。解绑后不绘制日月。
+		var direction := Vector3.ZERO
+		var env := _world_environment.environment if is_instance_valid(_world_environment) else null
+		if env and env.background_mode == Environment.BG_SKY and env.sky \
+				and env.sky.sky_material is ProceduralSkyMaterial \
+				and is_instance_valid(_sun) and _sun.is_inside_tree() and _sun.is_visible_in_tree():
+			direction = global_basis.inverse() * _sun.global_basis.z.normalized()
+		_air.colorize(_profile, _low_detail, _shower, direction.normalized())
+		_distant.colorize(_profile, _low_detail, AMBER_COLOR)
+		_distant.move_clouds(_drift, _effective_wetness(_focus))
+		_track_view()
 	if is_instance_valid(_world_environment) and _world_environment.environment:
 		_tune_environment(_world_environment.environment)
 
@@ -289,8 +298,12 @@ func _tune_environment(env: Environment) -> void:
 		sky.sky_top_color = _profile.sky_top_color
 		sky.sky_horizon_color = _profile.sky_horizon_color
 		sky.ground_bottom_color = _profile.ground
-		sky.ground_horizon_color = _profile.sky_horizon_color.lerp(_profile.fog_color, 0.54)
-		sky.energy_multiplier = 0.9
+		sky.ground_horizon_color = _profile.sky_horizon_color
+		sky.sky_curve = _profile.sky_curve
+		sky.ground_curve = 0.55
+		sky.sun_angle_max = 12.0
+		sky.sun_curve = 0.13
+		sky.energy_multiplier = 1.03
 	elif env.background_mode == Environment.BG_COLOR:
 		env.background_color = _profile.sky_horizon_color
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
@@ -298,13 +311,13 @@ func _tune_environment(env: Environment) -> void:
 	env.ambient_light_energy = _profile.ambient_energy
 	env.fog_enabled = true
 	env.fog_light_color = _profile.fog_color
-	env.fog_light_energy = lerpf(0.88, 0.60, _night_amount)
+	env.fog_light_energy = lerpf(0.96, 0.85, _night_amount)
 	env.fog_density = _profile.fog_density
 	env.fog_sky_affect = _profile.fog_sky_affect
 	env.tonemap_mode = Environment.TONE_MAPPER_ACES
-	env.tonemap_exposure = lerpf(0.94, 1.04, _night_amount)
-	env.tonemap_white = 5.4
+	env.tonemap_exposure = lerpf(0.93, 0.97, _night_amount)
+	env.tonemap_white = 6.0
 	env.glow_enabled = not _low_detail
-	env.glow_hdr_threshold = 1.48
-	env.glow_intensity = lerpf(0.23, 0.33, _night_amount)
+	env.glow_hdr_threshold = 1.52
+	env.glow_intensity = lerpf(0.085, 0.15, _night_amount)
 	env.glow_bloom = 0.0

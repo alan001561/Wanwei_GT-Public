@@ -1,5 +1,7 @@
 extends "joinery.gd"
 
+const Tableware := preload("tableware.gd")
+
 var room: Dictionary
 var cap: float
 
@@ -127,15 +129,9 @@ func inn() -> Dictionary:
 		var p := Vector3(-4.01+0.25*i,2.67,-4.34)
 		rod(p,p-Vector3.UP*0.53,0.017,"bronze")
 		drop(p-Vector3.UP*0.55,Vector3(0.097,0.126,0.045),"gold")
-	for x in [-3.67,-3.12,-2.57]:
-		bowl(Vector3(x,1.04,-4.06))
-	for x in [2.37,3.29]:
-		bowl(Vector3(x,0.88,-5.61))
-	jar(Vector3(2.8,0.88,-5.92),"clay",0.8)
-	bowl(Vector3(2.31,0.88,-8.46))
-	jar(Vector3(2.98,0.88,-8.46),"porcelain")
 	# 暖帘各片下沿拱起，配金色汤碗纹。
 	room.trim = layer("潮汤暖帘")
+	Tableware.new().inn(room.node,room.trim)
 	for i in 5:
 		var a := Vector3(-4.01+i*0.51,2.64,-4.29)
 		var hem := 0.32+0.068*absf(i-2)
@@ -155,11 +151,11 @@ func market() -> Dictionary:
 	for i in 3:
 		var p := Vector3(-4.49+i*1.126,0.939,-4.35)
 		plank(p,Vector3(1.045,0.039,1.22),"salt")
-		for j in 3:
-			fish(p+Vector3(-0.04,0.104,0.36*(j-1)),["silver","jade","clay"][(i+j)%3])
+		Tableware.catch_tray(room.node,p+Vector3.UP*0.0195,i)
 	shelf(Vector3(3.55,0,-9.91),"jars",3.22)
 	shelf(Vector3(-3.53,0,-9.91),"bowls",2.81)
 	table(Vector3(3.39,0,-5.69),2.92,1.12,0.86,"dark")
+	Tableware.new().market(room.node)
 	# 秤杆一端挂两盘，刻度和铜砝码留在操作侧。
 	var pivot := Vector3(3.37,2.38,-5.64)
 	rod(pivot,pivot+Vector3(0,cap-2.38,0),0.025,"bronze")
@@ -330,6 +326,8 @@ func arrange(r: Dictionary) -> Dictionary:
 		"H02": hooks = market()
 		_: hooks = workshop()
 	room.lamp = layer("吊灯")
+	if room.spec.id in ["H01","H02"]:
+		preload("window_lining.gd").new().install(room)
 	for s in [-1,1]:
 		var p := Vector3(1.52*s,cap-0.984,-depth*(0.315 if s<0 else 0.678))
 		lantern(p,cap-0.1,stone)

@@ -7,6 +7,9 @@ const PickupScript = preload("res://scripts/pickup.gd")
 const FxScript = preload("res://scripts/fx.gd")
 const BackdropVisualScript = preload("res://scripts/backdrop_visual.gd")
 const AudioManagerScript = preload("res://scripts/audio_manager.gd")
+const HudScript = preload("res://scripts/hud.gd")
+const REQUIRED_ENERGY := 50
+const WELL_RADIUS := 92.0
 
 var player: CharacterBody2D
 var camera: Camera2D
@@ -20,9 +23,10 @@ var spawn_timer := 0.0
 var intermission_timer := 0.0
 var objective := "定位潮汐核心"
 var screen_shake_amount := 0.0
-var hud_status: Label
-var hud_objective: Label
+var hud: Control
 var hud_banner: Label
+var hud_volume: Label
+var volume_timer := 0.0
 var hud_banner_timer := 0.0
 var extraction_ring: Node2D
 var audio_manager: Node
@@ -31,18 +35,24 @@ var run_ended := false
 var elapsed := 0.0
 var kills := 0
 var stop_ticks := 0
+var pending_stop := 0
 var post: ShaderMaterial
 var impact := 0.0
 var banner_tween: Tween
+var visual_rng := RandomNumberGenerator.new()
 
 func _ready() -> void:
 	randomize()
+	visual_rng.randomize()
 	RenderingServer.set_default_clear_color(Color("#06101a"))
 	_build_world()
 	_build_hud()
 	audio_manager = AudioManagerScript.new()
 	audio_manager.name = "Audio"
 	add_child(audio_manager)
+	if audio_manager.audio_enabled:
+		get_tree().auto_accept_quit = false
+		get_window().close_requested.connect(_close_game, CONNECT_ONE_SHOT)
 	player = PlayerScript.new()
 	player.name = "Player"
 	player.position = Vector2(0, 300)
@@ -51,6 +61,7 @@ func _ready() -> void:
 	player.dash_triggered.connect(_on_dash)
 	player.took_damage.connect(_on_player_damage)
 	player.player_died.connect(_on_player_died)
+	player.energy_changed.connect(func(_value): hud.charge_pulse = 1.0)
 	camera = Camera2D.new()
 	camera.position_smoothing_enabled = true
 	camera.position_smoothing_speed = 7.0
@@ -60,57 +71,86 @@ func _ready() -> void:
 	player.add_child(camera)
 	camera.reset_smoothing()
 	_create_extraction_zone()
-	show_banner("潮汐警报：回收小队已进入裂隙", 2.8)
 	start_next_wave()
 
+func _close_game() -> void:
+	# Allow the audio driver to consume the stop commands before shutting down.
+	audio_manager.stop_all()
+	await get_tree().create_timer(0.15, true, false, true).timeout
+	get_tree().quit()
+
 func _process(delta: float) -> void:
-	elapsed += delta
 	impact = maxf(0.0, impact-delta*6.0)
 	post.set_shader_parameter("impact",impact)
+	if volume_timer > 0.0:
+		volume_timer = maxf(volume_timer - delta, 0.0)
+		hud_volume.modulate.a = minf(volume_timer * 4.0, 1.0)
 	if run_ended:
-		_refresh_hud()
 		return
+	elapsed += delta
 	if hud_banner_timer > 0.0:
 		hud_banner_timer -= delta
 		hud_banner.modulate.a = clamp(hud_banner_timer * 2.0, 0.0, 1.0)
 	if screen_shake_amount > 0.0:
 		screen_shake_amount = move_toward(screen_shake_amount, 0.0, delta * 22.0)
-		camera.offset = Vector2(randf_range(-screen_shake_amount, screen_shake_amount), randf_range(-screen_shake_amount, screen_shake_amount))
+		camera.offset = Vector2(visual_rng.randf_range(-1.0, 1.0), visual_rng.randf_range(-1.0, 1.0)) * screen_shake_amount
 	else:
 		camera.offset = camera.offset.move_toward(Vector2.ZERO, delta * 30.0)
-	_process_wave(delta)
-	_process_extraction()
-	_refresh_hud()
 
 func _unhandled_key_input(event: InputEvent) -> void:
-	if run_ended and event.pressed and not event.echo and event.keycode == KEY_R:
-		get_tree().reload_current_scene()
+	if not event.pressed or event.echo:
+		return
+	var layer := [KEY_F1, KEY_F2, KEY_F3].find(event.keycode)
+	if layer >= 0 and audio_manager.audio_enabled:
+		var level: int = audio_manager.cycle_volume(["Ambience", "Music", "SFX"][layer])
+		hud_volume.text = "%s  %d%%" % [["环境", "音乐", "动作"][layer], level]
+		hud_volume.modulate.a = 1.0
+		volume_timer = 1.6
+		return
+	if run_ended:
+		if event.physical_keycode == KEY_R or event.keycode == KEY_R:
+			get_tree().reload_current_scene()
+		return
+	if event.is_action_pressed("extract") and extraction_active and _in_well() and player.energy >= REQUIRED_ENERGY:
+		extraction_ring.complete = true
+		audio_manager.play_music_pulse(480.0)
+		_finish(true)
+
+func _in_well() -> bool:
+	return player.global_position.distance_squared_to(extraction_position) <= WELL_RADIUS * WELL_RADIUS
 
 func hit_stop(ticks: int) -> void:
 	if not run_ended:
-		stop_ticks = maxi(stop_ticks,clampi(ticks,2,6)+1)
+		pending_stop = maxi(pending_stop, clampi(ticks, 2, 6))
 		impact = maxf(impact,.4 if ticks<=2 else 1.0)
 
-func _physics_process(_delta: float) -> void:
-	if stop_ticks>0:
-		stop_ticks-=1
-		if stop_ticks==0:
-			for actor in get_tree().get_nodes_in_group("combat"):
-				if not run_ended:
-					actor.process_mode=Node.PROCESS_MODE_INHERIT
-		else:
-			for actor in get_tree().get_nodes_in_group("combat"):
-				actor.process_mode=Node.PROCESS_MODE_DISABLED
+func _physics_process(delta: float) -> void:
+	if run_ended:
+		return
+	# Hits can arrive before or during physics. Commit once at the start of
+	# the next complete step, keeping colliders and input listeners registered.
+	var was_frozen := stop_ticks > 0
+	stop_ticks = maxi(stop_ticks - 1, pending_stop)
+	pending_stop = 0
+	if was_frozen != (stop_ticks > 0):
+		get_tree().call_group("combat", "set_physics_process", stop_ticks == 0)
+	if stop_ticks > 0:
+		return
+	_process_wave(delta)
+	if extraction_active:
+		_process_extraction()
 
 func _finish(success: bool) -> void:
 	run_ended = true
 	stop_ticks = 0
+	pending_stop = 0
 	camera.offset = Vector2.ZERO
 	wave_state = "escaped" if success else "lost"
-	for actor in get_tree().get_nodes_in_group("combat"):
-		actor.process_mode=Node.PROCESS_MODE_DISABLED
-	objective = ("撤离成功" if success else "回收失败")+" · 按 R 重新出击"
-	show_banner("已回收 %d 能量   ·   击破 %d   ·   用时 %.1f 秒"%[player.energy,kills,elapsed],999.0)
+	get_tree().call_group("combat", "set_physics_process", false)
+	objective = "回收完成" if success else "机体离线"
+	hud_banner.position.y = 152.0
+	show_banner(("%s %d 能量   ·   击破 %d   ·   用时 %.1f 秒" % [
+		"已带回" if success else "损失", player.energy, kills, elapsed]), 999.0)
 
 func _build_world() -> void:
 	var background := Sprite2D.new()
@@ -145,75 +185,37 @@ func _create_extraction_zone() -> void:
 	extraction_ring.position = extraction_position
 	extraction_ring.z_index = 2
 	extraction_ring.set_script(load("res://scripts/extraction_zone.gd"))
+	extraction_ring.radius = WELL_RADIUS
 	add_child(extraction_ring)
 
 func _build_hud() -> void:
 	var layer := CanvasLayer.new()
 	layer.name = "HUD"
 	add_child(layer)
-	var root := Control.new()
-	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	layer.add_child(root)
-	var top_bar := ColorRect.new()
-	top_bar.position = Vector2(24, 20)
-	top_bar.size = Vector2(410, 4)
-	top_bar.color = Color("#4fe5e5")
-	root.add_child(top_bar)
-	var title := Label.new()
-	title.position = Vector2(24, 32)
-	title.text = "RIFT SALVAGER  //  荒潮禁区"
-	title.add_theme_font_size_override("font_size", 22)
-	title.add_theme_color_override("font_color", Color("#d9ffff"))
-	root.add_child(title)
-	hud_status = Label.new()
-	hud_status.position = Vector2(26, 70)
-	hud_status.add_theme_font_size_override("font_size", 16)
-	hud_status.add_theme_color_override("font_color", Color("#b7d6d6"))
-	root.add_child(hud_status)
-	hud_objective = Label.new()
-	hud_objective.position = Vector2(26, 150)
-	hud_objective.add_theme_font_size_override("font_size", 16)
-	hud_objective.add_theme_color_override("font_color", Color("#ffbe62"))
-	root.add_child(hud_objective)
-	var controls := Label.new()
-	controls.position = Vector2(26, 620)
-	controls.text = "WASD 移动   鼠标瞄准/左键射击   SPACE 冲刺   E 撤离"
-	controls.add_theme_font_size_override("font_size", 14)
-	controls.add_theme_color_override("font_color", Color(0.62, 0.78, 0.8, 0.85))
-	root.add_child(controls)
-	hud_banner = Label.new()
-	hud_banner.position = Vector2(0, 88)
-	hud_banner.size = Vector2(1280, 70)
-	hud_banner.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	hud_banner.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	hud_banner.add_theme_font_size_override("font_size", 28)
-	hud_banner.add_theme_color_override("font_color", Color("#e8ffff"))
-	root.add_child(hud_banner)
 	var shader_rect := ColorRect.new()
+	layer.add_child(shader_rect)
 	shader_rect.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	shader_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var material := ShaderMaterial.new()
-	post = material
-	material.shader = load("res://shaders/post_process.gdshader")
-	shader_rect.material = material
-	root.add_child(shader_rect)
-	root.move_child(shader_rect,0)
-
-func _refresh_hud() -> void:
-	if not is_instance_valid(player) or not is_instance_valid(hud_status):
-		return
-	var health_ratio: float = float(player.health) / max(1.0, float(player.max_health))
-	var health_bar := _bar(health_ratio, 18)
-	var energy_bar := _bar(clamp(float(player.energy) / 50.0, 0.0, 1.0), 18)
-	hud_status.text = "生命 %03d %s\n能量 %02d/50 %s\n波次 %d/3    敌方 %02d" % [player.health, health_bar, player.energy, energy_bar, wave, enemies_alive]
-	hud_objective.text = "目标：%s" % objective
-	if not run_ended and extraction_active and player.global_position.distance_to(extraction_position) < 92.0 and player.energy>=50:
-		hud_objective.text += "\n按 E 进入撤离井"
-
-func _bar(ratio: float, length: int) -> String:
-	var filled := int(round(ratio * length))
-	return "[" + "█".repeat(filled) + "·".repeat(length - filled) + "]"
+	post = ShaderMaterial.new()
+	post.shader = preload("res://shaders/post_process.gdshader")
+	shader_rect.material = post
+	hud = HudScript.new()
+	hud.game = self
+	layer.add_child(hud)
+	hud_volume = Label.new()
+	hud_volume.position = Vector2(990, 625)
+	hud_volume.size = Vector2(256, 32)
+	hud_volume.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	hud_volume.add_theme_color_override("font_color", Color("#ffca80"))
+	hud.add_child(hud_volume)
+	hud_banner = Label.new()
+	hud_banner.position = Vector2(362, 21)
+	hud_banner.size = Vector2(556, 44)
+	hud_banner.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	hud_banner.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	hud_banner.add_theme_font_size_override("font_size", 18)
+	hud_banner.add_theme_color_override("font_color", Color("#e8ffff"))
+	hud.add_child(hud_banner)
 
 func show_banner(text: String, duration: float) -> void:
 	hud_banner.text = text
@@ -277,7 +279,8 @@ func _on_enemy_defeated(position: Vector2, elite: bool) -> void:
 	kills += 1
 	enemies_alive = max(0, enemies_alive - 1)
 	spawn_fx(position, "death", Color(1.0, 0.56, 0.28) if elite else Color(0.42, 0.94, 1.0), 0.38)
-	$MaterialDetails.remember(position, false)
+	$MaterialDetails.remember(position, false, visual_rng.randf() * TAU)
+	play_sfx(205.0 if elite else 330.0, 0.13, 0.12)
 	var pickup_chance := 0.72 if elite else 0.34
 	if kills%3==0 or randf() < pickup_chance:
 		var pickup := PickupScript.new()
@@ -286,7 +289,7 @@ func _on_enemy_defeated(position: Vector2, elite: bool) -> void:
 		add_child.call_deferred(pickup)
 	if elite and randf() < 0.45:
 		var repair := PickupScript.new()
-		repair.position = position + Vector2(22, 0)
+		repair.position = (position + Vector2(22, 0)).clamp(Vector2(-998, -478), Vector2(998, 538))
 		repair.setup("repair", 18)
 		add_child.call_deferred(repair)
 
@@ -294,25 +297,19 @@ func begin_extraction() -> void:
 	wave_state = "extraction"
 	extraction_active = true
 	extraction_ring.active = true
-	objective = "撤离井已开启：携带 50 能量到达中心"
+	for item in get_tree().get_nodes_in_group("cores"):
+		item.recall(player)
 	show_banner("潮汐核心已暴露  //  撤离井上线", 3.0)
 	if is_instance_valid(audio_manager):
 		audio_manager.play_music_pulse(240.0)
 
 func _process_extraction() -> void:
-	if run_ended or not extraction_active:
-		return
-	for item in get_tree().get_nodes_in_group("cores"):
-		item.recall(player)
-	objective = "撤离井已开启：携带 50 能量到达中心"
-	if player.global_position.distance_to(extraction_position) < 92.0:
-		if player.energy >= 50 and Input.is_action_pressed("extract"):
-			_finish(true)
-			extraction_ring.complete = true
-			if is_instance_valid(audio_manager):
-				audio_manager.play_music_pulse(480.0)
-		elif player.energy < 50:
-			objective = "能量不足：还需要 %d" % (50 - player.energy)
+	if player.energy < REQUIRED_ENERGY:
+		objective = "核心回收中 · 还需 %d 能量" % (REQUIRED_ENERGY - player.energy)
+	elif _in_well():
+		objective = "已抵达撤离井"
+	else:
+		objective = "沿信标返回撤离井"
 
 func _on_shot_fired(origin: Vector2, direction: Vector2, damage: int) -> void:
 	var projectile := ProjectileScript.new()
@@ -321,7 +318,7 @@ func _on_shot_fired(origin: Vector2, direction: Vector2, damage: int) -> void:
 
 func _on_dash(position: Vector2) -> void:
 	spawn_fx(position, "dash", Color(0.44, 0.96, 1.0), 0.36)
-	$MaterialDetails.remember(position,true)
+	$MaterialDetails.remember(position, true, player.aim_direction.angle())
 	spawn_fx(position,"dust",Color.WHITE,.31)
 	screen_shake(3.5)
 
@@ -335,6 +332,7 @@ func _on_player_died() -> void:
 func spawn_fx(position: Vector2, kind: String, tint: Color, duration := 0.28) -> void:
 	var fx := FxScript.new()
 	fx.position = position
+	fx.seed_angle = visual_rng.randf() * TAU
 	fx.setup(kind, tint, duration)
 	add_child(fx)
 

@@ -16,6 +16,22 @@ var _wind := Vector2.RIGHT
 var _depth: Image
 var _area := Rect2()
 var _low := false
+var _soundings: RefCounted
+var _depth_texture: ImageTexture
+
+func bind_soundings(chart: RefCounted) -> void:
+    # F5 会重用同一份 chart。局部图在绑定前后分别是米深和毫米高程，
+    # 无论地址是否相等都先卸下，失败状态仍由权威海图拒航。
+    set_depth_map(null, Rect2())
+    _soundings = chart
+    var active := chart != null and bool(chart.active)
+    _material.set_shader_parameter("chart_active", active)
+    if active:
+        var values := PackedFloat32Array(Array(chart.grid))
+        var lattice := Image.create_from_data(513,513,false,Image.FORMAT_RF,values.to_byte_array())
+        _material.set_shader_parameter("sea_controls",ImageTexture.create_from_image(lattice))
+    else:
+        _material.set_shader_parameter("sea_controls", null)
 
 func _init() -> void:
     _material.shader = OceanShader
@@ -63,17 +79,26 @@ func set_weather(wind: Vector2, current: Vector2, water: Color, sky: Color) -> v
 func set_depth_map(image: Image, area: Rect2) -> void:
     _depth = null
     _area = Rect2()
-    if image != null and not image.is_empty() and area.has_area():
-        _depth = image.duplicate()
-        _depth.convert(Image.FORMAT_RF)
+    if image != null and not image.is_empty() and area.has_area() and (not _soundings or _soundings.active):
+        _depth = image
+        if _depth.get_format()!=Image.FORMAT_RF:
+            _depth = _depth.duplicate()
+            _depth.convert(Image.FORMAT_RF)
         _area = area
         _material.set_shader_parameter("depth_rect", Vector4(area.position.x, area.position.y, area.size.x, area.size.y))
-        _material.set_shader_parameter("bathymetry", ImageTexture.create_from_image(_depth))
+        if _depth_texture and _depth_texture.get_size()==Vector2(_depth.get_size()):
+            _depth_texture.update(_depth)
+        else:
+            _depth_texture = ImageTexture.create_from_image(_depth)
+        _material.set_shader_parameter("bathymetry", _depth_texture)
     else:
         _material.set_shader_parameter("bathymetry", null)
+        _depth_texture = null
     _material.set_shader_parameter("has_depth", _depth != null)
 
 func bed_at(p: Vector3) -> float:
+    if _soundings:
+        return _soundings.bed(p.x,p.z)
     var point := Vector2(p.x, p.z)
     if not RouteData.inside(p) or _depth == null or not _area.has_point(point):
         return -INF
@@ -90,10 +115,16 @@ func _phase(q: Vector2, wave: Vector3) -> float:
     return q.x * wave.x + q.y * wave.y - _clock * wave.z
 
 func height_at(p: Vector3) -> float:
+    return height_over(p, bed_at(p))
+
+# 无图独立预览沿用开放海面；权威海图缺页、岸上以及半开边界之外不生水花。
+func has_water(p: Vector3, bed: float) -> bool:
+    return RouteData.inside(p) and bed < 0.0 and (is_finite(bed) or _soundings == null)
+
+func height_over(p: Vector3, bed: float) -> float:
     var v := Vector2(p.x, p.z)
     var q := Vector2(v.dot(_wind), v.dot(_wind.orthogonal()))
     var h := AMPLITUDE.x * sin(_phase(q, WAVE_A)) + AMPLITUDE.y * sin(_phase(q, WAVE_B)) + AMPLITUDE.z * sin(_phase(q, WAVE_C))
     var shelter := smoothstep(22.0, 142.0, v.distance_to(Vector2(-96, 64)))
-    var bed := bed_at(p)
-    var shoal := 1.0 if bed == -INF else smoothstep(0.0, 2.5, -bed)
+    var shoal := 1.0 if not is_finite(bed) else smoothstep(0.0, 2.5, -bed)
     return h * lerpf(0.16, 1.0, shelter) * shoal

@@ -11,6 +11,34 @@ func expect(ok: bool, label: String) -> void:
 		fails += 1
 		push_error(label)
 
+func check_feast() -> void:
+	var finishes := {}
+	for item:MeshInstance3D in game.store.find_children("*","MeshInstance3D",true,false):
+		var material:=item.get_active_material(0) as StandardMaterial3D
+		expect(material!=null,"没有摊位材质 "+str(item.name))
+		if not material:
+			continue
+		finishes[str(item.name)]=true
+		expect(material.emission_enabled==(item.name==&"Paper"),"只有灯纸可自发光 "+str(item.name))
+		if item.name==&"Paper":
+			expect(material==game.stall_paper and material!=item.mesh.surface_get_material(0),"昼夜不应改写共享灯纸")
+			expect(item.get_aabb().position.y>1.53 and item.get_aabb().end.y<2.06,"灯纸不得混入食物或绣纹")
+	for finish in ["Jade","Paper","Weft","Glaze","Soup","Chive","Rice","Squash","Chopstick"]:
+		expect(finishes.has(finish),"缺少摊位部件 "+finish)
+	var particles:=0
+	for i in 3:
+		var emitter:=game.store.get_node_or_null("汤汽%d"%(i+1)) as CPUParticles3D
+		expect(emitter!=null,"没有汤汽 %d"%i)
+		if emitter:
+			expect(emitter.position.distance_to(Vector3((i-1)*.62,1.225,0))<.01
+				and emitter.emission_box_extents.length()<.16 and emitter.emitting
+				and emitter.lifetime>=.2 and emitter.lifetime<=.4,"蒸汽须在碗口收束 %d"%i)
+			expect(emitter.mesh.material.billboard_keep_scale and emitter.scale_amount_max<=.16,
+				"面向相机的蒸汽应保留粒子尺寸，不能放大遮住整碗")
+			particles+=emitter.amount
+	expect(particles==20,"汤汽粒子预算")
+	print("FEAST finishes=",finishes.size()," steam=",particles)
+
 func leg(target: Vector3) -> bool:
 	for i in range(1350):
 		var off: Vector3 = target - game.pos
@@ -45,6 +73,7 @@ func run() -> void:
 		if light.is_visible_in_tree():
 			suns+=1
 	expect(suns==1,"唯一主光")
+	check_feast()
 	expect(state.rejected_anchors.is_empty(),"存在被拒绝的挂点")
 	var lagoon_water = isle.get_module_by_id("11").get_node_or_null("潮面/浅海潟湖")
 	expect(lagoon_water != null and not lagoon_water.visible,"莲糖湾应使用统一海面")
@@ -112,7 +141,8 @@ func run() -> void:
 		expect(game.eye.position.is_finite() and game.eye.position.distance_to(game.VIEWS[i])<.01,"观景 %s"%i)
 		await process_frame
 	expect(game.seen==511,"舆图")
-	if FileAccess.file_exists(game.save_path):
-		DirAccess.remove_absolute(ProjectSettings.globalize_path(game.save_path))
+	for suffix in ["",".bak"]:
+		if FileAccess.file_exists(game.save_path+suffix):
+			DirAccess.remove_absolute(ProjectSettings.globalize_path(game.save_path+suffix))
 	print("VOYAGE ", "PASS" if fails==0 else "FAIL", " failures=",fails)
 	quit(0 if fails==0 else 1)

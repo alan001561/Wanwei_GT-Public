@@ -1,7 +1,7 @@
 extends RefCounted
 
 ## 一栋一批，UV 按米展开；第二通道记录工艺与铺砌宽度。
-enum { WOOD, LIME, SLATE, TILE, BRASS, LINEN, LIGHT, PAVING, DECK, GLAZE }
+enum { WOOD, LIME, SLATE, TILE, BRASS, LINEN, LIGHT, PAVING, DECK, GLAZE, BEACON }
 const CEDAR := Color("#995432")
 const INK := Color("#432927")
 const JADE := Color("#326467")
@@ -24,6 +24,16 @@ static func finish_material() -> ShaderMaterial:
 shader_type spatial;
 render_mode cull_disabled, diffuse_burley, specular_schlick_ggx;
 uniform float night : hint_range(0,1) = 0.0;
+uniform float rain : hint_range(0,1) = 0.0;
+uniform sampler2D timber_d : source_color, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D timber_n : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D timber_r : repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D quay_d : source_color, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D quay_n : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D quay_r : repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D slate_d : source_color, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D slate_n : hint_normal, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D slate_r : repeat_enable, filter_linear_mipmap_anisotropic;
 varying vec2 plan;
 void vertex() {
 	plan = VERTEX.xz;
@@ -47,32 +57,55 @@ void fragment() {
 	float shade = .88 + .12 * fleck + .11 * wash;
 	float rough = .8;
 	vec3 col = COLOR.rgb;
+	vec3 detail = vec3(.5,.5,1.);
+	vec2 dx = dFdx(p), dy = dFdy(p);
+	vec3 sx = dFdx(VERTEX), sy = dFdy(VERTEX);
 	if (k == 0 || k == 8) {
 		float bend = grain(p*vec2(.75,5.));
 		float lines = sin(p.y*103.+bend*6.0+sin(p.x*1.7));
-		shade *= .88 + .14*bend + .09*lines;
-		rough = .59;
+		vec2 st = p*vec2(.33,.55);
+		vec3 wood = texture(timber_d,st).rgb;
+		shade *= (.92 + .1*bend + .045*lines)*clamp(.67+dot(wood,vec3(1.7)),.73,1.33);
+		rough = .19+.58*texture(timber_r,st).r;
+		detail = texture(timber_n,st).rgb;
 		if (k == 8) {
-			vec2 board = vec2(p.x/3.4+.5*mod(floor(p.y/.32),2.),p.y/.32);
-			vec2 joint = abs(fract(board)-.5);
-			shade *= .88+.19*hash21(floor(board));
-			shade *= 1.-.54*smoothstep(.475,.5,max(joint.x,joint.y));
-			rough -= .22*wash;
+			// 长板顺坡。行与行错开半板，龙骨上落双排暗铜钉。
+			float row = floor(p.y/.29);
+			float board = hash21(vec2(row,12.));
+			float span = 2.86;
+			vec2 joint = vec2(p.x+mod(row,2.)*span*.5,p.y);
+			vec2 repeat_m = vec2(span,.29);
+			vec2 inset = abs(fract(joint/repeat_m)-.5)*repeat_m;
+			vec2 end = .5*repeat_m-inset;
+			vec2 fw = max(fwidth(p),vec2(.0001));
+			vec2 fill = smoothstep(vec2(.001),.008+fw,end);
+			float seam = mix(.62,1.,fill.x*fill.y);
+			float peg = length(end-vec2(.065,.051));
+			float t = 1.-smoothstep(.009,.013+fw.x*.5,peg);
+			t *= 1.-smoothstep(.006,.04,fw.x);
+			vec2 grain_uv = p*vec2(.267,.36)+vec2(board,.07*row);
+			wood = textureGrad(timber_d,grain_uv,dx*vec2(.267,.36),dy*vec2(.267,.36)).rgb;
+			vec3 cedar = mix(col*vec3(.49,.37,.28),wood*vec3(1.38,1.10,.82),.53);
+			col = mix(cedar*(.82+.24*board)*seam,vec3(.064,.037,.019),t);
+			rough = .52+.31*textureGrad(timber_r,grain_uv,dx*vec2(.267,.36),dy*vec2(.267,.36)).r;
+			detail = textureGrad(timber_n,grain_uv,dx*vec2(.267,.36),dy*vec2(.267,.36)).rgb;
+			METALLIC = .43*t;
+			shade = .88+.08*bend+.08*wash+.05*lines;
 		}
 	} else if (k == 7 || k == 2) {
 		rough = .72-.42*smoothstep(.46,.85,wash);
 		shade *= .82+.23*wash+.09*fleck;
 		if (k == 7) {
-			float row = floor(p.x/.63);
-			vec2 block = vec2(p.x/.63, p.y/1.18+.5*mod(row,2.));
-			vec2 d = .5-abs(fract(block)-.5);
-			float seam = min(.63*d.x,d.y)+.009*(fleck-.5);
-			shade *= .87+.22*hash21(floor(block));
-			shade *= .40+.60*smoothstep(.005,.026,seam)+.14*exp(-abs(seam-.032)*95.);
+			vec2 st = p*.26;
+			col = mix(col,texture(quay_d,st).rgb*vec3(.76,1.03,1.1),.77);
+			rough = .55*rough+.45*texture(quay_r,st).r;
+			detail = texture(quay_n,st).rgb;
 		}
 	} else if (k == 3) {
-		rough = .39;
-		shade *= .84+.16*wash+.08*sin(p.x*13.);
+		vec2 st = p*.32;
+		rough = .19+.33*texture(slate_r,st).r;
+		shade *= .77+.17*wash+.55*texture(slate_d,st).r;
+		detail = texture(slate_n,st).rgb;
 	} else if (k == 4 || k == 9) {
 		METALLIC = k == 4 ? .64 : .1;
 		rough = .24+.12*fleck;
@@ -81,13 +114,45 @@ void fragment() {
 	} else if (k == 6) {
 		shade *= .94+.06*cos(p.y*68.);
 		EMISSION = col*vec3(1.,.68,.28)*(.16+night*1.65)*shade;
+	} else if (k == 10) {
+		// 一圈四道叠浪窗花，以连续的环向坐标过缝，不在每个面重启纹样。
+		float a = p.x*6.2831853;
+		float v = abs(p.y);
+		float aa = clamp(fwidth(p.y),.001,.04);
+		float arc = .18+.026*cos(12.*a);
+		float trim = 1.-smoothstep(.006,.009+aa,abs(v-arc));
+		float fillet = 1.-smoothstep(.003,.006+aa,abs(v-arc-.027));
+		float ribs = pow(max(cos(16.*a),0.),24.);
+		float braid = .5+.5*cos(p.y*142.);
+		float falloff = 1.-smoothstep(.19,.435,v);
+		float fibre = grain(vec2(p.x*312.,p.y*122.));
+		float stamp = 1.-smoothstep(.009,.012+aa,abs(abs(sin(a*4.))*.105+v-.094));
+		float ink = clamp(trim+.68*fillet+.96*stamp,0.,1.);
+		col = mix(vec3(.93,.42,.103),vec3(.87,.097,.023),ink);
+		shade = (.68+.33*falloff)*(.93+.07*braid-.22*ribs)*(.94+.11*fibre);
+		EMISSION = col*vec3(1.,.77,.49)*(.065+1.24*night)*shade*(.46+.54*falloff);
+		rough = .87;
 	}
-	ALBEDO = col * shade;
-	ROUGHNESS = rough;
+	// Derivatives give the actual tangent frame for both road coordinates and bent eaves.
+	vec3 tu = cross(sy,NORMAL)*dx.x+cross(NORMAL,sx)*dy.x;
+	vec3 tv = cross(sy,NORMAL)*dx.y+cross(NORMAL,sx)*dy.y;
+	float factor = inversesqrt(max(1e-12,max(dot(tu,tu),dot(tv,tv))));
+	vec2 bumps = (detail.rg-.5)*vec2(1.08,1.08);
+	NORMAL = normalize(NORMAL+(tu*bumps.x+tv*bumps.y)*factor);
+	float wet = rain * smoothstep(.12,.86,(INV_VIEW_MATRIX*vec4(NORMAL,0.)).y) *
+		smoothstep(.10,.83,wash) * (k == 6 || k == 10 ? 0. : 1.);
+	ALBEDO = col * shade * (1.-.28*wet);
+	ROUGHNESS = clamp(rough-.31*wet,.16,.96);
 }
 """
 	var mat := ShaderMaterial.new()
 	mat.shader = shader
+	var surfaces := {"timber":"dark_wooden_planks","slate":"patterned_slate_tiles","quay":"seaworn_stone_tiles"}
+	var maps := {"d":"Diffuse","n":"nor_gl","r":"Rough"}
+	for field: String in surfaces:
+		for suffix: String in maps:
+			var path := "res://districts/glass_tide/modules/03_streets/surfaces/%s/%s.jpg"%[surfaces[field],maps[suffix]]
+			mat.set_shader_parameter(field+"_"+suffix,load(path))
 	return mat
 
 

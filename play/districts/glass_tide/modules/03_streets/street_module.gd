@@ -22,6 +22,21 @@ var _walls := {}
 var _street_segments: Array[Dictionary] = []
 var _doors := {}
 var _network: Node3D
+var _damp := 0.0
+var _shower := false
+var _trees: Node3D
+
+
+func rain(enabled: bool) -> void:
+	_shower = enabled
+
+
+func _process(dt: float) -> void:
+	var target := 1.0 if _shower else 0.0
+	if is_equal_approx(target,_damp):
+		return
+	_damp = lerpf(_damp,target,1-exp(-dt*(.87 if _shower else .049)))
+	_finish.set_shader_parameter("rain",_damp)
 
 
 func _ready() -> void:
@@ -51,8 +66,17 @@ func _ready() -> void:
 		House.new().build(self,site,spec,shells.get(spec.id,{}))
 	_build_roads()
 	Dockyard.new().build(self,_network)
+	preload("quay_stock.gd").new().build(self,_network)
 	set_night(_night_amount)
 	set_low_detail(_low_detail)
+
+func plant_after_survey(terrain: Node3D) -> void:
+	if terrain and not _trees:
+		_trees=preload("orchard.gd").new()
+		_trees.name="盐风林"
+		add_child(_trees)
+		_trees.build(self,terrain)
+		_trees.set_low_detail(_low_detail)
 
 
 func _read(stem: String) -> Dictionary:
@@ -77,6 +101,8 @@ func set_night(amount: float) -> void:
 
 func set_low_detail(enabled: bool) -> void:
 	_low_detail = enabled
+	if _trees:
+		_trees.set_low_detail(enabled)
 	_refresh_detail()
 
 
@@ -158,6 +184,8 @@ func floor_height(p: Vector3) -> float:
 
 
 func blocked(p: Vector3) -> bool:
+	if _trees and _trees.blocked(p):
+		return true
 	for box in _walls.get(_cell(p),[]):
 		var q: Vector3 = (box.inv*p).abs()
 		if q.x<=box.half.x+.001 and q.y<=box.half.y+.001 and q.z<=box.half.z+.001:
@@ -181,8 +209,9 @@ func _build_roads() -> void:
 	_route("LowerHarborLoop",[SPAWN,Vector3(-58,3.4,83),west,Vector3(-55,5.2,121),_porch(5),
 		Vector3(-16,5.2,121),east,_porch(1)],5.2)
 	_route("WarehouseLane",[east,west],4.8)
-	_route("TideGallery",[west,Vector3(-108,7.6,95),_porch(17),_porch(18)],4.6)
-	_route("NetLane",[SPAWN,Vector3(-70,2.7,40),_porch(7),_porch(8),Vector3(-97,3.8,9),_porch(9)],4.6)
+	_route("TideGallery",[west,Vector3(-108,7.6,95),Vector3(-112,8.2,111),_porch(17),_porch(18)],4.6)
+	# 先让开浴房西墙再起坡，保留整条巷道 4.6 米横断面。
+	_route("NetLane",[SPAWN,Vector3(-70,2.7,40),_porch(7),Vector3(-68,3,26),_porch(8),Vector3(-97,3.8,9),_porch(9)],4.6)
 	_route("WestClimbPath",[_porch(9),Vector3(-74,4,-12),_porch(10),_porch(11),_porch(12),_porch(13),
 		Vector3(101,10,-19),Vector3(101,16,-54),Vector3(118,19,-56)],4.8)
 	_route("LanternAlley",[_porch(7),Vector3(-48,3.2,27),Vector3(-48,3.8,3),_porch(10)],4.0)
@@ -290,7 +319,7 @@ func _route(label: String,waypoints: Array,width: float,landing := false) -> voi
 				_balustrade(stones,a+offset+dir*1.6,b+offset-dir*1.6,t.basis)
 			for j in count:
 				var foot := a.lerp(b,(j+.5)/count)+offset*.91
-				if foot.x < -92 and foot.z < 89:
+				if foot.x < -92 and absf(foot.z-64)<25.0:
 					continue
 				stones.rod(foot-Vector3.UP*(foot.y+2.),foot-Vector3.UP*.18,.52 if high else .34,Kit.ROCK,Kit.SLATE,6,.33 if high else .25)
 				if high and sign_x>0:

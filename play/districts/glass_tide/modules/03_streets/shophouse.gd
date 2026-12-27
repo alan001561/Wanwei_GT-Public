@@ -24,6 +24,7 @@ func build(host: Node3D,site: Node3D,spec: Dictionary,shell: Dictionary) -> void
 	front = [JADE,RED,Color("#207b80"),Color("#b85533"),Color("#406183")][serial%5]
 	_foundation(host,site,spec.entrance)
 	_walls(host,site,shell)
+	_galleries(shell)
 	_facade(host,site,spec)
 	_roof(half+1.28,depth*.5+1.32,eave,2.2+depth*.063,serial<=6)
 	if serial==6:
@@ -44,25 +45,55 @@ func _foundation(host: Node3D,site: Node3D,open: bool) -> void:
 	bar(center-Vector3(half+.24,.20,0),center+Vector3(half+.24,-.20,0),depth+.54,.35,ROCK,SLATE)
 	bar(center-Vector3(half+.2,-storey,0),center+Vector3(half+.2,storey,0),depth+.36,.20,INK)
 	var water_gallery := serial in [17,18]
+	if water_gallery:
+		_stilts(host,site)
+		return
 	for s: float in [-1.,1.]:
 		var rim := s*(half-.18)
-		var start := Vector3(rim,-.46,7.8 if serial==17 else 0.0)
+		var start := Vector3(rim,-.46,0)
 		var end := Vector3(rim,-.46,-depth)
 		bar(start,end,.48,.43,INK)
 		for i in 3:
 			var foot := start.lerp(end,i*.5)
-			if water_gallery and site.position.z+foot.z < 89.0:
-				bar(start-Vector3.UP*2.1,foot,.32,.34,CEDAR)
-				continue
 			rod(foot-Vector3.UP*(site.position.y+2),foot,.52,ROCK,SLATE,8,.39)
 			lathe(foot,[-.39,.42,-.14,.61,.06,.61],Color("#778882"),SLATE,8)
 		bar(Vector3(rim,-.6,0),Vector3(rim,-.6,-depth),.36,.37,CEDAR)
-		if water_gallery:
-			continue
 		bar(Vector3(rim,-1.04,0),Vector3(rim,-1.04,-depth),.35,1.35,ROCK,SLATE)
-	if not water_gallery:
-		for z in [0,-depth]:
-			bar(Vector3(-half,-1,z),Vector3(half,-1,z),.39,1.28,ROCK,SLATE)
+	for z in [0,-depth]:
+		bar(Vector3(-half,-1,z),Vector3(half,-1,z),.39,1.28,ROCK,SLATE)
+
+
+func _stilts(host: Node3D,site: Node3D) -> void:
+	# 桩脚以海平面为准，深入海床；三榀排架各有横枋和独立斜撑。
+	var level := -site.position.y
+	var width := half-.42
+	for row in 3:
+		var z := lerpf(-.35,.35-depth,row*.5)
+		var cross := Vector3(0,-.58,z)
+		bar(cross-Vector3.RIGHT*(width+.68),cross+Vector3.RIGHT*(width+.68),.61,.52,INK)
+		for x: float in [-width,0.,width]:
+			var s := Vector3(x,level,z)
+			var top := Vector3(x,-.62,z)
+			rod(s-Vector3.UP*16,s+Vector3.UP*.56,.68,ROCK,SLATE,10,.53)
+			lathe(s,[-.28,.6,.24,.56,.31,.63,.53,.63,.64,.44,.8,.41],Color("#396665"),SLATE,10)
+			rod(s+Vector3.UP*.64,top,.39,CEDAR,WOOD,12,.32)
+			host.wall(site,"PierPile",(top+s)*.5,Vector3(.98,top.y-level+.7,.98))
+			for h: float in [.84,1.13,3.9,-level-1.27]:
+				lathe(s+Vector3.UP*h,[-.07,.39,-.05,.419,.06,.419,.075,.39],INK,BRASS,12)
+			if row!=2:
+				bar(top,top+Vector3.FORWARD*(depth*.5-.35),.46,.54,CEDAR)
+			if x!=0:
+				var delta := Vector3.RIGHT*x
+				for h: float in [1.43,4.55]:
+					var p := s+Vector3.UP*h
+					bar(p,p-delta,.27,.32,INK)
+					bar(p,p-delta+Vector3.UP*3.02,.21,.24,CEDAR)
+					bar(p-delta+Vector3.BACK*.17,p+Vector3.UP*3.02+Vector3.BACK*.17,.21,.24,CEDAR)
+				if row!=2:
+					var next := s+Vector3.FORWARD*(depth*.5-.35)
+					bar(s+Vector3.UP*1.44,next+Vector3.UP*1.44,.26,.3,INK)
+					bar(s+Vector3.UP*1.44,next+Vector3.UP*6.82,.27,.28,CEDAR)
+					bar(next+Vector3.UP*1.44,s+Vector3.UP*6.82,.27,.28,CEDAR)
 
 
 func _walls(host: Node3D,site: Node3D,shell: Dictionary) -> void:
@@ -113,6 +144,60 @@ func _walls(host: Node3D,site: Node3D,shell: Dictionary) -> void:
 
 func _side(x: float,a: float,b: float,y: float,h: float) -> void:
 	bar(Vector3(x,(y+h)*.5,a),Vector3(x,(y+h)*.5,b),.24,h-y,paint,LIME)
+
+## 后巷是从栈桥看到的第一面。沿水用长窗，背街用短格栅，避开真正的通风口。
+func _galleries(shell: Dictionary) -> void:
+	var upper := (storey+eave)*.5
+	var height := clampf((eave-storey)*.47,1.15,2.12)
+	var side_open: float = shell.get("window",[1])[0]
+	var gallery := serial in [17,18]
+	for s: float in [-1.,1.]:
+		var side := Vector3(s*(half+.32),upper,-depth*.5)
+		var rear := Vector3(s*half*.48,upper,-depth-.32)
+		var bay := minf(half*.69,4.65)
+		_screen(rear,Vector3.RIGHT,Vector3.FORWARD,bay,height,gallery or serial%4==1)
+		_screen(side,Vector3.BACK,Vector3.RIGHT*s,minf(depth*.42,5.2),height,serial%3!=2)
+		if s!=side_open and serial%3!=0:
+			side.y=2.08
+			_screen(side,Vector3.BACK,Vector3.RIGHT*s,minf(depth*.31,3.15),1.27,false)
+		if gallery or serial%2==1:
+			rear.y=2.14
+			_screen(rear,Vector3.RIGHT,Vector3.FORWARD,bay*.83,1.48,false)
+		var pillar := Vector3(s*half*.88,0,-depth-.32)
+		bar(pillar,pillar+Vector3.UP*eave,.2,.22,CEDAR)
+		for h: float in [storey,eave-.34]:
+			var join := pillar+Vector3.UP*h
+			trim.bar(join-Vector3.UP*.67,join+Vector3.FORWARD*.73,.16,.18,CEDAR)
+			trim.bar(join+Vector3.LEFT*.45+Vector3.FORWARD*.6,join+Vector3.RIGHT*.45+Vector3.FORWARD*.6,.28,.16,front)
+	bar(Vector3(0,0,-depth-.32),Vector3(0,eave,-depth-.32),.22,.26,INK)
+	for s: float in [-1.,1.]:
+		var p := Vector3(s*(half+.36),.57,-depth*.5)
+		bar(p-Vector3.BACK*depth*.5,p+Vector3.BACK*depth*.5,.16,.28,ROCK,SLATE)
+
+func _screen(p: Vector3,d: Vector3,n: Vector3,w: float,h: float,canopy: bool) -> void:
+	var x := d*w*.5
+	var y := Vector3.UP*h*.5
+	bar(p-x,p+x,.081,h,Color("#415651") if serial%3 else Color("#825537"),LIGHT)
+	p+=n*.082
+	for s: float in [-1.,1.]:
+		bar(p-x+s*y,p+x+s*y,.18,.12,INK)
+		bar(p+s*x-y,p+s*x+y,.13,.13,CEDAR)
+		trim.bar(p-x+s*y*.67,p+x+s*y*.67,.072,.06,GOLD,BRASS)
+	for i in range(-4,5):
+		var q := p+x*(i*.2)
+		trim.bar(q-y,q+y,.065,.083,INK)
+	var ledge := p-y+n*.1
+	bar(ledge-x-d*.17,ledge+x+d*.17,.42,.155,CEDAR)
+	if canopy:
+		for s: float in [-1.,1.]:
+			var q := p+x*.8*s+y
+			trim.bar(q-Vector3.UP*.21,q+n*.56+Vector3.UP*.13,.1,.105,CEDAR)
+		var edge := p+y+Vector3.UP*.18+n*.68
+		var back := p+y+Vector3.UP*.57-n*.14
+		x+=d*.34
+		quad(back-x,back+x,edge+x,edge-x,tiles,TILE)
+		bar(edge-x,edge+x,.16,.12,JADE,TILE)
+		trim.bar(edge-x+n*.09,edge+x+n*.09,.041,.05,GOLD,BRASS)
 
 
 func _skirt() -> void:

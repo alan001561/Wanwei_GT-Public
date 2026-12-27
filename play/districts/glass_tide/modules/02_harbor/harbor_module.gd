@@ -1,6 +1,10 @@
 extends Node3D
 
 const Profile = preload("res://districts/glass_tide/modules/02_harbor/terrain_profile.gd")
+const ReefLife = preload("res://districts/glass_tide/modules/02_harbor/reef_life.gd")
+const Contact = preload("res://districts/glass_tide/modules/02_harbor/pad_contact.gd")
+const REEF_TILE := Vector2i(63,64)
+const UPPER_TILE := Vector2i(64,63)
 
 const GROUND_SHADER = preload("res://districts/glass_tide/modules/02_harbor/tidal_stone.gdshader")
 const WATER_SHADER = preload("res://districts/glass_tide/modules/02_harbor/cove_water.gdshader")
@@ -14,10 +18,23 @@ var low_detail := false
 var _terrain_material: ShaderMaterial
 var _water_material: ShaderMaterial
 var _grids := {}
+var _cold_axes := {}
+var _shared_ocean := false
+var _sea_only: Array[MeshInstance3D] = []
+var _terrain_group := -1
+var _tiles: Array[Dictionary] = []
+var _reef_tile: Node3D
+var _reef_paving := PackedVector2Array()
+var _colonies: MeshInstance3D
 
 func _ready() -> void:
 	if build_runtime_mesh:
-		_build_module()
+		_init_materials()
+		if _terrain_group == -1:
+			_prepare_tiles()
+			for i in _tiles.size():
+				_sample_tile(i,_tiles)
+			finish_terrain_sampling()
 
 func set_focus(p: Vector3) -> void:
 	focus = p
@@ -26,33 +43,64 @@ func set_focus(p: Vector3) -> void:
 
 func set_night(amount: float) -> void:
 	night_amount = clampf(amount, 0.0, 1.0)
+	if is_instance_valid(_colonies):
+		_colonies.mesh.surface_get_material(0).set_shader_parameter("night",night_amount)
 	for material in [_terrain_material, _water_material]:
 		if material:
 			material.set_shader_parameter("night", night_amount)
 
 func set_low_detail(enabled: bool) -> void:
 	low_detail = enabled
+	_update_reef_detail()
 	for material in [_terrain_material, _water_material]:
 		if material:
 			material.set_shader_parameter("low_detail", enabled)
+
+func _update_reef_detail() -> void:
+	if not is_instance_valid(_reef_tile):
+		return
+	if not low_detail and not _reef_paving.is_empty():
+		_colonies = ReefLife.new().build(_grids[REEF_TILE],_reef_paving,night_amount)
+		_reef_paving = PackedVector2Array()
+		if _colonies:
+			_reef_tile.add_child(_colonies)
+	if is_instance_valid(_colonies):
+		_colonies.visible = not low_detail
 
 func floor_height(p: Vector3) -> float:
 	if not Profile.in_bounds(p):
 		return -INF
 	var key := Vector2i(floori(p.x / 256.0) + 64, floori(p.z / 256.0) + 64)
-	if not _grids.has(key):
-		return Profile.floor_height(p)
-	# 使用碰撞网格的同一条对角线插值，石阶边缘与查询脚底重合。
-	var grid: Dictionary = _grids[key]
+	# 加载中不查询连续曲面：它在台阶与粗网格陡岸之间不等于脚下三角形。
+	var ready_grid := _grids.has(key)
+	var grid: Dictionary
+	if ready_grid:
+		grid = _grids[key]
+	else:
+		var axis_key := Vector3i(key.x,key.y,terrain_step_m)
+		if not _cold_axes.has(axis_key):
+			_cold_axes[axis_key] = {"xs":_axis(key.x,true),"zs":_axis(key.y,false)}
+		grid = _cold_axes[axis_key]
 	var xs: PackedFloat32Array = grid.xs
 	var zs: PackedFloat32Array = grid.zs
-	var v: PackedVector3Array = grid.vertices
 	var col := maxi(0, xs.bsearch(p.x) - 1)
 	var row := maxi(0, zs.bsearch(p.z) - 1)
 	var tx := inverse_lerp(xs[col], xs[col+1], p.x)
 	var tz := inverse_lerp(zs[row], zs[row+1], p.z)
 	var i := row * xs.size() + col
 	var j := i + xs.size()
+	if not ready_grid:
+		var a := Vector2(xs[col],zs[row])
+		if key==UPPER_TILE and Contact.contains(a):
+			return Contact.cold_height(a,Vector2(p.x,p.z))
+		var h10 := Profile.surface(Vector2(xs[col+1],zs[row])).x
+		var h01 := Profile.surface(Vector2(xs[col],zs[row+1])).x
+		if tx+tz<=1.0:
+			return Profile.surface(a).x*(1.0-tx-tz)+h10*tx+h01*tz
+		return Profile.surface(Vector2(xs[col+1],zs[row+1])).x*(tx+tz-1.0)+h01*(1.0-tx)+h10*(1.0-tz)
+	var v: PackedVector3Array = grid.vertices
+	if key==UPPER_TILE and grid.patches.has(i):
+		return Contact.height(grid.patches[i],v,Vector2(p.x,p.z))
 	if tx + tz <= 1.0:
 		return v[i].y * (1.0-tx-tz) + v[i+1].y * tx + v[j].y * tz
 	return v[j+1].y * (tx+tz-1.0) + v[j].y * (1.0-tx) + v[i+1].y * (1.0-tz)
@@ -64,24 +112,48 @@ func anchors() -> Array:
 	return Profile.anchors()
 
 func use_shared_ocean(shared: bool) -> void:
+	_shared_ocean = shared
 	if _water_material:
 		_water_material.set_shader_parameter("river_only",shared)
+	for tide in _sea_only:
+		if is_instance_valid(tide):
+			tide.visible = not shared
 
 func _init_materials() -> void:
 	_terrain_material = ShaderMaterial.new()
 	_terrain_material.shader = GROUND_SHADER
 	_water_material = ShaderMaterial.new()
 	_water_material.shader = WATER_SHADER
+	use_shared_ocean(_shared_ocean)
 	set_night(night_amount)
 	set_low_detail(low_detail)
 	set_focus(focus)
 
-func _build_module() -> void:
-	_init_materials()
+func _prepare_tiles() -> void:
 	for ix in range(Profile.TILE_FIRST, Profile.TILE_LAST + 1):
+		var xs := _axis(ix,true)
 		for iz in range(Profile.TILE_FIRST, Profile.TILE_LAST + 1):
-			var tile := _build_tile(ix, iz)
-			add_child(tile)
+			_tiles.append({"ix":ix,"iz":iz,"xs":xs,"zs":_axis(iz,false)})
+
+func begin_terrain_sampling() -> void:
+	if not build_runtime_mesh or _terrain_group!=-1 or not _grids.is_empty() or OS.has_feature("web") or OS.get_processor_count()<4:
+		return
+	_prepare_tiles()
+	_terrain_group=WorkerThreadPool.add_group_task(_sample_tile.bind(_tiles),_tiles.size(),1,false,"Harbor terrain")
+	if _terrain_group==-1:
+		_tiles.clear()
+
+func finish_terrain_sampling() -> bool:
+	var overlapped := _terrain_group!=-1
+	if overlapped:
+		WorkerThreadPool.wait_for_group_task_completion(_terrain_group)
+		_terrain_group=-1
+	for i in _tiles.size():
+		add_child(_build_tile(_tiles[i]))
+		_tiles[i]={}
+	_tiles.clear()
+	_cold_axes.clear()
+	return overlapped
 
 # 同轴相邻块始终使用同一排顶点；细分不依赖相机位置，不产生 T 形裂缝。
 func _axis(tile: int, east: bool) -> PackedFloat32Array:
@@ -99,11 +171,10 @@ func _axis(tile: int, east: bool) -> PackedFloat32Array:
 	coords.append(start + 256)
 	return coords
 
-func _build_tile(ix: int, iz: int) -> Node3D:
-	var root := Node3D.new()
-	root.name = "Tile_%03d_%03d" % [ix, iz]
-	var xs := _axis(ix,true)
-	var zs := _axis(iz,false)
+static func _sample_tile(index: int, tiles: Array[Dictionary]) -> void:
+	var tile := tiles[index]
+	var xs: PackedFloat32Array=tile.xs
+	var zs: PackedFloat32Array=tile.zs
 	var stride := xs.size()
 	var vertices := PackedVector3Array()
 	var water := PackedVector3Array()
@@ -112,6 +183,8 @@ func _build_tile(ix: int, iz: int) -> Node3D:
 	var depths := PackedVector2Array()
 	var indices := PackedInt32Array()
 	var wet := PackedInt32Array()
+	var cells := PackedInt32Array()
+	var upper := Vector2i(tile.ix,tile.iz)==UPPER_TILE
 	for z in zs:
 		for x in xs:
 			var s := Profile.surface(Vector2(x,z))
@@ -131,12 +204,37 @@ func _build_tile(ix: int, iz: int) -> Node3D:
 				normals.append(dz.cross(dx).normalized())
 			if col == stride - 1 or row == zs.size() - 1:
 				continue
+			if upper and Contact.contains(Vector2(xs[col],zs[row])):
+				cells.append(i)
+				continue
 			# Godot 正面顺时针；可见表面与单面碰撞共享同一索引。
 			var cell := PackedInt32Array([i,i+1,j, i+1,j+1,j])
 			indices.append_array(cell)
-			if depths[i].x > 0 or depths[i+1].x > 0 or depths[j].x > 0 or depths[j+1].x > 0:
+			# 沿同一条对角线裁掉全干半格，不能由另一半的湿点替它出水。
+			if depths[i+1].x > 0 or depths[j].x > 0:
 				wet.append_array(cell)
-	_grids[Vector2i(ix,iz)] = {"xs":xs, "zs":zs, "vertices":vertices}
+			elif depths[i].x > 0 or depths[j+1].x > 0:
+				if depths[i].x > 0:
+					wet.append_array(PackedInt32Array([i,i+1,j]))
+				if depths[j+1].x > 0:
+					wet.append_array(PackedInt32Array([i+1,j+1,j]))
+	tiles[index]={"ix":tile.ix,"iz":tile.iz,"xs":xs,"zs":zs,"vertices":vertices,"water":water,
+		"normals":normals,"paving":paving,"depths":depths,"indices":indices,"wet":wet,"patches":{}}
+	if not cells.is_empty():
+		Contact.append_cells(tiles[index],cells)
+
+func _build_tile(tile: Dictionary) -> Node3D:
+	var key:=Vector2i(tile.ix,tile.iz)
+	var root := Node3D.new()
+	root.name = "Tile_%03d_%03d" % [key.x,key.y]
+	var vertices: PackedVector3Array = tile.vertices
+	var normals: PackedVector3Array = tile.normals
+	var water: PackedVector3Array = tile.water
+	var paving: PackedVector2Array = tile.paving
+	var depths: PackedVector2Array = tile.depths
+	var indices: PackedInt32Array = tile.indices
+	var wet: PackedInt32Array = tile.wet
+	_grids[key] = {"xs":tile.xs, "zs":tile.zs, "vertices":vertices,"patches":tile.patches}
 	var ground := _mesh(vertices,normals,paving,depths,indices,_terrain_material)
 	ground.name = "Ground"
 	root.add_child(ground)
@@ -153,7 +251,20 @@ func _build_tile(ix: int, iz: int) -> Node3D:
 		var tide := _mesh(water,up,depths,paving,wet,_water_material)
 		tide.name = "TidalWater"
 		tide.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		# 纯海面块由总装的海洋独占。混合块仍由河口着色器按片元衔接。
+		var sea_only := true
+		for k in wet:
+			if water[k].y>=0.025:
+				sea_only = false
+				break
+		if sea_only:
+			_sea_only.append(tide)
+			tide.visible = not _shared_ocean
 		root.add_child(tide)
+	if key == REEF_TILE:
+		_reef_tile = root
+		_reef_paving = paving
+		_update_reef_detail()
 	return root
 
 func _mesh(points: PackedVector3Array, normals: PackedVector3Array, uv: PackedVector2Array,

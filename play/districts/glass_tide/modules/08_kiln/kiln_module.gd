@@ -4,6 +4,8 @@ class_name KilnModule08
 const Ring := preload("ring.gd")
 const Clay := preload("clay.gd")
 const Workshop := preload("workshop.gd")
+const Rim := preload("rim.gd")
+const TeaPath := preload("tea_path.gd")
 const FEATURE_CENTER := Ring.ORIGIN
 const GATE_NE := Vector3(4096,0,-9600)
 const GATE_EN := Vector3(10496,0,-4096)
@@ -31,9 +33,13 @@ var _lights := []
 var _detail: MeshInstance3D
 var _pavers: MeshInstance3D
 var _paving_strip: MeshInstance3D
+var _smoke: MeshInstance3D
+var _rice_steam: MeshInstance3D
 var _heat := []
 var _embers := []
 var _flame := StandardMaterial3D.new()
+var _fault := StandardMaterial3D.new()
+var _bounce := 1.0
 var _clock := 0.0
 var _ground := Clay.new()
 var _deck_top := 0.0
@@ -46,6 +52,15 @@ func _ready() -> void:
 	_build_ground()
 	_art.town()
 	_art.valley()
+	Rim.new().build(_art)
+	var tea := TeaPath.new()
+	tea.build(_art)
+	var haze := _material(1.0)
+	haze.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	haze.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	_rice_steam = tea.vapour.surface(_local,"SharedSteam",haze)
+	_rice_steam.position = tea.tray
+	_rice_steam.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	for i in COVER.size():
 		_art.rock(COVER[i],2.25,4.7)
 		_art.lamp(Ring.at(RECOVERY[i]+Vector2(0,3.7)))
@@ -62,11 +77,13 @@ func _ready() -> void:
 	pane.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	pane.albedo_color = Color(1,1,1,0.24)
 	_art.glass.surface(_local,"GardenGlass",pane)
-	_flame = _material(0.55)
-	_flame.emission_enabled = true
-	_flame.emission_operator = BaseMaterial3D.EMISSION_OP_MULTIPLY
-	_flame.emission = Color("#ffce9c")
+	# 亮部取手绘色阶，不再将直射光、近灯、自发光三次叠到火面上。
+	_flame = _material(0.95)
+	_flame.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	_art.fire.surface(_local,"KilnFire",_flame).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	_fault = _material(0.88)
+	_fault.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	_art.fault.surface(_local,"FaultHeat",_fault).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	_build_effects()
 	_art = null
 	_ground = null
@@ -92,20 +109,37 @@ func set_low_detail(enabled: bool) -> void:
 
 func set_night(amount: float) -> void:
 	_night_amount = clampf(amount,0,1)
-	_flame.emission_energy_multiplier = lerpf(0.85,1.85,_night_amount)
-	for light in _lights:
-		light.light_energy = lerpf(1.6,3.4,_night_amount)
+	_flame.albedo_color = Color("#f8edde").lerp(Color("#ebd4bd"),_night_amount)
+	_fault.albedo_color = Color("#f4e9da").lerp(Color("#e9d4bf"),_night_amount)
+	if is_instance_valid(_smoke):
+		_smoke.get_active_material(0).albedo_color = Color.WHITE.lerp(Color("#a3afc8"),_night_amount)
+		_rice_steam.get_active_material(0).albedo_color = Color.WHITE.lerp(Color("#e4ab7e"),_night_amount)
+	_apply_bounce()
+
+func _apply_bounce() -> void:
+	# 炉墙承接稳定余光。风动只留在火舌，重复同步日夜不会覆盖瞬时动画。
+	for i in _lights.size():
+		_lights[i].light_energy = lerpf(0.49,0.94,_night_amount)*_bounce*(1.0-i*0.084)
 
 func _update_tier() -> void:
 	if not is_instance_valid(_detail): return
 	var distance := _focus.distance_to(Ring.ORIGIN+Ring.AIM)
-	var tier := 0 if _low_detail or distance>335 else (1 if distance>194 else 2)
+	# 进、出采用不同半径。大幅传送一次直达目标档，低配仍即时生效。
+	var near_end := 194.0+(6.0 if _tier==2 else -6.0 if _tier>=0 else 0.0)
+	var mid_end := 335.0+(-8.0 if _tier==0 else 8.0 if _tier>=0 else 0.0)
+	var tier := 0 if _low_detail or distance>mid_end else (1 if distance>near_end else 2)
+	var bounce := 1.0-smoothstep(154.0,187.0,distance) if tier==2 else 0.0
+	if not is_equal_approx(_bounce,bounce):
+		_bounce=bounce
+		_apply_bounce()
 	if _tier == tier: return
 	_tier = tier
 	_detail.visible = tier>0
 	_pavers.visible = tier==2
 	_paving_strip.visible = tier!=2
-	for wisp in _heat: wisp.visible = tier==2
+	_smoke.visible = tier>0
+	_rice_steam.visible = tier==2
+	for heart in _heat: heart.visible = tier==2
 	for light in _lights: light.visible = tier==2
 	for effect in _embers:
 		effect.visible = tier==2
@@ -175,7 +209,14 @@ func _build_ground() -> void:
 			if ix>0 and iz>0:
 				var j := iz*side+ix
 				_ground.indices.append_array(PackedInt32Array([j-side-1,j-side,j,j-side-1,j,j-1]))
-	var terrain := _ground.surface(_local,"CalderaGround",_material(0.87))
+	var basalt:=ShaderMaterial.new()
+	basalt.shader=preload("basalt.gdshader")
+	var stone:="res://districts/glass_tide/modules/03_streets/surfaces/rock_face_03/"
+	if ResourceLoader.exists(stone+"Diffuse.jpg"):
+		basalt.set_shader_parameter("face",load(stone+"Diffuse.jpg"))
+		basalt.set_shader_parameter("normal_map",load(stone+"nor_gl.jpg"))
+		basalt.set_shader_parameter("textured",true)
+	var terrain := _ground.surface(_local,"CalderaGround",basalt)
 	var shape := CollisionShape3D.new()
 	shape.shape = terrain.mesh.create_trimesh_shape()
 	_physics.add_child(shape)
@@ -331,40 +372,83 @@ func recovery_for(p: Vector3) -> Vector3:
 		if p.distance_squared_to(candidate)<p.distance_squared_to(best): best = candidate
 	return best
 
+func _build_smoke() -> void:
+	# 四支烟柱共享一个透明面批次。根部藏进烟道，深褐芯和冷灰边缘错开消散。
+	var trails := Clay.new()
+	var pivot := Vector3.UP*44
+	for i in _art.stacks.size():
+		var base: Vector3 = _art.stacks[i]-pivot-Vector3.UP*0.32
+		for layer in 2:
+			var side := Vector3.RIGHT.rotated(Vector3.UP,0.42+layer*1.48)
+			var prev := base
+			var half_width := side*0.54
+			var color := Color("#664c4a",0.36)
+			for k in range(1,13):
+				var u := k/12.0
+				var curl := i*0.91+u*10.0+layer*0.73
+				var height := (11.8+2.2*(i%2)-layer*2.1)*u
+				var point := base+Vector3(6.2*u*u+1.52*u*sin(curl),height,
+					1.3*u*cos(curl*0.76)-u*u*2.0)
+				var radius := 0.52+u*(2.32+0.88*sin(curl*1.3))
+				var edge := side*radius
+				var tint := Color("#6b514a").lerp(Color("#a9bec3"),smoothstep(0,0.68,u))
+				tint.a = (1.0-u)*(0.32+0.08*sin(curl*1.3))
+				for s in [-1,1]:
+					trails.quad(prev,prev+s*half_width,point+s*edge,point,color,tint)
+					trails.colors[-3] = Color(color,0)
+					trails.colors[-2] = Color(tint,0)
+					trails.colors[-1] = tint
+				prev = point
+				half_width = edge
+				color = tint
+	# 近窑淡色热气随同一股风偏转，合并在烟迹批次内。
+	for p in _art.mouths:
+		for s in [-1,1]:
+			var start: Vector3 = p-pivot+Vector3(0.47*s,1.03,0.51)
+			for k in 9:
+				var a := start+Vector3(sin(k*1.23+s)*0.12,k*0.23,0)
+				var b := start+Vector3(sin((k+1)*1.23+s)*0.12,(k+1)*0.23,0)
+				var w := Vector3.RIGHT*(0.11-k*0.009)
+				trails.quad(a,a+w,b+w,b,Color(1,0.74,0.48,0.095-k*0.011))
+				trails.colors[-2] = Color(1,0.74,0.48,0)
+				trails.colors[-3] = Color(1,0.74,0.48,0)
+	var mat := _material(1)
+	mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	_smoke = trails.surface(_local,"KilnSmoke",mat)
+	_smoke.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	_smoke.position = pivot
+	_smoke.extra_cull_margin = 1.0
+
 func _build_effects() -> void:
-	var heat_mat := _material(1.0)
-	heat_mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	heat_mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	heat_mat.albedo_color = Color(1,0.75,0.55,0.16)
 	var spark := Clay.new()
 	spark.tri(Vector3(-0.038,0,0),Vector3(0.038,0,0),Vector3(0,0.19,0),Color("#ffd185"))
 	spark.tri(Vector3(0,0,-0.038),Vector3(0,0,0.038),Vector3(0,0.19,0),Color("#ffa398"))
 	var seed_mesh := spark.surface(_local,"SparkShape",_flame)
-	for i in [0,4]:
+	_build_smoke()
+	for i in _art.mouths.size():
+		var tongues := Clay.new()
 		var p: Vector3 = _art.mouths[i]
-		# 窑门上方的热气条随上升气流弯折，避免读取全屏纹理。
-		var streaks := Clay.new()
-		for s in [-1,0,1]:
-			for k in 8:
-				var a := Vector3(0.61*s+sin(k*1.59+s)*0.08,k*0.24,0)
-				var b := Vector3(0.61*s+sin((k+1)*1.59+s)*0.08,(k+1)*0.24,0)
-				var color := Color(1,0.89,0.66,1.0-k/8.0)
-				streaks.quad(a,a+Vector3.RIGHT*0.085,b+Vector3.RIGHT*0.085,b,color)
-		var heat := streaks.surface(_local,"Heat"+str(i),heat_mat)
-		heat.position = p+Vector3(0,1.36,0.44)
-		heat.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-		_heat.append(heat)
+		for j in 6:
+			var h: float = [0.52,0.87,1.33,0.74,1.02,0.42][j]
+			_art.tongue(tongues,Vector3((j-2.5)*0.32,0,0.046+j*0.018),h,0.202,
+				0.094*sin(j*2.7+i),Color("#ffc45c"),Color("#ed662a"))
+		var heart := tongues.surface(_local,"FlameHearts"+str(i),_flame)
+		heart.position = p
+		heart.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		_heat.append(heart)
 		var light := OmniLight3D.new()
 		light.position = p+Vector3(0,0.84,0.74)
 		light.light_color = Color("#ff8442")
-		light.omni_range = 9.5
+		light.omni_range = 5.6
+		light.light_specular = 0.14
 		_local.add_child(light)
 		_lights.append(light)
 		var burst := CPUParticles3D.new()
 		burst.mesh = seed_mesh.mesh
 		burst.position = p+Vector3(0,0.64,0.38)
-		burst.amount = 16
-		burst.lifetime = 0.83
+		burst.amount = 6
+		burst.lifetime = 0.32+0.035*i
 		burst.one_shot = true
 		burst.emitting = false
 		burst.explosiveness = 0.87
@@ -379,14 +463,18 @@ func _build_effects() -> void:
 func _process(delta: float) -> void:
 	var t := fposmod(_clock,7.0)
 	_clock += delta
+	if _tier>0:
+		_smoke.basis = Basis(Vector3.RIGHT,Vector3(0.016*sin(_clock*0.72),1,0.009*cos(_clock*0.57)),Vector3.BACK)
 	if _tier==2:
+		_rice_steam.basis = Basis(Vector3.RIGHT,
+			Vector3(0.084*sin(_clock*1.78),1.0+0.086*cos(_clock*2.12),0.075*cos(_clock*1.54)),Vector3.BACK)
 		if t<1.7 and t+delta>=1.7:
 			for burst in _embers: burst.restart()
-		var pulse := 0.92+0.06*sin(_clock*6.4)+0.03*sin(_clock*11.0)
-		for light in _lights: light.light_energy = lerpf(1.6,3.4,_night_amount)*pulse
-		for wisp in _heat:
-			wisp.scale.y = 0.94+0.21*sin(_clock*3.1)
-			wisp.rotation.z = 0.12*sin(_clock*4.3+wisp.position.x)
+		for i in _heat.size():
+			var u := _clock*(1.0+i*0.067)+i*2.19
+			var lean := 0.036*sin(u*3.73)+0.018*cos(u*9.2)
+			var rise := 0.98+0.039*sin(u*6.75)+0.017*cos(u*12.8)
+			_heat[i].basis = Basis(Vector3.RIGHT,Vector3(lean,rise,0),Vector3.BACK)
 	for i in _cues.size():
 		var phase := _phase(_hazards[i],_clock)
 		var cue: Dictionary = _cues[i]

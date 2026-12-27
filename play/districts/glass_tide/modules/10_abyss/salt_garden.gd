@@ -45,7 +45,7 @@ func gardens(fine: bool) -> void:
 
 
 func _prism(root: Vector3, axis: Vector3, h: float, radius: float, spin: float, fine: bool) -> void:
-	g.begin_solid(not fine)
+	g.begin_prism(not fine, root, axis, radius, h, spin)
 	var u := axis.cross(F).normalized()
 	var v := axis.cross(u)
 	var last := []

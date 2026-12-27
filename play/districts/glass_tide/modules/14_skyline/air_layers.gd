@@ -2,11 +2,11 @@ extends Node3D
 
 const BANK := preload("banks.gdshader")
 const NAMES := ["Cirrus", "LeewardClouds", "TideMist"]
-const DISTANCES := [7300.0, 3650.0, 790.0]
-const FREQUENCIES := [4.1, 5.3, 3.8]
+# 云场采样高度与用于裁剪的实际半径分离。更换远裁面不会放大云纹或移动日月。
+const HEIGHTS := [2900.0, 1150.0, 340.0]
+const LIMITS := [Vector2(0.025, 2.15), Vector2(0.0, 0.94), Vector2(-0.35, 0.51)]
 var _layers: Array[MeshInstance3D] = []
 var _materials: Array[ShaderMaterial] = []
-var _shower := 0.0
 
 
 func _ready() -> void:
@@ -14,9 +14,9 @@ func _ready() -> void:
 	for i in 3:
 		var material := ShaderMaterial.new()
 		material.shader = BANK
-		material.render_priority = -14 + i
-		material.set_shader_parameter("frequency", FREQUENCIES[i])
-		material.set_shader_parameter("mist", i == 2)
+		# 两重云在海面之前，低雾在海面 (-8) 之后。所有层都接受场景深度测试。
+		material.render_priority = -7 if i == 2 else -14 + i
+		material.set_shader_parameter("layer", i)
 		var layer := MeshInstance3D.new()
 		layer.name = NAMES[i]
 		layer.mesh = strip
@@ -39,42 +39,37 @@ func _open_strip() -> ArrayMesh:
 	return st.commit()
 
 
-func colorize(profile: Dictionary, low: bool, shower: float) -> void:
-	_shower = shower
-	var top: Color = profile.sky_top_color
-	var horizon: Color = profile.sky_horizon_color
-	var fog: Color = profile.fog_color
-	var sun: Color = profile.sun_color
-	var cover: float = profile.cloud_cover
-	var mist: float = profile.mist
-	var tint := horizon.lerp(sun, 0.38).darkened(profile.night*0.35)
-	var shadows := [top.lerp(horizon, 0.60), top.lerp(fog, 0.64), fog]
-	var strengths := [0.23 + cover*0.22, 0.48 + cover*0.28, 0.09 + mist*0.38]
+func colorize(profile: Dictionary, low: bool, shower: float, light_dir: Vector3) -> void:
 	_layers[0].visible = not low
 	for i in 3:
 		var mat := _materials[i]
 		mat.set_shader_parameter("simple", low)
-		mat.set_shader_parameter("coverage", cover)
-		mat.set_shader_parameter("opacity", strengths[i])
-		mat.set_shader_parameter("shade", shadows[i])
-		mat.set_shader_parameter("lining", tint if i != 2 else horizon)
+		mat.set_shader_parameter("coverage", profile.cloud_cover)
+		mat.set_shader_parameter("shade", profile.cloud_color)
+		mat.set_shader_parameter("lining", profile.edge_color)
+		mat.set_shader_parameter("horizon", profile.sky_horizon_color)
+		mat.set_shader_parameter("sea_air", profile.water_color)
+		mat.set_shader_parameter("mist", profile.mist)
+		mat.set_shader_parameter("moon", smoothstep(0.48, 0.98, profile.night))
+		mat.set_shader_parameter("light_dir", light_dir)
 		mat.set_shader_parameter("shower", shower)
 
 
 func track(eye: Vector3, far_limit: float, drift: Vector2) -> void:
-	# 云随视点平移但按各自高度计算视差；雾底固定在局部海平面。
 	position = eye
 	for i in 3:
 		var layer := _layers[i]
 		if not layer.visible:
 			continue
-		var r := minf(DISTANCES[i], far_limit * (0.79 - 0.19*i))
-		var height := r * (0.51 if i == 0 else 0.26)
-		var bottom := r * (0.115 if i == 0 else 0.008)
+		var slopes: Vector2 = LIMITS[i]
+		var r := far_limit * (0.39 if i == 0 else 0.65)
 		if i == 2:
-			height = (96.0 + 164.0*_shower)*r/DISTANCES[i]
-			bottom = (-26.0 - eye.y)*r/DISTANCES[i]
-		layer.scale = Vector3(r, height, r)
-		layer.position.y = bottom
-		var offset: Vector2 = (Vector2(eye.x, eye.z) - drift*(1.4 - 0.31*i))/DISTANCES[i]
-		_materials[i].set_shader_parameter("travel", offset*FREQUENCIES[i])
+			# 水汽从十余米处淡入。承载雾的网格要在这之前，避免被浅海床截成弧线。
+			r = minf(7.0 + maxf(eye.y, 0.0)*0.19, far_limit*0.28)
+			slopes.x = -minf(1.8, 0.36 + maxf(eye.y, 0.0)*0.012)
+			_materials[i].set_shader_parameter("altitude", maxf(eye.y, 0.1))
+		layer.scale = Vector3(r, r*(slopes.y - slopes.x), r)
+		layer.position.y = r*slopes.x
+		_materials[i].set_shader_parameter("slopes", slopes)
+		var offset := (Vector2(eye.x, eye.z) - drift*(1.4 - 0.31*i))/float(HEIGHTS[i])
+		_materials[i].set_shader_parameter("travel", offset)

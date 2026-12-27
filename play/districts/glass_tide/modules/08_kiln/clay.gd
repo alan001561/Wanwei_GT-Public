@@ -43,7 +43,7 @@ func surface(parent: Node3D, label: String, material: Material) -> MeshInstance3
 
 # 异径旋坯。内壁折返至碗心，剖面各道用不同釉带。
 func turn(base: Vector3, profile: PackedVector2Array, tint: Color, sides := 12,
-		bands := {}, drift := Vector3.ZERO, uneven := 0.0) -> void:
+		bands := {}, drift := Vector3.ZERO, uneven := 0.0, polished := false) -> void:
 	var last := PackedVector3Array()
 	for k in profile.size():
 		var row := PackedVector3Array()
@@ -58,13 +58,20 @@ func turn(base: Vector3, profile: PackedVector2Array, tint: Color, sides := 12,
 			var shade: Color = bands.get(k, tint)
 			for i in sides:
 				var j := (i+1)%sides
-				var color := shade.darkened(0.035*(1+cos(1.65*i+k*2.3)))
+				var color := shade.darkened((0.013 if polished else 0.035)*(1+cos(1.65*i+k*2.3)))
 				if profile[k-1].x == 0:
 					tri(last[i],row[i],row[j],color)
 				elif v.x == 0:
 					tri(last[i],row[i],last[j],color)
 				else:
 					quad(last[j],last[i],row[i],row[j],color.darkened(0.08),color)
+					# 细瓷沿周向连续反光，但保留足、颈、口沿的剖面转折。
+					if polished:
+						var n := normals[-1]
+						normals[-4] = n.rotated(Vector3.UP,-PI/sides)
+						normals[-3] = n.rotated(Vector3.UP,PI/sides)
+						normals[-2] = normals[-3]
+						normals[-1] = normals[-4]
 		last = row
 
 # 圆木、瓦垄、金属箍与拉索共用变截面。

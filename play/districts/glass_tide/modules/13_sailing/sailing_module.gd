@@ -65,6 +65,7 @@ func set_ocean_enabled(enabled: bool) -> void:
         wake.visible = enabled
         if not enabled:
             wake.reset()
+            boat.sculls.reset()
         _float_boat()
 
 # 岛内水线点。总控保留平面位置、弧度航向与有符号米速的唯一控制权。
@@ -73,6 +74,9 @@ func set_boat_pose(p: Vector3, yaw: float, speed: float) -> void:
         return
     if p.distance_squared_to(_pose) > 32.0 * 32.0 and is_node_ready():
         wake.reset()
+        boat.sculls.reset()
+    elif _ocean_enabled and is_node_ready():
+        wake.note_step(_pose.distance_to(p))
     _pose = p
     _yaw = yaw
     _speed = speed
@@ -83,7 +87,8 @@ func _process(delta: float) -> void:
     if _ocean_enabled:
         ocean_surface.advance(delta)
         _float_boat()
-        wake.advance(delta, _pose, _yaw, _speed, ocean_surface)
+        boat.sculls.advance(delta, boat.transform * boat._body.transform, _speed, _yaw, ocean_surface)
+        wake.advance(delta, _pose, _yaw, _speed, ocean_surface, boat.sculls.contacts)
         route_layer.float_lights(ocean_surface)
 
 func _float_boat() -> void:
@@ -113,7 +118,7 @@ func floor_height(p: Vector3) -> float:
 
 func blocked(p: Vector3) -> bool:
     var bed := floor_height(p)
-    return bed != -INF and bed > -1.2
+    return is_nan(bed) or (bed != -INF and bed > -1.2)
 
 func anchors() -> Array:
     return RouteData.anchors()

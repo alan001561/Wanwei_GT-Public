@@ -29,21 +29,32 @@ func _ready() -> void:
 	add_child(collider)
 	sprite = Sprite2D.new()
 	sprite.texture = load("res://assets/generated/core.svg")
-	sprite.scale = Vector2(0.55, 0.55) if kind == "energy" else Vector2(0.72, 0.72)
-	sprite.modulate = Color(0.3, 1.0, 0.82) if kind == "energy" else Color(1.0, 0.55, 0.3)
+	sprite.visible = kind == "energy"
+	sprite.modulate = Color(0.3, 1.0, 0.82)
 	add_child(sprite)
 	body_entered.connect(_on_body_entered)
 
-func _process(delta: float) -> void:
+func _draw() -> void:
+	var tint := Color("#68efd6") if kind == "energy" else Color("#ffca70")
+	draw_circle(Vector2.ZERO, 22, Color(tint, 0.09), true, -1, true)
+	if kind == "repair":
+		draw_rect(Rect2(-14, -12, 28, 24), Color("#312223"))
+		draw_rect(Rect2(-14, -12, 28, 24), tint, false, 2.0, true)
+		draw_line(Vector2(-7, 0), Vector2(7, 0), tint, 4)
+		draw_line(Vector2(0, -7), Vector2(0, 7), tint, 4)
+
+func _physics_process(delta: float) -> void:
 	if is_instance_valid(magnet):
 		global_position=global_position.lerp(magnet.global_position,1.0-exp(-delta*4.0))
+
+func _process(delta: float) -> void:
 	phase += delta
 	sprite.rotation += delta * 1.5
 	var pulse := 1.0 + sin(phase * 4.0) * 0.08
-	sprite.scale = Vector2.ONE * pulse * (0.55 if kind == "energy" else 0.72)
+	sprite.scale = Vector2.ONE * pulse * 0.55
 
 func _on_body_entered(body: Node) -> void:
-	if is_queued_for_deletion() or not is_instance_valid(body) or not body.has_method("add_energy") or body.dead:
+	if is_queued_for_deletion() or get_parent().run_ended or not is_instance_valid(body) or not body.has_method("add_energy") or body.dead:
 		return
 	if kind == "energy":
 		body.add_energy(amount)

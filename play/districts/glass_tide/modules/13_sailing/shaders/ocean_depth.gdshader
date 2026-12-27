@@ -15,7 +15,9 @@ uniform float night_amount;
 uniform bool economy;
 uniform bool has_depth;
 uniform vec4 depth_rect = vec4(0., 0., 1., 1.);
-uniform sampler2D bathymetry : filter_nearest, repeat_disable;
+uniform sampler2D bathymetry : filter_linear, repeat_disable;
+uniform sampler2D sea_controls : filter_linear, repeat_disable;
+uniform bool chart_active = false;
 uniform sampler2D scene_depth : hint_depth_texture, filter_nearest, repeat_disable;
 varying vec2 island;
 varying vec2 slope;
@@ -23,7 +25,14 @@ varying vec2 slope;
 float depth_at(vec2 p) {
     vec2 uv = (p - depth_rect.xy) / depth_rect.zw;
     if (has_depth && all(greaterThanEqual(uv, vec2(0.))) && all(lessThan(uv, vec2(1.)))) {
-        return textureLod(bathymetry, uv, 0.).r;
+        float sample_mm = textureLod(bathymetry, uv, 0.).r;
+        if (!chart_active) { return sample_mm; }
+        if (sample_mm < 1000000.) { return -.001 * sample_mm; }
+    }
+    if (chart_active) {
+        vec2 q = (p + 16384.) / 64.;
+        vec2 t = smoothstep(vec2(1.),vec2(63.),fract(q)*64.);
+        return textureLod(sea_controls,(floor(q)+t+.5)/513.,0.).r*.001;
     }
     return 1000.;
 }
