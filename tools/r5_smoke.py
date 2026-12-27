@@ -102,6 +102,13 @@ def run(engine, play, output, before=None):
                 sample = sample.replace("::", ":").replace("##[", "[")
                 if not re.search(r"(?:@|\b[a-z]:[\\/]|/home/|token|secret|password|key=)", sample, re.I):
                     print("R5-CI " + re.sub(r"[^\x20-\x7e]", "?", sample)[:200], flush=True)
+            native = set()
+            for entry in entries:
+                location = re.search(r"\bat: ([A-Za-z0-9_]+) \(([a-z0-9_/.-]+\.cpp:\d+)\)", entry)
+                if location and not location[2].startswith(("/", ".")):
+                    native.add((location[1], location[2]))
+            for method, source in sorted(native)[:6]:
+                print("R5-CI location", method, source, flush=True)
         require(not result.returncode and not diagnostics, "game diagnostics: " + case)
         if expected:
             found = re.search("^" + expected + ".*$", data, re.M)

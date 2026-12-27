@@ -36,6 +36,15 @@ jobs:
           unzip -p engine.zip "$exe" > godot
           chmod 700 godot
           ./godot --version
+      - name: Supply the CJK system typeface used by street signs
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! fc-list : family | grep -Fx 'Noto Serif CJK SC' > /dev/null; then
+            sudo apt-get -o Acquire::Retries=2 update -qq
+            sudo apt-get install -y --no-install-recommends fonts-noto-cjk fontconfig
+          fi
+          fc-match -f '%{family}\n' 'Noto Serif CJK SC' | grep -F 'Noto Serif CJK SC'
       - name: Cold import, voyage, journey, sea trial and recovery
         shell: bash
         run: |
