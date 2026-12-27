@@ -70,7 +70,7 @@ def run(engine, play, output, before=None):
     # cache and scratch space; an empty fake profile breaks system folder lookup.
     env = {k: v for k, v in os.environ.items()
            if k.upper() in {"PATH", "SYSTEMROOT", "WINDIR", "COMSPEC", "LANG", "LC_ALL",
-                            "USERPROFILE", "HOMEDRIVE", "HOMEPATH", "PATHEXT"}}
+                            "HOME", "USERPROFILE", "HOMEDRIVE", "HOMEPATH", "PATHEXT"}}
     for k in ("APPDATA", "LOCALAPPDATA", "GODOT_USER_PATH",
               "XDG_CONFIG_HOME", "XDG_DATA_HOME", "XDG_CACHE_HOME", "TEMP", "TMP", "TMPDIR"):
         env[k] = str(user)
@@ -90,9 +90,18 @@ def run(engine, play, output, before=None):
                                 creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
         data = result.stdout.decode("utf-8", "replace")
         (output / (case + ".txt")).write_bytes(result.stdout)
-        diagnostics = BAD.findall(data + "\n" + log.read_text(encoding="utf8", errors="replace"))
+        entries = (data + "\n" + log.read_text(encoding="utf8", errors="replace")).splitlines()
+        diagnostics = [entry for entry in entries if BAD.search(entry)]
         print(case, "exit", result.returncode, "diagnostics", len(diagnostics),
               "seconds", round(time.monotonic() - start, 2), flush=True)
+        if diagnostics:
+            # The CI checkout contains public game files only. Show a small,
+            # bounded sample, never a log dump or a workflow command.
+            for line in list(dict.fromkeys(diagnostics))[:5]:
+                sample = line.replace(str(play), "<game>").replace(str(output), "<temporary>")
+                sample = sample.replace("::", ":").replace("##[", "[")
+                if not re.search(r"(?:@|\b[a-z]:[\\/]|/home/|token|secret|password|key=)", sample, re.I):
+                    print("R5-CI " + re.sub(r"[^\x20-\x7e]", "?", sample)[:200], flush=True)
         require(not result.returncode and not diagnostics, "game diagnostics: " + case)
         if expected:
             found = re.search("^" + expected + ".*$", data, re.M)
