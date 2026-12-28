@@ -1,0 +1,31 @@
+{
+  "owner": "17_glassvine",
+  "contract": "GT-D1.0",
+  "scope": "本组独立试玩首圈",
+  "external_originals": {
+    "selected": 0,
+    "obtained": 0,
+    "instantiated": 0,
+    "integrated": 0
+  },
+  "visual_sets": [
+    {"name":"藤架与果串","source":"17_orchard.py","builder":"vine_kit","keys":["trellis","bunch_0","bunch_1","bunch_2","knot_0","knot_1","knot_2"]},
+    {"name":"长案与分杯","source":"17_orchard.py","builder":"banquet","keys":["feast","sip_0","sip_1","sip_2","sip_3","sip_4","toast"]},
+    {"name":"压榨与封坛","source":"17_orchard.py","builder":"press_kit","keys":["press","piston","must","pour","bowl_juice","vat","mud","stain","foam"]},
+    {"name":"荷桥、端绳及碎穗","source":"17_orchard.py","builder":"bridge_kit","keys":["plank_0","plank_1","plank_2","plank_3","post","rope","thread","journey_end"]},
+    {"name":"可走地层与边口","source":"17_valley.py","builder":"main_floors","keys":["ground","portal"]},
+    {"name":"六处工坊与楼廊","source":"17_cellars.py","builder":"village","keys":["west_home","east_home","south_salt","south_looms","lower_well","lower_pots"]},
+    {"name":"手艺台与旧物","source":"17_lives.py","builder":"hand_works","keys":["workrooms","traces"]},
+    {"name":"双峡岩岸","source":"17_waymarks.py","builder":"shoreline","keys":["approach_rock"]},
+    {"name":"岩泉与浅滩","source":"17_waymarks.py","builder":"water_and_rock","keys":["spring_water"]},
+    {"name":"托住石鞍的横根","source":"17_waymarks.py","builder":"twin_bough","keys":["twin_bough"]},
+    {"name":"垂藤帘幕","source":"17_waymarks.py","builder":"hanging","keys":["curtains"]},
+    {"name":"琥珀灯路与镶线","source":"17_waymarks.py","builder":"guidance","keys":["honey_path"]}
+  ],
+  "audio_source": "17_sound.py",
+  "audio_keys": ["river","lantern_song","snip","stone","plank","crank","pour","seal","pat","cloth","pop","taste","shared"],
+  "packaged_external_fonts": 0,
+  "packaged_actors": 0,
+  "packaged_third_party_code": 0,
+  "verified_in_integrated_game": 0
+}

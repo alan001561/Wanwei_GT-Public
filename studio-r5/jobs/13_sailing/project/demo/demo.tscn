@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource path="res://districts/glass_tide/modules/13_sailing/module.tscn" type="PackedScene" id="1_module"]
+[ext_resource path="res://demo/demo.gd" type="Script" id="2_demo"]
+[ext_resource path="res://demo/boat_controller.gd" type="Script" id="3_boat"]
+[ext_resource path="res://demo/validation_harness.gd" type="Script" id="4_validation"]
+
+[sub_resource type="Environment" id="Environment_ocean"]
+background_mode = 1
+background_color = Color(0.49, 0.65, 0.68, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.54, 0.72, 0.74, 1)
+ambient_light_energy = 0.72
+tonemap_mode = 2
+fog_enabled = true
+fog_light_color = Color(0.39, 0.57, 0.59, 1)
+fog_density = 0.003
+
+[node name="SailingDemo" type="Node3D"]
+script = ExtResource("2_demo")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_ocean")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48.0, -36.0, 0.0)
+light_energy = 1.15
+shadow_enabled = true
+
+[node name="SailingModule" parent="." instance=ExtResource("1_module")]
+
+[node name="Boat" type="Node3D" parent="."]
+script = ExtResource("3_boat")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(-212.0, 8.7, 76.0)
+current = true
+fov = 54.0
+
+[node name="ValidationHarness" type="Node" parent="."]
+script = ExtResource("4_validation")
+

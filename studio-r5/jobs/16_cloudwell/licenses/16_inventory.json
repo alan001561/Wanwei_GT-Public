@@ -1,0 +1,1570 @@
+{
+  "owner": "16_cloudwell",
+  "scope": "独立试玩，无窗口。模型按母件归组，音频按音源，着色器按源码。可见与听感待验。",
+  "external": {
+    "verified_sources_used": 0,
+    "obtained": 0,
+    "instantiated": 0,
+    "integrated": 0
+  },
+  "local": {
+    "models": {
+      "files": 126,
+      "unique_bytes": 126,
+      "families": 23,
+      "observed_families": 23
+    },
+    "audio": {
+      "files": 13,
+      "unique_bytes": 13,
+      "families": 13,
+      "observed_families": 13
+    },
+    "shaders": {
+      "files": 4,
+      "unique_bytes": 4,
+      "families": 4,
+      "observed_families": 4
+    }
+  },
+  "formal_integrated": 0,
+  "third_party_redistributed": 0,
+  "evidence": [
+    "proof/headless/16_live.txt",
+    "proof/headless/16_distance.txt"
+  ],
+  "resources": [
+    {
+      "kind": "shaders",
+      "family": "16_flow.gdshader",
+      "path": "project/districts/glass_deep/16_cloudwell/16_flow.gdshader",
+      "sha256": "8c1911c8218231fd11003e0debc88cb4d92ef139fe18ce892e4009d44ecc805a",
+      "source": "project/districts/glass_deep/16_cloudwell/16_flow.gdshader",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "shaders",
+      "family": "16_leaf.gdshader",
+      "path": "project/districts/glass_deep/16_cloudwell/16_leaf.gdshader",
+      "sha256": "bf35fde484641139b54352ea7aeb1a83e4197a38fff20069be648455159eddd3",
+      "source": "project/districts/glass_deep/16_cloudwell/16_leaf.gdshader",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "shaders",
+      "family": "16_light.gdshader",
+      "path": "project/districts/glass_deep/16_cloudwell/16_light.gdshader",
+      "sha256": "7af45a228ba03606acbb9a822369d287ac271730fead96875cf3a5c53e474de6",
+      "source": "project/districts/glass_deep/16_cloudwell/16_light.gdshader",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "shaders",
+      "family": "16_matter.gdshader",
+      "path": "project/districts/glass_deep/16_cloudwell/16_matter.gdshader",
+      "sha256": "a501fdb65ce6ad74140ec4306e06bc33d88a52019685bbdfbaa26e356362896d",
+      "source": "project/districts/glass_deep/16_cloudwell/16_matter.gdshader",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "air_song",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_air_song.res",
+      "sha256": "7d26b5e4cbc5dd2d6b4e73ac363694cfccf71b7da240e4c0c485d08e7c7830e8",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "brook",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_brook.res",
+      "sha256": "cccd4ff001976b0f3bd0085000b6650a1be251d10021487c2da58e6ba7500e0a",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "cook",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_cook.res",
+      "sha256": "4cac925229b9a3a466f46046efd0681b6b999497a5c99b4f8c0f5915dd4c0b7d",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "drip",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_drip.res",
+      "sha256": "0dffb4152abe21ef848a0277cb2777192d6061a91b8e943de9acea26f1b7ec20",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "harvest",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_harvest.res",
+      "sha256": "78afe54a534eb6057a35ab9090add205c694d3bdbbc3da50d47a72f48d3a526b",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "hollow",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_hollow.res",
+      "sha256": "1df6d99c4ad6fe2c788d78bc0ea79a91cf2f60b3861c8df96616aedebaf732b6",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "join",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_join.res",
+      "sha256": "47b14cdf4e18508734fc8ae11368ee59c7de8678e8ffee88c469d88864ce104d",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "read",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_read.res",
+      "sha256": "c5f40dbaf4f147ce30dec7e1e3d2eb71a7dc526ee319c95a67e3d86c9307af20",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "share",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_share.res",
+      "sha256": "147c4bcc0dad3250378e8923faa2804420312cb9ae4748781f8894cf41eb99ed",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "splash",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_splash.res",
+      "sha256": "fa803a607445ba23c4b882102efa1219807d76e68e4cd6b2b657f611a9042359",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "step",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_step.res",
+      "sha256": "406a15555ecac802756c9673a4b84cb455bf054d4f72a9b7473b6b5d7b2c39bd",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "take",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_take.res",
+      "sha256": "97e943283fce3165a9deb6feb3b4a2782bf52cd807a1a1078de81bdaef263dce",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "audio",
+      "family": "wheel",
+      "path": "project/districts/glass_deep/16_cloudwell/audio/16_wheel.res",
+      "sha256": "2bef015e1c759df10323c0ef87b9fc790b2485838c10a277d03f994490ab1665",
+      "source": "sources/16_sound.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "竹槽、接水钵及补片",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_bamboo_waterway.res",
+      "sha256": "c64ca1f0fd230a65614abf2016a279fdbb13474f72a806c424a6bf9343ca58ca",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "岸边花簇",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_bloom.res",
+      "sha256": "bcc6341c7572831aafef0d8efc9dfd5d8d384255755d1d1c07b0d0bf8473cce9",
+      "source": "sources/16_crop.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "田岸及迎水苔痕",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_burnt_banks.res",
+      "sha256": "70933404fdf4c45370c48e2d9842870b8cef3f5d9dcb7b7036b6134890f04671",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "灶火、甑盖与蒸汽",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_cinders.res",
+      "sha256": "f290956deb0ec3cda377a8d05e97ce099587756a90d832c1f7d87ddaea932c12",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "天井岩壁与垂石",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_cloudwell.res",
+      "sha256": "3fb4da1ba7a1efe5fd17b4769b3a2aa209191d5da740742789bf9369d7658d1a",
+      "source": "sources/16_cavern.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_eaves_0.res",
+      "sha256": "cc7f9f19706b978eaffec1c0ef6b913a9a184a238cfba3075e839d66c9eecb82",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_eaves_1.res",
+      "sha256": "bae094b176ba53bd6fc3aeb98fcd4e377792c8fffb04df799bc1c1a916f04731",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_eaves_2.res",
+      "sha256": "17feb880e27e8f627e9aeb68437005ade7a1b567cf1708caf581086c85f1ccf8",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_eaves_3.res",
+      "sha256": "a55a6dc22d1336362f89b530187912875707ccbd47e922ff24f54631b427de93",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_eaves_4.res",
+      "sha256": "2a8778ead3a2113d01ea0428385468639269d7c419528fe20992e514a33ba661",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_eaves_5.res",
+      "sha256": "24556728f3390d381124b2960835292bd12ad5b0db585d92146e83be19660fd7",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "岩隙门",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_entrance.res",
+      "sha256": "6e3f858ece2ad0c5d8a70d66e07a0186355c5001456b09bc5abb07b572573b03",
+      "source": "sources/16_cavern.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_fall_0.res",
+      "sha256": "79cf5001275d9602e6de76761c332ed2445ff6df2d1778ca23d3d11425e482ba",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_fall_1.res",
+      "sha256": "5a8857d0a767c117c389955aa227320000be5c0551d2f298e85a36bfe6df07e6",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_fall_2.res",
+      "sha256": "7e83402735ff1fbc7f395d7acc568930e51c14ae0cb36d9bb303d7ae0a4b8abd",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_fall_3.res",
+      "sha256": "5664fe0c7c514c135e9b06f05a644ecc4dc3ab0e76b4b3314c9385f27b8b885e",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "浮尺",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_float.res",
+      "sha256": "86e4b4bc2f4f5c3ce2991a0027846fa8dbbb7b5aa846f72d736d48c83eb1a93f",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "涉滩水面",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_ford_sheet.res",
+      "sha256": "13eb641de7fbad60bd1fdf80d1f62c9cf597d78a1a00a16f474fa243ea6c7e8e",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_hall_0.res",
+      "sha256": "af3f95c6eac642bc676d716a29c4c7eea79f167bccdde1bf8a38dc4bcd745c78",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_hall_1.res",
+      "sha256": "6429cdc656189af91ff752b0adfd10a29eb20b5a8f144c0295ee9d9973bfda45",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_hall_2.res",
+      "sha256": "8c01bd7a9e6c44e42271d184401b9ae2379ad388613c12acf4e4d28d3babb985",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_hall_3.res",
+      "sha256": "e9ac4971fccb64275d5f537f2373dc2ff14e5519525bd7aad4b7c89c5c55d57b",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_hall_4.res",
+      "sha256": "a0c7bef66b6fabc7fddd7c934bc3a2f93159e464c1f23aed25fdc9aa4faa14ba",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "六处屋架、檐下与近档",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_hall_5.res",
+      "sha256": "6bdb74e40bee0c890397ebe7399fbd075d923b029ee89b8c261d4188f92e5d40",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "屋内手作与细部",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_handwork.res",
+      "sha256": "de223692f56e746cc929b8c12d8211b15a4a617bd5d30e125faf716e36ca8c1d",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "屋内手作与细部",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_implements.res",
+      "sha256": "71a63d2c01efad6cd82f022779e4317773d25adfca3fa68118780a3781bc8ba4",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_0.res",
+      "sha256": "daf52e3b710692b4c5b663b71a203e1c798b7446ed9331073e3bff7b37a2f931",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_1.res",
+      "sha256": "93d663c635c4c15789fe6ef416b2f7897eba76e4b3edb17320a8890d42f20cc2",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_10.res",
+      "sha256": "59f3d7e7928c2544945e3219c56f08f9f4271820ea430cee3d32b003960cca44",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_11.res",
+      "sha256": "7b2241ccbc1faf464d1150e9b79a3c0db4b6bc24014a57e48aaf6b69052042c3",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_2.res",
+      "sha256": "cb1c3bb093a3a1b5165d2aff5404c25762a2192d2dd48f59a29c0c783bc88046",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_3.res",
+      "sha256": "a6eaea78c3cdd094d15de56283d3d72b7d9c45e77da8f4e50d645e5b5022229d",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_4.res",
+      "sha256": "a44fd5d74a824dac347089cc4d7819973a82191aab9ef994bf0153225cc257d4",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_5.res",
+      "sha256": "6534da1e329e14d31bae471d66b91c2611c6facee54d6ec5b49594e74e402b1b",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_6.res",
+      "sha256": "b3455e95963b4d38afeb414a2ad0f9b96a661477e3ada2367378ef958d6f74e3",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_7.res",
+      "sha256": "8aa9d578c6e5b33b98c914f1b582872b3ce10b834fcfd8a7c341bd0f3968d99e",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_8.res",
+      "sha256": "848e1617db4c866c70931412903596429357dd3013505c6d0d0597a54fa91de7",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_inlet_9.res",
+      "sha256": "ca732ae0d113009f3cbc997d3ddc41293aeac2c57600bf6714b167b450f88920",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "田岸及迎水苔痕",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_intake_moss.res",
+      "sha256": "71805a0578a2eb1f0fe2e47ce76d0d7df4fd3cb806b3ff2e202fc4a4072c78b9",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "水生长叶",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_iris.res",
+      "sha256": "c9e86ba7530ec77a5866ef9264e1b4283045dac97fa8e7716aee89da7af1207d",
+      "source": "sources/16_crop.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_leak.res",
+      "sha256": "a85d763fedecfc50d925881e4b23171c312d7120b22da819fb690fb447dec5d8",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "灶火、甑盖与蒸汽",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_lid.res",
+      "sha256": "76df0d3b6bb3129e47cc0d4d26dae1963592d584d549d02170feb74941c8ceee",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "竹槽、接水钵及补片",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_mended.res",
+      "sha256": "9799e78cf685d47dd36168795305d0cda52d81ee3f7e1b8fdce0ff4f53ba040c",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_0.res",
+      "sha256": "9a81a3f236e63f6dff7b91959b7836cb68b62a6a01e39f631e73245bd753ed5d",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_1.res",
+      "sha256": "ca5c2c37946de2293eb7f83e0d036b131773d598f7d2d83927685e280e1b0c82",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_10.res",
+      "sha256": "ec97a41f377a622148b09db1f692fcfb25241ed13fc1e58e717edb6e4f74cd34",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_11.res",
+      "sha256": "414bf92edff00617978cdefdd0e971eb11c326841c089248b73637a418c89a5f",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_2.res",
+      "sha256": "c800aea00ea7e43cc2e6b706002dc073c63919392c3f576afa181c15f24d0026",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_3.res",
+      "sha256": "101f99a859c34405da45e8f4aec8b179b22ab3de34fdb4311da03c9163a0d878",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_4.res",
+      "sha256": "b3940b18ed17acf0cead2ee348bdbffc05066d55e2955a6b76b023b2efad7df3",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_5.res",
+      "sha256": "943f7d639488fbcd3cea8699ee87fa31646c34d9ca513c88c9466c583c36212f",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_6.res",
+      "sha256": "03b68eb2791d5163ee4a0cf5cc49a97b65456675f1a8ddcc5953bf0aeb4218a0",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_7.res",
+      "sha256": "d566a5fc8e47a82d9e4a1dcc52eb7d075e74e74471141617cab56fcffd880865",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_8.res",
+      "sha256": "841d9bb0f17b7cfe99334ed5cc732d070de7a8843b8059ffade7f1c9fc88eec7",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "十二口异形田",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_plot_9.res",
+      "sha256": "133786a0bd4f93ae6bdd320c7fb387691725b6bffaf54db9de87c021f8babaa5",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "灶火、甑盖与蒸汽",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_rice_steam.res",
+      "sha256": "e3ac3385ec952e875eef7373c6ad3b097ecce3535eb9c026be003854e6a2e607",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "饭托与同席碗筷",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_rice_tray.res",
+      "sha256": "03a8ae4e790c7b7347afec4c44ed71e736150e16f3c727b6b07f1d66fb1ffbb1",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "轮灌与带水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_scoop.res",
+      "sha256": "f8b45ab341aba42447b3f83f34e307a96a88cf74c3745d4e1af4b6b12e22eec7",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "两口同源竹帘",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_screen_D16_17.res",
+      "sha256": "af4b51c4bb52dd02acbb9c501cab451e8757354cd4bb69654a6031a883dcad53",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "两口同源竹帘",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_screen_D16_21.res",
+      "sha256": "d328ce9fa3c4d6d13a5a19eabab20acc8d11b9d8105821d75d049e3d80293de4",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "饭托与同席碗筷",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_second_setting.res",
+      "sha256": "1c035df0615f9f4a2a33642235ba3e358402e39d8e4d9b7932795e4e3edd0159",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "云谷、远档及割茬",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_sheaf.res",
+      "sha256": "ba9855f828d61cb3e1f6485b9fcfc8f0448feb9d990e1952dd9dca07e9d6e7f6",
+      "source": "sources/16_crop.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "云谷、远档及割茬",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_sheaf_far.res",
+      "sha256": "4618a11ac13527bbd2806281e4cd4e67a2e913061c2f0c00ca7ca372b4663e5a",
+      "source": "sources/16_crop.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "两口同源接应剖面",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_sleeve_D16_17.res",
+      "sha256": "c13b0c1dc90ccab97ba83fb9117b743728ae3ee66b7cf3a3fdfd08a5a1dfe2c3",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "两口同源接应剖面",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_sleeve_D16_21.res",
+      "sha256": "22391b9e07c2e5b656af203224722da4d863fbf4b1278d9f460c3aa80051beb7",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_spill_0.res",
+      "sha256": "549d83ea6fe6190b6ab56ff6b471f3b6df0af0cfeb049d28dfda426433f08547",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_spill_1.res",
+      "sha256": "dbd68f66d9fade1c346be47561a89669f31cc329bbbcddbc2a980fe9964f6039",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_spill_2.res",
+      "sha256": "11dfce49fb26457230afcc6bce84f3a5934e86bf1b80c06ab967a6db2198d0a0",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_spill_3.res",
+      "sha256": "9a10ebcd5950b234b3db3e51e2e255ec304c817c17c10cebaa9be3b997874e4d",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_stone_routes.res",
+      "sha256": "01e826c6e633d5e7f59db5af99fecfb19363a0b976ea36b8efbccad69fa51f89",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_1.res",
+      "sha256": "9e2467a62be0bbe0622dee373d24ada625cf386231b21368a57c7b5e525c50b0",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_109.res",
+      "sha256": "51456ac94081521bbff35d3836230ad459889efb2353007cdc322fae17dd6c5e",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_121.res",
+      "sha256": "ab187380a4eee33a6c661f2c0235c7e48f25a63a14a0df4f743e5112ef07ce92",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_13.res",
+      "sha256": "5fa9ab77914185f648722afb962b6b665ecdb9148806b124c4deff8947a48afe",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_133.res",
+      "sha256": "12159d510d2c951a56d6e51d3327f83dba27191d4cc0e6b8c3377e2fa5427f2d",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_145.res",
+      "sha256": "5da08055a7ea998f1ff40776ba6f58c10cb049dff96e976377be193d43a68b5a",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_25.res",
+      "sha256": "c637d1fcfa9f6253eccadfda344f941fa74a4f53ba887ea9f1c1eb63ae2c3b89",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_37.res",
+      "sha256": "0dedf9d207ae09adae84c3edb2304ee9c043a31849c49286e78ceee0b5a68492",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_49.res",
+      "sha256": "989baddb870c7d9c1186688fac26e9c8f3f7aa48ceeb48d69fc8cea9ff9eb465",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_61.res",
+      "sha256": "fa1c16ad6b3c1e6f08957d1751ac46ed8bce99e4ebfe4ba95e37bc40af9cec56",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_73.res",
+      "sha256": "06c321655c8d64073e32f52a2f6f83376037200413ec4b282171e16234b862c4",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_85.res",
+      "sha256": "ab05d4a4cc3dc2636d538718d196fa449b83941fbb24761909d3171b78cf4d09",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_cut_97.res",
+      "sha256": "28941629384c9dfe1a85c6aecb324e85bd8374a26deeb1cfc9defbe78bdd3d45",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_1.res",
+      "sha256": "c7e20006b637540f860a425b10ed6a793e68f90bdeaaf628e865ac55ef8f31ab",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_109.res",
+      "sha256": "c65793e354d5d441a43c5e8563553559033a154e3281b9496f09787c10b297e6",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_121.res",
+      "sha256": "9b3949f0ec96a3bfc64352cd04c96d0905f05cc59f527ff2a687ac33bebabbc3",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_13.res",
+      "sha256": "04c53ee4dcdfbf2c5a0d9cd5a58a625ab48544a66d1e1e55f1c8b03a40212f75",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_133.res",
+      "sha256": "a12ca8e8635992f3cebaca80ac3fdc1047a5462ea63c1ac3a76a745d27a69fca",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_145.res",
+      "sha256": "ead1845a211d53e977bfb4788f8af6c3484990d28184cfad15b77ba64a3c7e7b",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_157.res",
+      "sha256": "16d80650b02da4bfbdc68f50fae43965fb4b6cde8ad92b0997789c6a5f450fd6",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_169.res",
+      "sha256": "3efa4be8d59d4f1dbe77996b6138a439d853f5a86c839c5f73b5fcb526dd8e9b",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_181.res",
+      "sha256": "8926f6643fcee715d6ada2839555ab9382d9de5a4aeae49e3b196c44cb9f3b22",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_193.res",
+      "sha256": "6ed83d53e2b1eda5d6d77b5ae8bac3b577321130535a7a5cab7b7ef089c77ab1",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_25.res",
+      "sha256": "987bd5a3ce33fa7b5009547a58b5aa45ee28099a49338e5db758e2dfa83bca8e",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_37.res",
+      "sha256": "97755d2a8defdc9939fc7b93a3feae06e628e671aefd6b9016af8128120c4f89",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_49.res",
+      "sha256": "856a8d49284cba507401d76890620852f3205ac79db47f848d17bcf4418e7c6b",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_61.res",
+      "sha256": "fcb6a5579617bff60095d31bce250c775f65550a0e7ec2f7fbf4d0280dc31f02",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_73.res",
+      "sha256": "c2516965d7f43f301aa6eb8ea6785d7de99a525a88ede3cd5b0ac8c1ec1cfff9",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_85.res",
+      "sha256": "9cd9a86c68d0aab3d6e15da9bf2d1367c7d5fa906b47333154dac404f7a2465a",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_east_97.res",
+      "sha256": "70079f70aba6c15b79b5a801bc35dc842fbd9c57a8385278f6193d85d6e90c90",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_1.res",
+      "sha256": "90d44898b556013d8e741e55f0bb394fd0566a2f7850f3a08cbdff861524aba4",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_109.res",
+      "sha256": "34141daf1e04ca3ed3e5eb972c766a5d0b09fe25818804b00ab0d408ab1677a4",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_121.res",
+      "sha256": "867ef1022185b55f8962d3fa5c9e09ae00063d551d23bbff5de2f9858bdcc22a",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_13.res",
+      "sha256": "0f6421d2590bd648d616329ec6799013ed80d07bd6c04767a797fa850f27ca53",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_133.res",
+      "sha256": "06129d1748fc532854b69971748c8a43a97d9d6c595675b40885b8fcb0cef1f7",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_145.res",
+      "sha256": "9a291d369b08a681be54394d34fc46538103320ce224b3202a5d5b820c3a798a",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_157.res",
+      "sha256": "55a8e82fdf0409e9d1b64254d411432bce24baca71556485d21e379f34625e4a",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_169.res",
+      "sha256": "b59c6a02dbe4c0c47a7ba0ba014be0aead2b6a66d9879e56a6fcf2e6924d7be0",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_181.res",
+      "sha256": "530a37fa76ab005c72ba6e0fe96e3c9d6c4978646b6cb3fd9b6d5e243b5c1bd4",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_193.res",
+      "sha256": "0e50d9d67325c0ee0ead1999f6f17757d15200e3489a952eef564c4d183fa294",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_205.res",
+      "sha256": "c45e86beec24531ef3a000c56d47aeb99233c55eed823057cda68f30a8dfb54e",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_25.res",
+      "sha256": "2cacafb075cc7e95b85fe1b9a7755412612595ba270e3f4fde9590b4bf3700fd",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_37.res",
+      "sha256": "e45d22c97983ff15617eda94fc8cab14323d1074cedc68c2d099a6a299554057",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_49.res",
+      "sha256": "ccab22b78de85c1bd00f12675bec5e917182c18351c15245eac9bdde0f0a952f",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_61.res",
+      "sha256": "77a3f7f9a8051335341954a8cf7c606fcc06e963753574ad3865013b7433de1a",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_73.res",
+      "sha256": "39a043ee55a1d37f1529f1a13a755c011088965b01aae3baa45cc9208d725ec9",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_85.res",
+      "sha256": "a360d5a6d4d261e93e3efa090ddf38c09ed3e26cae08c80e3af0bc58ecd0c846",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "三路岩层、步面与分段远景",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_strata_south_97.res",
+      "sha256": "1de2884e4e228f4972dcc0c8b7ae5be62c9e013db3c0eb1df28ace2cb36de872",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "云谷、远档及割茬",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_stubble.res",
+      "sha256": "4e31d299c94ab9a03f3be0c2b96aa35fa73d98fd3ae83e627b4d1bcbcea7cf1a",
+      "source": "sources/16_crop.mjs",
+      "observed_in": [
+        "live"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "井底岩床与蓄水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_sump.res",
+      "sha256": "93d831d7e527d3bf3c5760a78941d28a6bd78876eb440571c29e289909d80e99",
+      "source": "sources/16_cavern.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "天光与近档细光",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_sun.res",
+      "sha256": "5861e33af32018a9c04b89a8ebe961c805db4350e76926476ed7e0c3ffc256e1",
+      "source": "sources/16_cavern.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "天光与近档细光",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_sun_ribs.res",
+      "sha256": "f2d73c24101fafcb1f15f4f063c331845645a51c7cb111394ea04c898eb980bc",
+      "source": "sources/16_cavern.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "来水、断流与各级分水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_supply.res",
+      "sha256": "0022e6b9a3b2f8bcad32ea32bb6a41fb4510cb800c9b2a56b4016234a309c2f9",
+      "source": "sources/16_waterworks.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "梯田基床",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_terrace_beds.res",
+      "sha256": "67ace92247f7c5bbfbe4ef232440cf0d5fc134191af3845f75a0e9fb2b9a762b",
+      "source": "sources/16_ground.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "田下岩根",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_terrace_roots.res",
+      "sha256": "b21c95690025d08b5efd05a6793ebfe407c2f2d2f9b8c03c90a0145b6beaee42",
+      "source": "sources/16_cavern.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    },
+    {
+      "kind": "models",
+      "family": "轮灌与带水",
+      "path": "project/districts/glass_deep/16_cloudwell/models/16_wheel_water.res",
+      "sha256": "d1c557128512b00f841d46fe5583d9783b9b538623a2cf659c7ad6ae1e1b15d8",
+      "source": "sources/16_halls.mjs",
+      "observed_in": [
+        "live",
+        "distance"
+      ]
+    }
+  ]
+}

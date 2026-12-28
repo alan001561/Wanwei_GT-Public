@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://demo/22_demo.gd" id="1_play"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/22_bellarch/module.tscn" id="2_module"]
+
+[node name="22_铜铃栈城" type="Node3D"]
+script = ExtResource("1_play")
+
+[node name="22_bellarch" parent="." instance=ExtResource("2_module")]
+
+[node name="22_穹光" type="WorldEnvironment" parent="."]
+
+[node name="22_落光" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-51, -58, -8)
+light_color = Color(1, 0.858, 0.69, 1)
+light_energy = 1.06
+shadow_enabled = true
+directional_shadow_mode = 1
+directional_shadow_max_distance = 86.0
+shadow_bias = 0.05
+shadow_normal_bias = 1.2
+
+[node name="22_肩后" type="Camera3D" parent="."]
+current = true
+fov = 67.0
+near = 0.082
+far = 735.0
+
+[node name="22_随行层" type="CanvasLayer" parent="."]
+layer = 20

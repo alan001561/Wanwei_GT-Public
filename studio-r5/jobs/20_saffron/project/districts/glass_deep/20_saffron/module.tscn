@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/20_saffron/20_saffron.gd" id="1_area"]
+
+[node name="20_saffron" type="Node3D"]
+script = ExtResource("1_area")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(8192, -228, -4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(8192, -228, -4088.4)
+
+[node name="D19_20" type="Marker3D" parent="."]
+position = Vector3(6144, -288, -3936)
+rotation = Vector3(0, 1.57079632679, 0)
+
+[node name="D20_25" type="Marker3D" parent="."]
+position = Vector3(7648, -252, -2048)
+rotation = Vector3(0, 3.14159265359, 0)

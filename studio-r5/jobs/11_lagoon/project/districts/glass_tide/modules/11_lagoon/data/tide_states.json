@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "module": "11_lagoon",
+  "water_level_m": {
+    "ebb": -0.35,
+    "normal": 0.0,
+    "flood": 0.45
+  },
+  "boat_draft_m": 0.8,
+  "minimum_safe_depth_m": 1.2,
+  "two_person": {
+    "actor_radius_m": 0.45,
+    "shoulder_clearance_m": 0.35,
+    "required_route_width_m": 2.15
+  },
+  "notes": [
+    "潮位只改变水面与水深诊断，不改地形高程。",
+    "浅水船道优先验证净水深，浮村栈桥优先验证两人对向宽度。",
+    "好友、交易、背包、权限和存档仍由主机系统负责。"
+  ]
+}
+

@@ -1,0 +1,38 @@
+{
+  "stream": "20_saffron_sound",
+  "span": 1048576,
+  "bytes": 4662240,
+  "sha256": "326dd410b4e833dd07acaade104785715ae968dc776532c3c14092d8ed16ecde",
+  "parts": [
+    {
+      "path": "20_saffron_sound.bin",
+      "offset": 0,
+      "bytes": 1048576,
+      "sha256": "702e3bfb9330ffd2274b40de5c0212fcd8240f0c85d438f3418d3cd53f62815b"
+    },
+    {
+      "path": "20_saffron_sound_02.bin",
+      "offset": 1048576,
+      "bytes": 1048576,
+      "sha256": "ddd6ad6b2263949724238ee7f5b8b59ca128678e636fa2e70c71a86c64afd3e4"
+    },
+    {
+      "path": "20_saffron_sound_03.bin",
+      "offset": 2097152,
+      "bytes": 1048576,
+      "sha256": "e5ecd4e336b644d0953198ae4746171b0bf7ae0fc38368f7bb5fa0b2b4d4f9c5"
+    },
+    {
+      "path": "20_saffron_sound_04.bin",
+      "offset": 3145728,
+      "bytes": 1048576,
+      "sha256": "b08c5b3cb2e3948f4a9055909ec2d22a44c9bf1c799585cf6c7ce18f47f377c4"
+    },
+    {
+      "path": "20_saffron_sound_05.bin",
+      "offset": 4194304,
+      "bytes": 467936,
+      "sha256": "2afb89b3a48bfccc856cf1289d0ef592eb8555c3b4c78fb757a4d1e0a0b86a6c"
+    }
+  ]
+}

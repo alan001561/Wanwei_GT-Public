@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/18_snowcell/18_cell.gd" id="1_cell"]
+
+[node name="18_snowcell" type="Node3D"]
+script = ExtResource("1_cell")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0, -228, -4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(0, -228, -4088)
+
+[node name="D17_18" type="Marker3D" parent="."]
+position = Vector3(-2048, -300, -3424)
+rotation = Vector3(0, 1.5707963, 0)
+
+[node name="D18_19" type="Marker3D" parent="."]
+position = Vector3(2048, -252, -3680)
+rotation = Vector3(0, -1.5707963, 0)
+
+[node name="D18_23" type="Marker3D" parent="."]
+position = Vector3(160, -264, -2048)
+rotation = Vector3(0, 3.1415927, 0)
+
+[node name="18_rock" type="Node3D" parent="."]
+
+[node name="18_local" type="Node3D" parent="."]
+
+[node name="18_fine" type="Node3D" parent="."]
+
+[node name="18_body" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="18_actor_socket" type="Marker3D" parent="."]
+position = Vector3(0, -228, -4096)

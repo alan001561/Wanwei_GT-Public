@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "tile_size_m": 256,
+  "sample_spacing_m": 1,
+  "tile_bounds": [
+    {"tile_id": "x061_z102", "ix": 61, "iz": 102, "origin_xz_m": [-768, 9728], "path": "tiles/x061_z102"},
+    {"tile_id": "x062_z102", "ix": 62, "iz": 102, "origin_xz_m": [-512, 9728], "path": "tiles/x062_z102"},
+    {"tile_id": "x061_z103", "ix": 61, "iz": 103, "origin_xz_m": [-768, 9984], "path": "tiles/x061_z103"},
+    {"tile_id": "x062_z103", "ix": 62, "iz": 103, "origin_xz_m": [-512, 9984], "path": "tiles/x062_z103"}
+  ],
+  "unmade_sea": "纯海块不创建 height_mm.i32，只在全岛索引写 ocean；本交付的四块是核验局部，均有地表与接缝记录。"
+}
+

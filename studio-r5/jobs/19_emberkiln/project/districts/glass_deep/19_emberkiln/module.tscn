@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/19_emberkiln/19_module.gd" id="1_19"]
+
+[node name="19_emberkiln" type="Node3D"]
+script = ExtResource("1_19")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(4096, -228, -4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(4090.5, -228, -4090.5)
+
+[node name="D18_19" type="Marker3D" parent="."]
+position = Vector3(2048, -252, -3680)
+rotation = Vector3(0, 1.570796327, 0)
+
+[node name="D19_20" type="Marker3D" parent="."]
+position = Vector3(6144, -288, -3936)
+rotation = Vector3(0, -1.570796327, 0)
+
+[node name="D19_24" type="Marker3D" parent="."]
+position = Vector3(3808, -300, -2048)
+rotation = Vector3(0, 3.141592654, 0)

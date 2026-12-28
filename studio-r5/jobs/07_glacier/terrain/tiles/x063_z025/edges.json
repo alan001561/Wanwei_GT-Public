@@ -1,0 +1,57 @@
+{
+	"edges": {
+		"E": {
+			"edge_id": "V064_025",
+			"material_sha256": "50f5890522304a9fae3e86200fe88c46652bd73aa35240f3563aa02461b0d19e",
+			"normal_sha256": "e53a7275432d03532231d0a3d477ef2c2acc19e4dc598d724646dafb26c135da",
+			"order": "+Z",
+			"roads": [],
+			"waterways": [
+				{
+					"id": "07_glacier_channel",
+					"offset_mm": 230000,
+					"width_mm": 52000,
+					"y_mm": 0
+				}
+			]
+		},
+		"N": {
+			"edge_id": "H063_025",
+			"material_sha256": "041fc796217e43256a61e13e96d76f31f9b2e434ca734d0d02756ce7b55c9bc5",
+			"normal_sha256": "69187b87d87a05ad082f063fe2e7a8d76d1d293732e4d7e506a960fbfa4aebad",
+			"order": "+X",
+			"roads": [],
+			"waterways": []
+		},
+		"S": {
+			"edge_id": "H063_026",
+			"material_sha256": "17f03a50a4584280713d16aa28af4edb04d0151780f2b1ec0e8bc0553910514a",
+			"normal_sha256": "544829c1083725c7937be26b0d7437be4968b81213449f268557b6bd60789662",
+			"order": "+X",
+			"roads": [],
+			"waterways": [
+				{
+					"id": "07_glacier_channel",
+					"offset_mm": 254500,
+					"width_mm": 3000,
+					"y_mm": 0
+				}
+			]
+		},
+		"W": {
+			"edge_id": "V063_025",
+			"material_sha256": "355927d86dbaf88d674d708e17e8fe3768d7096b8e47a2075a3e0b268e365901",
+			"normal_sha256": "0a4b229c1e8d0b7a08b804d6da82a8af80cce3bbd561caa00359585bc3193ff6",
+			"order": "+Z",
+			"roads": [],
+			"waterways": []
+		}
+	},
+	"has_ground": true,
+	"origin_xz_m": [
+		-256,
+		-9984
+	],
+	"tile_id": "x063_z025",
+	"version": 1
+}

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource path="res://districts/glass_tide/modules/07_glacier/glacier_module.gd" type="Script" id="1_module"]
+
+[node name="GlacierModule07" type="Node3D"]
+script = ExtResource("1_module")

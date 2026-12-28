@@ -1,0 +1,34 @@
+[
+  {
+    "tile_id": "x061_z102",
+    "height_bytes": 264196,
+    "origin_xz_m": [
+      -768,
+      9728
+    ]
+  },
+  {
+    "tile_id": "x061_z103",
+    "height_bytes": 264196,
+    "origin_xz_m": [
+      -768,
+      9984
+    ]
+  },
+  {
+    "tile_id": "x062_z102",
+    "height_bytes": 264196,
+    "origin_xz_m": [
+      -512,
+      9728
+    ]
+  },
+  {
+    "tile_id": "x062_z103",
+    "height_bytes": 264196,
+    "origin_xz_m": [
+      -512,
+      9984
+    ]
+  }
+]

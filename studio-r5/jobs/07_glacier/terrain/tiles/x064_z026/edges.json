@@ -1,0 +1,84 @@
+{
+	"edges": {
+		"E": {
+			"edge_id": "V065_026",
+			"material_sha256": "84e372ff4dd5f0e265bc5cba4d6f7085bc7ea21f0008843e093ca9fed2a53aa4",
+			"normal_sha256": "f363ff639026e23fbabd41997c980f4886a7cd615b17a554cd9602473d0d4342",
+			"order": "+Z",
+			"roads": [],
+			"waterways": []
+		},
+		"N": {
+			"edge_id": "H064_026",
+			"material_sha256": "31be90a35d08aedd4e60c72ca6e3b9832ed5eaed472d2038ee064c27fabb12fa",
+			"normal_sha256": "c672dc3fbc8f459df039fe7b06c2c0921401d5d9b49f119e477ac66e08f7f9bb",
+			"order": "+X",
+			"roads": [
+				{
+					"id": "07_glacier_gallery",
+					"offset_mm": 44000,
+					"width_mm": 4500,
+					"y_mm": 7179
+				},
+				{
+					"id": "07_glacier_return",
+					"offset_mm": 84100,
+					"width_mm": 3260,
+					"y_mm": 38800
+				}
+			],
+			"waterways": [
+				{
+					"id": "07_glacier_channel",
+					"offset_mm": 7500,
+					"width_mm": 15000,
+					"y_mm": 0
+				}
+			]
+		},
+		"S": {
+			"edge_id": "H064_027",
+			"material_sha256": "d5e475b0a3a7b1f91a2a4cda3d4194741d6e857df118b9c3aec6103d4ae0ad53",
+			"normal_sha256": "daac02d34c4e239b14d607949194cd3fa35803d179ec18282fffa66bc8d3064e",
+			"order": "+X",
+			"roads": [],
+			"waterways": [
+				{
+					"id": "07_glacier_channel",
+					"offset_mm": 1000,
+					"width_mm": 2000,
+					"y_mm": 0
+				}
+			]
+		},
+		"W": {
+			"edge_id": "V064_026",
+			"material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+			"normal_sha256": "2ec4c829eab2be823b3f8c7da5afced6851ea73ed730b40733be793fa97fe493",
+			"order": "+Z",
+			"roads": [
+				{
+					"id": "07_glacier_bridge",
+					"offset_mm": 22000,
+					"width_mm": 5600,
+					"y_mm": 8625
+				}
+			],
+			"waterways": [
+				{
+					"id": "07_glacier_channel",
+					"offset_mm": 128000,
+					"width_mm": 256000,
+					"y_mm": 0
+				}
+			]
+		}
+	},
+	"has_ground": true,
+	"origin_xz_m": [
+		0,
+		-9728
+	],
+	"tile_id": "x064_z026",
+	"version": 1
+}

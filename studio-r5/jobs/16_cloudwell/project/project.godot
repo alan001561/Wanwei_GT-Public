@@ -1,0 +1,29 @@
+config_version=5
+
+[application]
+config/name="万味山海 · 云井悬田 16"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+run/main_scene="res://demo/16_guest.tscn"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.045,0.095,0.112,1)
+
+[debug]
+file_logging/enable_file_logging=false
+file_logging/enable_file_logging.pc=false
+
+[display]
+window/size/viewport_width=1366
+window/size/viewport_height=768
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[physics]
+common/physics_ticks_per_second=60
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+anti_aliasing/quality/msaa_3d=1
+environment/defaults/default_clear_color=Color(0.068,0.139,0.157,1)
+occlusion_culling/use_occlusion_culling=true

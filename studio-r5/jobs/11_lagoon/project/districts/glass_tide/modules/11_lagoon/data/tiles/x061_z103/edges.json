@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "tile_id": "x061_z103",
+  "has_ground": true,
+  "origin_xz_m": [
+    -768,
+    9984
+  ],
+  "edges": {
+    "N": {
+      "edge_id": "H061_103",
+      "order": "ascending",
+      "material_sha256": "50a8a7c28cd344714cf00818dc693e469678d781b37814618ded1754807ef265",
+      "normal_sha256": "cad7fab9d179627b7a9bc8b783620407873d82863cee863ba8400956f7140aac",
+      "roads": [],
+      "waterways": []
+    },
+    "E": {
+      "edge_id": "V062_103",
+      "order": "ascending",
+      "material_sha256": "8216ee45ed03a24ce5c8b493f9f857232b92f2bf8cd8ae9b15917065b2f74ffa",
+      "normal_sha256": "2cd9dd86ce69ae9a8d47f6432ed863d412bd049b23e6de316aa87491d6380ff8",
+      "roads": [{"id":"11_lagoon_spur_lotus","offset_mm":51000,"width_mm":3200,"y_mm":1700}],
+      "waterways": []
+    },
+    "S": {
+      "edge_id": "H061_104",
+      "order": "ascending",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "normal_sha256": "5c9d55053732d3d2f89b6823f161a9fa4894622ffe85f70a9c8dc2641d39fc84",
+      "roads": [],
+      "waterways": []
+    },
+    "W": {
+      "edge_id": "V061_103",
+      "order": "ascending",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "normal_sha256": "ab7fdbb4cd6f32f18ac3787b11cf8f1bb3a15e008df3d08e39794ff2d775daeb",
+      "roads": [],
+      "waterways": []
+    }
+  }
+}

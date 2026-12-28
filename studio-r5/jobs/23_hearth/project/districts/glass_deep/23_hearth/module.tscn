@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/23_hearth/23_hearth.gd" id="1_local"]
+
+[node name="H23_Wanzao" type="Node3D"]
+script = ExtResource("1_local")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-32, -228, 116)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-32, -228, 124)
+
+[node name="D22_23" type="Marker3D" parent="."]
+position = Vector3(-2048, -312, 672)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D23_24" type="Marker3D" parent="."]
+position = Vector3(2048, -264, 416)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="D18_23" type="Marker3D" parent="."]
+position = Vector3(160, -264, -2048)
+
+[node name="D23_28" type="Marker3D" parent="."]
+position = Vector3(160, -276, 2048)
+rotation = Vector3(0, 3.14159265, 0)

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "module": "11_lagoon",
+  "zones": [
+    {
+      "id": "11_lagoon_build_camp",
+      "polygon_xz": [[-475,10103],[-464,10103],[-464,10113],[-475,10113]],
+      "clearance_m": 3.0,
+      "geology": "压实浮木平台",
+      "wind_wave_risk": "低",
+      "overlap_forbidden": true
+    },
+    {
+      "id": "11_lagoon_build_sun",
+      "polygon_xz": [[-576,10040],[-566,10040],[-566,10048],[-576,10048]],
+      "clearance_m": 4.0,
+      "geology": "桩基晒台",
+      "wind_wave_risk": "中",
+      "overlap_forbidden": true
+    },
+    {
+      "id": "11_lagoon_build_workshop",
+      "polygon_xz": [[-456,10022],[-446,10022],[-446,10031],[-456,10031]],
+      "clearance_m": 5.0,
+      "geology": "桩基稳定层",
+      "wind_wave_risk": "低",
+      "overlap_forbidden": true
+    }
+  ],
+  "forbidden_overlap": [
+    {"id":"11_lagoon_no_overlap_main_route","reason":"晒网通道","polygon_xz":[[-598,10032],[-445,10032],[-445,10038],[-598,10038]]},
+    {"id":"11_lagoon_no_overlap_workshop","reason":"藕糖作坊安全边界","polygon_xz":[[-490,10019],[-465,10019],[-465,10054],[-490,10054]]},
+    {"id":"11_lagoon_no_overlap_meal","reason":"席位与公共灶安全边界","polygon_xz":[[-521,10062],[-465,10062],[-465,10102],[-521,10102]]}
+  ]
+}
+

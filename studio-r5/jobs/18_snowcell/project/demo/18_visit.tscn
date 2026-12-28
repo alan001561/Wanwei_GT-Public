@@ -1,0 +1,60 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://demo/18_visit.gd" id="1_visit"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/18_snowcell/module.tscn" id="2_place"]
+
+[sub_resource type="Environment" id="18_air"]
+background_mode = 1
+background_color = Color(0.115, 0.213, 0.329, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.688, 0.824, 0.995, 1)
+ambient_light_energy = 0.68
+reflected_light_source = 1
+tonemap_mode = 2
+tonemap_exposure = 1.06
+tonemap_white = 4.0
+fog_enabled = true
+fog_light_color = Color(0.315, 0.496, 0.643, 1)
+fog_light_energy = 0.86
+fog_density = 0.0045
+fog_height = -244.0
+fog_height_density = 0.038
+fog_sky_affect = 0.84
+
+[sub_resource type="SphereShape3D" id="18_camera_radius"]
+radius = 0.19
+
+[node name="18_visit" type="Node3D"]
+script = ExtResource("1_visit")
+
+[node name="18_snowcell" parent="." instance=ExtResource("2_place")]
+
+[node name="18_atmosphere" type="WorldEnvironment" parent="."]
+environment = SubResource("18_air")
+
+[node name="18_glacier_light" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-52,-36,0)
+light_color = Color(0.733, 0.896, 1, 1)
+light_energy = 1.01
+shadow_enabled = true
+directional_shadow_max_distance = 78.0
+directional_shadow_blend_splits = true
+
+[node name="18_look" type="Node3D" parent="."]
+position = Vector3(0,-226.46,-4096)
+
+[node name="18_boom" type="SpringArm3D" parent="18_look"]
+rotation_degrees = Vector3(-11,0,0)
+shape = SubResource("18_camera_radius")
+spring_length = 4.25
+margin = 0.12
+collision_mask = 1
+
+[node name="18_camera" type="Camera3D" parent="18_look/18_boom"]
+current = true
+fov = 65.0
+near = 0.056
+far = 780.0
+
+[node name="18_canvas" type="CanvasLayer" parent="."]
+layer = 6

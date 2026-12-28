@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://demo/16_guest.gd" id="1_16"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/16_cloudwell/module.tscn" id="2_16"]
+
+[node name="16_云井悬田" type="Node3D"]
+script = ExtResource("1_16")
+
+[node name="District" parent="." instance=ExtResource("2_16")]
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-65, 31, 0)
+light_color = Color(1.0, 0.896, 0.716, 1.0)
+light_energy = 1.12
+shadow_enabled = true
+shadow_bias = 0.038
+shadow_normal_bias = 1.24
+directional_shadow_max_distance = 76.0
+
+[node name="Air" type="WorldEnvironment" parent="."]
+
+[node name="Visitor" type="Node3D" parent="."]
+position = Vector3(-8192, -228, -4096)
+
+[node name="BodySocket" type="Node3D" parent="Visitor"]
+
+[node name="Arm" type="SpringArm3D" parent="Visitor"]
+position = Vector3(0, 1.53, 0)
+spring_length = 4.25
+margin = 0.135
+
+[node name="View" type="Camera3D" parent="Visitor/Arm"]
+current = true
+near = 0.071
+far = 475.0
+fov = 62.0
+
+[node name="Readout" type="CanvasLayer" parent="."]

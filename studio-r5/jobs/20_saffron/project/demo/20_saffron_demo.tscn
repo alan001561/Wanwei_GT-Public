@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://demo/20_demo.gd" id="1_demo"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/20_saffron/module.tscn" id="2_area"]
+
+[node name="20_saffron_Demo" type="Node3D"]
+script = ExtResource("1_demo")
+
+[node name="20_saffron" parent="." instance=ExtResource("2_area")]
+
+[node name="20_saffron_Camera" type="Camera3D" parent="."]
+current = true
+fov = 62.0
+near = 0.06
+far = 378.0
+
+[node name="20_saffron_Interface" type="CanvasLayer" parent="."]

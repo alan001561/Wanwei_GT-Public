@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/21_mossdelta/21_delta.gd" id="1_zone"]
+
+[node name="21_mossdelta" type="Node3D"]
+script = ExtResource("1_zone")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, 0)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, 7)
+
+[node name="D21_22" type="Marker3D" parent="."]
+position = Vector3(-6144, -276, -544)
+rotation = Vector3(0, -1.57079632679, 0)
+
+[node name="D16_21" type="Marker3D" parent="."]
+position = Vector3(-7520, -276, -2048)
+
+[node name="D21_26" type="Marker3D" parent="."]
+position = Vector3(-7520, -288, 2048)
+rotation = Vector3(0, 3.14159265359, 0)
+
+[node name="21_泽心" type="Node3D" parent="."]
+position = Vector3(-8192, -228, 0)

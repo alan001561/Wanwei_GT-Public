@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "tile_id": "x062_z102",
+  "has_ground": true,
+  "origin_xz_m": [
+    -512,
+    9728
+  ],
+  "edges": {
+    "N": {
+      "edge_id": "H062_102",
+      "order": "ascending",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "normal_sha256": "655abac584d29c3700c7914b2c49094f863117eca178d59db91df66f0e71b21e",
+      "roads": [],
+      "waterways": []
+    },
+    "E": {
+      "edge_id": "V063_102",
+      "order": "ascending",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "normal_sha256": "54cbbe84f56471d55de5da72c547cc5f81ac85ec00b9aabc49cbf00839cbd560",
+      "roads": [],
+      "waterways": []
+    },
+    "S": {
+      "edge_id": "H062_103",
+      "order": "ascending",
+      "material_sha256": "a72eed4513e24cd64a8799885bf6d6268bb3d766fa3172e5d87d92917689f62e",
+      "normal_sha256": "32e9d1c2f06d09d9719d2b188a2ba0688c007fa03b4d846a78e9e06b10fd3b3f",
+      "roads": [
+        {"id":"11_lagoon_route_home_loop","offset_mm":60000,"width_mm":3600,"y_mm":1700},
+        {"id":"11_lagoon_route_home_loop","offset_mm":119727,"width_mm":3600,"y_mm":1700}
+      ],
+      "waterways": []
+    },
+    "W": {
+      "edge_id": "V062_102",
+      "order": "ascending",
+      "material_sha256": "5b5815a3763284728bdbf56fdde724e26562e68d21e14358d7b1b1eea6ea9abd",
+      "normal_sha256": "83fbd3f0f21252d4673e92c672273f934aeb73d19d9dfa0c4c5c93ac64be8b62",
+      "roads": [],
+      "waterways": []
+    }
+  }
+}

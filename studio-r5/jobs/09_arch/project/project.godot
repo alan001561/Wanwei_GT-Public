@@ -1,0 +1,30 @@
+; 《万味山海》琉璃潮洲 · 09_arch 鲸鸣石门与瀑港
+; Godot 4.7.2 Compatibility contract; validated with Godot 4.8 stable.
+
+config_version=5
+
+[application]
+
+config/name="万味山海 · 09_arch 鲸鸣石门与瀑港"
+run/main_scene="res://districts/glass_tide/modules/09_arch/module.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+boot_splash/bg_color=Color(0.018, 0.065, 0.082, 1)
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1440
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.018, 0.065, 0.082, 1)
+
+[physics]
+
+3d/default_gravity=9.8

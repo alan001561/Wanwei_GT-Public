@@ -1,0 +1,14 @@
+; 第 15 组无窗口逻辑检查专用。只在隔离临时目录作为 project.godot。
+config_version=5
+
+[application]
+config/name="GT15_R5_Audit_Test"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="GT15_R5_Audit_Test"
+
+[debug]
+file_logging/enable_file_logging=false
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

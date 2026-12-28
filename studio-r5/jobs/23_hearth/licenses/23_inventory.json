@@ -1,0 +1,279 @@
+{
+  "owner": "23_hearth",
+  "contract": "GT-D1.0",
+  "version": "R5.23.1",
+  "authority": "本组委托内部交接，未另予第三方许可",
+  "terms": "licenses/23_rights.md",
+  "external": {
+    "identified": 0,
+    "acquired": 0,
+    "instantiated": 0,
+    "verified_in_host": 0,
+    "characters": 0,
+    "fonts_included": 0
+  },
+  "local": {
+    "origin": "本组已有米制可编辑母件及合成声库",
+    "geometry_index": "project/districts/glass_deep/23_hearth/23_hearth.atlas23",
+    "geometry_blocks": 244,
+    "object_count": 18,
+    "objects": [
+      {
+        "id": "obj_dish_0",
+        "title": "金汤藕盏",
+        "bytes": 149480,
+        "sha256": "291e956abd3537f6d91be87a5d7e4c628f8c5dac6468c3c7d768d659192d43b3",
+        "vertices": 3302,
+        "triangles": 1450
+      },
+      {
+        "id": "obj_dish_1",
+        "title": "雪米灯团",
+        "bytes": 145600,
+        "sha256": "baef19132c46dd17af565ba9fae4d25d29ab8bcfe22dc757305175b523bfb3f2",
+        "vertices": 3220,
+        "triangles": 1400
+      },
+      {
+        "id": "obj_dish_2",
+        "title": "山菌茶釜",
+        "bytes": 105704,
+        "sha256": "a0a3e5eec8fdd7959faac12c9b38f8da1b1b32e7a2bfdff7c6e0b813a3789fde",
+        "vertices": 2318,
+        "triangles": 1082
+      },
+      {
+        "id": "obj_dish_3",
+        "title": "炭香红栗",
+        "bytes": 112184,
+        "sha256": "a9bf5b913c0cc4b4c762c4a9b28dfe6b1186da8473520dcec35cb1c1ae7d6377",
+        "vertices": 2462,
+        "triangles": 1142
+      },
+      {
+        "id": "obj_dish_4",
+        "title": "椒油双脆",
+        "bytes": 132040,
+        "sha256": "33bd4396500b699422b12a983cdeddcfa68171e682d5cd911fe6c1a92edaed84",
+        "vertices": 2902,
+        "triangles": 1330
+      },
+      {
+        "id": "obj_dish_5",
+        "title": "碧芽笋汤",
+        "bytes": 99468,
+        "sha256": "2e1863ee11870b89cc5b270598765046125f0613bce9778131b28ed8774107d6",
+        "vertices": 2181,
+        "triangles": 1019
+      },
+      {
+        "id": "obj_dish_6",
+        "title": "蜜酿栗饭",
+        "bytes": 125184,
+        "sha256": "404cb2efb6a21f7e686c13c7f153ed0cfab3e680b568c4ab4bb96cc75d50d71a",
+        "vertices": 2760,
+        "triangles": 1232
+      },
+      {
+        "id": "obj_dish_7",
+        "title": "春笋烩菌",
+        "bytes": 118140,
+        "sha256": "ed149d90bfedc047f65ccf75ed4c7afd6950b9c6eaa31d4bc3f9bbcaf00f1416",
+        "vertices": 2589,
+        "triangles": 1215
+      },
+      {
+        "id": "obj_latch",
+        "title": "旅途终点门闩",
+        "bytes": 73148,
+        "sha256": "c61d2257ff8f3cc3a525586f368c797b2ccb920d4cdc096c5572438ccc88c58b",
+        "vertices": 1589,
+        "triangles": 799
+      },
+      {
+        "id": "obj_offering",
+        "title": "回灯",
+        "bytes": 16560,
+        "sha256": "6808667fd451b39901b3c8136937fb38c0b7ac4bc52b6c9ad35279ff60d2e57d",
+        "vertices": 360,
+        "triangles": 180
+      },
+      {
+        "id": "obj_sample_0",
+        "title": "莲藕",
+        "bytes": 10800,
+        "sha256": "57f2e9c3848ca9d9b72be00368ea17cef3f739dd8aa4856ea948e147f73adcd8",
+        "vertices": 240,
+        "triangles": 100
+      },
+      {
+        "id": "obj_sample_1",
+        "title": "香稻",
+        "bytes": 15680,
+        "sha256": "3f8ae2ed819ba1801f58e07a5cd3bf0684b9821d89c0c347f4ab0400f4e5ad21",
+        "vertices": 350,
+        "triangles": 140
+      },
+      {
+        "id": "obj_sample_2",
+        "title": "山菌",
+        "bytes": 6576,
+        "sha256": "2258a5b3993f7e1573bebc656c83f882eea7ae3f9634612e160dd3e31ead0332",
+        "vertices": 144,
+        "triangles": 68
+      },
+      {
+        "id": "obj_sample_3",
+        "title": "红栗",
+        "bytes": 5472,
+        "sha256": "511634e9ba0baae5ecfb577eff4e69b1068dd575d60266f0c99b6fd8c4d424fd",
+        "vertices": 120,
+        "triangles": 56
+      },
+      {
+        "id": "obj_sample_4",
+        "title": "灯椒",
+        "bytes": 6440,
+        "sha256": "09c86fffd976da114be247741165ac256056df0fe8c961bb17e74f6481f30b79",
+        "vertices": 140,
+        "triangles": 70
+      },
+      {
+        "id": "obj_sample_5",
+        "title": "嫩茶",
+        "bytes": 1840,
+        "sha256": "397baade9d8ee05758479ff8fa241a702206165ce658cf8b4b1d6367557fed10",
+        "vertices": 40,
+        "triangles": 20
+      },
+      {
+        "id": "obj_sample_6",
+        "title": "花蜜",
+        "bytes": 3000,
+        "sha256": "1b50ff21ac03e1ce0eec59c8f9c871ce2b816ce9d2623f28522ecf4f18165181",
+        "vertices": 66,
+        "triangles": 30
+      },
+      {
+        "id": "obj_sample_7",
+        "title": "青笋",
+        "bytes": 6076,
+        "sha256": "7d1d282ade7fd6f8eaf0cdc287905fbc2132b035292606adc99f3cbb235f04b8",
+        "vertices": 133,
+        "triangles": 63
+      }
+    ],
+    "audio_index": "project/districts/glass_deep/23_hearth/23_hearth.score23",
+    "pcm_encoding": "单声道有符号 16 位小端",
+    "sound_count": 11,
+    "clips": [
+      {
+        "id": "market",
+        "title": "水市",
+        "bytes": 529200,
+        "sha256": "1bdea17787770cf00880dac708ffa923d3f01265cd554de5f114b1ce8791502e",
+        "rate_hz": 22050,
+        "frames": 264600,
+        "loop": true
+      },
+      {
+        "id": "fire",
+        "title": "炉火",
+        "bytes": 352800,
+        "sha256": "f9224a18c23bfda14fd1fa7d7fccd2e5caa19c2f3c13dfc99bdc309df7d0e740",
+        "rate_hz": 22050,
+        "frames": 176400,
+        "loop": true
+      },
+      {
+        "id": "strings",
+        "title": "琴声",
+        "bytes": 1058400,
+        "sha256": "44f19c7e308dd442e59358783bf320d757d3669291d16532a8a6e04a21872cda",
+        "rate_hz": 22050,
+        "frames": 529200,
+        "loop": true
+      },
+      {
+        "id": "pick",
+        "title": "收下",
+        "bytes": 23196,
+        "sha256": "ff3809f2cf753051ed7c234bf2c7e93f6836dd82b2a435344acd81afa132c195",
+        "rate_hz": 22050,
+        "frames": 11598,
+        "loop": false
+      },
+      {
+        "id": "plate",
+        "title": "出锅",
+        "bytes": 45466,
+        "sha256": "75c1ae4ab8c519d31f4611b8f64bbd0abb79d2224a361fbfc82215d6cbe2668c",
+        "rate_hz": 22050,
+        "frames": 22733,
+        "loop": false
+      },
+      {
+        "id": "sizzle",
+        "title": "入锅",
+        "bytes": 123038,
+        "sha256": "8983184adfcd4fdcf007ca83428ee4c9faf7281736296043bd0bc0895afc8a67",
+        "rate_hz": 22050,
+        "frames": 61519,
+        "loop": false
+      },
+      {
+        "id": "feast",
+        "title": "开席",
+        "bytes": 80746,
+        "sha256": "abd77e8eeada605fae91c409cf60422f066a8e2eeb57313d58d4813c7d49c7dc",
+        "rate_hz": 22050,
+        "frames": 40373,
+        "loop": false
+      },
+      {
+        "id": "move",
+        "title": "移步",
+        "bytes": 14640,
+        "sha256": "b0b9699461971ac0c9aaa614c2b1797c562b5a502d9de542839250df936aeded",
+        "rate_hz": 22050,
+        "frames": 7320,
+        "loop": false
+      },
+      {
+        "id": "pack",
+        "title": "打包",
+        "bytes": 19448,
+        "sha256": "25211095f0c6045a88f767243bb31770560f0f001439d0fe7b251ee46716ba58",
+        "rate_hz": 22050,
+        "frames": 9724,
+        "loop": false
+      },
+      {
+        "id": "step",
+        "title": "脚步",
+        "bytes": 7452,
+        "sha256": "00554b27086dea6576c016d87cf31525a2a0208b5504a0054fa292f4f3b6f941",
+        "rate_hz": 22050,
+        "frames": 3726,
+        "loop": false
+      },
+      {
+        "id": "bowl",
+        "title": "瓷响",
+        "bytes": 17684,
+        "sha256": "eb85c0bb7f1cbaf4719aa306266319fede7e13d4938b0ab118288c4aac9d0268",
+        "rate_hz": 22050,
+        "frames": 8842,
+        "loop": false
+      }
+    ],
+    "instantiated_named_objects_and_clips": 29,
+    "verified_in_host": 0,
+    "digest_scope": "解压后单件原始字节，运行时重新剖分、重复实例与多档细节不另计",
+    "evidence": [
+      "proof/logs/23_assets_R5_cut01.log",
+      "proof/logs/23_sound_R5_cut01.log",
+      "proof/logs/23_city_R5_cut01.log"
+    ]
+  }
+}

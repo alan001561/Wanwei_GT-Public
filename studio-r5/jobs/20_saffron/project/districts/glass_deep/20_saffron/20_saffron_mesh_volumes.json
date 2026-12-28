@@ -1,0 +1,44 @@
+{
+  "stream": "20_saffron_mesh",
+  "span": 1048576,
+  "bytes": 6086997,
+  "sha256": "0f7fdfbfe193410171d3a7478aa12216e40c161d2b3e3dd3d88be0ae8f4ef1cc",
+  "parts": [
+    {
+      "path": "20_saffron_mesh.bin",
+      "offset": 0,
+      "bytes": 1048576,
+      "sha256": "2311cfb0bdf8f826eba86ad1221e37a000f73328ed8e6884daadaca881beeecf"
+    },
+    {
+      "path": "20_saffron_mesh_02.bin",
+      "offset": 1048576,
+      "bytes": 1048576,
+      "sha256": "8fc2b13f88f920721e3eecdafbe5834997364e2f83c784ef35d57d069d5ea02b"
+    },
+    {
+      "path": "20_saffron_mesh_03.bin",
+      "offset": 2097152,
+      "bytes": 1048576,
+      "sha256": "3e8bf739c9a0e76914bfdede0a4e55ab696103a6d777e73ecff0dec4c4fa75a3"
+    },
+    {
+      "path": "20_saffron_mesh_04.bin",
+      "offset": 3145728,
+      "bytes": 1048576,
+      "sha256": "1df61ef35388d531e811ca5e10902b03130c8f726aac499d1e65f7faeda073e5"
+    },
+    {
+      "path": "20_saffron_mesh_05.bin",
+      "offset": 4194304,
+      "bytes": 1048576,
+      "sha256": "1f97518c61ac553097949cf7d6e4036c22d2b0f2f87f1e903af17df4b4e284b7"
+    },
+    {
+      "path": "20_saffron_mesh_06.bin",
+      "offset": 5242880,
+      "bytes": 844117,
+      "sha256": "29c3de33e8b1bf615679394a1acf3b98e2139198d0de1edf13f1e20c35147725"
+    }
+  ]
+}

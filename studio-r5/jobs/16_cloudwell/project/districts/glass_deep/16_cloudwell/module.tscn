@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/16_cloudwell/16_module.gd" id="1_16"]
+
+[node name="16_cloudwell" type="Node3D"]
+script = ExtResource("1_16")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, -4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, -4089)
+
+[node name="D16_17" type="Marker3D" parent="."]
+position = Vector3(-6144, -264, -4640)
+rotation = Vector3(0, -1.5707963, 0)
+
+[node name="D16_21" type="Marker3D" parent="."]
+position = Vector3(-7520, -276, -2048)
+rotation = Vector3(0, 3.1415927, 0)

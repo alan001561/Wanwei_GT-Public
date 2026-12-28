@@ -1,0 +1,59 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://demo/24_walk.gd" id="1_walk"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/24_fanwood/module.tscn" id="2_area"]
+[ext_resource type="Script" path="res://demo/24_hud.gd" id="3_hud"]
+
+[sub_resource type="Environment" id="Environment_24"]
+background_mode = 1
+background_color = Color(0.125, 0.245, 0.279, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.719, 0.856, 0.848, 1)
+ambient_light_energy = 0.71
+tonemap_mode = 2
+tonemap_exposure = 1.04
+fog_enabled = true
+fog_light_color = Color(0.239, 0.425, 0.452, 1)
+fog_light_energy = 0.89
+fog_sun_scatter = 0.15
+fog_density = 0.0039
+
+[node name="24_青扇风林" type="Node3D"]
+script = ExtResource("1_walk")
+
+[node name="District" parent="." instance=ExtResource("2_area")]
+
+[node name="24_溶厅空气" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_24")
+
+[node name="24_入隙光" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -32, 0)
+light_color = Color(1, 0.861, 0.65, 1)
+light_energy = 1.49
+shadow_enabled = true
+shadow_bias = 0.064
+shadow_normal_bias = 1.65
+directional_shadow_max_distance = 78.0
+
+[node name="24_水面反照" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-26, 143, 0)
+light_color = Color(0.506, 0.787, 0.869, 1)
+light_energy = 0.34
+
+[node name="Camera" type="Camera3D" parent="."]
+current = true
+fov = 62.0
+near = 0.08
+far = 840.0
+
+[node name="Interface" type="CanvasLayer" parent="."]
+
+[node name="Hud" type="Control" parent="Interface"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_hud")

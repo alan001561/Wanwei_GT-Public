@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/17_glassvine/17_district.gd" id="1"]
+
+[node name="17_glassvine" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, -4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, -4089)
+
+[node name="D16_17" type="Marker3D" parent="."]
+position = Vector3(-6144, -264, -4640)
+rotation = Vector3(0, 1.57079632679, 0)
+
+[node name="D17_18" type="Marker3D" parent="."]
+position = Vector3(-2048, -300, -3424)
+rotation = Vector3(0, -1.57079632679, 0)
+
+[node name="D17_22" type="Marker3D" parent="."]
+position = Vector3(-3680, -312, -2048)
+rotation = Vector3(0, 3.14159265359, 0)
+
+[node name="17_Basin" type="Node3D" parent="."]
+position = Vector3(-4096, -228, -4096)

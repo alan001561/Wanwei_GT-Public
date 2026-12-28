@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/22_bellarch/22_module.gd" id="1_22"]
+
+[node name="22_bellarch" type="Node3D"]
+script = ExtResource("1_22")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, 0)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-4103, -228, 3)
+
+[node name="D21_22" type="Marker3D" parent="."]
+position = Vector3(-6144, -276, -544)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D22_23" type="Marker3D" parent="."]
+position = Vector3(-2048, -312, 672)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="D17_22" type="Marker3D" parent="."]
+position = Vector3(-3680, -312, -2048)
+
+[node name="D22_27" type="Marker3D" parent="."]
+position = Vector3(-3680, -324, 2048)
+rotation = Vector3(0, 3.14159265, 0)
+
+[node name="22_悬栈" type="Node3D" parent="."]
+position = Vector3(-4096, -228, 0)

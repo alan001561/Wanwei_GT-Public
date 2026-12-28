@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/24_fanwood/24_module.gd" id="1_fan"]
+
+[node name="24_fanwood" type="Node3D"]
+script = ExtResource("1_fan")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(4096, -228, 0)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(4096, -228, 8)
+
+[node name="D23_24" type="Marker3D" parent="."]
+position = Vector3(2048, -264, 416)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D24_25" type="Marker3D" parent="."]
+position = Vector3(6144, -300, 160)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="D19_24" type="Marker3D" parent="."]
+position = Vector3(3808, -300, -2048)
+
+[node name="D24_29" type="Marker3D" parent="."]
+position = Vector3(3808, -312, 2048)
+rotation = Vector3(0, 3.14159265, 0)
