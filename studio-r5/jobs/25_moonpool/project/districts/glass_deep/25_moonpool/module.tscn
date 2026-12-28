@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/25_moonpool/25_module.gd" id="1_moon"]
+
+[node name="25_moonpool" type="Node3D"]
+script = ExtResource("1_moon")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(8192, -228, 0)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(8198, -228, 4)
+
+[node name="D24_25" type="Marker3D" parent="."]
+position = Vector3(6144, -300, 160)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D20_25" type="Marker3D" parent="."]
+position = Vector3(7648, -252, -2048)
+
+[node name="D25_30" type="Marker3D" parent="."]
+position = Vector3(7648, -264, 2048)
+rotation = Vector3(0, 3.14159265, 0)

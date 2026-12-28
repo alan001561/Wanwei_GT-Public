@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource path="res://districts/glass_deep/26_saltchime/26_module.gd" type="Script" id="1"]
+
+[node name="26_saltchime" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, 4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, 4103.5)
+
+[node name="D26_27" type="Marker3D" parent="."]
+position = Vector3(-6144, -288, 3552)
+rotation = Vector3(0, -1.5707963, 0)
+
+[node name="D21_26" type="Marker3D" parent="."]
+position = Vector3(-7520, -288, 2048)
+
+[node name="D26_31" type="Marker3D" parent="."]
+position = Vector3(-7520, -300, 6144)
+rotation = Vector3(0, 3.1415927, 0)

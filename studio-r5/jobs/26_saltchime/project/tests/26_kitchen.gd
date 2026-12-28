@@ -1,0 +1,140 @@
+extends RefCounted
+
+const Salt = preload("res://districts/glass_deep/26_saltchime/26_salt.gd")
+var k := Salt.new()
+var errors := []
+var count := 0
+
+func check(ok: bool, note: String) -> void:
+	count += 1
+	if not ok:
+		errors.append(note)
+		printerr("失败 · " + note)
+
+func do_it(action: String, i: int = 0, expected: bool = true) -> void:
+	var before := k.snapshot()
+	var ticket: int = before.serial + 1
+	var reply := k.transact(action,i,ticket)
+	check(reply.ok == expected, action+" "+str(i)+" "+str(reply))
+	if expected:
+		var after := k.snapshot()
+		check(not k.transact(action,i,ticket).ok and after == k.s,action+" 重复提交")
+	else:
+		check(before == k.s,action+" 中断后变动")
+	var amounts := Salt.balance(k.s)
+	check(amounts.salt == amounts.salt_in and amounts.water == amounts.water_in,action+" 数量不守恒")
+
+func raw_full() -> void:
+	for i in 2:
+		do_it("draw")
+		do_it("cut",i)
+		do_it("pour",i)
+	k.advance(21.)
+	do_it("rake",0)
+	do_it("rake",1)
+	do_it("build")
+	do_it("draw")
+	do_it("boil",1)
+	do_it("relay",0,false)
+	k.advance(6.)
+	do_it("lift",0,false)
+	check(k.s.raw==6 and k.s.pan==Salt.END,"纯原晶占满并且锅中有盐")
+	var full:=k.snapshot()
+	k=Salt.new()
+	check(k.restore(JSON.parse_string(JSON.stringify(full))),"纯原晶满仓重载")
+	do_it("relay",2,false)
+	do_it("relay",0)
+	check(k.s.salt==[0,3] and k.s.raw==3 and k.s.roast==32 and k.s.heat==0,"异火续焙粒度清楚")
+	do_it("relay",0,false)
+	k.advance(4.)
+	do_it("relay",1)
+	k.advance(2.)
+	do_it("relay",1,false)
+	check(k.s.salt==[3,3] and k.s.raw==0 and k.s.pan==Salt.END,"两次续焙后成盐")
+	for i in 3:
+		do_it("pick",0)
+		do_it("pickle",0)
+		do_it("serve",0)
+	do_it("lift")
+	check(k.s.salt==[0,6] and k.s.sold==[3,0,0,0] and k.s.vapour==27,"满仓通路闭合")
+	print("纯原晶满仓 · 两次续焙、换火、摆摊与收锅 · 结算 ",k.s.serial," 笔 · ",Salt.balance(k.s))
+
+func run() -> Array:
+	do_it("draw")
+	do_it("draw",0,false)
+	do_it("pour",0,false)
+	do_it("cut")
+	do_it("pour")
+	check(Salt.stage(k.s.ponds[0]) == "积液", "积液")
+	k.advance(11)
+	check(Salt.stage(k.s.ponds[0]) == "蒸发" and k.s.vapour == 4, "蒸发")
+	do_it("reverse")
+	check(Salt.water(k.s.pail) == 5 and k.s.ponds[0].mark == 9,"旧水线")
+	do_it("reverse",0,false)
+	do_it("cut",1)
+	do_it("pour",1)
+	do_it("draw")
+	do_it("reverse",1,false)
+	var saved := k.snapshot()
+	k = Salt.new()
+	check(k.restore(JSON.parse_string(JSON.stringify(saved))) and k.s == saved,"重进部分浓缩")
+	saved.ponds[1].erase("age")
+	var intact := k.snapshot()
+	check(not k.restore(saved) and k.fault.contains("ponds/1/age") and intact == k.s, "缺字段定位与回滚")
+	print("注入与恢复 · ",k.fault," · 原档未变=",intact == k.s)
+	k.advance(10)
+	check(Salt.stage(k.s.ponds[1]) == "结晶" and k.s.vapour == 9,"同一桶守恒")
+	do_it("rake",1)
+	do_it("rake",1,false)
+	do_it("build")
+	do_it("cook")
+	do_it("lift",0,false)
+	k.advance(4)
+	do_it("lift")
+	do_it("boil",1)
+	k.advance(2)
+	do_it("turn")
+	do_it("turn")
+	k.advance(3.25)
+	do_it("lift")
+	check(k.s.salt == [3,3] and k.s.vapour == 18,"煎焙两路")
+	do_it("draw")
+	do_it("pour")
+	k.advance(21)
+	do_it("rake",0,false)
+	do_it("draw")
+	do_it("boil")
+	k.advance(11)
+	do_it("lift",0,false)
+	for i in 4:
+		do_it("pick",i%2)
+		do_it("pickle",i)
+		do_it("serve",i)
+	check(k.s.sold == [1,1,1,1],"四种菜")
+	do_it("lift")
+	do_it("rake",0,false)
+	for i in [0,2]:
+		do_it("pick",i%2)
+		do_it("pickle",i)
+		do_it("serve",i)
+	do_it("rake")
+	for i in range(2,9):
+		do_it("cut",i)
+		do_it("draw")
+		do_it("pour",i)
+		k.advance(2.5)
+	k.advance(22)
+	for i in range(2,9):
+		check(Salt.stage(k.s.ponds[i]) == "结晶","九池并行 "+str(i))
+	for i in 12:
+		do_it("read",i)
+	do_it("read",11,false)
+	var wrong := k.snapshot()
+	wrong.vapour += 1
+	check(not k.restore(wrong) and k.fault.contains("water"),"虚增水")
+	var mixed:=k.s.serial as int
+	print("九池混合工序 · 结算 ",mixed," 笔 · ",Salt.balance(k.s))
+	k=Salt.new()
+	raw_full()
+	print("盐灶 · ",count," 项断言，成功结算 ",mixed+k.s.serial," 笔，失败 ",errors.size())
+	return errors

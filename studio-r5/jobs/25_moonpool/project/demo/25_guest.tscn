@@ -1,0 +1,84 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://demo/25_guest.gd" id="1_guest"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/25_moonpool/module.tscn" id="2_basin"]
+[ext_resource type="Script" path="res://demo/25_walk.gd" id="3_body"]
+[ext_resource type="Script" path="res://demo/25_hud.gd" id="4_hud"]
+[ext_resource type="Script" path="res://demo/25_sound.gd" id="5_sound"]
+
+[sub_resource type="Environment" id="Environment_25"]
+background_mode = 1
+background_color = Color(0.035, 0.097, 0.155, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.53, 0.79, 0.86, 1)
+ambient_light_energy = 0.74
+tonemap_mode = 2
+tonemap_exposure = 1.08
+tonemap_white = 3.0
+fog_enabled = true
+fog_light_color = Color(0.129, 0.285, 0.355, 1)
+fog_light_energy = 0.67
+fog_density = 0.0036
+fog_sky_affect = 0.9
+
+[node name="25_Guest" type="Node3D"]
+script = ExtResource("1_guest")
+
+[node name="Basin" parent="." instance=ExtResource("2_basin")]
+
+[node name="Walker" type="CharacterBody3D" parent="."]
+script = ExtResource("3_body")
+
+[node name="Eye" type="Camera3D" parent="."]
+current = true
+position = Vector3(8192.9, -225.94, 4.25)
+fov = 61.0
+near = 0.075
+far = 655.0
+
+[node name="Air" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_25")
+
+[node name="Skylight" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.963422, -0.69464, -0.04188)
+light_color = Color(0.78, 0.922, 1, 1)
+light_energy = 1.12
+light_angular_distance = 0.33
+shadow_enabled = true
+shadow_bias = 0.065
+directional_shadow_max_distance = 46.0
+
+[node name="Hearth" type="OmniLight3D" parent="."]
+position = Vector3(8154, -234.3, -30)
+light_color = Color(1, 0.542, 0.225, 1)
+light_energy = 2.4
+omni_range = 7.8
+omni_attenuation = 1.4
+
+[node name="PierLamp" type="OmniLight3D" parent="."]
+position = Vector3(8182.75, -234.47, -38.082)
+light_color = Color(1, 0.713, 0.37, 1)
+light_energy = 1.66
+omni_range = 5.75
+omni_attenuation = 1.2
+
+[node name="GuideLamp" type="OmniLight3D" parent="."]
+position = Vector3(8196.66, -226.15, -2.93)
+light_color = Color(1, 0.702, 0.376, 1)
+light_energy = 1.46
+omni_range = 6.3
+
+[node name="Sound" type="Node" parent="."]
+script = ExtResource("5_sound")
+
+[node name="Paper" type="CanvasLayer" parent="."]
+
+[node name="Ink" type="Control" parent="Paper"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_hud")
