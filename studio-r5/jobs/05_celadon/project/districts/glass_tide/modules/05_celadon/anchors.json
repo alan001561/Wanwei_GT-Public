@@ -1,0 +1,14 @@
+[
+  {"id":"05_celadon_citrus_01","kind":"citrus_harvest","position":[-10245,2.4,-47]},
+  {"id":"05_celadon_citrus_02","kind":"citrus_harvest","position":[-10257,2.273,-41]},
+  {"id":"05_celadon_citrus_03","kind":"citrus_harvest","position":[-10231,2.92,-40]},
+  {"id":"05_celadon_shell_01","kind":"shell_pickup","position":[-10248,0.611,-89]},
+  {"id":"05_celadon_shell_02","kind":"shell_pickup","position":[-10229,0.764,-90]},
+  {"id":"05_celadon_water_01","kind":"fresh_water","position":[-10244.5,2.4,-70]},
+  {"id":"05_celadon_shelter_01","kind":"rain_shelter","position":[-10228,2.4,-76]},
+  {"id":"05_celadon_campfire_01","kind":"temporary_campfire","position":[-10234,2.4,-68]},
+  {"id":"05_celadon_boat_deck_01","kind":"boat_deck","position":[-10246,1.54,-124.5]},
+  {"id":"05_celadon_high_watch_01","kind":"high_watch","position":[-10216,26.089,20]},
+  {"id":"05_celadon_return_01","kind":"return_beacon","position":[-10240,1.6,-102]},
+  {"id":"05_celadon_return_02","kind":"return_beacon","position":[-15616,1.6,-1122]}
+]

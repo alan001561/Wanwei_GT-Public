@@ -1,0 +1,35 @@
+{
+  "contract": "GT-1.1",
+  "owner": "06_terrace",
+  "engine": "Godot 4.7.2 Compatibility",
+  "coordinate_system": {
+    "root": "island_local_origin",
+    "unit_m": 1,
+    "up": "Y",
+    "east": "+X",
+    "north": "-Z",
+    "sea_level_y": 0
+  },
+  "tiles": [
+    {"ix": 26, "iz": 23, "origin_xz_m": [-9728, -10496]},
+    {"ix": 27, "iz": 23, "origin_xz_m": [-9472, -10496]},
+    {"ix": 26, "iz": 24, "origin_xz_m": [-9728, -10240]},
+    {"ix": 27, "iz": 24, "origin_xz_m": [-9472, -10240]}
+  ],
+  "gates": [
+    {"id": "gt_gate_NW", "position": [-10048, 0, -4096], "width_m": 128, "water_y": 0},
+    {"id": "gt_gate_NN", "position": [-4096, 0, -8704], "width_m": 128, "water_y": 0}
+  ],
+  "routes": [
+    {"id": "06_terrace_safe_route", "kind": "safe", "fallback": "溪边返程到茶寮"},
+    {"id": "06_terrace_challenge_route", "kind": "challenge", "fallback": "沿溪回到06_terrace_tea_recovery"}
+  ],
+  "counts": {
+    "actual_land_tiles": 4,
+    "tested_water_gates": 2,
+    "reserved_ocean_tiles": "all other island tiles",
+    "characters_added": 0,
+    "external_assets": 0
+  }
+}
+

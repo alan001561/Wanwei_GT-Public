@@ -1,0 +1,18 @@
+{
+  "contract":"GT-1.1",
+  "owner":"06_terrace",
+  "waterways":[
+    {
+      "id":"06_terrace_main_waterway","kind":"spring_to_marsh","width_m":4.6,
+      "source_anchor":"06_terrace_spring_eye","outlet_anchor":"06_terrace_stream_outlet",
+      "points_xz":[[-9600,-10374],[-9575,-10359],[-9559,-10345],[-9550,-10325],[-9542,-10300],[-9506,-10279],[-9486,-10262],[-9468,-10240],[-9468,-10230],[-9440,-10198],[-9385,-10174],[-9324,-10127]],
+      "levels_m":[39.68,38.68,38.06,37.08,35.55,32.18,30.68,29.91,29.83,28.48,25.02,22.36]
+    },
+    {
+      "id":"06_terrace_east_canal","kind":"irrigation","width_m":1.65,
+      "source_anchor":"06_terrace_divider_gate","outlet_anchor":"06_terrace_field_sill",
+      "points_xz":[[-9575,-10359],[-9540,-10381],[-9527,-10386],[-9492,-10369],[-9462,-10349],[-9427,-10328],[-9409,-10301],[-9380,-10281]],
+      "levels_m":[38.68,38.03,37.64,35.72,33.06,30.16,29.11,28.56]
+    }
+  ]
+}

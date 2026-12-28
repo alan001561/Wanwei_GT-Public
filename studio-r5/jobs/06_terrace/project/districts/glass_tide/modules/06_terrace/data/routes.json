@@ -1,0 +1,38 @@
+{
+  "contract": "GT-1.1",
+  "owner": "06_terrace",
+  "routes": [
+    {
+      "id": "06_terrace_safe_route",
+      "kind": "safe",
+      "sequence": [
+        "06_terrace_bamboo渡",
+        "06_terrace_watermill_route",
+        "06_terrace_tea_route",
+        "06_terrace_bridge_route",
+        "06_terrace_return_boat"
+      ],
+      "description": "笋渡—水碓—茶馆—小桥—返舟",
+      "fallback": "溪边返程到茶寮",
+      "width_m": 4.4,
+      "knots_xz": [[-9662,-10340],[-9636,-10323],[-9592,-10322],[-9554,-10296],[-9538,-10269],[-9520,-10253],[-9510,-10236],[-9504,-10236],[-9434,-10236],[-9426,-10236],[-9394,-10220],[-9363,-10190],[-9339,-10155],[-9326,-10135]]
+    },
+    {
+      "id": "06_terrace_challenge_route",
+      "kind": "challenge",
+      "sequence": [
+        "06_terrace_tea_route",
+        "06_terrace_pine_ridge",
+        "06_terrace_cloud_ladder",
+        "06_terrace_spring_view",
+        "06_terrace_flying_rope_landing"
+      ],
+      "description": "松脊—云梯—泉眼—飞索落台",
+      "fallback": "沿溪回到06_terrace_tea_recovery",
+      "width_m": 3.0,
+      "knots_xz": [[-9520,-10253],[-9566,-10246],[-9618,-10264],[-9646,-10295],[-9641,-10332],[-9620,-10356],[-9609,-10374],[-9602,-10360],[-9584,-10346],[-9568,-10325],[-9554,-10296]]
+    }
+  ],
+  "return_xz": [[-9554,-10296],[-9532,-10283],[-9510,-10265],[-9493,-10256],[-9476,-10235],[-9478,-10222],[-9497,-10217],[-9510,-10236]]
+}
+

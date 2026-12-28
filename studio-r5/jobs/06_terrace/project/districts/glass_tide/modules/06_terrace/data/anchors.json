@@ -1,0 +1,30 @@
+{
+  "contract":"GT-1.1","owner":"06_terrace",
+  "anchors":[
+    {"id":"06_terrace_spring_eye","kind":"spring","position":[-9600,39.68,-10374]},
+    {"id":"06_terrace_divider_gate","kind":"water_divider","position":[-9575,38.68,-10359]},
+    {"id":"06_terrace_field_sill","kind":"irrigation","position":[-9380,28.56,-10281]},
+    {"id":"06_terrace_watermill","kind":"watermill","position":[-9535,34,-10303],"floor":true},
+    {"id":"06_terrace_tea_house","kind":"tea_house","position":[-9524,32,-10264],"floor":true},
+    {"id":"06_terrace_tea_recovery","kind":"recovery","position":[-9510,31,-10265],"floor":true},
+    {"id":"06_terrace_cloud_gap_bridge","kind":"bridge","position":[-9469,34,-10236],"floor":true},
+    {"id":"06_terrace_bridge_underpass","kind":"bridge_underpass","position":[-9476,29.3,-10236]},
+    {"id":"06_terrace_pine_ridge","kind":"high_route","position":[-9618,36,-10264],"floor":true},
+    {"id":"06_terrace_bamboo渡","kind":"safe_route_start","position":[-9662,40,-10340],"floor":true},
+    {"id":"06_terrace_watermill_route","kind":"safe_route_node","position":[-9554,35,-10296],"floor":true},
+    {"id":"06_terrace_tea_route","kind":"shared_viewpoint","position":[-9520,31,-10253],"floor":true},
+    {"id":"06_terrace_bridge_route","kind":"shared_viewpoint","position":[-9469,34,-10236],"floor":true},
+    {"id":"06_terrace_return_boat","kind":"safe_route_end","position":[-9326,22,-10135],"floor":true},
+    {"id":"06_terrace_cloud_ladder","kind":"challenge_route_node","position":[-9641,39,-10332],"floor":true},
+    {"id":"06_terrace_spring_view","kind":"spring_view","position":[-9609,39,-10374],"floor":true},
+    {"id":"06_terrace_flying_rope_landing","kind":"challenge_route_end","position":[-9558,35,-10291],"floor":true},
+    {"id":"06_terrace_stream_outlet","kind":"water_outlet","position":[-9324,22.36,-10127]},
+    {"id":"06_terrace_gate_nw","kind":"water_gate","position":[-10048,0,-4096],"gate_id":"gt_gate_NW","width_m":128},
+    {"id":"06_terrace_gate_nn","kind":"water_gate","position":[-4096,0,-8704],"gate_id":"gt_gate_NN","width_m":128},
+    {"id":"06_terrace_spring_camp","kind":"camp","position":[-9638,40,-10375],"floor":true},
+    {"id":"06_terrace_tea_collect","kind":"resource_collect","position":[-9490,32,-10323],"floor":true},
+    {"id":"06_terrace_bamboo_collect","kind":"resource_collect","position":[-9604,37,-10310],"floor":true},
+    {"id":"06_terrace_herb","kind":"herb","position":[-9515,32,-10288],"floor":true},
+    {"id":"06_terrace_pier","kind":"pier","position":[-9326,22,-10135],"floor":true}
+  ]
+}
