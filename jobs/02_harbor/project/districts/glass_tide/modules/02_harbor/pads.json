@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "owner": "02_harbor",
+  "coordinate_system": "island_local_xz_m",
+  "pads": [
+    {
+      "id": "H01",
+      "name": "潮汤客栈门前",
+      "position_xz_m": [-16.0, 40.0],
+      "floor_y_m": 2.8,
+      "build_polygon_xz_m": [[-21,30],[-11,30],[-11,40],[-21,40]],
+      "facing_deg": 0.0,
+      "bridge_clearance_m": 6.0,
+      "walkable_paths": [
+        {"id": "02_harbor_path_h01_h02", "width_m": 4.5, "points_xz_m": [[-16,40],[-16,43],[-8,43],[12,36],[44,26]]},
+        {"id": "02_harbor_path_h01_dock", "width_m": 8.0, "points_xz_m": [[-16.0, 40.0], [-66.0, 64.0], [-96.0, 64.0]]}
+      ],
+      "notes": "室外 +Z，西侧接卸货坡，东侧缓降至鱼市；候船甲板及接坡由 03 提供。"
+    },
+    {
+      "id": "H02",
+      "name": "鱼市行栈门前",
+      "position_xz_m": [44.0, 26.0],
+      "floor_y_m": 2.5,
+      "build_polygon_xz_m": [[38,14],[50,14],[50,26],[38,26]],
+      "facing_deg": 0.0,
+      "bridge_clearance_m": 5.0,
+      "walkable_paths": [
+        {"id": "02_harbor_path_h02_h03", "width_m": 5.5, "points_xz_m": [[44.0, 26.0], [84.0, 6.0]]}
+      ],
+      "notes": "鱼市坡地平台，南侧保持入湾视线。"
+    },
+    {
+      "id": "H03",
+      "name": "糖灯工坊门前",
+      "position_xz_m": [84.0, 6.0],
+      "floor_y_m": 2.2,
+      "build_polygon_xz_m": [[78.5,-4],[89.5,-4],[89.5,6],[78.5,6]],
+      "facing_deg": 0.0,
+      "bridge_clearance_m": 5.0,
+      "walkable_paths": [
+        {"id": "02_harbor_path_h03_h04", "width_m": 5.0, "points_xz_m": [[84.0, 6.0], [136.0, -44.0]]}
+      ],
+      "notes": "沿岩脊向东北缓升，不占河道净空。"
+    },
+    {
+      "id": "H04",
+      "name": "茶楼门前",
+      "position_xz_m": [136.0, -44.0],
+      "floor_y_m": 3.4,
+      "build_polygon_xz_m": [[128.482,-56.439],[141.440,-57.478],[142.479,-44.519],[129.521,-43.481]],
+      "facing_deg": 4.58366,
+      "bridge_clearance_m": 7.0,
+      "walkable_paths": [
+        {"id": "02_harbor_path_h04_h06", "width_m": 5.0, "points_xz_m": [[136.0, -44.0], [210.0, -158.0]]}
+      ],
+      "notes": "观湾平台，北侧保留山路回看港口。"
+    },
+    {
+      "id": "H05",
+      "name": "海仓门前",
+      "position_xz_m": [-32.0, 116.0],
+      "floor_y_m": 3.1,
+      "build_polygon_xz_m": [[-38.028,99.609],[-24.053,100.449],[-25.013,116.420],[-38.987,115.580]],
+      "facing_deg": -3.43775,
+      "bridge_clearance_m": 6.0,
+      "walkable_paths": [
+        {"id": "02_harbor_path_h05_h01", "width_m": 6.0, "points_xz_m": [[-32.0, 116.0], [-16.0, 40.0]]}
+      ],
+      "notes": "靠近潮湿坡脚，北侧保留避潮营地带。"
+    },
+    {
+      "id": "H06",
+      "name": "观星阁门前",
+      "position_xz_m": [210.0, -158.0],
+      "floor_y_m": 6.2,
+      "build_polygon_xz_m": [[202.487,-170.188],[214.401,-171.625],[215.957,-158.718],[204.043,-157.282]],
+      "facing_deg": 6.87549,
+      "bridge_clearance_m": 8.0,
+      "walkable_paths": [
+        {"id": "02_harbor_path_h06_summit", "width_m": 4.5, "points_xz_m": [[210.0, -158.0], [322.0, -272.0], [462.0, -420.0], [606.0, -588.0], [736.0, -736.0]]}
+      ],
+      "notes": "山脊高处门槛；东侧河谷留水，西侧保留回看港湾开口。"
+    }
+  ]
+}
