@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "tile_id": "x046_z061",
+  "has_ground": true,
+  "origin_xz_m": [
+    -4608,
+    -768
+  ],
+  "edges": {
+    "N": {
+      "edge_id": "H046_061",
+      "order": "+x",
+      "normal_sha256": "0b3e60ea9038a6a04d52678a2a71a2396f05552dddc8a5074824b77dd7fb8395",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": []
+    },
+    "S": {
+      "edge_id": "H046_062",
+      "order": "+x",
+      "normal_sha256": "577cc9d3e48dff582ff042371cd914eeea16f79c7f436953d711e347dcc0a269",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": []
+    },
+    "W": {
+      "edge_id": "V046_061",
+      "order": "+z",
+      "normal_sha256": "79251f8475976c298689062733532590aa03017a05f5565e5b380ef8e81a3474",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": []
+    },
+    "E": {
+      "edge_id": "V047_061",
+      "order": "+z",
+      "normal_sha256": "ff826c65f6784b667ff54bd08bfa259f175d4905d62fd2e3f4f05db716fb309e",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": []
+    }
+  }
+}
