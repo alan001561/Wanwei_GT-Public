@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "tile_id": "x048_z104",
+  "has_ground": true,
+  "origin_xz_m": [
+    -4096,
+    10240
+  ],
+  "edges": {
+    "N": {
+      "edge_id": "H048_104",
+      "order": "+x",
+      "normal_sha256": "1ca7d5eb4461f589689f4eb015f51948ce4c1cd148aa8ef3e36712038d509e9d",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": []
+    },
+    "S": {
+      "edge_id": "H048_105",
+      "order": "+x",
+      "normal_sha256": "c8786e9a4d4905a0f127a27fc733127cd4d4f85dcd55874887beda7b69d80b16",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": []
+    },
+    "W": {
+      "edge_id": "V048_104",
+      "order": "+z",
+      "normal_sha256": "aa769cad1646020e7cdea3fde4871e4ccab8197ccf5ec23adc95e5826d53f931",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": [
+        {
+          "id": "gt_gate_SW",
+          "offset_mm": 224000,
+          "width_mm": 64000,
+          "y_mm": 0
+        }
+      ]
+    },
+    "E": {
+      "edge_id": "V049_104",
+      "order": "+z",
+      "normal_sha256": "19685c9cde05b8bb1e6b8fc37a826a3baf2d66c3fae3f0a8eef0323f7c277eb3",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "roads": [],
+      "waterways": []
+    }
+  }
+}
