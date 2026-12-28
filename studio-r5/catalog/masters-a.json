@@ -1,0 +1,42 @@
+[
+ {
+  "path": "jobs/20_saffron/sources/mothers/20_saffron.blend",
+  "sha256": "5eb6a6e33975ea62b8333fd32886b399682bda216e300a217dc2376f7f7d1ab3",
+  "bytes": 123511
+ },
+ {
+  "path": "jobs/21_mossdelta/sources/21_workshop.blend",
+  "sha256": "07d54225dae7eb501aebe3102741f8e3eef643339c2365109644cbc987e66fcd",
+  "bytes": 6729390
+ },
+ {
+  "path": "jobs/22_bellarch/sources/22_手艺间.blend",
+  "sha256": "94124f58da94a6e5dc8bf3e6b44585a84330956b25f3f7da9012a8bf3c113b07",
+  "bytes": 291049
+ },
+ {
+  "path": "jobs/24_fanwood/sources/24_workshop.blend",
+  "sha256": "8f701ad1c018f94aaaa474263d38ed04193ae23b29f2796c28b05afe4f2d47e7",
+  "bytes": 1330801
+ },
+ {
+  "path": "jobs/25_moonpool/sources/25_workshop.blend",
+  "sha256": "868aaeb65204822ec058bd03a76a05fb84c3bcd85a6d7c339fafa208b142f1b5",
+  "bytes": 485560
+ },
+ {
+  "path": "jobs/26_saltchime/sources/26_雪盐曲廊.blend",
+  "sha256": "1fd59dff7f6ac88f6324c89a8e3a869ee0d63310f0816da21fd67698a375e38b",
+  "bytes": 75080485
+ },
+ {
+  "path": "jobs/27_rootvault/sources/27_百草母本.blend",
+  "sha256": "3019b73d62375b1d9e98da360c07a2b8954b373a8c6fd43a72ec964ccd5b90a1",
+  "bytes": 24060589
+ },
+ {
+  "path": "jobs/28_oldoven/sources/studio/28_oven.blend",
+  "sha256": "13438515f4cf3651deb15c39281070a0a57e40b7d20fbb07fc8127daa406001c",
+  "bytes": 2444624
+ }
+]

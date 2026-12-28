@@ -1,0 +1,707 @@
+[
+ {
+  "path": "jobs/45_banquetware/licenses/45_整区来源与授权.md",
+  "sha256": "8325d849a5894897021d84ba9461fc4b9060decb212f93d29945693874d09d3a",
+  "bytes": 5414
+ },
+ {
+  "path": "jobs/45_banquetware/licenses/45_资料核对.md",
+  "sha256": "fa78ba33eb9c32aa3ee40a3778a36b558e57fa5bbc5d9c73b8910bc499585065",
+  "bytes": 5765
+ },
+ {
+  "path": "jobs/45_banquetware/licenses/45_首席原件与引用.md",
+  "sha256": "55cfcde5921b859e00c2da1e146881b796b509f5dddb0bdda8cf905a80fd7575",
+  "bytes": 3650
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_compass.gd",
+  "sha256": "b9def2189630890ccf2df95d581b94f707df2ec7800c5546276771b0456a5ed7",
+  "bytes": 3565
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_guest.gd",
+  "sha256": "bec9c54fc4c5e398b3c9b708be7dfcdeda41ca3d0e891aa9d8e4cc37907c983d",
+  "bytes": 25861
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_guest.tscn",
+  "sha256": "81f7034b6664dcb028355df64b3bc494cf25c58c728c4e193a326c62162f8c4c",
+  "bytes": 2007
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_hud.gd",
+  "sha256": "d9c46d32939a0bf199b4d70b21caa085216d54ae22ff5cf116bc6e8b84b3b3c8",
+  "bytes": 19169
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_rain.gd",
+  "sha256": "42b532c3684ed3365357263524ecfb592f54446dc77fe96535a1a057b04decc7",
+  "bytes": 3161
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_sample.gd",
+  "sha256": "e856a03a6454b9e72cf48c97be9f523055bb8fba8db5c1462eaf65205503da81",
+  "bytes": 5434
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_slots.gd",
+  "sha256": "202887a74e52464616f4c4b9bd3206cd69235be924c366118860f2d085136322",
+  "bytes": 5572
+ },
+ {
+  "path": "jobs/45_banquetware/project/demo/45_sound.gd",
+  "sha256": "4ccbfb10daafda0854d4c440db6b764ba1c9d1e2a0aa6ab28683904742ec1051",
+  "bytes": 6874
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/45_art.gd",
+  "sha256": "ca2369aa45a0f01ad2cd71b5d33e93ef568eae892a0364bce588a27feddddc8c",
+  "bytes": 7058
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/45_routes.gd",
+  "sha256": "28af54e1b368de95dd43667319ef7049dc02d6d3aa97cb689aab4814e2b85d81",
+  "bytes": 7509
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/45_service.gd",
+  "sha256": "3940046383260a87cedcf224f1b7135f9005c0bcd356812454f7072402d09944",
+  "bytes": 22390
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/45_stream.gd",
+  "sha256": "7125f5c676f9b1c3aa27464ff10dcc9be7da7b7f627517c4ef9daf0ca61ca498",
+  "bytes": 7814
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/45_yard.gd",
+  "sha256": "b60be2fd5fe01f63f92cf41f608bb5ec49dc99d74f1c9e03d1f5f5b9336e21fd",
+  "bytes": 9027
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_courses.json",
+  "sha256": "6dbe0cacfb2a9e95cca4f9713c5708c8fcf5d2a86ae31d5c74971a856b897272",
+  "bytes": 11551
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_district.json",
+  "sha256": "a858129a3f8ecbc7b22fbcba7ccde3aabf69eefd52dabaccd9b095829f1e4e4d",
+  "bytes": 850520
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_entry.bin",
+  "sha256": "7c62f490df49ea0290eb98f45fadb99157e9d240630827b22a0a2dd0e733ac9b",
+  "bytes": 1131842
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_entry.json",
+  "sha256": "042db8f579cccfe7486025de8f924f8ef04562af2d94508a4370454689755b01",
+  "bytes": 82650
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_feast.bin",
+  "sha256": "c38a33bcb99dce4642793184ef42197edaeff2fa37ac8c484ade3df8d326a2bd",
+  "bytes": 10629805
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_feast.json",
+  "sha256": "37171a7682b27dfb409e7924998d9025d43cec28e4976f6063a779d362f252f6",
+  "bytes": 107717
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_finish.bin",
+  "sha256": "3d684788334e35c93f733d5dc293170a98f276c0465cf9ae35cc027720bf9d87",
+  "bytes": 832918
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_finish.json",
+  "sha256": "3b7cae9419bf049d8b788edec689b50189d5f8c97947ceb055a65364593b2060",
+  "bytes": 26266
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_glaze.bin",
+  "sha256": "7de447ab1457f00c3984dc1630a4185ff62a3b07eb63f4c0da221dd4086b8260",
+  "bytes": 9396288
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_glaze.json",
+  "sha256": "c15fa958b0af50af2f92488f7825291a3fc2d851a0f4c233ff309e93483593f6",
+  "bytes": 3201
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_implements.bin",
+  "sha256": "74820fb1015d525bca8cc83f61485b8ae58d8d9e59a567c3d157b8899d7442f8",
+  "bytes": 2155461
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_implements.json",
+  "sha256": "5dc91f8a2d0509db345c8f643dbdce6ba78818888824b7475bbcaaf881505fc2",
+  "bytes": 21766
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_landing.json",
+  "sha256": "6621e3ef603707852f2f14c4ea9060d07d9dfc3192213ee1e99a1fc066bcf2b1",
+  "bytes": 25735
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_pickups.json",
+  "sha256": "be591b110dea22aad1090bbff1ee2e41a9f8b813c91b710e694ba45ceba872bb",
+  "bytes": 2913
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_street.bin",
+  "sha256": "caf86f1450b0949b59d8c5143acad5e076973fc79ed2c4e948c587cf2f63865c",
+  "bytes": 9530770
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_street.json",
+  "sha256": "694cefac2b5adbd8b1818e2535945317b5b75ec85865dc825f23f82aa6aab5d5",
+  "bytes": 68204
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_valley.bin",
+  "sha256": "bddd0fbc6918567207d64e40dfc6aa279e2191ecd8198dc6378a9fabfbc67a49",
+  "bytes": 15493067
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/art/45_valley.json",
+  "sha256": "ef15fa2b5f012124ec9fa513ff5f46f0703631acae9bbc229350617da38fc110",
+  "bytes": 705350
+ },
+ {
+  "path": "jobs/45_banquetware/project/districts/glass_deep/45_banquetware/module.tscn",
+  "sha256": "c05fa13ae79ca5ab0debb9071afbb082421cfa449244ffc2603b170a7ee6d2ac",
+  "bytes": 857
+ },
+ {
+  "path": "jobs/45_banquetware/project/project.godot",
+  "sha256": "d269667162f90b4ed7fe07d1f622918a45790d7ed7ab6d2c942610aad5ad8b69",
+  "bytes": 1072
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/45_courses_test.gd",
+  "sha256": "2d924fde1566a08561590a02bdf3348a93ec3c1ac899d142cfa72f4369570f9f",
+  "bytes": 19264
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/45_guided.gd",
+  "sha256": "777427ccddfdb2bd6a5a36339bb08fa647a6e518eb1e302eb1f0f05a6e2360a2",
+  "bytes": 11771
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/45_pilot.gd",
+  "sha256": "ef7ecbe1c854490538f31bc4892e524831dc54a0125146ec6bdcc147c15aad26",
+  "bytes": 6912
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/45_read.gd",
+  "sha256": "1d346dcc92e66b58766dd581e92e24ead39a6c2e36b1a6f6316f90d23d3a5dae",
+  "bytes": 900
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/45_seam_check.gd",
+  "sha256": "08141d8835a4f7b5c97021ab983c9bdfc6c4aac4342ccbf617dc2c27e7fe32c8",
+  "bytes": 2718
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/45_traverse.gd",
+  "sha256": "2dc50788f4d60c479a4f003f632aed7ecff37d85d0e95f69604a7aa7bc93ab24",
+  "bytes": 8593
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/budget.gd",
+  "sha256": "0dede1c1f74f255e395280e1dc7bf95b062bae87cd7539b87574c261352d40a0",
+  "bytes": 5565
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/detail.gd",
+  "sha256": "aa9612b9f1efe45a28e1e39608e983f39750754fcc2607e82e7b345d8d8abab9",
+  "bytes": 754
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/input.gd",
+  "sha256": "e9a1f42d47b45105cf075390d8e62d72bcf5b493bdcc70c9eb36ee0985b881d3",
+  "bytes": 643
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/seams.gd",
+  "sha256": "66ab32c7dd858c702165c45d6e6e51917621a1781a125beb6769de4a4a2a993d",
+  "bytes": 5260
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/verify.gd",
+  "sha256": "487977d351aa68b5aaaace5ce27039520143226ed5a8cf9cfcd62429acb23fe8",
+  "bytes": 21743
+ },
+ {
+  "path": "jobs/45_banquetware/project/tests/walk.gd",
+  "sha256": "bab04f385a114ac9bcced29dcdd92ff777a5add4cbaa111b803e6359e9b7c075",
+  "bytes": 643
+ },
+ {
+  "path": "jobs/45_banquetware/sources/45_tools.ps1",
+  "sha256": "a31328efc2586b0c62ff58df9b37e7aa603937eb4cb424cc0976dca493340674",
+  "bytes": 6783
+ },
+ {
+  "path": "jobs/45_banquetware/sources/45_交接说明.md",
+  "sha256": "8f264aefc4f34ce2126ef32040cbf26bead67952857d57e9ef65c358341c1e1a",
+  "bytes": 11656
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/45_blend.py",
+  "sha256": "2a787ea6044b7fdb5f7c7d10933998ef72262632e00feb3b4291997d2f528196",
+  "bytes": 9664
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/45_craft.py",
+  "sha256": "9b8e27e607a621f11b6404985b515eb7c3aadfda1ee6c85b9d7751bfe6ef2b38",
+  "bytes": 1378
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/45_district.py",
+  "sha256": "87f9fbd9ac6149295e4f77dfd4584ecabc911bed91a46df4656ba282415716de",
+  "bytes": 42032
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/45_entry.py",
+  "sha256": "a5c2b7c68d6a2112cffec9e5894bff69afd3e8b91dd98c919c98245754720441",
+  "bytes": 7214
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/45_finishing.py",
+  "sha256": "c4994ef7287a09a2c5e324c1add3487319de7a2016739d6e09c4089f92b949dc",
+  "bytes": 8584
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/45_masters.py",
+  "sha256": "db03b4b5ebb2ab9e08385dd59336762b814604e318552a3d46fa0f0a4eb18fa8",
+  "bytes": 11221
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/45_valley.py",
+  "sha256": "d80752456124d353b2da7ae5075031c43e791d669eb595e43a0358ebad90e1e9",
+  "bytes": 24360
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/courses.py",
+  "sha256": "9899000e606c769e4b5ee379e73a5521ef2537d97fe5322c40442ca97fb05296",
+  "bytes": 27193
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/kiln.py",
+  "sha256": "e6934f3c13767e4f173e9d1fb5c73b089c6cc51d5ab4900d3050e144b63aced5",
+  "bytes": 11775
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/kitchen.py",
+  "sha256": "71e9640f62604aded7f9ff02abda43bf1bb746bbff84cdd3ae75128bb0ddd034",
+  "bytes": 15952
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/materials.py",
+  "sha256": "043e9ad91ba4468067c8fa1f2da33ef3e0f87fdd2b51e5c9e627a73036d40295",
+  "bytes": 6923
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/porcelain.py",
+  "sha256": "3a4dcfea8ac377cfa4fdcfb3b59ebf2ab46531b6ab0d8b11504a6bb53f03c6cc",
+  "bytes": 4920
+ },
+ {
+  "path": "jobs/45_banquetware/sources/atelier/street.py",
+  "sha256": "84d40523212076b3e0529e96a98d4fa2d247499eb4bd81574207562b3f26ac1b",
+  "bytes": 16707
+ },
+ {
+  "path": "jobs/45_banquetware/sources/checks/45_audit.py",
+  "sha256": "8ca0f26b16992f0af137bb1a28b9157c3208046144e745a2a0eac2be4ee44baf",
+  "bytes": 7901
+ },
+ {
+  "path": "jobs/45_banquetware/sources/checks/45_district_audit.py",
+  "sha256": "34b2ec780807c02f072b5a07b17849ca41ae6c964cf5ba620187ed65e73721c7",
+  "bytes": 15009
+ },
+ {
+  "path": "jobs/45_banquetware/sources/checks/45_open_masters.gd",
+  "sha256": "50de9dd153d08929d37f103d955d82ff7d997d8668ffe3f676af1cf6b11fffe3",
+  "bytes": 2905
+ },
+ {
+  "path": "jobs/45_banquetware/sources/checks/45_package.py",
+  "sha256": "a4166515edd26dde21951b6aa8ab7c26eb27ce25227d18382f4fa238ea483b02",
+  "bytes": 22060
+ },
+ {
+  "path": "jobs/45_banquetware/sources/checks/45_survey.py",
+  "sha256": "00aa14a8641105894768356b24cfca42a9d39d18ffaf1ec13d4f24aa60b0b408",
+  "bytes": 16819
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_board_0.bin",
+  "sha256": "7df59222e472ea75fc10ab7d131b9190ada0293c57e42a24bd20822b4d34f3ce",
+  "bytes": 457000
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_board_0.gltf",
+  "sha256": "3017bf3afc7319f80f03be566b42b533eed6cade30f33a77322a153e07f15875",
+  "bytes": 17401
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_board_1.bin",
+  "sha256": "222bbd0dfcbd12cdd729b9751fe8eced4b3c3e4017c80bd88e55ca3b6408218c",
+  "bytes": 248228
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_board_1.gltf",
+  "sha256": "bbc4f27ddaeed8afb40703eed7bca1a5dcc5f36d13fd684b730e6a3b831536ae",
+  "bytes": 17370
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_hands_0.bin",
+  "sha256": "a2550d985fcbdc433c8a98580aa038f1f0a98a9ac717428dfda3ccf25b931398",
+  "bytes": 111464
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_hands_0.gltf",
+  "sha256": "81be3e0970b6410c5e02573f1c8f01c03247985168dd15c051faebc6d3615f88",
+  "bytes": 11896
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_hands_1.bin",
+  "sha256": "4e9c21f73fc4708727ab90b40cc68a57491964096c4ef567f3cd41b4f5b8d884",
+  "bytes": 64732
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_hands_1.gltf",
+  "sha256": "1680dd262b470118d151d846b98227c93f7c2c66ece4659d6a2f9d6856d13ecb",
+  "bytes": 11876
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_lantern_0.bin",
+  "sha256": "7d9f68c7c4c07e49c8e31df783b73c33bc8b18daecf8e1ded36beda33de387eb",
+  "bytes": 109556
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_lantern_0.gltf",
+  "sha256": "c094d6dffb4aa5a2bc7da301e2ea02a1e11dbeee2c40f8f5f3125f70761167d4",
+  "bytes": 7607
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_lantern_1.bin",
+  "sha256": "475ee7d94b9dfe4fb6de8df588662f1625ff2043ec44e3a043769beb82eb9603",
+  "bytes": 31148
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_lantern_1.gltf",
+  "sha256": "2a25d8de702894fb5b02967b8f4243404dcc753417fcc75e35f98808f3bd6ec2",
+  "bytes": 6245
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_measure.json",
+  "sha256": "4012a13272228954aa9a9dee513e8569444dbd01388225e62859f996fe802886",
+  "bytes": 30956
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_noodles_0.bin",
+  "sha256": "4429972312b546353795f0d6f35d257c55ea0f4edfb11f5a1eccd9d71f7af229",
+  "bytes": 1368008
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_noodles_0.gltf",
+  "sha256": "4b7f5ef53efdd88ad4304e5bb4e402e4c767084b4148415a3f2114d7a2ae42e7",
+  "bytes": 20789
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_noodles_1.bin",
+  "sha256": "181d7c119f691da4a52381bff320ced2be8f488ae74a4ee781dd6d65981ef4ea",
+  "bytes": 376104
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_noodles_1.gltf",
+  "sha256": "0ccf840096931e6b38ce2a6f5781573e57bb609fedac2d43d277f264242d000d",
+  "bytes": 19312
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_stove_0.bin",
+  "sha256": "41fe2430b0c431194dcfaf48fb219cdc0c424e2bf03e6198a084a39206c2c282",
+  "bytes": 167012
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_stove_0.gltf",
+  "sha256": "cd0c3e25e3eab386981a5a338a560e45b6401ec0bab28a664e8ada3103c79a28",
+  "bytes": 11490
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_stove_1.bin",
+  "sha256": "3eb25dd154d34b9de0b36574d5a9435488f2870c7d932a02b6efa75e95d3522d",
+  "bytes": 104812
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_stove_1.gltf",
+  "sha256": "3608cf64412da1b72519183ab7a4bd80e4cc4f5a988a5c3b995de0e18a3fe6cd",
+  "bytes": 11469
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_broth_colorR.png",
+  "sha256": "148f684b7d8c56cd1151a2db193c81df45fad228a9043b1ef9d5068762badbda",
+  "bytes": 52719
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_broth_normal.png",
+  "sha256": "0fbaab6c825e7f9ed1f4a5ba072d24a91d29b4f654534a1825644999bf2f76ab",
+  "bytes": 82737
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_celadon_colorR.png",
+  "sha256": "532c51d16e574dc995abdc906083458c47e2b3c0d370ccb856eb74c84f8bb2b2",
+  "bytes": 431343
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_celadon_normal.png",
+  "sha256": "ca6bc57de381d309008ab0a2d991c80370e7e6d9a22684d23f1bbcc44d4ae959",
+  "bytes": 210176
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_clay_colorR.png",
+  "sha256": "635d1020b945d7bf19b0cefc64105e3462d3d3721f1e40039c29dae1f9b5414e",
+  "bytes": 110347
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_clay_normal.png",
+  "sha256": "00a010fbdf63488b99b4b8dd44685d6def10d016815ae2beae9cbf4cdd3ae6b2",
+  "bytes": 165954
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_cloud_colorR.png",
+  "sha256": "27a5c3c1b1f86f9a0854de09a053f2db61c01d13cd5f91129613617f99255b76",
+  "bytes": 486319
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_cloud_normal.png",
+  "sha256": "5b857f1e9877df7c61e50892fa24c577a69bcc82b55a176585f6dc33d9b5e39a",
+  "bytes": 204266
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_ember_colorR.png",
+  "sha256": "c31e1608c84bd6e6a3e572bddd83ab27681cf2038c78809250c07a65467445e2",
+  "bytes": 148578
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_ember_normal.png",
+  "sha256": "eb801fb9c5cff02dcc495cc777072e771cd2462dfdae0ee0b0212ac97917dfee",
+  "bytes": 152117
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_gold_colorR.png",
+  "sha256": "f82a2b75f39e32cffb596d990342147014b38951efcbd0dc86183eb42211b937",
+  "bytes": 109093
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_gold_normal.png",
+  "sha256": "473cf64d35296473836831be28b76351a18b768c57e91a18973317ad170ee14e",
+  "bytes": 154240
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_grain_colorR.png",
+  "sha256": "97e66f54c60bf49916e87216899a695adeb33cdb97d2f018e50f54e3a4e57565",
+  "bytes": 94809
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_grain_normal.png",
+  "sha256": "855e7efb40a1b5f6b04ee74917fbcec2c271e3f1c260cf7d95b8ec7d208577f1",
+  "bytes": 166759
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_ink_colorR.png",
+  "sha256": "1c0205112a73c0dfa482ae02a011a19b70a423907d8680bc0cd9b092d1f53ac7",
+  "bytes": 94652
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_ink_normal.png",
+  "sha256": "873c9133d80f52f37121dd66d513a51d93be0152bab26303f70a027dedc1a489",
+  "bytes": 152130
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_iron_colorR.png",
+  "sha256": "db12b2cf1dd4353d8c64265cff6d2033742607307acf059fb368206e6f88497c",
+  "bytes": 109584
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_iron_normal.png",
+  "sha256": "3a5c1c8b1c5a05c8bdb730a5bf5a923f6ff59c7d6333a2acf847f1343009fbb6",
+  "bytes": 150945
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_leaf_colorR.png",
+  "sha256": "561f26545ec8440fd7ed9809be80fd87b325f6eeea85c92da644267e2019db09",
+  "bytes": 107656
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_leaf_normal.png",
+  "sha256": "a6d06dd3b045c38ea400e43e1b9436b65dca88a03c94bf9bd4fb4feb68c78985",
+  "bytes": 83667
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_meat_colorR.png",
+  "sha256": "2e675a2cead1b537aba59e570b2b907fa101776c9790031cad00e372eeba594d",
+  "bytes": 134396
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_meat_normal.png",
+  "sha256": "9e0699ee94663264380fae5450eec984546b67db41e1992ffceb2676fa1c42d9",
+  "bytes": 73833
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_mist_colorR.png",
+  "sha256": "5ca66606dd90bdb3c3a9ca5264a3f3a59082a4d81c1d3c8bb45534405923dd22",
+  "bytes": 95437
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_mist_normal.png",
+  "sha256": "bdf636f06c11a3328203f73cb1af72e0a70e72d322bb6d8363afbaa317788765",
+  "bytes": 152072
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_moss_colorR.png",
+  "sha256": "86841755c6af776bc878c8b4eee8e195204b18533bd7bac958e4ac3b3ffcfa7a",
+  "bytes": 101091
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_moss_normal.png",
+  "sha256": "2f3c8e081216d41e993475035db1a0eff6eea7300bf23ed46e2606a4870139b0",
+  "bytes": 156011
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_paper_colorR.png",
+  "sha256": "0d50f1fa7b926dc2be3c9d16b42c4742652df587519fbd0b0c09e83168273ec0",
+  "bytes": 113025
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_paper_normal.png",
+  "sha256": "f05175087fd5ac444d110d3cb2ca762dc7db405ac9cf3eda9b5e81284e4ebe4d",
+  "bytes": 67058
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_plaster_colorR.png",
+  "sha256": "82c505143c60ba92548b64cce82f864e24d3acd5c456acbc0a22e8583938bd2f",
+  "bytes": 122973
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_plaster_normal.png",
+  "sha256": "5ab9834396c77327b6687e2e37dae16ff082da5ea736f83f42322e114b23391e",
+  "bytes": 156245
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_sear_colorR.png",
+  "sha256": "b4527610195b554bd91d2d8b6957aa20958ebaf35b565f9c5bb53aaf57f7bab8",
+  "bytes": 145131
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_sear_normal.png",
+  "sha256": "376e231119f491b21bb82722b4bdcd230bf1b842306b50cf6cb3e892ab585fea",
+  "bytes": 166667
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_silk_colorR.png",
+  "sha256": "1c26d5e0538b12cf8726898827561c2cde3e172a03b65420121bee96b1bd44af",
+  "bytes": 109190
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_silk_normal.png",
+  "sha256": "091dd184bc0f383d692bce262f3c1d0d3c0dd273b9808b6a4aff4dd763b3a13f",
+  "bytes": 66182
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_skin_colorR.png",
+  "sha256": "d2e509a101ee94fbb07df137daf0ea8d6b1844d54f06600f0ce2da2938ddcb39",
+  "bytes": 122240
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_skin_normal.png",
+  "sha256": "c9d2093b592eb4b365c4d2294c88060cdfe3d3161cb49a3810f81b2437370dc1",
+  "bytes": 166332
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_slate_colorR.png",
+  "sha256": "3e690ad9a84215f41226ecf6f4d4e8970830315964cbcdbd807492f0568146aa",
+  "bytes": 415207
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_slate_normal.png",
+  "sha256": "0de5cae4184041397ce5b3ee44a5acf6bd2b55599cccad43911b0bebe441200b",
+  "bytes": 601159
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_stone_colorR.png",
+  "sha256": "a2d79e8d96bfeee9765a70f491bd1b95294727f1c785fbddbcd5ddcf9edfa237",
+  "bytes": 422172
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_stone_normal.png",
+  "sha256": "18c3629f1068e988fb9995fd4b3bf0c91275f9b1ce674a4047c91830454bbdd7",
+  "bytes": 602779
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_syrup_colorR.png",
+  "sha256": "2004e94f33cbb16b79146863c4886a712527b3fb260a57b34f3981e0afe8261b",
+  "bytes": 52319
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_syrup_normal.png",
+  "sha256": "ca2540429c1a73b31bc5dcbca6bd1c45c2b33a2ebea63aada21b2f24fa011dae",
+  "bytes": 83725
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_tile_colorR.png",
+  "sha256": "ff9a3ccf79f729c7271a01131b3c2ec124eb6393c3d5fc142d3e5ff6dc6f0e68",
+  "bytes": 116931
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_tile_normal.png",
+  "sha256": "574e210d4a0d5bb946196f8c77a3ace66b6f79a0f2f5d9db13a8051fa10127e3",
+  "bytes": 80688
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_toast_colorR.png",
+  "sha256": "68608382e13e64d25e9aca31ec2a0efcae19707e61399c5c24aec75f9a9368f3",
+  "bytes": 147087
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_toast_normal.png",
+  "sha256": "3faa512ae29344ed39f2abd12b913c637d12b3834a4e74750b377851e3ceb5a5",
+  "bytes": 166708
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_water_colorR.png",
+  "sha256": "2b2974b4816064435827fecdb79f4ccd91e57074b95897573c2e7df30fc73839",
+  "bytes": 91506
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_water_normal.png",
+  "sha256": "8b958ff4dfc27c13ffc6240026ea3c694495e50b901dd53f3254939db4ea6efb",
+  "bytes": 83369
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_wet_colorR.png",
+  "sha256": "23288860b6b2e3789c68fff44fafe36aa509f97e04c6b62d930c9ea2e6f5430a",
+  "bytes": 51839
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_wet_normal.png",
+  "sha256": "360267166581d23e9700ac4d8de037f333d2d8f5cca4cdb1628ec09a3a3c2c08",
+  "bytes": 82581
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_wood_colorR.png",
+  "sha256": "0a1ce5319b6ac1b799a1ad1c64577ec0dabb5e608dccfc64d05a4d0724a70be3",
+  "bytes": 544407
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/textures/45_wood_normal.png",
+  "sha256": "a420b4b7fccb098854631ab6649ac0f234c2291d4b7f92834588dfcd73ed9ab5",
+  "bytes": 568902
+ }
+]

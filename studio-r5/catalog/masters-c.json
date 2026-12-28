@@ -1,0 +1,67 @@
+[
+ {
+  "path": "jobs/39_bronzespring/sources/masters/39_01_vessels.blend",
+  "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6",
+  "bytes": 4275202
+ },
+ {
+  "path": "jobs/39_bronzespring/sources/masters/39_02_bronzes.blend",
+  "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1",
+  "bytes": 11110390
+ },
+ {
+  "path": "jobs/39_bronzespring/sources/masters/39_03_courts.blend",
+  "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc",
+  "bytes": 9457327
+ },
+ {
+  "path": "jobs/39_bronzespring/sources/masters/39_04_tableland.blend",
+  "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9",
+  "bytes": 8300215
+ },
+ {
+  "path": "jobs/40_bluecloth/sources/masters/40_靛雨灯街_工坊.blend",
+  "sha256": "fd4bd95914fe1c9d6b251eb93b61c83ad446c3db16cb7b6f55196c6758d41e03",
+  "bytes": 7123390
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/masters/41_桂柱白石城.blend",
+  "sha256": "f07976110a17ac811cd739031dcfde81f2d813906d3b0c6a8b6e03c4efe964aa",
+  "bytes": 7725299
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_atelier.blend",
+  "sha256": "e86ab60101abbeb7d00dd9606cc9d0f8864052cd930b85b341bccb7a5a369768",
+  "bytes": 10601923
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_editable.blend",
+  "sha256": "33b28a37e75c18741418096a21886f51bcc4bacae70d80151c914e2b22ce33c7",
+  "bytes": 3487320
+ },
+ {
+  "path": "jobs/43_hearthwheel/sources/43_masters.blend",
+  "sha256": "3bd5124729963e3aeda94a41398161116330f0d3ac5bc1e560dedee0f41127a6",
+  "bytes": 8712743
+ },
+ {
+  "path": "jobs/44_mirrorcourt/sources/masters/44_cake.blend",
+  "sha256": "c0afae8a2af12028c8c9b9aa68bb44ba4446ca746b1328ba1312a5eac4be779b",
+  "bytes": 1447952
+ },
+ {
+  "path": "jobs/44_mirrorcourt/sources/masters/44_casement.blend",
+  "sha256": "67ad3ca8583e6aed24d648009c786de3b3c0576338c0b1a73e22f3d9f2960a7f",
+  "bytes": 1109238
+ },
+ {
+  "path": "jobs/44_mirrorcourt/sources/masters/44_pod.blend",
+  "sha256": "d452dc37e656296cacf5c101a559508643e46be9dfb8234113aada008b65e855",
+  "bytes": 1182816
+ },
+ {
+  "path": "jobs/45_banquetware/sources/masters/45_瓷宴造物台.blend",
+  "sha256": "163fda4eabb9a4feb63d1bc75c33238c4368eeccebd55bb8e5d148adc50fb807",
+  "bytes": 19352043
+ }
+]

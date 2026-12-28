@@ -1,0 +1,2237 @@
+[
+ {
+  "path": "jobs/41_cedarpiazza/licenses/41_来源与复用.md",
+  "sha256": "b8ad90332df204b5065b47e782b1e441785a9e5fceeaac2d57f6c37c7b739e33",
+  "bytes": 5401
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_bridge_fit.gd",
+  "sha256": "d749f4b0891f68195cb7e08219f6a45bd9770ea0c2832a72d1a424a2ac694275",
+  "bytes": 3174
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_camera_clearance.gd",
+  "sha256": "56223f3a4536925ede5999d655f2c6a1a9cb33e109942b1ac14864305157ad4d",
+  "bytes": 3210
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_city.json",
+  "sha256": "701ffc50f093f452a1f6bad0713762ec2b8c546d03436c5a37f25c1b3858da51",
+  "bytes": 430796
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_crafts.gd",
+  "sha256": "23b1dcb2a1710ad1e564862a2161b88d1f9d9c43d7dc1a80c7b575bfaf573177",
+  "bytes": 13457
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_earth.gdshader",
+  "sha256": "4440b5b400d4295bfae4185292d8e5b484e117348b9c8443267357dc9a7af64f",
+  "bytes": 4312
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_ground.gd",
+  "sha256": "72991829a8a3d8251f3fe84c3818f2e0df5d9581bc157af6c6fdc792f25e9a61",
+  "bytes": 4963
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_guide.gd",
+  "sha256": "f08a67b31eaf4f239fba5c068a75a6527096adbe59db6977cbf5951858e5d17f",
+  "bytes": 17215
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_handwork.gd",
+  "sha256": "936951d350a1619aa12638817936b2ef641c86b92145858cec0ac5e9894869ca",
+  "bytes": 3789
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_journey.gd",
+  "sha256": "30411a23ce400b33ad95ebf4970cd0b592235c0a69d0b11a4c36206dabbc8057",
+  "bytes": 5274
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_mesh.gd",
+  "sha256": "920cae1e22c50136031a750b79402ba71ef72ac86977009d899aeeb87482b9f9",
+  "bytes": 2786
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_module.gd",
+  "sha256": "ac63b81529dec35022ba06136494570d7eb296fc880cfd9d596a011bd5610e3b",
+  "bytes": 3798
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_music.gd",
+  "sha256": "8ab330df6dcae13d12c51745b6fe0abd77d0e75a7b28a8cf14b18212f3af80b3",
+  "bytes": 6428
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_quarters.gd",
+  "sha256": "ef4525b3248f7379366a49730fc58f266123266610bec1459770822bdfa5b864",
+  "bytes": 4011
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_rain.gd",
+  "sha256": "4f44f5cbedf9cfe2a1e437e4e41cc69feac667b4d2878df29ccff7c393f3508c",
+  "bytes": 2494
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_rain.gdshader",
+  "sha256": "c97a263a81333a4d2d2b9b634957cda40841ec9c852eae5e6c75d4b8cabec5a0",
+  "bytes": 942
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_stay.gd",
+  "sha256": "78b13ebd173f6ee56c07cac7a41b4ee36b97b9e6f4fc5ff7c2bcaeb40c8ed304",
+  "bytes": 4795
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_traveler.gd",
+  "sha256": "002587b4ee43319c26e864b30b5334a8f044157f90e2e0c82018414b6fd1b8ea",
+  "bytes": 5498
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_view.gd",
+  "sha256": "d948bab834221cfd8691075c8df5014fc00edf5bb33a8cfd6205509438856691",
+  "bytes": 6929
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_walk.gd",
+  "sha256": "36aaa39431200abf9909c6eb86718e6299b57acf0dee14d99bbadc6aeb97f995",
+  "bytes": 16016
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_walk.tscn",
+  "sha256": "e348ee65658cc7602ee51cee8f2df85db5d1bd05c031479bcb37564b7b36ae18",
+  "bytes": 2188
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/41_way.gd",
+  "sha256": "84e148fe74b9b53e666c48e757d3ef1bcb33d0126850496d09b9dcae145557d0",
+  "bytes": 5345
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/materials/41_earth.p41",
+  "sha256": "773c280dad76ca1cba3d10f535de624cd0aadb93aa954fcbe94027a88fb8ef07",
+  "bytes": 4027016
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/materials/41_relief.p41",
+  "sha256": "e9522458864b976276307998369ed28f512a91ca7485c5990c103198571645b2",
+  "bytes": 7187432
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_bag.m41",
+  "sha256": "60ee9b118f9017566a1f45b78adce550cab60d85047a4e982953822689c591e9",
+  "bytes": 5332
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_base.m41",
+  "sha256": "caa4e47d898b581cf7881105aa7a84bf91858a309516e8285a449800e0640a59",
+  "bytes": 70856
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_basin0.m41",
+  "sha256": "777fd1459dd0f061f5c762fb63d39f129f5fe26b98826503191c800a988ac61c",
+  "bytes": 42489
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_basin1.m41",
+  "sha256": "0feb3147de300f3f92fab11caa46020f525ca38f81ac826942bd789c4d44108a",
+  "bytes": 42622
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_basin2.m41",
+  "sha256": "26d61288b5c40846a2d879a6b9400fd9b525be3e3e2d6e34ac2202ac7cdb1e7f",
+  "bytes": 42542
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_basin3.m41",
+  "sha256": "2e22a54be954224fc5bb2228cc801cfa622ba6ca4ebb66926b24efc555aa17f6",
+  "bytes": 42549
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_basin4.m41",
+  "sha256": "715d9586981aaafbe8e7c834c4e3104b92d516843faf84870fa6583e41fc8b29",
+  "bytes": 42790
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_bread.m41",
+  "sha256": "d502d4083bd3968757489663fcd73b614a7c591c7c260c1a0f7bb2be8866160b",
+  "bytes": 15171
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_bread_lo.m41",
+  "sha256": "0b5e35a1317fcf7998e24b0c8d67f0ee6e8086dae01332cb26b99173a0480e9f",
+  "bytes": 8790
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_bush.m41",
+  "sha256": "b37be84f0ad6909ae8a8366b4c5c6b2fbcd071ec6dea32e09093c10bff7f8af9",
+  "bytes": 59449
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_bush_lo.m41",
+  "sha256": "aa8defb898e170e8e4b07871ab83618833280e3d4f802e3bff9a49196192c3d9",
+  "bytes": 21030
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_column.m41",
+  "sha256": "3bc8777305aaff4c7c7acca98f0cac97e8ee851c423da825457acbd095da8514",
+  "bytes": 48959
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_column_lo.m41",
+  "sha256": "a641fb32d32c2187e53d5793b8f1d38874ae0669a69341d85208a0a32d24adc2",
+  "bytes": 6269
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_01.m41",
+  "sha256": "79157329ee2cc2e9e484570a9f17494213ec114934aab857248549ecdd53655e",
+  "bytes": 217080
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_01_lo.m41",
+  "sha256": "aab837de2101bb3448169d6fd0665dfa5c7696d04e39634a4c4b5669f54fb405",
+  "bytes": 46367
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_02.m41",
+  "sha256": "cb0095419c70a91863b0fb7a9de898afb0a8efa857fccf445d88841e6d9ddcac",
+  "bytes": 252076
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_02_lo.m41",
+  "sha256": "9c2c5aa1004cea8d90d16c32b4225d9c98204a61531cf31230f7d90bedc43b5e",
+  "bytes": 41942
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_03.m41",
+  "sha256": "85978f96c2102ffbbdd732527713118846cc1d464a29dc1742dd1abfcbff2a85",
+  "bytes": 186892
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_03_lo.m41",
+  "sha256": "ea2629992f3702d0da3cc3f6c4901d163406d8dc1a72083b299842ffac32cf9c",
+  "bytes": 28361
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_04.m41",
+  "sha256": "378076e8f9f15f644449e02a58309d445b4637a36b2c6b27a772cd2423d969d7",
+  "bytes": 183130
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_04_lo.m41",
+  "sha256": "22d9bbab2d0b13430b861c26222c953478b670ff178dc0b13f9fe6bd376d718a",
+  "bytes": 30605
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_05.m41",
+  "sha256": "11d3ef3464cac340c5ca0144059334154d40f6f2cebc3c70cdd0cbbf3e47f245",
+  "bytes": 383338
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_05_lo.m41",
+  "sha256": "b1e59ac9c4ae25746a26b4db4f59bff7b7e3885ee269aabbe210cc226ff352fb",
+  "bytes": 59991
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_06.m41",
+  "sha256": "f18b6ee19b59f8a5a081b109c25e603f90d2e88ad62447d8d7447b6307d85058",
+  "bytes": 195935
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_06_lo.m41",
+  "sha256": "2082a771876173021aeb519f38007d892c7636f2e0d6b38f44780d52d9c708dc",
+  "bytes": 43227
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_07.m41",
+  "sha256": "b49560f107107eb7aa362af6944c86557fca533209f9eedb6dc47ab148114090",
+  "bytes": 372235
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_07_lo.m41",
+  "sha256": "f9dd5206dd365a387a7937e2c7e6aeaa4650a98499df783c220cc2e69368a1d6",
+  "bytes": 65529
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_08.m41",
+  "sha256": "b9c594e7c2c499c442240f242be9e5939bbedef66c8f647150d1d7c74ee23b45",
+  "bytes": 241627
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_08_lo.m41",
+  "sha256": "6aa3ee9bf72a2b0f35d896b1633803735af3d8ffb241409468276ae04592ff77",
+  "bytes": 54958
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_09.m41",
+  "sha256": "5743f46f7f383811c4d8a330f8b3f3bd69918e25690c2d6d37db1127aa15cdf7",
+  "bytes": 378052
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_09_lo.m41",
+  "sha256": "35f3a5912b241a3348ab1e248ab4bacebbeaefffc3986beaf2f03eb69da2f4d2",
+  "bytes": 60041
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_10.m41",
+  "sha256": "b254086a3692a8831b808959ce587d121febc0094be7efc1a4e8502467688b1a",
+  "bytes": 166195
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_10_lo.m41",
+  "sha256": "29a7cac5c39d75ce925efae326266986823c6fd33affb6d548d0031a7794569d",
+  "bytes": 26414
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_11.m41",
+  "sha256": "3639920305fedcbcad19e895a74d413b1906c20e265606cbdba9909fbe7faaa9",
+  "bytes": 193296
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_11_lo.m41",
+  "sha256": "ea85da223d2d891cfb06bae01310a0f5283dde69e6ea0b41b03256f78acf7cac",
+  "bytes": 24584
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_12.m41",
+  "sha256": "0ee2d57d68d82c29bc0974315e440ed75000161a20e83ab6cb80fdb0cfa27934",
+  "bytes": 144241
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_12_lo.m41",
+  "sha256": "15f14513f89562487afe88aaf33650ed587d6ed1bc01442dbb04df6750f57f83",
+  "bytes": 18713
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_13.m41",
+  "sha256": "969e4385c391ca75ae0d6cc3aecdee4e6b3db607a8a32144ba522a6857166d98",
+  "bytes": 137432
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_13_lo.m41",
+  "sha256": "4e661f7267e571a39faeddbcd49e50892567af97ccf69414bd96d6de1bfe0af0",
+  "bytes": 21082
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_14.m41",
+  "sha256": "f5664ec4bd756dc8a5b47a0b0704962b52815dd8d88f2436241da5bd23e131b0",
+  "bytes": 116824
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_14_lo.m41",
+  "sha256": "b496cc4b6ea7a181e444ae457937401b392036926fc40f3d8d5e35e17206e039",
+  "bytes": 15575
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_15.m41",
+  "sha256": "b2dcc58900dced1f75398fa43b26f70d28fb63f9a73f1edf92e02738cfb2f73a",
+  "bytes": 126316
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_15_lo.m41",
+  "sha256": "5c5ec86e2e530ce03e3b74ac47e5a21998c5a8efd07579002ba418dcd8827083",
+  "bytes": 10218
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_16.m41",
+  "sha256": "b162d8473bec079bbfa9035af3ea4eb1254949ce816380715c741ffb698faf3b",
+  "bytes": 142878
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_16_lo.m41",
+  "sha256": "3b8eeab8e215f5874cc2f199cf4d083b3dacbc7977c3b7e1bd07d1a821fb96e8",
+  "bytes": 11646
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_17.m41",
+  "sha256": "65c6f541d1365a225b5bd06108785bc0204a4a762dd7557cef50dad89d548041",
+  "bytes": 149016
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_17_lo.m41",
+  "sha256": "35e0c248bd299d945fa1fdb546e5ebab5518cf5995e487bea0e636164abe5f33",
+  "bytes": 14360
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_18.m41",
+  "sha256": "fe9f3841874306795a5f25d362c8f99f272c44a19578e8d2b16d6ca757eb9b56",
+  "bytes": 146296
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_18_lo.m41",
+  "sha256": "a87a3c0032e1fe3d42e494a5db7581e0f005bfc5e811872eab9c137398e19896",
+  "bytes": 14626
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_19.m41",
+  "sha256": "f43833b7f66ab43b8f645fc996a89074e20d9c5a31678204c90250832ef83d33",
+  "bytes": 144071
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_19_lo.m41",
+  "sha256": "781bf03bc3e3dcda06f3e9063cfcc4461c6673134552677319cd53853a47c28b",
+  "bytes": 10271
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_20.m41",
+  "sha256": "d910846bbd97baaf13eb9ae1270cb35ccd0974a1d97eae6a5e7fb8abcf80cba4",
+  "bytes": 117433
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_20_lo.m41",
+  "sha256": "faa547cbbdaa3cb2e07c2b984586caf55c9904a4351a07c271400d840c3d09d0",
+  "bytes": 15391
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_21.m41",
+  "sha256": "7b623c93e77cbdfff1359e99107aa4eda776da577dadeb26944e6ad23e9ab93f",
+  "bytes": 126865
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_21_lo.m41",
+  "sha256": "c0f0abb997ae1890df032ce8caaef29f1a23f1b7bbdd592d7a0d2408f41099bf",
+  "bytes": 21223
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_22.m41",
+  "sha256": "aaf1260fe5a9ae66df7cee60294790f081dbf0356962c7fe2feb9a293cd60b54",
+  "bytes": 143121
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_22_lo.m41",
+  "sha256": "78cf3e98b4be5394c543292190c30141bd9db674899834cbf83469b77557fc0a",
+  "bytes": 16311
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_23.m41",
+  "sha256": "4ab9ad312c044a42babd9322028c0d485a0f46020691650af0e8491b00297b2c",
+  "bytes": 135443
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_23_lo.m41",
+  "sha256": "6b8c4334199be71f047ea81cea0246d02f63d89b23313b39ddf3741e18013e22",
+  "bytes": 11833
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_24.m41",
+  "sha256": "8c83988cefd73973aca2bf2abc6853ffaa8d091d309e3136e7c6ea63f2388daa",
+  "bytes": 160044
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_24_lo.m41",
+  "sha256": "49a5396e3a45d926cb65f0416db49f2c3a2609ec461a4bbbbb8f796ca5b5e2e4",
+  "bytes": 11626
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_25.m41",
+  "sha256": "c99752fa334e3afda1f41e4644360380b5531d4f68b57db4e41a8098a130110f",
+  "bytes": 142591
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_25_lo.m41",
+  "sha256": "3138ed3d8afa8c7bca85332fbf2da9ccf3a7ca220586ff6525bad6193207c456",
+  "bytes": 17998
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_26.m41",
+  "sha256": "35e1b3f478e02cd82b5a1df98911fc73b0262f623d115b57d23f548ec63d0128",
+  "bytes": 141679
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_26_lo.m41",
+  "sha256": "8bafd7f16daa533e17b49545d42912148cda5c438a52359d6bd33e3dc4812a13",
+  "bytes": 11791
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_27.m41",
+  "sha256": "469ece9fb8cef20dc591f9eb48ad0553a16d5731a3ad9a1ee7b950d7daf0fac1",
+  "bytes": 127789
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_27_lo.m41",
+  "sha256": "5503f2d244b2b453ff948f53cab7c52311e903b78d248646e8b9ed2377e3f066",
+  "bytes": 22497
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_28.m41",
+  "sha256": "967d7069af1b7531210e6219e74d8d7e0e33ef6f4def370001dd19f08683c987",
+  "bytes": 156385
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_court_28_lo.m41",
+  "sha256": "7f28427125e0a5699bc509e35e66b16a3370899913c23cbbc14aac0c71ce698a",
+  "bytes": 11502
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_crumb.m41",
+  "sha256": "6931d1ca241033ed27e8e466119ec2943a5fe0968fd7391f42ea63b6fbc7b3e2",
+  "bytes": 1474
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_cypress.m41",
+  "sha256": "3563ae804f0f2331462c314a539c311ede4942c0a2a0b2774a622c750a0b23d8",
+  "bytes": 57422
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_cypress_lo.m41",
+  "sha256": "cd7dac28ada2cc1336bf61f5383eaadbb0a38d7210cdc11e4b1e1bd209fc11ea",
+  "bytes": 17871
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_grinder.m41",
+  "sha256": "3ae7de09920f4c4df55f578c3015d92f0c5d4a6e877b7f64636381a4ed1969df",
+  "bytes": 22381
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_grinder_lo.m41",
+  "sha256": "1d69e7c1d929bd66fae781a922ebf261f94805f3c068b9fe5040d5b5456f1dd2",
+  "bytes": 15280
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_hall.m41",
+  "sha256": "26a7e5949068f1a309b9be1c342380d91b12126de478c2e69d11754eb13d4d77",
+  "bytes": 451754
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_hall_lo.m41",
+  "sha256": "bd18d0fe9b9ec9049853d4e10b57f6eaecc555d65059883defe5c38230568ecf",
+  "bytes": 59867
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_jug.m41",
+  "sha256": "374fea906f0d0c75d9bf9eda90d39d466a22f2cbf15bcdee3ed04de16cfbc1d0",
+  "bytes": 20411
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_jug_lo.m41",
+  "sha256": "4f5c0921faa40161e7e571a385d45626a2a619aea8534bcb03cbc020213375ea",
+  "bytes": 4066
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_lantern.m41",
+  "sha256": "12bcb02ced41a0636ff2b6f59435db978b4ffbd84485a9f0f3484b6880d87d44",
+  "bytes": 7579
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_lantern_lo.m41",
+  "sha256": "d97a2b1a2f9c97ecf9c8799056d7e6a6fc55a114cd2c158b215ccd57782a6dc7",
+  "bytes": 5826
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_last_cord.m41",
+  "sha256": "0b55ebe7854061b3656fa2d36badf49aef657ee7a43457312eb54298b7538a58",
+  "bytes": 20036
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_laurel.m41",
+  "sha256": "732bcd6964f73df5e7aa695b501790bc33536cae36cc49df07f94b7827929476",
+  "bytes": 346816
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_laurel_lo.m41",
+  "sha256": "fe328d15b335117c8182d6a9130068822224d0cf353d5a5ec8fe961de81ba805",
+  "bytes": 46993
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_market.m41",
+  "sha256": "42410909e3bb49946bf079d20db76c89c865400ec3a917ab1aba53a66c69d398",
+  "bytes": 65623
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_marks.m41",
+  "sha256": "2f44df87c3e71b2e20f70b4594011ee5456a014061ceb9df27f529db57462587",
+  "bytes": 56364
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_mill_runner.m41",
+  "sha256": "1cf5a019a01010545aeabdb33713d17652ec6cab850891ae1e67d007bb4df71e",
+  "bytes": 8945
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_olive.m41",
+  "sha256": "8de858fe8819dbd09c76176117033ebb8759db5fa02d9b61a620b0baf44a6788",
+  "bytes": 258102
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_olive_lo.m41",
+  "sha256": "7972f782b5cc89398fd2ae9581771dd189625f5af9619ad61fc1dce8902528cc",
+  "bytes": 47049
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_orchard_edges.m41",
+  "sha256": "a7146b36fd4b14f66ca30d75aa529608c489c78b06722375b8e61c0f721fd527",
+  "bytes": 837136
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_oven.m41",
+  "sha256": "d445413587045a869488dd6d9abf6b2e9845052234748fc2f5fde6251bd6f18d",
+  "bytes": 56673
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_oven_lo.m41",
+  "sha256": "2e7b6cdb4c065610f8db830ff6277591754393b71d37c9fc85f0c29e01b7959f",
+  "bytes": 21812
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_paving.m41",
+  "sha256": "77da5b09191c8edbb5e87a666022248c6c94056d7d5e12e611672c8097c08005",
+  "bytes": 381503
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_0.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_1.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_2.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_3.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_4.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_5.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_6.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_0_7.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_0.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_1.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_2.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_3.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_4.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_5.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_6.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_1_7.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_0.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_1.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_2.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_3.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_4.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_5.m41",
+  "sha256": "8b117575ed8d60fee4b3de7e42527f153ff3d6907f567d32971237eb45d3ec27",
+  "bytes": 330
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_6.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_2_7.m41",
+  "sha256": "4b372effa9f884dce6b0e343874a5b1a494e642e1a4506056da190e710b1342e",
+  "bytes": 100
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_0.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_1.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_2.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_3.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_4.m41",
+  "sha256": "8a726da5db2d5e2edad135b757dd850233d71756d3cab4dd96fa158271efba8c",
+  "bytes": 310
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_5.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_6.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_perimeter_3_7.m41",
+  "sha256": "1701cc86bb73e947ce5ebf973d8964d441a189ba0fa9ffc57ca5993f0ca37419",
+  "bytes": 98
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_podium.m41",
+  "sha256": "22cc5d1dc940fbf8f8df186792fda58f25827f856582003a86d733f21838cc25",
+  "bytes": 57780
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_portico.m41",
+  "sha256": "9b8019e431593a3d6492bb3199976731d466615f394a79c99e464ef6cc8f3c47",
+  "bytes": 168737
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_portico_lo.m41",
+  "sha256": "14369e27238a82ffdcf10445697f1c3ddc38db358a0afaf35cc7345300395894",
+  "bytes": 14254
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east0.m41",
+  "sha256": "a77753ed573b72e6b28cda571da8993110e2c45f70345e2894422d2cea379b70",
+  "bytes": 44474
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east1.m41",
+  "sha256": "74964a3af6226dcb1161c43ef81b2374e08303f99cb72094532914ebb1f01a7a",
+  "bytes": 36508
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east10.m41",
+  "sha256": "b70e87e6ffc8bbfac916bdce88f604ebf6b444108fa03455b038138bbc218710",
+  "bytes": 89736
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east11.m41",
+  "sha256": "fd8b6530bf16c2591be6b7ddc3fb21c6711657f3305f5bcf6d2472bf23623255",
+  "bytes": 97683
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east12.m41",
+  "sha256": "ecea182f22b66338d47917a11028e7f2b0e8fb50d0e84453f84200f9170c0d76",
+  "bytes": 80896
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east13.m41",
+  "sha256": "0b0c0638e349b6ee40c692ca49df8e0f940cfe2047a1cf66f8ee98cd2b8ff62f",
+  "bytes": 119355
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east14.m41",
+  "sha256": "fb6a3b535dcae1d70a29345b20b0e27bae45856c9ba87afbd5110539cf724b83",
+  "bytes": 73179
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east15.m41",
+  "sha256": "9f349549212bd76837cf987d8a1bebc2005baf88e53969c6c6b8e32a0c972233",
+  "bytes": 94199
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east16.m41",
+  "sha256": "9916d5a71fc0eb2ed2990e579819e16853593b487695e05de5ce15c6b10b9816",
+  "bytes": 89942
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east17.m41",
+  "sha256": "5ef8e07229c556d3040b36b6965954cf0292005874cdb4287e6bddcce4d46a95",
+  "bytes": 61834
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east18.m41",
+  "sha256": "18020911024ebb8405f06c101246f91784c6ebc44f513df18249640ce75f3cda",
+  "bytes": 120251
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east19.m41",
+  "sha256": "efb76758009c5f20e61768b4986c8987576bb12b0b8942ec4a8ccf5c0d2403cd",
+  "bytes": 420
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east2.m41",
+  "sha256": "cbf8caf7126b85693d430062f6f564cd1f85b04446db76bd12de02fddd910539",
+  "bytes": 3129
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east20.m41",
+  "sha256": "dd009a7e6a755d0199f7839c733f71107655337930e75f6f35f8196a1729f5ae",
+  "bytes": 730
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east3.m41",
+  "sha256": "4c18ac03ab96a119355979d8adc7a182f23e58286140c039ec97ef66fe329de0",
+  "bytes": 345
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east4.m41",
+  "sha256": "389b26864673677d39d66cdbb95e6d4fb5124b9c203698cdab0dbfa8b33a1463",
+  "bytes": 6682
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east5.m41",
+  "sha256": "97992417d8ebca28e4d93f55671e8d0baa8232287a1cdc8bf947a63fa6e4e39b",
+  "bytes": 62473
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east6.m41",
+  "sha256": "3c9d9a698b8164952bc73736e5e9e3e02e4cd0c4ba1267d80b2d3d629f2c1680",
+  "bytes": 45457
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east7.m41",
+  "sha256": "b422a75758927ea3d04110ad7590315593bb83b263d617e7c3246ed26b360c0a",
+  "bytes": 5858
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east8.m41",
+  "sha256": "82578c9f08fb6196f0586156d0f070ee1e898313ecb81c9f45e46acc21219b6b",
+  "bytes": 6002
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_east9.m41",
+  "sha256": "011d6ffac5475908140ed28eaff947970684a636b85619736e3b51266d5d110b",
+  "bytes": 80357
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north0.m41",
+  "sha256": "ac9be1ef35934ed9761fe451847fc054e7f2f0e814ae1061c7e4b05a127ab955",
+  "bytes": 12622
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north1.m41",
+  "sha256": "8958ff4c53da02d329a5e7efded58c066c0cff969d3442fbfe3c42115cc98baa",
+  "bytes": 43823
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north10.m41",
+  "sha256": "48db5bc50430959790182d23a6e1d13abc862c366ec4026a60955532e1bbc455",
+  "bytes": 5875
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north11.m41",
+  "sha256": "46c4b95ceb08275dde6b6549c339331ad2bcd34400a814385ba96486cb58bee6",
+  "bytes": 85373
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north12.m41",
+  "sha256": "1f0cdfec0db77a5f5f2b3e5b0527160a1ddda4223a5085f1153357fadfd43b8e",
+  "bytes": 92480
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north13.m41",
+  "sha256": "40befe7676933f0b7a1ccfa6a1c8d682060c4250a0dc524ef5b7dc713bdc2666",
+  "bytes": 98699
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north14.m41",
+  "sha256": "270dfb5e4ce9919ef94314e02ba34ba726392b502724add5286ec4479a41ced5",
+  "bytes": 99115
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north15.m41",
+  "sha256": "303321244de6c482d818eebeceb23a047dbc9673f3269b8ddb1ae3d92648b1e1",
+  "bytes": 154258
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north16.m41",
+  "sha256": "41ef4e94f3fc7483769fcbae40771a41e753e2a8332ab1f1c75ba4ea42ab4df0",
+  "bytes": 71952
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north17.m41",
+  "sha256": "19b7ab1adf5349b084572f3922d873e04fce2d421fe0126e787aa706b19d9fc3",
+  "bytes": 81985
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north18.m41",
+  "sha256": "cc49e71de2fdfd4d1d6481550d027a8e7be48c6461129d487c18250ade72472e",
+  "bytes": 360
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north19.m41",
+  "sha256": "e42c647c8e7f914a0b6a608b82bd30bff9c91dcadb06e83b1f8cfbe3505b2fd4",
+  "bytes": 703
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north2.m41",
+  "sha256": "301ef78afe0cbba6ef8e020da8af699d8383dd5d5c529c9b7f30b05209629dd0",
+  "bytes": 3228
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north3.m41",
+  "sha256": "9ce77ac9e3bbb162b07a8bdc3e8fe86d8cfbc9665c58e609a518cc9df5e3af00",
+  "bytes": 300
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north4.m41",
+  "sha256": "bd3b3c674b0ce90e742dc033643c5976c4008a2ffee0bc0d5ecce640f3f41355",
+  "bytes": 6535
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north5.m41",
+  "sha256": "8892e8c40ca355646fc534dc63eac5535d8e17827bd9894a45604b2811e66294",
+  "bytes": 57701
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north6.m41",
+  "sha256": "db5621157c825d06e9e43ae1c9a3b1b54a2520f236c0eec351e8c0769e13792a",
+  "bytes": 73446
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north7.m41",
+  "sha256": "68b2ca72da533b86890dd4b9101df3903d560bd23da3bf443254d742ee6f70d4",
+  "bytes": 120525
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north8.m41",
+  "sha256": "4d363d9a74f2eb3359b6e89c4a69547a2368eabe9084f8f733381a74ffc82717",
+  "bytes": 69400
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_north9.m41",
+  "sha256": "be8dc7ef4a8c0b8d7cb1111286ab4b61b278d8b5c89e9b5a1db22b536d2c1eb0",
+  "bytes": 5978
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_orchard0.m41",
+  "sha256": "aa471fd4fdb97e153e19818fdce890648ceea0c634cb31d5b380fc8e2aedfd53",
+  "bytes": 5872
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_orchard1.m41",
+  "sha256": "f9f42e6366aa0f3fba15d3fb3e2b755dc27d99f7780e8124c504b8ff2fc052f7",
+  "bytes": 64945
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_orchard2.m41",
+  "sha256": "cee58c6da83a69b96d2eebbcc0348413675a9261d27f15ab94747332bb3ffa7b",
+  "bytes": 62486
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_orchard3.m41",
+  "sha256": "c31ebf6f0ea86c850629103ee4ad0bf8dee13e61dc31f1c7c221cc0e1e6e0aee",
+  "bytes": 48814
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_orchard4.m41",
+  "sha256": "0a4bdaf7349d295dea4ae629e2f48a791777bba73a5991dce82e61159248e247",
+  "bytes": 5823
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring0.m41",
+  "sha256": "9ef404ffd5ea43d54374f8238597c3315b4b3a06cfafa88fdf7f2416e1e855e4",
+  "bytes": 5787
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring1.m41",
+  "sha256": "2ef11329b4938797378ea95b0e694d5a27310a5977abae7524b61b0d9faffd53",
+  "bytes": 107158
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring10.m41",
+  "sha256": "08e26da8d64df4f6e26a04ca5954f29b12562b6e42315ee820b0c4970c2d6e1d",
+  "bytes": 69282
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring11.m41",
+  "sha256": "0192aefc1b124948d6332798ed09df27e3c314f13393efcd45268197851825ff",
+  "bytes": 5844
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring2.m41",
+  "sha256": "bc0609db42c3003559d274aab678b37841ac176ef087b87c1c890ae9d058c54b",
+  "bytes": 85409
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring3.m41",
+  "sha256": "27da283d363d153741448e96822b91c550f3a8fe35ddab5983a9035870a644a0",
+  "bytes": 5984
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring4.m41",
+  "sha256": "a0ca73bca70001c0c9f331870ca9efd600bb864f7b20afa161c8c7bbbdaa578e",
+  "bytes": 5933
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring5.m41",
+  "sha256": "9201fab932c032364c560a7767a34b57206994c976dcc2a8b47d2d8afa236f2a",
+  "bytes": 89863
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring6.m41",
+  "sha256": "3cda6b51028df3ed3a1dc7b391b1fb81e5e35ea06313b8cd03c76d4aa57ee31d",
+  "bytes": 90027
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring7.m41",
+  "sha256": "1cc95533c79b1090eb060d046dbd323966406a4a7dcbfe027d75a4dcb4c078c9",
+  "bytes": 98043
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring8.m41",
+  "sha256": "4585e85969e8aae9c3a9d9408ba0f5ab96b4d4b07bff54765d069d4dbe9d9971",
+  "bytes": 90081
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_spring9.m41",
+  "sha256": "6afa7170e4f027beae6bc1dd80c483326d8598e8c260f5fb8a653a2cdecb9f93",
+  "bytes": 72102
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley0.m41",
+  "sha256": "91eb89ee8e798e47861d471585f6093f9e923d576d13ef47b2ec3befaf79b274",
+  "bytes": 5961
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley1.m41",
+  "sha256": "7121e7c4ce745453bde2fc90e85e1937b666ae69873ab1388ae37b5732af9f5e",
+  "bytes": 38803
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley10.m41",
+  "sha256": "9782166e368f0a7ae223143d6990ad7412f9bd1bb93228bfc8f2d0016e58db0b",
+  "bytes": 106968
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley11.m41",
+  "sha256": "63b2f389998fa2b0d9aab4eca45dbd62281ce4566f44de9b155acd1b2d3a53df",
+  "bytes": 113057
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley12.m41",
+  "sha256": "0d71c99653bf1e4b31e88447e2de88f42e977c48fdea3464eba3575b235869f0",
+  "bytes": 88853
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley13.m41",
+  "sha256": "66ec1e2dd7879e70c578a7e040effb4f0582f74a034df60f1f03ed1bb3db0fa8",
+  "bytes": 73068
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley14.m41",
+  "sha256": "d31ce601252026475c191ee72e0a1deddc79524d2e1396121395a83a2166d00e",
+  "bytes": 83119
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley15.m41",
+  "sha256": "d105471e8c0edb847e3318df41abcec2d89488d50577a141f2e52acfefc03735",
+  "bytes": 89004
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley16.m41",
+  "sha256": "c53417d724d32c151214dfff4c2cbbc9f08797ef169cc1ea3fd76e9318796872",
+  "bytes": 80695
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley17.m41",
+  "sha256": "212ca7e191e4fb6c8758474562e9f33e12fb6b72569dc9a9a8b20285e865c390",
+  "bytes": 45806
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley18.m41",
+  "sha256": "7d23b6f196f996e516c15d06c80f2b78555df35c10b9fb191e9d4f4a0cb5bf47",
+  "bytes": 39784
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley19.m41",
+  "sha256": "f8e1a392ff4e2491403468c555d02691925b7e13e16f5e81e4fa5832a82f8f82",
+  "bytes": 3041
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley2.m41",
+  "sha256": "5160dd7ab3bb29c6731a63a3956412a4dae6b6861a6d854ac77f762eb195f9e6",
+  "bytes": 72935
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley3.m41",
+  "sha256": "075edc4c65c072ac09a78355a4a3c021df2567397580c9b7b13127da64ad1b7c",
+  "bytes": 76845
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley4.m41",
+  "sha256": "483d2caf754dacd32514834c2756ba54d691069903a8152e3c7a47de14ecaf23",
+  "bytes": 62221
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley5.m41",
+  "sha256": "42e016d6c39a06ac43d51feb71fb4aeb399e439b09e8b90082dd0cc79fcd497e",
+  "bytes": 115639
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley6.m41",
+  "sha256": "b895b8d75c355c35b60c1eeb5286ab8775a237e610cc43cce5468a293b99c93c",
+  "bytes": 64739
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley7.m41",
+  "sha256": "1530e54ea388b003f2483b532d04628b4f4163694b3be084d8a8f34ec2f24f26",
+  "bytes": 5563
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley8.m41",
+  "sha256": "4cb1273db8478531c612a636b65c477b665202d6cef2bdf894604a98bae89b4d",
+  "bytes": 5902
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_road_valley9.m41",
+  "sha256": "e32701b7d231ca5667437ea9d2338c12d6c837d3e9859b0f0ee2187788bea028",
+  "bytes": 65251
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_rock0.m41",
+  "sha256": "18b32d9e347be2726a63b36f1c05c04188db4e8094cf5bea82bcc71ee0967c2d",
+  "bytes": 9859
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_rock1.m41",
+  "sha256": "26d80d2d78d2742f8c57aa4ab53cb99da686de976acc4728337f4a35073547e2",
+  "bytes": 9880
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_rock2.m41",
+  "sha256": "924829728b11bc191773f052d270cafe18cc701b3cd290a010becf4b9162fc25",
+  "bytes": 9922
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_rock3.m41",
+  "sha256": "0e81fb673400592a951eb12585e954a5009cab7c978da6c3540a9d3295466a6a",
+  "bytes": 9955
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_rock4.m41",
+  "sha256": "010faa76038b5c96f63c37d8692cc2554c95379bf68aad8fa40d0a1c0dbd8126",
+  "bytes": 9957
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_seam_D36_41.m41",
+  "sha256": "5b65953c22086353a4eb7cd1618a96f695e0cec5e12cc4b3b7703ca1e3c1434b",
+  "bytes": 373
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_seam_D41_42.m41",
+  "sha256": "d3007e0f43ad2d397a24d23ca4fc5a2317623862f012ec80b8b34f7c42a8eaf2",
+  "bytes": 359
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_sink.m41",
+  "sha256": "005547cf4c3cd0db35344d83719e1de05911182ad85b724d0d5f1286b73e78ec",
+  "bytes": 2429
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_stall.m41",
+  "sha256": "55fc795a2a8a50c971d3a74df04b20bea9ea919a380bf70397b062aef45b7c03",
+  "bytes": 115690
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_stall_lo.m41",
+  "sha256": "ce3c7192a7c602b5497d2be919f0488d53c274925043319e04dbe49db04fcc74",
+  "bytes": 36207
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_supper.m41",
+  "sha256": "4021cd16c7ed63ffc289d003ecf012405461b68fb6c460a68f6d80ada0dd08f6",
+  "bytes": 17116
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_table.m41",
+  "sha256": "8ae31fd5b90ea8778a1bc7a3271b01b5c3a426d23584a2488495f1728a130e82",
+  "bytes": 13999
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_table_lo.m41",
+  "sha256": "491fd8aabd8b38025f85902e950387b9fecfd9a6f6b5c132242d42953bf30d8c",
+  "bytes": 4743
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_theater.m41",
+  "sha256": "5be9545c5fd7f5ee24c7cd462cf1c591fc54fe6237c547f6bf4b37082c239d3b",
+  "bytes": 144620
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_theater_lo.m41",
+  "sha256": "60485e8d160d26c4995cd159d187914448b94bccbe649b14a0c60167fa2ba09b",
+  "bytes": 58207
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_waterway_east.m41",
+  "sha256": "a0e152e4589391a2b9bdd45ef234d2422514b3b499ce6c3e9fcdc4ebc8afae2e",
+  "bytes": 261670
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_waterway_east_lo.m41",
+  "sha256": "fb7caa9cd8ca9e5f2651326fb369cf96b651eed2c8fd0b74d04b303ab9b2b609",
+  "bytes": 25702
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_waterway_north.m41",
+  "sha256": "53055f7d2777bdf06c1fa2967ce0d12cd63e7a0733ac3b0a88045378609110ad",
+  "bytes": 261443
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_waterway_north_lo.m41",
+  "sha256": "2ee5f6721ba9b1ff102570d83e477db223c016527b49ed634abe0f13f12dfa2f",
+  "bytes": 25464
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_wheel.m41",
+  "sha256": "0078bbfe1e04c2198b84669ea55a4fab5f195ff96acd57c949b25af4cf639fc1",
+  "bytes": 40123
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/meshes/41_wheel_lo.m41",
+  "sha256": "25a2863ef0ffc5cfad61a91649dfc4b19e7165dc10b35fc5ae15215f4c30bdf3",
+  "bytes": 16093
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/module.tscn",
+  "sha256": "a177c6a243250668fa2ac778bcfd5802d04f8bc59b9c0b283636f367c3237388",
+  "bytes": 659
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_baked.s41",
+  "sha256": "68fd727015476cb4b4dadc40cb623ffdb8a527e6a9d808dd48a381240d17a78f",
+  "bytes": 54728
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_bell.s41",
+  "sha256": "6fa1e8feab9390a79f612190694ab971f608354c836f50fa415d73e7ad9284af",
+  "bytes": 92654
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_cloth.s41",
+  "sha256": "b83f979d51b2044081326f125d779c8b4d181c57743a1c7bfd32e9b25612cd59",
+  "bytes": 22536
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_coin.s41",
+  "sha256": "5145882b4f2354c6f3ef275087c6f5b46f80e4d322a7e0a55a113022231d4434",
+  "bytes": 32238
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_fan.s41",
+  "sha256": "2473a7b40b1bd2680ad18a437d4fc6a6536b2d7ff2fae436ead0fb43d001150c",
+  "bytes": 19448
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_grain.s41",
+  "sha256": "b238c360d6830a2ce3697344d0a68e80ff5b1b852132b02e9d7d93d077cc58e2",
+  "bytes": 26064
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_grind.s41",
+  "sha256": "5370bcb50ca3c59e77ac4f86708d84818b29e2eba0f2ddb876097785d1c6c8c0",
+  "bytes": 62666
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_heel.s41",
+  "sha256": "0ded0be7dda92542aaa4cab20feb34a81e29c2dcd3d95e545369d88f93711c03",
+  "bytes": 12834
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_home.s41",
+  "sha256": "e65bb79f547cee358ccfef072ae75f6304f8fdaace9e8834f8b3933b620c09a8",
+  "bytes": 73692
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_honey.s41",
+  "sha256": "8f1ad8ea8053e762164a5c1e0288f7be68ea05977ac7d92dbd58b0a78c94b5e9",
+  "bytes": 33120
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_kiln.s41",
+  "sha256": "e3fc46ec7731cbf6d7f02a56a4144f331ebb2bc99cfea1f90815d143bc90fd5c",
+  "bytes": 149984
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_knot.s41",
+  "sha256": "6a892413940e687c194e661d50f0e3d6ec3686a8438b667d3c315d15c90a31b2",
+  "bytes": 20772
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_leaves.s41",
+  "sha256": "69b482fec724a70314c32d0cf193feb4f3520404d72dd158796460f79751708b",
+  "bytes": 30914
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_lid.s41",
+  "sha256": "6b789a292b41c1ff0db1bd6805b0def1829ef1e418b40dd0a73868a90701386d",
+  "bytes": 32238
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_lift.s41",
+  "sha256": "72851c1918c63a1969a80460c9aa0b6ce6cc5cac4f9c5f84efd7e7ffcb4377a8",
+  "bytes": 32678
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_oven.s41",
+  "sha256": "3fc78dcb5168859e354507acfba94a17bf5ab688d59da6a491d77c2ea5e94671",
+  "bytes": 34442
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_paddle.s41",
+  "sha256": "9ba1164d7fb58ada113867794cd6ad2d098cb5a49f629eec519dd17d55c3f3ee",
+  "bytes": 141164
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_pair.s41",
+  "sha256": "15d3d41f6f00ef005f32a0590ca18882e4da41c35091f7a932d9a176923280f9",
+  "bytes": 56052
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_paper.s41",
+  "sha256": "dc3837d7b3f0343f64e3c7146544b52f1ccb03a39800ce19a3d9d4c054cfb549",
+  "bytes": 27828
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_place.s41",
+  "sha256": "a9708bca5bbcf607d3450bd74bf1b88874b9b1a8ad534f741eb80674c6820867",
+  "bytes": 37530
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_pot.s41",
+  "sha256": "ad4c9b8d2ee199161bc7d2ee9dc056d68d0a05ef5dff0ed6cd3f478cba1f1c43",
+  "bytes": 31356
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_pour.s41",
+  "sha256": "111f14d0fb44d0bc1c23b6a92dbc5d44ec2ff165cf0bf0a65aa8c461e8ad104b",
+  "bytes": 45468
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_quick.s41",
+  "sha256": "ffc7108ea2e54aa7419c685390795b5a768fcf931c46e5d4af6dd429ad878cba",
+  "bytes": 9526
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_rain.s41",
+  "sha256": "a946ae0c390eb26e16be3a4075c954ef067111a33504b347a64479b8d2c5f187",
+  "bytes": 180854
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_river.s41",
+  "sha256": "6dc93ba5263ad21ac62c08ca6b762823c2a6ef54d5238bf01ecfa9053071e1dd",
+  "bytes": 211724
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_strings.s41",
+  "sha256": "fa86abd1fc0ef70d3e27bfa63b2e084a342aca5d0d8243e33d3b3ee04757e1b1",
+  "bytes": 126170
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_theme.s41",
+  "sha256": "59e6d3d5e7abc971174f4d4c71fbed0d2d5e04dd092961137deab516afdee6e6",
+  "bytes": 846764
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_turn.s41",
+  "sha256": "ce611efd2989a6ec60b6298a54ad9fb79663816710d18ffdc99f483ef538e86d",
+  "bytes": 40616
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_water.s41",
+  "sha256": "9cdf57babfc7866111d28336bc8105d3af4b5d5a223d597691ed4f80058cf300",
+  "bytes": 50318
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/districts/glass_deep/41_cedarpiazza/sound/41_wind.s41",
+  "sha256": "bc1c67914b801a772e60c0a2b9ee43b0a0497a73de70e53754066fbda1b4da22",
+  "bytes": 189674
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/project.godot",
+  "sha256": "73691df2951e7b5da65ca2dbdfd82eb2581fd938de99e4ff1ad5989b731468eb",
+  "bytes": 1002
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_camera.gd",
+  "sha256": "b8323c10d2887e5bcb660586a3f925e0486881fc6cd43a4222668712f739623d",
+  "bytes": 1618
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_contract.gd",
+  "sha256": "c64a5c57b786f604c1de476fe9e712b2fdc4a5223ba95824df51b25ff13c204b",
+  "bytes": 19392
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_corridors.gd",
+  "sha256": "a31b4451be2f2d319a1e48be00ff21154573cff856b82c4ce27bdd317382abfd",
+  "bytes": 4210
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_edges.gd",
+  "sha256": "0f8454665e9607434dd73c71e0d6dfcefee3d477c9b7e95fdcd3c0b6edfe7887",
+  "bytes": 5033
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_follow.gd",
+  "sha256": "c893a9a760e8917763a222b79a7688a5864ee7e242bda38497207eca5bf458d9",
+  "bytes": 6094
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_input_walk.gd",
+  "sha256": "f805632dd9751fc54ddd79318e126e1d85e71f0b6992cd9ccf7525958ba2ce92",
+  "bytes": 10771
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_keys.gd",
+  "sha256": "4d5c97b2a6c386b4e5c67e2b553daf3984e59a3d1f5d41d6ff02b11d111e92b9",
+  "bytes": 8256
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_neighborhood.gd",
+  "sha256": "16216b5516143dac7f3b42dac6904047a5070a764f9b2f2a1f2710186f2e229d",
+  "bytes": 13284
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_probe.gd",
+  "sha256": "175a32cf402675c0d2ac229cca98461a6b5ab90205d1b80bef4ecdd7bfba3648",
+  "bytes": 1550
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_reframe.gd",
+  "sha256": "e670a643f98cce050554b84be1950fe9bea9a51cb2441234f04256ba83d58201",
+  "bytes": 3788
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_replay.gd",
+  "sha256": "8d8d24c3773d202c4d340f3bde00026510f91dbf073a4f43ed0d94304ab29f90",
+  "bytes": 8855
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_routes.gd",
+  "sha256": "f4b355b6830befafc2508af6b91c761d528c5bd5354aca4cee88bb76ba10c8f2",
+  "bytes": 973
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_sightlines.gd",
+  "sha256": "63fec5fde6d9a56177c84074b2ef3ed77e33e298dae44c57c32fceaf7ded93a2",
+  "bytes": 5527
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_smoke.gd",
+  "sha256": "e76a619548f9d668e27006c7bfe43bb8e1c2f9863b72d0c738816136364dbc67",
+  "bytes": 910
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_support.gd",
+  "sha256": "531fcbe41b9ab27f081b544e71e10992c503eff52ac5168bcd1c04b4b752d16b",
+  "bytes": 3649
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_traversal.gd",
+  "sha256": "1c6f6c372f0c4bb47dcd594dff93cb44ee57b26f760ee78701230b93d222fa69",
+  "bytes": 8352
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/41_views.gd",
+  "sha256": "21248668b5174bb8734ee414cd01ec31791fb50b23c23ea852298480c0360080",
+  "bytes": 5293
+ },
+ {
+  "path": "jobs/41_cedarpiazza/project/tests/verify.gd",
+  "sha256": "efb951ef66021cb32563106d5fb2aad586556e5e360591407c6e677ff7668b7b",
+  "bytes": 9329
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_asset_audit.ps1",
+  "sha256": "98f2db375b70ff73aac54a3e6d4aa43c002076cb3001f2d0896c96f483e55eff",
+  "bytes": 4113
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_blend_audit.gd",
+  "sha256": "96d27b8c9eca89e56747801b9e17bd289d99b9e69ffb87a8d802312632953cb2",
+  "bytes": 10194
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_check_proof.ps1",
+  "sha256": "69d6086cddbf96bd509fdf76f3e31f3dc66e3ebf81a88ea5eb6e424eaa30784c",
+  "bytes": 5904
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_env.ps1",
+  "sha256": "dc5c9131283184c99ec95b2f7ef080b8c8f27826ee7d247ae715c21ea3ee25d4",
+  "bytes": 1825
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_freeze.ps1",
+  "sha256": "733a5c217d4821501746a4a00fb19a7fa4f4a8cb84467e3161b247803f444fd3",
+  "bytes": 11361
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_receipt.ps1",
+  "sha256": "f5050b371e53ab0a60e37fa941d824dfaa157c5665da727cd731af3b1d900266",
+  "bytes": 8757
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_verify.ps1",
+  "sha256": "ac496f2578ebed48019c4b7c3d30010a971e3922433a8c5e17a9fa78a1a53cf7",
+  "bytes": 6069
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_walk_audit.ps1",
+  "sha256": "5e43a216b4fd06df5bc3d748be51db3a6ab43b21c6d3a193d59459e0e9ba31a6",
+  "bytes": 6672
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_使用与复验.md",
+  "sha256": "313e505e5b99bbe0181f73338768abed73037e1e5e188b4ef023ae7b7c1c153d",
+  "bytes": 8088
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/41_方法与取舍.md",
+  "sha256": "ee93beaab1c207b09ad94e0a79b8d386ac68f948088d6df7d91429709219d389",
+  "bytes": 4330
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/build/41_score.gd",
+  "sha256": "3d86cdf5a1b2e21b478f14b04ce3be88e95354c1f45ae99597e39827a2f11749",
+  "bytes": 8739
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/build/cedar_mesh.py",
+  "sha256": "e22a12b09bf82c27e92aaec4d4ac3ca48da0faf15e25bf283fdfb9d49db856f5",
+  "bytes": 10541
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/build/city.py",
+  "sha256": "7cadc567cb5f3ca0793cbd88ac752ef76cfa5333abf3ef7ce35975fc563c337d",
+  "bytes": 57307
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/build/kits.py",
+  "sha256": "625ac97bec989c07d8ce8da08c03daad7d925809afae2402bab3221504c8c5a9",
+  "bytes": 18795
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/build/masters.py",
+  "sha256": "d1f3b89169d36504f2d3c303f893c505b256ea13670261d248916420914030f9",
+  "bytes": 8674
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/build/surfaces.py",
+  "sha256": "aa5e4134942a09511e1a7c1efa19ff68bf67e6a0081f50f54e5ab8a749cd7235",
+  "bytes": 5232
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/masters/41_母件尺寸与锚点.json",
+  "sha256": "b83ab8cccc04e42bf220073f3715264aec55df773fd98f3a33a7f8db8732f127",
+  "bytes": 10251
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_bark_base.png",
+  "sha256": "8b675cbbc589ae379a2adf141778a194ee0bd16df134f63414f0cce4eed07082",
+  "bytes": 115487
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_bark_nrm.png",
+  "sha256": "e1904a1fb30740f4d49b9e9072e4c95bb48a219a0d2cf1da7be106d6d535fac3",
+  "bytes": 301169
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_black_base.png",
+  "sha256": "9b3b2761b132de8ca937cd1d631190e0873c231f659c32923c650f45b56b1d9f",
+  "bytes": 107017
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_black_nrm.png",
+  "sha256": "70dd1da4158df19ec800c5c18785c4a866f9c2515694eaefd783e918757527bd",
+  "bytes": 264625
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_bread_base.png",
+  "sha256": "5ec1556757f7c0b4704423313695475af3e105f9817a782a3a042d86ba304f5a",
+  "bytes": 176208
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_bread_nrm.png",
+  "sha256": "85bae6ca87d09431235375d79b9be73ec5871a6ba856ece69a9c7db8a22ad946",
+  "bytes": 279981
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_brick_base.png",
+  "sha256": "6e3f71c20c0ed54d301725b326df8c2fca832d9641d3bf2e57acdced46a64579",
+  "bytes": 155285
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_brick_nrm.png",
+  "sha256": "9453da3dfd19b6ad1277b2bbd2b05402f5a2f90f6bcd910423ad6cafabb1bb5f",
+  "bytes": 294785
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_chalk_base.png",
+  "sha256": "33c5c59d8ca42689a58fdf6607501ca0d3a8cb3fda4724e10425da3dfcb657f6",
+  "bytes": 149555
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_chalk_nrm.png",
+  "sha256": "309a63d82b83b66fa53691249701ddbb51b90c83e9331ad0194a92dd4673b44c",
+  "bytes": 262199
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_cliff_base.png",
+  "sha256": "78d39e15c22a4b20a72cbd78f91f56404adf3f0bf5e18152b8719a9e8e57c7e3",
+  "bytes": 137345
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_cliff_nrm.png",
+  "sha256": "8a285106dc99d5ce21ccf1d28da21c1def3237f7e870dfac8eafe659eda55d75",
+  "bytes": 279624
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_cloth_base.png",
+  "sha256": "805db93ab4b67b51f91a260bea0217fe4ec1fdf89da4cf08525a90964ecdd097",
+  "bytes": 113927
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_cloth_nrm.png",
+  "sha256": "75b4755e686fdc1ab8b7f9ab845d015baa57cc687c0a69419adc1af7cc0a537f",
+  "bytes": 294770
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_cobalt_base.png",
+  "sha256": "3f9d8c0641620cf9d9eb990ba7a4af26c39be8547bad2731b33de6a75c481b30",
+  "bytes": 80513
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_cobalt_nrm.png",
+  "sha256": "6e4254e54cd1b338a8449250232e1d012de419751009e0f23f06d28a8dc08d41",
+  "bytes": 157696
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_flag_base.png",
+  "sha256": "65489c301ffea6b2754873adb712528be9a76945fd9662488672607ea7a567bc",
+  "bytes": 159736
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_flag_nrm.png",
+  "sha256": "3b1224415d476bf898fa8415140a72cbfd3e924a59a1f06d62e97e534f5b730f",
+  "bytes": 293341
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_flour_base.png",
+  "sha256": "2e9cbc2a8fe986a348d4e23596f9656a0a0537a46a2fe284a52563b562ac0236",
+  "bytes": 129979
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_flour_nrm.png",
+  "sha256": "f1042055beb2f53da230f7a685383238b56fb85977d602fa83f72fba187e7153",
+  "bytes": 260075
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_foot_base.png",
+  "sha256": "24ec025765b95849b70744bbe33ce3c447f8fc6aa306dff9e471f60a8abbd697",
+  "bytes": 128969
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_foot_nrm.png",
+  "sha256": "5bf2ac315821499f7ce87c9fe8c70796b417d24c53a3b72b13c126c6e9dea51a",
+  "bytes": 261536
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_gold_base.png",
+  "sha256": "db5e9ab96860c16225e799a49d672faffd9a70f56aa4258dc8bb053a8eb44963",
+  "bytes": 111069
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_gold_nrm.png",
+  "sha256": "e5eab8379dba72164f1e609fbdfcd3d9348389b144a95a38db4350015b67d63a",
+  "bytes": 151667
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_gravel_base.png",
+  "sha256": "87eac4522a7a7fa1161e6416ea73bc9cc14d91b0b18e42c060a96d98294741da",
+  "bytes": 131551
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_gravel_nrm.png",
+  "sha256": "7e218f40ef9345cca135c33c14a3c09b3ea064bcd047bcc3bef2319b0c08edef",
+  "bytes": 279118
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_inlay_base.png",
+  "sha256": "ba4903a873f1533b25ed7fde7b901f3a23ba80ed54d97f93926e298f7e15744d",
+  "bytes": 123115
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_inlay_nrm.png",
+  "sha256": "3629049f1e1574577f44d34fe51095b356d6e33ed72f26bff927dffd4ea6a72c",
+  "bytes": 291450
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_leaf_base.png",
+  "sha256": "f57af696cfec1953ff7ddefae2c6fe36408043c844a8a06b5ac291e01da48056",
+  "bytes": 112397
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_leaf_nrm.png",
+  "sha256": "c6751fdbe2ce7f00368a0047f11798ca580e7c22ea38e7a29034274dbb0d07cc",
+  "bytes": 131713
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_light_base.png",
+  "sha256": "aea391ae88b0c4718584c23821aba93d915539a5b0f8f8a704b125e524c608fb",
+  "bytes": 105878
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_light_nrm.png",
+  "sha256": "4c09195ec1f7048bfdd296cbc5b90bf58ecbbe5751099bd351e37fd1413b4881",
+  "bytes": 150243
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_limestone_base.png",
+  "sha256": "c7be3b628ba1e38d1f8cdfe1557665e4c9891b50740919734d7d0e3c7e451342",
+  "bytes": 141570
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_limestone_nrm.png",
+  "sha256": "ed803c89dca5794fbb462ae40533d75d0450e2081ebd1066769431b68180f525",
+  "bytes": 260037
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_linen_base.png",
+  "sha256": "339424ddfdd7b996b65c4e5f85f94b7d8a307df2b5e12313fbf8046c03b80941",
+  "bytes": 130502
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_linen_nrm.png",
+  "sha256": "ad7d276557e9c49e94f38d1edfbeac581800c64173377433565ead3aa6ae5f20",
+  "bytes": 292803
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_malachite_base.png",
+  "sha256": "2c006343d7015c300633d6e243ef526d6777ecf90b251bc16b16aefdeb67ee93",
+  "bytes": 93107
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_malachite_nrm.png",
+  "sha256": "3bc7f33381b88cbf3bc2896eb4fb18341c4decc2894cdc43b6e9255df85d82a9",
+  "bytes": 161500
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_roof_base.png",
+  "sha256": "7d7543a88f544a248fb02524d216fa2cd127901c119a329e99d22a9e30b13eda",
+  "bytes": 119247
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_roof_nrm.png",
+  "sha256": "2d85b86d7424c2f99116cfab89246b59ce8ebb1d51403a6602acacb00ddd9711",
+  "bytes": 298236
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_slate_base.png",
+  "sha256": "c3ca2bb9b66ab8a99e001465193872ea39ce24d2073c55805e64f6201b37e75d",
+  "bytes": 114238
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_slate_nrm.png",
+  "sha256": "7af1a5adbc316251962a16f045d87bd624eac79f4a92dafbfaf0b6c3db723eea",
+  "bytes": 274210
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_tuff_base.png",
+  "sha256": "2646c4b5c842e7e47a6f016d9bc2213acb5c20b499acb43c985aadd853d6e1aa",
+  "bytes": 129238
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_tuff_nrm.png",
+  "sha256": "59277920f79362fe979ceeedf4e18fde9394d50c000a69224625adbe674e73d8",
+  "bytes": 284309
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_water_base.png",
+  "sha256": "7c69a8928170fe647d1ae38e588ded829d3a56b01b877d15b240eceaa7413d13",
+  "bytes": 104920
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_water_nrm.png",
+  "sha256": "b7f07009b4e9de6ae81eb3c38d75abb3776fd3f6be7c047a299ce926846ec874",
+  "bytes": 228350
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_wine_base.png",
+  "sha256": "74666c4f32e9d332e25907258d3077cf86c470a42f361df2ff11c0c784d8b5c0",
+  "bytes": 98474
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_wine_nrm.png",
+  "sha256": "bf423450ff438e8b3f7bc302a47324e6259e5ab6714f8bcaf87e0595e9a57b2c",
+  "bytes": 158930
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_wood_base.png",
+  "sha256": "f227666dba17726fb0c2b6e6093ec89e920062784e4ccb9e5ab8baf96982f1ef",
+  "bytes": 119297
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_wood_nrm.png",
+  "sha256": "97c5d76709327ee258f2339028c1a4e7f595e7a97b161606083f54367445b764",
+  "bytes": 282648
+ },
+ {
+  "path": "jobs/41_cedarpiazza/sources/surfaces/41_工艺.json",
+  "sha256": "7bca063904a4c214802de760136b58540de0b4d8e01cec271fe3a5abe7564112",
+  "bytes": 2389
+ },
+ {
+  "path": "jobs/42_inkreef/licenses/42_assets.json",
+  "sha256": "08308e52b998c88f10605fc99161201978d379d75404f7da00fc1b6e4e4d47a5",
+  "bytes": 56373
+ },
+ {
+  "path": "jobs/42_inkreef/licenses/42_rights.md",
+  "sha256": "134171b314dfb801ddfafac49982b98996662d0dcf253f3b7b3d8e5434b2b272",
+  "bytes": 3029
+ },
+ {
+  "path": "jobs/42_inkreef/project/demo/42_chart.gd",
+  "sha256": "e2aaa858f58df0481044ed2a1a22d1d0b8abbb23c8353ab0f048ef4abbd890f9",
+  "bytes": 15885
+ },
+ {
+  "path": "jobs/42_inkreef/project/demo/42_guest.gd",
+  "sha256": "ebcd692bc3bb88573023e7127fca0d294130a82e122a7fc63ede28054616a22d",
+  "bytes": 12775
+ },
+ {
+  "path": "jobs/42_inkreef/project/demo/42_guest.tscn",
+  "sha256": "89b1d2171c8c4869a6e7c0e2ff5f44398027107bbabaa0bbd7a268844f4ee28a",
+  "bytes": 1896
+ },
+ {
+  "path": "jobs/42_inkreef/project/demo/42_hud.gd",
+  "sha256": "3b7e14d05d4685c621f76997be95381877e1bf84ea08f0ec56d17abdf607dd59",
+  "bytes": 5527
+ },
+ {
+  "path": "jobs/42_inkreef/project/demo/42_slot.gd",
+  "sha256": "1cf16253667c216f075616f2faf512c1548b9487d60274f96b757586415e3276",
+  "bytes": 4522
+ },
+ {
+  "path": "jobs/42_inkreef/project/demo/42_sound.gd",
+  "sha256": "343966c6cae8096ae5da1114f2f14a47dc611e66cb78896a6776472b97dddcb4",
+  "bytes": 3421
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_architecture.gd",
+  "sha256": "b0566a143bf2c044bc68af1c1fd99d67bbc51551faa8644604ca5f603d71ae0f",
+  "bytes": 15311
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_ground.gd",
+  "sha256": "d1edda72215557be787b737b8d31ec96f4e5d7b33f2b4359c97f588d0790b0e0",
+  "bytes": 14222
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_layout.gd",
+  "sha256": "47e3ff90c6f7feff082d3a0ded4bffffd92e338cfe1ebceec0ad6b2c7223ffcf",
+  "bytes": 16448
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_mesh.gd",
+  "sha256": "b90d4371bcd778f7c2c4ec7d8015a194f268231bd20c910100602eca0ed90428",
+  "bytes": 3585
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_module.gd",
+  "sha256": "12803d4a3f80a267ac22bc94a5d5d9eb40af993ec09033bd736948725b3b07fe",
+  "bytes": 7885
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_motion.gd",
+  "sha256": "bbd176257ba88c5cea3875a72059db7501b2436e47df67fe143a7e1cafc12b31",
+  "bytes": 6539
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_palette.gd",
+  "sha256": "64766fcf746228e1e9617c8e27f55613a44c02b812128b44ad993471a60181df",
+  "bytes": 5650
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_pools.gd",
+  "sha256": "cb447c5b165aa71e93d413ce9b89128a9271a35dbfdb94b4f87dbe82aff12f89",
+  "bytes": 6174
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_score.gd",
+  "sha256": "baa33b9d4e658a26ce3c92ec36fa0b124cf2e7cebd42d0f4e9e42781b981f3f9",
+  "bytes": 6045
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_stream.gd",
+  "sha256": "fef3270730ad748970889597ccb227a5fe54f6c2e2d4fb7beb492eeb2e0e79aa",
+  "bytes": 4281
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/42_tunnels.gd",
+  "sha256": "1d421bf4683534b156e5ce87dadf3a17dd543477df977bc59d0cb34e51a3de91",
+  "bytes": 6651
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/art/42_atelier.reef",
+  "sha256": "980502e0aa9d1d1a5a84fcd60175fb898b0f6d44bdf35d5cfa56351b480853b1",
+  "bytes": 10527173
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/module.tscn",
+  "sha256": "c807886ed73cfeae6b48d7fb4d75f391ecd5cf5e2e42faac147b54fd457c0931",
+  "bytes": 725
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/shaders/42_brook.gdshader",
+  "sha256": "fe9d10c7c172d292ffa6d9f597a32bdcc6dfca0f4bcb0b2dc91e3e00b851980d",
+  "bytes": 1168
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/shaders/42_drops.gdshader",
+  "sha256": "3d32b65e6f2c52334c02be16a3e7296f70ff83e4ab32e23ad3d871d23a383ea9",
+  "bytes": 921
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/shaders/42_lagoon.gdshader",
+  "sha256": "69d1f0b0459e422819bd9eb42bacfb99b657d0d768a56b2a5f593e930e811f2e",
+  "bytes": 2213
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/shaders/42_patina.gdshader",
+  "sha256": "fd0ef5830312a5b0c42836732a48d9081da4dc695be76f376e6cf77d04a92391",
+  "bytes": 3829
+ },
+ {
+  "path": "jobs/42_inkreef/project/districts/glass_deep/42_inkreef/shaders/42_steam.gdshader",
+  "sha256": "04edf98de8c48daa79773e036d8b1b2f9ac0b647ed7bc78a25927f91e26e7871",
+  "bytes": 938
+ },
+ {
+  "path": "jobs/42_inkreef/project/project.godot",
+  "sha256": "936ae813451b4e325ca06d38d2befbd57d8b48886d5d7aee2cedbde764eb7e66",
+  "bytes": 1032
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_assets.gd",
+  "sha256": "19a50ef422024ca3b5379559e2664a954ff71c6c493cdfa6391db4fa86de2cb6",
+  "bytes": 1847
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_audio.gd",
+  "sha256": "4d285322ad4ed997bdf7d08cb9d39ea52710d695b5810b7c5a0ba4eb3b2f72ac",
+  "bytes": 3351
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_controls.gd",
+  "sha256": "2f217c72bf738b4992c7d6544362a5f3e342e568d519c8b7c4848f90cda30ca5",
+  "bytes": 9262
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_fabric.gd",
+  "sha256": "42ddc090b14f8b2e7e17e16ea7cb5d52c96e9288c4b5dec7ea838fcb0a3bb6fe",
+  "bytes": 5124
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_frames.gd",
+  "sha256": "9657bb1f6929a03a1fbe4d28021853d6d3640fb18a6e4d2ed7119410785d0ad9",
+  "bytes": 7630
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_ground_probe.gd",
+  "sha256": "fe45b17c534c59a8caf3099471300e227948b1ce9666f836185d8899e275f56e",
+  "bytes": 1456
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_life.gd",
+  "sha256": "75c4595b15b453a0568d0f55654f0f0f871df57de50a090aac51df5f499fcda0",
+  "bytes": 8430
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_local.gd",
+  "sha256": "5f8cfad8c8a50c886ff1e39e94d8f35bd07e62665b0586a7fdc6bc822ec058a8",
+  "bytes": 539
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_return.gd",
+  "sha256": "498ece7ba290c19047ede3f381eb517928cbda1504eb1e7f08d84a3a83fc9d40",
+  "bytes": 4983
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_traverse.gd",
+  "sha256": "279adc27f074d3e63956a5e2f5ae7a8ee79088eaad2c76c453216d4ba6ca9000",
+  "bytes": 15361
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/42_walk.gd",
+  "sha256": "3fe5591e309a2765556161b118e0f4e3dcc1ed218d764af09d345add6d0b3429",
+  "bytes": 545
+ },
+ {
+  "path": "jobs/42_inkreef/project/tests/verify.gd",
+  "sha256": "e561b0136bf21f3df113ed77ef8d03cfb7c9863de566b40a91023449d5705b56",
+  "bytes": 18637
+ },
+ {
+  "path": "jobs/42_inkreef/sources/42_fieldbook.md",
+  "sha256": "80fb02c9de024bc346c861447edc4dcff4cd335bed0a07fb9a76c1222d877491",
+  "bytes": 9167
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_build.py",
+  "sha256": "d4c5f6beb5393fdbbb559926e7056dda312c7c43d6b66941bac3abb5f05252a7",
+  "bytes": 8104
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_catalog.json",
+  "sha256": "b3d407856a088a9fe79b31411d2091add8dbc41f024699abecc611242bd8539d",
+  "bytes": 78197
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_check.py",
+  "sha256": "164750bfbc159899fd7154b5c37e153e73853e4cce3fc136dfaf0f1c6d56f4f6",
+  "bytes": 3609
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_craft.py",
+  "sha256": "4605e497f38550e115ffd8af020bd7a4f5a9ebaa6e355b82d986ef2a21d21d5a",
+  "bytes": 10036
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_curves.py",
+  "sha256": "6e0d6a53bd4fc2b13607d539be334db6b2c559e45b5b48fa42e5c2dba276dac1",
+  "bytes": 5814
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_littoral.py",
+  "sha256": "81169ef07bf0577c0d09f4d47d09be77dc8f33e768c6b7b6f13bd2a0fdd6cc6f",
+  "bytes": 9318
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_brass_color.png",
+  "sha256": "f2769c5c0ad3d54ed92f30d715e1ce151f5c8dd903f337b954279f65ac43cce3",
+  "bytes": 384043
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_brass_rg_rough.png",
+  "sha256": "96f9f6cda1891fbf612a2d541e9d6a9a865221665c1a6d09ca6f8e1196d8c2ab",
+  "bytes": 330783
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_glaze_color.png",
+  "sha256": "3a15d9c39828d8ad9dad40f525f9cea03571599b716d812898aa98b2e8bd1356",
+  "bytes": 265161
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_glaze_rg_rough.png",
+  "sha256": "691b7e0c0b90684912ddcc21554c9514b0232758528d5e5cca2c940e392fdeeb",
+  "bytes": 271325
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_hemp_color.png",
+  "sha256": "b48486e5dfed9a9261fccd55a245c95b37cb9911d37c8dd37409cf8522bbca15",
+  "bytes": 252678
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_hemp_rg_rough.png",
+  "sha256": "acf079aa3fc48e677c0213372b517f3c1309df1b336996c68af5e4d6202cb8b6",
+  "bytes": 344103
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_leaf_color.png",
+  "sha256": "70653908ded90494d5a1ed90ac324b5184ebe95bc9c075d60c2c824253db69d5",
+  "bytes": 260019
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_leaf_rg_rough.png",
+  "sha256": "408e864006e7369fae4f6bf0ed81ec1971e2b59548365521795e332a4d0c9d22",
+  "bytes": 320046
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_nacre_color.png",
+  "sha256": "bd7c806663ed8e988aa0874e0cc082222ecc515fdf821870653aea9a72b5768a",
+  "bytes": 466334
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_nacre_rg_rough.png",
+  "sha256": "c1aafa58c9b6be87e4aa642b5acaaab1f601d47cc264a48546cf4cca9d55c5d7",
+  "bytes": 474653
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_paper_color.png",
+  "sha256": "87e71e7e8ed7fda5042cc4a782caeda269069d6e363f075231d21d541b5f4d53",
+  "bytes": 249848
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_paper_rg_rough.png",
+  "sha256": "30bed93d05eb2347243fbbf2220c569ab08e4a5de620c769481329b6154d711e",
+  "bytes": 56781
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_reef_color.png",
+  "sha256": "8c6f84ace9ed4735ced317c2deaa879ff06d9f65e4d292dd7a244612db39fa70",
+  "bytes": 191022
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_reef_rg_rough.png",
+  "sha256": "27700d76551a736132568b67803abb4d067273d85ec2dbda1124b15931f35d9c",
+  "bytes": 525251
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_rice_color.png",
+  "sha256": "a94ba69a30bb8d498e8551ac6f35865f7302509910e4e2e8f09567070864d981",
+  "bytes": 157392
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_rice_rg_rough.png",
+  "sha256": "8b7e07d84dcb8fd87dfc6b77a4e315d725cf314208478006ff505bc15d0e8a62",
+  "bytes": 266435
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_rock_color.png",
+  "sha256": "a61c337de294f14294eaee07db7053d101884c4f29b8117c04f0bee98d67364b",
+  "bytes": 344549
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_rock_rg_rough.png",
+  "sha256": "e0b529e06434a444d6a028d8948c5ed53d2474149f14a40648ef9e602ccff97c",
+  "bytes": 642666
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_slate_color.png",
+  "sha256": "778e8dac643c45823ff6d003f7758dea6e5ad6f0fb6c6db097773f43e4b07f4c",
+  "bytes": 404738
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_slate_rg_rough.png",
+  "sha256": "4859decfa58fc400d4d017293032255d0c0ff4d419c928a59cfb4b9567c34c96",
+  "bytes": 627154
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_wood_color.png",
+  "sha256": "20c60001ac13a55ecbd484585c6ce0e2d7f0b5fbcd99e7affb74b684ed98780b",
+  "bytes": 306571
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_maps/42_wood_rg_rough.png",
+  "sha256": "1f74f817335d5d7c37ff36d8bd73c0565d730a1f69de8a5fcd4ac44b344a4826",
+  "bytes": 533104
+ },
+ {
+  "path": "jobs/42_inkreef/sources/atelier/42_materials.py",
+  "sha256": "3d23960573b0cef94e409d97f15266f07caefb10f375be0279d626932b13ab1f",
+  "bytes": 5536
+ },
+ {
+  "path": "jobs/42_inkreef/sources/references/42_methods.md",
+  "sha256": "efc8a3c4ffdcaf841724a9daa699cfc226ebb5c7355df3c68760faabe5ae6a4e",
+  "bytes": 4491
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_catalogue.cjs",
+  "sha256": "30df153341bb9eb28d3ace289f00f7957ba59ebce1aeef11a3f07a66c8a5696b",
+  "bytes": 6255
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_distance.cjs",
+  "sha256": "a112826ec2f8de8f3a2f1ac62e1193e8db48bac6d9ae40b36f86edcef5236628",
+  "bytes": 5258
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_env.ps1",
+  "sha256": "3acb5e77c4a48df9c100f76dda0e9b6648b128e652d49e65bc5b03e12173db80",
+  "bytes": 1795
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_freeze.cjs",
+  "sha256": "eabddb1868dc962fcc012a4e4d6ac950add0c659b2d90c8a6fa9605728d3642f",
+  "bytes": 10692
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_portable.cjs",
+  "sha256": "282057477894904c8c67eddcc20308f388b9bcd9c60b3850124fb5445885d9e7",
+  "bytes": 8218
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_stage.ps1",
+  "sha256": "ca90224a740bf52a964351fb7a65f212b5244c8b99a982037d019b210a2118f3",
+  "bytes": 3162
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_suite.ps1",
+  "sha256": "5ac98a3bbc546105371feb4ee83b5fa0ef363c61cf55cf4c1f5515476e5ad36d",
+  "bytes": 4813
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_verify_load.ps1",
+  "sha256": "7cf2064b13b22e46b1226a090acfdec3dc7885b647f4c20d5b1b685651cf89ea",
+  "bytes": 2496
+ },
+ {
+  "path": "jobs/42_inkreef/sources/tools/42_volumes.cjs",
+  "sha256": "8e4232403a61e31ddae67a6f7c7f507307a3d4637c1efe0f86b56147d3aafa9d",
+  "bytes": 8353
+ }
+]

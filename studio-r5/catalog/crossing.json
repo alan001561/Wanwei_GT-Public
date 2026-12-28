@@ -1,0 +1,2952 @@
+[
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_craft.gd",
+  "sha256": "d73daea1aebb272b5c4ec478c0ca05ba69a976136e7690d48f8251fbb43c170c",
+  "bytes": 6608
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_district.gd",
+  "sha256": "96d2f3bbd62486e8292b3c7389e59bf5a30d5d90a7deba7e872bd694d9bb9193",
+  "bytes": 8960
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_finishes.gd",
+  "sha256": "9996d9dd067a6ee61874bb330ef7eeefc4becac1bc0e22e07aa552d72cbb82a5",
+  "bytes": 4904
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_houses.gd",
+  "sha256": "f4192b4be5f1ce10e9eb9a64043835c13b25f7bba93d2f65391a96ef80e8f8f4",
+  "bytes": 21378
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_ink.gdshader",
+  "sha256": "824cd08b85a0f1d26a4470d9944e5e1ea89675d0b7d244610257684f0c41e399",
+  "bytes": 3916
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_mesh.gd",
+  "sha256": "a6975acd783b861fd2c010b1bac4d15e195cacd85ea4211ae6fa887173f720a9",
+  "bytes": 8894
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_mill.gd",
+  "sha256": "f1308a14e1facfc56ad432eb3f820c56e6ffc687eaac2d9ab669271cdbcab3a5",
+  "bytes": 15868
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_reaches.gd",
+  "sha256": "06ca033dead6fafb4c34536bff71f9c7e65bb153b01bcb98e2298ed96ffcb9aa",
+  "bytes": 14241
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_silk.gdshader",
+  "sha256": "1285dd68d6d540c3883e816f63821700f9b09495846630ec2a80f0c3ba9dce2e",
+  "bytes": 4127
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_spring.gdshader",
+  "sha256": "52257335261be6de1bd2eeb1e94515cfc19f0c1a19ad1cda54c5f8d2169b4926",
+  "bytes": 1574
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_springyard.gd",
+  "sha256": "d04b1ef61713b8845c0bcafd4e22a873fd13428ab6406ac90f378209cf63a624",
+  "bytes": 11676
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_waterway.gd",
+  "sha256": "684ed0a522531c8163094eea0c0c9a88ededfd3c95e879c345687f08be82dd77",
+  "bytes": 11754
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/29_weaver.gd",
+  "sha256": "8f96bf6e3b2eb51f67c84d9a18fa49f3c311489cdbaf0cc5e6da912d7a61a58d",
+  "bytes": 10418
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_fiber.pcm",
+  "sha256": "60c5fe6b674075ec2d4d01c29d4ba74272e93f47ef9ddf4a9ee8798f69ca15d7",
+  "bytes": 35616
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_hang.pcm",
+  "sha256": "7218164816fe32fcfdc50dc74cde73d0b69ba4f0dae4324ec1c15e31a9a1351f",
+  "bytes": 73920
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_kettle.pcm",
+  "sha256": "66024dfd7a5c71b9622563ffc8ddc99ba896b9234efa6c5b57fc5ea5668e7b21",
+  "bytes": 57456
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_paper.pcm",
+  "sha256": "f4588a94fce2ba7a05b0601994ec4e8a6da006a89d78956f105326f4a0c2a5a5",
+  "bytes": 16800
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_rill.pcm",
+  "sha256": "1c4f2f1425d4a76b9dd3a4b642cf5a9005a6d8cdc847fdb5746f2d38082515df",
+  "bytes": 480000
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_shuttle_song.pcm",
+  "sha256": "9b2ee7aefd288a417fcd90da6ec65c03dd99b1253189cab6b656eae67894bf89",
+  "bytes": 2304000
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_step.pcm",
+  "sha256": "81308e645dc9a8b9d60fb41ed57d91d76b9be9e6cca5914672a4509d43191356",
+  "bytes": 11568
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_thread.pcm",
+  "sha256": "83481d50d224066493ff8781a1c3468df96b42dc06604415eae92cb6c3eb70a3",
+  "bytes": 73920
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_wheel.pcm",
+  "sha256": "6b8c4bad998509db6aac43bdb78630cec3451c73869b32659736dcc3b9330dd4",
+  "bytes": 28608
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_wood.pcm",
+  "sha256": "e2297cd2973f8344f41707ec1391a9bc504454af8c0126f3557a7165fcb53b9c",
+  "bytes": 19872
+ },
+ {
+  "path": "candidates/29_silkstream/project/districts/glass_deep/29_silkstream/module.tscn",
+  "sha256": "75356920ff811107cabb65dea8d9bf8102bf90ac4c371a3fc2d8deece5ecea4b",
+  "bytes": 735
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_camera.gd",
+  "sha256": "4a1df8257f14cb4222e6f4bfcf5b7257063b1b7fe65e6b47d8af4a85915972cb",
+  "bytes": 2952
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_guest.gd",
+  "sha256": "f8beccef0464e5e0ee5d1281fed5e2f797f3235137dacdc2781ff6569fb914c0",
+  "bytes": 12692
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_guest.tscn",
+  "sha256": "34be05dffa3c902d8466682756b92d501e6fa53b6723fd35b9ea4aaba7fbc694",
+  "bytes": 1268
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_hud.gd",
+  "sha256": "998469f748ad4d70c6d8354815fa3560b6c4cb7403f930822997c2a74891595c",
+  "bytes": 14725
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_mix.tres",
+  "sha256": "72b9ad3b7110fb08f2a9ecceb2c02ad048a2901402dcff6798d536e03162021d",
+  "bytes": 584
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_routes.gd",
+  "sha256": "b752c64f5368dd71f7744a45060cc845f66d6cdcb3841038999fd4265d353946",
+  "bytes": 3635
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_shelf.gd",
+  "sha256": "f328f54771ac546547005a0bf05bf95e9abb6dfc05b98f85695c4a52bb985b68",
+  "bytes": 4234
+ },
+ {
+  "path": "candidates/29_silkstream/project/guest/29_sound.gd",
+  "sha256": "2b740c68b73c437cc88706f89b6208ea99425edf27f68f22c09d2f7718b349f8",
+  "bytes": 3248
+ },
+ {
+  "path": "candidates/29_silkstream/project/project.godot",
+  "sha256": "92d4e5799a9fbb4669f46ac56907b6601cd7e01c0339965a124d327ca0916d97",
+  "bytes": 1040
+ },
+ {
+  "path": "candidates/29_silkstream/project/tests/29_drive.gd",
+  "sha256": "c24c9db319d40b844eeb9b07d7093322a859a6dcd3204e966739b03e367cf865",
+  "bytes": 1553
+ },
+ {
+  "path": "candidates/29_silkstream/project/tests/29_material.gd",
+  "sha256": "e4af40a84880ba94b856860f9f97872a4d95ff37e1073563723069566e7d587e",
+  "bytes": 716
+ },
+ {
+  "path": "candidates/29_silkstream/project/tests/29_reaches.gd",
+  "sha256": "f1f2362e968bace8b3b5d3c7613d170c2b72e971bae943b7f2fda5cf55409535",
+  "bytes": 1550
+ },
+ {
+  "path": "candidates/29_silkstream/project/tests/29_trails.gd",
+  "sha256": "3f12329202d4e6f47ca3d52c0f36006d07ce675051c2cb1ab5f28e7c79d68f54",
+  "bytes": 2042
+ },
+ {
+  "path": "candidates/29_silkstream/project/tests/29_walk.gd",
+  "sha256": "768038ff98807c25f21ac9f4e20213ba86bfacd199fc0bd65c8fada33a354c7f",
+  "bytes": 1030
+ },
+ {
+  "path": "candidates/29_silkstream/project/tests/verify.gd",
+  "sha256": "c37ef6f619080fcbe3ed5cba58e20506d03cc7a1234351a2aef4c9b92f809b8a",
+  "bytes": 9421
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_craft.gd",
+  "sha256": "d73daea1aebb272b5c4ec478c0ca05ba69a976136e7690d48f8251fbb43c170c",
+  "bytes": 6608
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_district.gd",
+  "sha256": "96d2f3bbd62486e8292b3c7389e59bf5a30d5d90a7deba7e872bd694d9bb9193",
+  "bytes": 8960
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_finishes.gd",
+  "sha256": "63c694866d2c172f62ab4b334e9f97f273d72d52ae4d120f586c5fc4559a32d7",
+  "bytes": 4671
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_houses.gd",
+  "sha256": "6fb7bdbcc2db724554d3d450db032bddf0314dd8a4c848bec31aca68e42481b1",
+  "bytes": 21234
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_ink.gdshader",
+  "sha256": "824cd08b85a0f1d26a4470d9944e5e1ea89675d0b7d244610257684f0c41e399",
+  "bytes": 3916
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_mesh.gd",
+  "sha256": "a6975acd783b861fd2c010b1bac4d15e195cacd85ea4211ae6fa887173f720a9",
+  "bytes": 8894
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_mill.gd",
+  "sha256": "f1308a14e1facfc56ad432eb3f820c56e6ffc687eaac2d9ab669271cdbcab3a5",
+  "bytes": 15868
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_reaches.gd",
+  "sha256": "06ca033dead6fafb4c34536bff71f9c7e65bb153b01bcb98e2298ed96ffcb9aa",
+  "bytes": 14241
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_silk.gdshader",
+  "sha256": "1285dd68d6d540c3883e816f63821700f9b09495846630ec2a80f0c3ba9dce2e",
+  "bytes": 4127
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_spring.gdshader",
+  "sha256": "52257335261be6de1bd2eeb1e94515cfc19f0c1a19ad1cda54c5f8d2169b4926",
+  "bytes": 1574
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_springyard.gd",
+  "sha256": "d04b1ef61713b8845c0bcafd4e22a873fd13428ab6406ac90f378209cf63a624",
+  "bytes": 11676
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_waterway.gd",
+  "sha256": "684ed0a522531c8163094eea0c0c9a88ededfd3c95e879c345687f08be82dd77",
+  "bytes": 11754
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/29_weaver.gd",
+  "sha256": "8f96bf6e3b2eb51f67c84d9a18fa49f3c311489cdbaf0cc5e6da912d7a61a58d",
+  "bytes": 10418
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_fiber.pcm",
+  "sha256": "60c5fe6b674075ec2d4d01c29d4ba74272e93f47ef9ddf4a9ee8798f69ca15d7",
+  "bytes": 35616
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_hang.pcm",
+  "sha256": "7218164816fe32fcfdc50dc74cde73d0b69ba4f0dae4324ec1c15e31a9a1351f",
+  "bytes": 73920
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_kettle.pcm",
+  "sha256": "66024dfd7a5c71b9622563ffc8ddc99ba896b9234efa6c5b57fc5ea5668e7b21",
+  "bytes": 57456
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_paper.pcm",
+  "sha256": "f4588a94fce2ba7a05b0601994ec4e8a6da006a89d78956f105326f4a0c2a5a5",
+  "bytes": 16800
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_rill.pcm",
+  "sha256": "1c4f2f1425d4a76b9dd3a4b642cf5a9005a6d8cdc847fdb5746f2d38082515df",
+  "bytes": 480000
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_shuttle_song.pcm",
+  "sha256": "9b2ee7aefd288a417fcd90da6ec65c03dd99b1253189cab6b656eae67894bf89",
+  "bytes": 2304000
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_step.pcm",
+  "sha256": "81308e645dc9a8b9d60fb41ed57d91d76b9be9e6cca5914672a4509d43191356",
+  "bytes": 11568
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_thread.pcm",
+  "sha256": "83481d50d224066493ff8781a1c3468df96b42dc06604415eae92cb6c3eb70a3",
+  "bytes": 73920
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_wheel.pcm",
+  "sha256": "6b8c4bad998509db6aac43bdb78630cec3451c73869b32659736dcc3b9330dd4",
+  "bytes": 28608
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/audio/29_wood.pcm",
+  "sha256": "e2297cd2973f8344f41707ec1391a9bc504454af8c0126f3557a7165fcb53b9c",
+  "bytes": 19872
+ },
+ {
+  "path": "jobs/29_silkstream/project/districts/glass_deep/29_silkstream/module.tscn",
+  "sha256": "75356920ff811107cabb65dea8d9bf8102bf90ac4c371a3fc2d8deece5ecea4b",
+  "bytes": 735
+ },
+ {
+  "path": "jobs/29_silkstream/project/guest/29_camera.gd",
+  "sha256": "4a1df8257f14cb4222e6f4bfcf5b7257063b1b7fe65e6b47d8af4a85915972cb",
+  "bytes": 2952
+ },
+ {
+  "path": "jobs/29_silkstream/project/guest/29_guest.tscn",
+  "sha256": "34be05dffa3c902d8466682756b92d501e6fa53b6723fd35b9ea4aaba7fbc694",
+  "bytes": 1268
+ },
+ {
+  "path": "jobs/29_silkstream/project/guest/29_hud.gd",
+  "sha256": "998469f748ad4d70c6d8354815fa3560b6c4cb7403f930822997c2a74891595c",
+  "bytes": 14725
+ },
+ {
+  "path": "jobs/29_silkstream/project/guest/29_mix.tres",
+  "sha256": "72b9ad3b7110fb08f2a9ecceb2c02ad048a2901402dcff6798d536e03162021d",
+  "bytes": 584
+ },
+ {
+  "path": "jobs/29_silkstream/project/guest/29_routes.gd",
+  "sha256": "b752c64f5368dd71f7744a45060cc845f66d6cdcb3841038999fd4265d353946",
+  "bytes": 3635
+ },
+ {
+  "path": "jobs/29_silkstream/project/guest/29_shelf.gd",
+  "sha256": "f328f54771ac546547005a0bf05bf95e9abb6dfc05b98f85695c4a52bb985b68",
+  "bytes": 4234
+ },
+ {
+  "path": "jobs/29_silkstream/project/guest/29_sound.gd",
+  "sha256": "30909bf56640fd131e04ed4c15b6676860328065a30925810bad64fe52de6036",
+  "bytes": 2561
+ },
+ {
+  "path": "jobs/29_silkstream/project/project.godot",
+  "sha256": "92d4e5799a9fbb4669f46ac56907b6601cd7e01c0339965a124d327ca0916d97",
+  "bytes": 1040
+ },
+ {
+  "path": "jobs/29_silkstream/project/tests/29_drive.gd",
+  "sha256": "c24c9db319d40b844eeb9b07d7093322a859a6dcd3204e966739b03e367cf865",
+  "bytes": 1553
+ },
+ {
+  "path": "jobs/29_silkstream/project/tests/29_material.gd",
+  "sha256": "e4af40a84880ba94b856860f9f97872a4d95ff37e1073563723069566e7d587e",
+  "bytes": 716
+ },
+ {
+  "path": "jobs/29_silkstream/project/tests/29_reaches.gd",
+  "sha256": "f1f2362e968bace8b3b5d3c7613d170c2b72e971bae943b7f2fda5cf55409535",
+  "bytes": 1550
+ },
+ {
+  "path": "jobs/29_silkstream/project/tests/29_trails.gd",
+  "sha256": "3f12329202d4e6f47ca3d52c0f36006d07ce675051c2cb1ab5f28e7c79d68f54",
+  "bytes": 2042
+ },
+ {
+  "path": "jobs/29_silkstream/project/tests/29_walk.gd",
+  "sha256": "768038ff98807c25f21ac9f4e20213ba86bfacd199fc0bd65c8fada33a354c7f",
+  "bytes": 1030
+ },
+ {
+  "path": "jobs/29_silkstream/sources/29_local.ps1",
+  "sha256": "685ca59ac1dbfb3cf4e7ebf441a40de90db1a4e24970b58d455f452a88f74740",
+  "bytes": 2540
+ },
+ {
+  "path": "jobs/29_silkstream/sources/29_score.cjs",
+  "sha256": "a040b0bf78c7858a66fe8a0a0b7597a7bfd361ea08b2351e2b98bd2ce8d14593",
+  "bytes": 5699
+ },
+ {
+  "path": "jobs/30_honeyreef/licenses/30_素材与授权.md",
+  "sha256": "dc72933b4a9e465dbcec9c140c66194c77ebebe45f1b8f391a0158eda6877fca",
+  "bytes": 3834
+ },
+ {
+  "path": "jobs/30_honeyreef/project/demo/30_guide.gd",
+  "sha256": "a64e812893f76379bc13530a73ae03ebc148972838f8862aae6360713c730df2",
+  "bytes": 6441
+ },
+ {
+  "path": "jobs/30_honeyreef/project/demo/30_hud.gd",
+  "sha256": "a806a39cd8492bd7b9936789218fbb8dd6824d5c3343ce84a72aa20c79b69000",
+  "bytes": 8516
+ },
+ {
+  "path": "jobs/30_honeyreef/project/demo/30_journal.gd",
+  "sha256": "5630907cc43955cac4db2d74b2da12db713f177dd2ffcbad75fa00e8fbe22f91",
+  "bytes": 5764
+ },
+ {
+  "path": "jobs/30_honeyreef/project/demo/30_journey.gd",
+  "sha256": "1ab4ef5a45f68e531cc8a5afea628d77a7754ec4a3857133de29ec431acbe3e4",
+  "bytes": 15218
+ },
+ {
+  "path": "jobs/30_honeyreef/project/demo/30_journey.tscn",
+  "sha256": "c9a8b4787dc97281756fb3efad84b54a7af07afd7c3598eaca4d9597831ed8b0",
+  "bytes": 2674
+ },
+ {
+  "path": "jobs/30_honeyreef/project/demo/30_sound.gd",
+  "sha256": "5989d6cf960be95081ee2aa9bb7db83ebbbc41bbeaf35a47cbf2eccaf0ca70e9",
+  "bytes": 3064
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/30_reef.gd",
+  "sha256": "9fabf32eb9fa7b5214ba4325ccabb8597851213f5b5517d28ece96391544f5aa",
+  "bytes": 5571
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_amber.gdshader",
+  "sha256": "9f4b5f0f9d37e4bd69ff3afe5763863a18d1df255968c78a606ba6456a3f0a5a",
+  "bytes": 5017
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_country.json",
+  "sha256": "e8fd00d1629ca0b2ab4c599acb28c294f752df43b39972826eaa28c6c5f99d95",
+  "bytes": 297165
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_craft.h30",
+  "sha256": "d24877ff7b7c677d762501c4db588c6e8bb57e11d8489745453a836ce8392806",
+  "bytes": 1855728
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_craft.json",
+  "sha256": "a23c078234984cae6014a7339e463a67d7a12873b5dcd7451474058fde7181b8",
+  "bytes": 657
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_flora.h30",
+  "sha256": "51e15cf89fa9e99767839cfc36b5068936f499d34c01def9c95f759a2db23434",
+  "bytes": 1112152
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_flora.json",
+  "sha256": "2b2477c7937a9a214ab4d14692630ca0680affc6960be15107286742e8333c5d",
+  "bytes": 992
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_land.h30",
+  "sha256": "a54c4eeb2b3c5b361b803bd297b74a3b58fbff97fb254a4073cc2832b2c38a76",
+  "bytes": 28299836
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_land.json",
+  "sha256": "82a7b282c773b737df8d051b2ffaf6a6674d940c92cc7443ee2d4007d656ea9c",
+  "bytes": 11048
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_reef.h30",
+  "sha256": "58dee7b8e04dbd4b71dbb60b0ac96c1f892e0bc1d6cdb2e05c388e1a33b71f1b",
+  "bytes": 5186452
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_reef.json",
+  "sha256": "0fab8ce3465d2433fd6f24cf69b756238b008b1af4617f018cf0394b0e8dca7b",
+  "bytes": 828
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_shelter.h30",
+  "sha256": "c501314bcf1b58b5c256dce28350724de8cbd41756173e085c847846b109b0de",
+  "bytes": 5745904
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_shelter.json",
+  "sha256": "b1dea5b481a1e41ffbb667620d425c579721db106153aa2f3d64295ac766c506",
+  "bytes": 968
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_tones.h30",
+  "sha256": "b1705727a57816d569b625459d613f5991073511829542d63d898d7cfe96336f",
+  "bytes": 3882056
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_tones.json",
+  "sha256": "6facb0c6b1df7982ed2f40a3ab599c09227fb3356fd0ef480224c11382bda7ef",
+  "bytes": 775
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/art/30_walk.h30",
+  "sha256": "7e1953485812bcfd9b19c9ec2d8b25125f1337d6bc6abaf166ed2ef262573692",
+  "bytes": 680164
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/module.tscn",
+  "sha256": "3bb461746637e45dac5a6816f3914cb42ec5a25cb9e5edfff76d2992e27515f1",
+  "bytes": 899
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/play/30_atlas.gd",
+  "sha256": "0ce2460315525c51217c7275f9ef2b0d0ff0ac79609b6d7a47446e39cc2099a9",
+  "bytes": 4800
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/play/30_colony.gd",
+  "sha256": "40fe64215f4ef87d6f87a48a273d9834fbbef74b8e2545c99dabba8b24c64df1",
+  "bytes": 16615
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/play/30_ground.gd",
+  "sha256": "3d6986e72ac773ecbf9858b6e2e6974a5afc94d83c9af6cc210fbb450c996682",
+  "bytes": 5297
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/play/30_places.gd",
+  "sha256": "8a8fb57db8dbaa21fb9ab225234a8319654c4c13ec56113ccb9994ca4134ab7f",
+  "bytes": 3855
+ },
+ {
+  "path": "jobs/30_honeyreef/project/districts/glass_deep/30_honeyreef/play/30_village.gd",
+  "sha256": "b3420d8210fd5da2d712a95edf0ec8de01abf1591eee654de861da171d32ee48",
+  "bytes": 11601
+ },
+ {
+  "path": "jobs/30_honeyreef/project/project.godot",
+  "sha256": "7937ee30f4c6a761c38f240d92644aa8098769b164115f7710ea4490cceee083",
+  "bytes": 1107
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_famine.gd",
+  "sha256": "04a9a005a77fb1dd8b2e132bc4e1a78c1ae701363f5d6a0a4b5a570cd95b4918",
+  "bytes": 8813
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_forage.gd",
+  "sha256": "8eb5e66fbf3fe44cfc1ad1a0d4b1532b8643d3adb439a320033871653d531937",
+  "bytes": 1976
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_inventory.gd",
+  "sha256": "4db6e0f4b6f63e67b31a2a62ab3e94f9b91728cfbf047540abe9eeeb05443090",
+  "bytes": 188
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_live.gd",
+  "sha256": "d60a7e18fb06ec99128ee75409ccd2eb1d9ce1507b790798e202e90e5367169e",
+  "bytes": 5294
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_module.gd",
+  "sha256": "bac4f77e919c65382728796d36795991134efaf82c75e7a1b2352b39de419a87",
+  "bytes": 1983
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_restart.gd",
+  "sha256": "7d2ffe52312cae7c77202dee60ded85f4e9fb715c18e7a1b0082b322f8901845",
+  "bytes": 885
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_scheduled.gd",
+  "sha256": "c4706265885066e02b8645748662df956b745382304ce2770baabe346ac538ed",
+  "bytes": 4314
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_surfaces.gd",
+  "sha256": "bb771376b3a8e6b0bbbb65f517601526813ae699761f0d7c4d64130f234499bc",
+  "bytes": 1282
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/30_travel_case.gd",
+  "sha256": "22d4525fd5e67283e1032c813729d8a2f5bb8407da43dd97ea2c88b34e27144d",
+  "bytes": 9092
+ },
+ {
+  "path": "jobs/30_honeyreef/project/tests/verify.gd",
+  "sha256": "0a060b869a7d07a3863c615abe67abb8f70a93278181f1bdb5afbd888b7a1d7e",
+  "bytes": 19629
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/30_make.py",
+  "sha256": "7095f7468985febef2ec3f7288cf16de19d5d27a5eed72e29f821a927af26b83",
+  "bytes": 656
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/h30_craft.py",
+  "sha256": "8ca1e2d797268064e4325cf93e5a7f6e7b1cbd38b48cdf387360bc780c1a0769",
+  "bytes": 8770
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/h30_land.py",
+  "sha256": "370496a03c1d190b642fa1d2cef9fa32e106fe4b957ab7564e7908826169aaa0",
+  "bytes": 24509
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/h30_mesh.py",
+  "sha256": "9167e1a59b01e461ae67fd7a8af20328ec6418471f351e9c98f0d517754976b2",
+  "bytes": 11272
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/h30_music.py",
+  "sha256": "b2f9a201c9a3d995a328e8fc41fbfbe58ee25b669dcb76d93e92191a5d3aa6bd",
+  "bytes": 6769
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/h30_orchard.py",
+  "sha256": "cb3500f98efb2dddf8029833a25ce5697e3b6e27e4133ecca44dcde3c393f48a",
+  "bytes": 7042
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/h30_reef.py",
+  "sha256": "4d602884903f7e9e9f4dbb3d43fd1ee9fa2651f58a70cd01c962cef77b8cfbd4",
+  "bytes": 8997
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/art/h30_shelter.py",
+  "sha256": "fd5c5d0956b0f8819d691d8a9bddce2325703e175a2f9aab5687a42e5c96e46c",
+  "bytes": 10656
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/tools/30_audit.py",
+  "sha256": "913d917d0f0e8d036cc38f91da9a4792198c24dafe3b95f24ec6a93b88ea928b",
+  "bytes": 9775
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/tools/30_local.ps1",
+  "sha256": "271c1ccdafe700a4b995a7824d746f4904ed71e8357fe6b7d5cbba439b40718d",
+  "bytes": 5873
+ },
+ {
+  "path": "jobs/30_honeyreef/sources/tools/30_recheck.ps1",
+  "sha256": "de79e842b83e96df569e119c3ce68723b4be5e41d6a66e038e372f9797f9adab",
+  "bytes": 1782
+ },
+ {
+  "path": "jobs/31_jadefalls/licenses/31_inventory.json",
+  "sha256": "e8c7c7a3e7ad922dbb0b7a2117003c6ee0b51c73caf52359a0fae9c8e52bd6fd",
+  "bytes": 12741
+ },
+ {
+  "path": "jobs/31_jadefalls/licenses/31_来源说明.md",
+  "sha256": "d8a2aba890232715e967c1816236286ca4d1361f7397a7faa57e4aa18e4a3725",
+  "bytes": 2410
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_camera.gd",
+  "sha256": "5cbcd99b9bbcd3604aeb7df39bdaad5d177f61c9e664b09edeb1a3041031ee53",
+  "bytes": 2413
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_controls.gd",
+  "sha256": "2fa2e3a2b5356e19b01545a5b6969274208023e16f574230c099e8c73f41afb6",
+  "bytes": 4410
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_demo.gd",
+  "sha256": "fd55cedf826ae0130a7ea512bd3696e5a6269a14c82e81bae4989901adc4af82",
+  "bytes": 11339
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_demo.tscn",
+  "sha256": "5d1bab27bf235e75250ee4b5c1738f1850c299c572ca02c080e7da37cfe5a6c9",
+  "bytes": 944
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_guide.gd",
+  "sha256": "993e7cd427819bf4bb15ae60223e25deb06663a4f68857360fe97d5e27a6bfb3",
+  "bytes": 4762
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_hud.gd",
+  "sha256": "cf8320c456b4e70a6e604d8451be0286b863049357a314356facee27ac89a688",
+  "bytes": 8181
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_slot.gd",
+  "sha256": "1e33998dee8c2fe4ebb7f27aabc1edb097080a53dc94e9719dd75268fd06c317",
+  "bytes": 2774
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_sound.gd",
+  "sha256": "21f80b9e5960faf48ac6e5ef8c53c764c7ac448787350a938660205723aa1cfc",
+  "bytes": 3450
+ },
+ {
+  "path": "jobs/31_jadefalls/project/demo/31_walker.gd",
+  "sha256": "1e4ada182a7cad43b8f73bcd632da03827f2151baff0bddffbd9dc73767466ac",
+  "bytes": 7702
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/31_archive.gd",
+  "sha256": "2fc0631d75c77d80206ee47795f8f2ee166bcc2621326d2a46e82fd38b110e73",
+  "bytes": 326
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/31_book.gd",
+  "sha256": "e27d997989e77d7c67c824f3d2886d8879d0d781759c1a4ec8f777c8bdb61616",
+  "bytes": 2514
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/31_district.gd",
+  "sha256": "99f1bfb5dfac4598d29d24854c6a5ef93aee6ba8945f2d4bcf0d48adfb0df1a5",
+  "bytes": 13539
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/31_surface_index.gd",
+  "sha256": "c97255a6090d004116aa37fb6cf22728d0519ea26005b2c6bc589618b7fe3825",
+  "bytes": 2650
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/31_travel.gd",
+  "sha256": "eb076cfc9aef1955abbf019fbaafab7df087eae8d2f4ac8bd41d96cc2bd89530",
+  "bytes": 10504
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/art/31_district.res",
+  "sha256": "cd51fc0b1d95d5ac77809a9d1dc3decbbc4dc542a9403c7cd8f7bdda08184fde",
+  "bytes": 14457131
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/module.tscn",
+  "sha256": "62d3c4fcea896a76fbc38a29d70f61c623b58f20eb55107db07f9cb152c6866a",
+  "bytes": 636
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/shaders/31_fall.gdshader",
+  "sha256": "e3bb5a2d460dbb27be7128123dba81689959f6960903c94dd2e077e69547ddc3",
+  "bytes": 1329
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/shaders/31_foam.gdshader",
+  "sha256": "c289845595c15a91d75400af61052cc340d9773de5fac44dc3c37043e56490cb",
+  "bytes": 695
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/shaders/31_grain.gdshaderinc",
+  "sha256": "3e86bef57311ea156a86fb9c6cee597b69b795926caa02cdc24883bb97b20c1a",
+  "bytes": 729
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/shaders/31_haze.gdshader",
+  "sha256": "9b28c4644158b8c30a1f4d45d0944af94662f7a1ff5edc350f227924d70bb0e1",
+  "bytes": 986
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/shaders/31_pool.gdshader",
+  "sha256": "1df1075ff240e1ff30d5f1e241816b3f315e7420372394a731d3deaecd8d9b3b",
+  "bytes": 1217
+ },
+ {
+  "path": "jobs/31_jadefalls/project/districts/glass_deep/31_jadefalls/shaders/31_surface.gdshader",
+  "sha256": "0cbeab7550c6aeed6e3a94a663a9688a34fdcc5fd6b452ad87baa91c271f31f7",
+  "bytes": 3242
+ },
+ {
+  "path": "jobs/31_jadefalls/project/project.godot",
+  "sha256": "79fd34d38d32b4289561709921520fec676b3f14a1fa3eb9a5f0bea4f32c5b38",
+  "bytes": 1025
+ },
+ {
+  "path": "jobs/31_jadefalls/project/tests/31_compile.gd",
+  "sha256": "ebf38bc64444ccc7a89ac6184030e91e6838510fdfc796b053e3d603c21ec0f8",
+  "bytes": 3515
+ },
+ {
+  "path": "jobs/31_jadefalls/project/tests/31_short_trip.gd",
+  "sha256": "c228b99ade75c784587c7dadbbe6ec590b7ac954830d62e448e84dd7d7c092eb",
+  "bytes": 4887
+ },
+ {
+  "path": "jobs/31_jadefalls/project/tests/31_traverse.gd",
+  "sha256": "acf831c23ba6e94c5e777202b6bf397bffdafd4a5977cdad1e21a80c3665f243",
+  "bytes": 5579
+ },
+ {
+  "path": "jobs/31_jadefalls/project/tests/verify.gd",
+  "sha256": "7d569f8ed65f8978aef9dfdbfd46e683e063b6db52ddfd322c143078bf8779c9",
+  "bytes": 37416
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_blender.py",
+  "sha256": "3ab4f5da430db0f9eedb8cff1760e3c494c90abaafe5f0b0c961cf55fb80cfd6",
+  "bytes": 5174
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_cavern.py",
+  "sha256": "5128e56608487f946655fcbdf3b44b2dd9704c63d95857f660db79b47881b0da",
+  "bytes": 13886
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_craft.py",
+  "sha256": "23d934fc3e0768ed703caba47fcb888f6eb45af2ae75a92c52b79471274cce7d",
+  "bytes": 12340
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_houses.py",
+  "sha256": "77d7f78c2e30f09d1e3b757e35ca5c8a9aea93832f637da6425ef739c79995fb",
+  "bytes": 8456
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_layout.py",
+  "sha256": "0121a6f9f82a05d360316a1eba7a8b674efeb19176a227dd236b42d3f89d2f4e",
+  "bytes": 8524
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_mesh.py",
+  "sha256": "f4dcbd69d280e038ff16cdb4e01985ee8df9d643a57e24c7832570e8e9429a64",
+  "bytes": 7568
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_world.py",
+  "sha256": "50c00f40c9a65c73031b56be52da4284783458e355566172eca3744b102cef23",
+  "bytes": 24214
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/31_score.py",
+  "sha256": "f9fb6149f6718e204f546500d568244e850eb669931d87ba601ab3483f280c9b",
+  "bytes": 7194
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_cave_loop.wav",
+  "sha256": "5e90b9fb451ff3c54e4ae54fbb559366c155c1ddeb8281f703640af85ce378d8",
+  "bytes": 576044
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_chime.wav",
+  "sha256": "fdd320027f032187246e5b6918584a2ffee900a795a45b3a9b524633f5fb6fa3",
+  "bytes": 116972
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_fall_loop.wav",
+  "sha256": "3b672a2f429caa689e1d414c9a8b4f96896ef7221e05928b4aab08bbe56504af",
+  "bytes": 432044
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_glide_loop.wav",
+  "sha256": "eb0bdb60d51c607f192e2e360626117483b5aa3e2ef5a4bb4735de4a01ce9573",
+  "bytes": 144044
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_hook.wav",
+  "sha256": "78a0293a166b962e96a7542fec5730738ad8c327468142ed2f56b0c666c39c01",
+  "bytes": 87020
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_meal.wav",
+  "sha256": "b5cfd3d593666561ca8951a6b2e030f5dbb0c27c117a5cccb2b602a147928519",
+  "bytes": 120524
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_porcelain.wav",
+  "sha256": "39ee36e7bcb9400ed0617289bd65d1346c4a046a878f26572c538c8936d15210",
+  "bytes": 89324
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_rest.wav",
+  "sha256": "b60ce866bd6e94905043ae3717c3ee755935c500e83a2842e9bebd4913ae9396",
+  "bytes": 94604
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_splash.wav",
+  "sha256": "324a9a6eb8454819566e93262d506070f4638b2535c1eaff81985f7cb75430d2",
+  "bytes": 71564
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_step.wav",
+  "sha256": "7376f613c3e293fb8a8c9e5d77708d36d78884f5d7e3c63059320bf7e88e1b11",
+  "bytes": 16892
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_string_loop.wav",
+  "sha256": "35b7a79c64c4fc62c8565a418f7ec7f10ea83b40b851a0cddb78b3c9ad2c6122",
+  "bytes": 2304044
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/audio/wav/31_winch_loop.wav",
+  "sha256": "ec7650af19de5c5bfa487820fc3dd5fff08ac6ca5f9a006973436ae0f7be4377",
+  "bytes": 144044
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/tools/31_audit.py",
+  "sha256": "54508b326cb1856cbd8c3e21c0114cc4b9990c8f4f8a6b11b8ba7a0df221f66f",
+  "bytes": 9628
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/tools/31_run.ps1",
+  "sha256": "3fbf1186b31fefd09238328355e153e45ec82c6637e96241a321b1fa05716f93",
+  "bytes": 3706
+ },
+ {
+  "path": "jobs/31_jadefalls/sources/tools/31_safety.ps1",
+  "sha256": "626cf49ccea31118bc765f37cfaa5b7d921a49e4e2b4183eb6b4fd6d2c17bf05",
+  "bytes": 9279
+ },
+ {
+  "path": "jobs/32_lacquer/licenses/32_素材与授权.md",
+  "sha256": "e903df32dd5f8e24fdca7a69fa746fc6a549b90b8b2b2d4944e1ce5a6096f760",
+  "bytes": 2137
+ },
+ {
+  "path": "jobs/32_lacquer/project/demo/32_archive.gd",
+  "sha256": "df56bad7fe834a5f88d29d4865f3a8bb7141e5afd1671cca8461caecf072918f",
+  "bytes": 3057
+ },
+ {
+  "path": "jobs/32_lacquer/project/demo/32_chime.gd",
+  "sha256": "90b31f78dbef3053a2b66ab1df64e973ee4dfb476292ab1894e246522be5fad2",
+  "bytes": 4668
+ },
+ {
+  "path": "jobs/32_lacquer/project/demo/32_dial.gd",
+  "sha256": "d0ce23ef721c028a459255214b5f1b97c1f720111815d25aaa3c8fea72003924",
+  "bytes": 7321
+ },
+ {
+  "path": "jobs/32_lacquer/project/demo/32_guest.gd",
+  "sha256": "eeda7ab7e542db47206eee3c1ae4e11d13bd421f72a4798634aa7e93b78e54f5",
+  "bytes": 19593
+ },
+ {
+  "path": "jobs/32_lacquer/project/demo/32_guest.tscn",
+  "sha256": "dd356a6be92fd344f037060624d97d7bc02cb09c4674278066f7eed597004bb5",
+  "bytes": 347
+ },
+ {
+  "path": "jobs/32_lacquer/project/demo/32_saves/.gdignore",
+  "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "bytes": 1
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/32_module.gd",
+  "sha256": "bba02a2a392034b8b16398d219debe20759913dec4482c71ea42921c611a7bb9",
+  "bytes": 8685
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/art/32_activity.gd",
+  "sha256": "aa19d8696643c66f90ed9c98d688ab90217667a52319cc85f122e63b5d7c0566",
+  "bytes": 7396
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/art/32_boatwright.gd",
+  "sha256": "0c0aa0f923ab1bbabf476ba733e7c806fadc01fac3c7f1244cdca9b843bda424",
+  "bytes": 10620
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/art/32_galleries.gd",
+  "sha256": "839da21df4dfe7c7e16a64dfdc49aea1733a55b73cdacc67677ae508be8c1e95",
+  "bytes": 8636
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/art/32_houses.gd",
+  "sha256": "3468fc4dccfd1c7b566df020bdb0810112680ad7129a56fb7e88776f36ebd00a",
+  "bytes": 15655
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/art/32_mesh.gd",
+  "sha256": "59f686d461b10ec3df721731a51f3009ca7249ef2a3ab6249d75754a35b59b10",
+  "bytes": 7053
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/art/32_quay.gd",
+  "sha256": "6711b8374031a92ef87b0de6afefbecc8d3b2977c752c5d31268f821496286cd",
+  "bytes": 12352
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/art/32_suspend.gd",
+  "sha256": "6f1a22129b8c55e8216413a05cdb84f8bf583b7d147b68c255a84771a81202d2",
+  "bytes": 5614
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/core/32_chart.gd",
+  "sha256": "ee915206fb10bee2321a05e0562921e3a1a2421fb05fcd90f2749b8c22729469",
+  "bytes": 6761
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/core/32_journey.gd",
+  "sha256": "cf0ddfc00a4677cbfae4619d17aaa35ecef8fecbc438784c0665f91581c72df4",
+  "bytes": 15233
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/core/32_keel.gd",
+  "sha256": "33ea936e9b7ae5123abcf435453501cb071bd050a1ffc89d78dc292c3ba82c53",
+  "bytes": 5810
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/core/32_walk.gd",
+  "sha256": "936efcbb8d9efc4bcbd2afdca007688a2e50dd7c9749788fee84adb48d92dfa1",
+  "bytes": 5760
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/module.tscn",
+  "sha256": "4e6e5c173e6c939b8966b6e09a8abfc6ef76675288f286be0b560053d7f900da",
+  "bytes": 725
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/shaders/32_canal.gdshader",
+  "sha256": "43415657575fc40bc8585adca862e3332ce469821aa878b44e0b7f73d1fab7bd",
+  "bytes": 2706
+ },
+ {
+  "path": "jobs/32_lacquer/project/districts/glass_deep/32_lacquer/shaders/32_craft.gdshader",
+  "sha256": "a03befa8d62b006082cdbaa9088c1013ee64694c3025802bcf590654dc4a2121",
+  "bytes": 3149
+ },
+ {
+  "path": "jobs/32_lacquer/project/project.godot",
+  "sha256": "025b21de711dda9185266ca6684b0ca20f293684cf7f707acee683b3c3f62ff5",
+  "bytes": 799
+ },
+ {
+  "path": "jobs/32_lacquer/project/tests/32_diagnose.gd",
+  "sha256": "1e5263895cb6ef4307393f64de47db98df2a6fa4ffcd71ef76c2c044e76f7e8a",
+  "bytes": 973
+ },
+ {
+  "path": "jobs/32_lacquer/project/tests/32_physics.gd",
+  "sha256": "d9de3fe920da6a6d2fbd59d1fa363f3901d0607d3400a2b293fc74fce0a51e43",
+  "bytes": 1348
+ },
+ {
+  "path": "jobs/32_lacquer/project/tests/32_routes.gd",
+  "sha256": "3ff9c9c0fd2afd9d971e31b30a4a450e001e235fed99a2bdfb938989a5928c4e",
+  "bytes": 1675
+ },
+ {
+  "path": "jobs/32_lacquer/project/tests/32_save.gd",
+  "sha256": "6e617ae29c500c5ea29b17734bb54e65d56017c6c766cdec4c8330ef299bcd15",
+  "bytes": 1184
+ },
+ {
+  "path": "jobs/32_lacquer/project/tests/verify.gd",
+  "sha256": "d70a87e3ce43a63778a4fd3ee49559d5d78e8a6250020e0f3a4bc3bda8fbcaa1",
+  "bytes": 22481
+ },
+ {
+  "path": "jobs/32_lacquer/sources/tools/32_check_entry.ps1",
+  "sha256": "3b793cb666eda7153bcff8df659a26c68dcc38e8538bcb9316c6a689ab2db5ff",
+  "bytes": 3109
+ },
+ {
+  "path": "jobs/32_lacquer/sources/tools/32_check_volumes.ps1",
+  "sha256": "88ab32c0c07c5c4d97abdf738323fe3c8066982e13ac029ca2a5a2ac121ac1da",
+  "bytes": 3877
+ },
+ {
+  "path": "jobs/32_lacquer/sources/tools/32_run.ps1",
+  "sha256": "56feac533a90746757149778f1adc911b41f38f5ee6cd1a3bb623184f1570cb7",
+  "bytes": 2651
+ },
+ {
+  "path": "jobs/33_flamehorn/licenses/33_来源与授权.md",
+  "sha256": "19485ae440e2191090a9447866a3d9e6bd88343854139e98361772b5360fd484",
+  "bytes": 1786
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_beast.gd",
+  "sha256": "b2cc48bf540cd1917d289bf8d1b15159fe1043320f3c9140d207188de98f998b",
+  "bytes": 5946
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_buses.tres",
+  "sha256": "bf379e7a3fc569c75bf49ad03f57631f7e098fcf607e90d67be247c522c37187",
+  "bytes": 581
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_camera.gd",
+  "sha256": "77909455dcca762bce2debcf1568b6dfaf65732aaa7f667433c252c74dfcab28",
+  "bytes": 2944
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_control.gd",
+  "sha256": "1dc5069f3162436df3179f0ed053a6e7e3d450e1868e7057b7b8270372f497b4",
+  "bytes": 5706
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_craft.bin",
+  "sha256": "1eb3110d78e92b52367d4d0bcf5165cce7104856b81f4b8fc4d5607515185878",
+  "bytes": 5739540
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_duel.gd",
+  "sha256": "c507564ca3b8b25c7ae3451b20315210717af7c88934737c85ddef41e5e269d4",
+  "bytes": 12615
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_enamel.gdshader",
+  "sha256": "c324e0f61e5721510eb0a61c1f063d078e1ee670eab5d371fa446bd172b21852",
+  "bytes": 4082
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_flow.gdshader",
+  "sha256": "db5ebb0c5acd9fca58657eed63f9c100c56b0fb9f3b457dc5cceb2ae71a411b5",
+  "bytes": 391
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_gardens.json",
+  "sha256": "447107eeeea43aded5a37f00d712455d2f1d490b2cd2bcd4d9b800325b582d1d",
+  "bytes": 276402
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_ground.gd",
+  "sha256": "dd4f1605726444b6213d517429688076c346828deee654ed485e8ae98811bb8d",
+  "bytes": 9781
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_guest.gd",
+  "sha256": "3162f327ee444d072c6ea4747beb41c335c54182c5a3aaad4fcab7b499af95ed",
+  "bytes": 8029
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_guest.tscn",
+  "sha256": "e3ddcbc61c352e79ac2ff810bb399ad5633f5c65135a8d5795c11605d6c26923",
+  "bytes": 1584
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_hud.gd",
+  "sha256": "273497b5d6186f3fb4c10fce56466d8c0b258cc9ce2a4d4e2c4d77411b0ea079",
+  "bytes": 16721
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_journey.gd",
+  "sha256": "7df050f8d87b63710b1980df5255aa056c1a98b7935b4e2d80e4191ad3b953eb",
+  "bytes": 13553
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_library.gd",
+  "sha256": "2ac2990be8e5c598713ff52f580f38dafb128f0552bc3e21ba03012a89b08ae2",
+  "bytes": 3765
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_mark.gd",
+  "sha256": "6b5f2d45cfa1c390873b5c8c1dd7bab8b224bb79c26ef5959afb0bc6d16701e2",
+  "bytes": 1825
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_mark.gdshader",
+  "sha256": "a15379a665fd8b1a2cc690adf0b6d414f6d21b4bb270bc6efe0c70e48d731264",
+  "bytes": 1560
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_mixer.gd",
+  "sha256": "2a0674a3c8a6648938c26d3ac9fa46f30f648f01d1e541faa9d9a64f198a7e8e",
+  "bytes": 3511
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_module.gd",
+  "sha256": "6d4880c9b7b001c536de57699217a376f56ce83a9b7e4c68a51597c93cba3805",
+  "bytes": 4421
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_paths.json",
+  "sha256": "feae7a5fcfc3301c94890d4ab418a6fd7f5928e48ab753dfb3469683cd33356a",
+  "bytes": 94025
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_performance.gd",
+  "sha256": "a1ae6c49a22875cebb010c77c71fdf000b81ee36361895e1b062411ce5eb64d5",
+  "bytes": 8837
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_place.gd",
+  "sha256": "1e1c6ab2239fd2ca36a8a34c5e19ec57dfd2f8bbc5d388c3bc363b8789cd18be",
+  "bytes": 17505
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_sound.bin",
+  "sha256": "049287b4f0fb10571f595d99ce8117b3a52ddad47f635af8289652d7bb3d7801",
+  "bytes": 4102524
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_store.gd",
+  "sha256": "dedd8de8c61089555ec7641f8addb92892781f5860da3ca35bdc5b5a033ecc05",
+  "bytes": 4083
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_strata.bin",
+  "sha256": "b8e362e2e75e8741d7ceafafb56f722ae6d6c3fcdbc77eed4405202b1ee1a5d2",
+  "bytes": 8072871
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/33_strata.gdshader",
+  "sha256": "2c36d4281ca1c8504a688f188f2201efee2e9b1704904f46ad77d1cd6eda3016",
+  "bytes": 2157
+ },
+ {
+  "path": "jobs/33_flamehorn/project/districts/glass_deep/33_flamehorn/module.tscn",
+  "sha256": "ec9788c6edfe7e14d1fbf807bc899d3acb093e48d24b1c8c9e9f4c49067d0364",
+  "bytes": 699
+ },
+ {
+  "path": "jobs/33_flamehorn/project/project.godot",
+  "sha256": "f0143ab90f69b82d9d10b6f11c914858b5da33909ca0ab2fe8bd005105ca9e15",
+  "bytes": 1240
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_api.gd",
+  "sha256": "fc0fc06b38ab3c4e8bf3e277a5a39f17d5edf22d2704e9cf33939fab7e7088fd",
+  "bytes": 291
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_cues.gd",
+  "sha256": "098c2c8ffcb2e7bbf77189f9ca77801129ba3ce4e0d04f645a75b425c95ef264",
+  "bytes": 4800
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_entry_contract.gd",
+  "sha256": "ae610028456abe51997cbcb334e695eb32923f1f8ed950e659453357f897eb4a",
+  "bytes": 4902
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_test_audio.gd",
+  "sha256": "c19b9f34864a76c721666e6c927c09adf399a00ebe3c11d81f2e9285034d3994",
+  "bytes": 647
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_test_land.gd",
+  "sha256": "94dbe19774a8433da8ec160a89364c8572e118fba49d749477936b92f384350a",
+  "bytes": 900
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_test_mesh.gd",
+  "sha256": "e2e4b4916ff6fbcba9cda66697a8255a31ccbf0ae37b382d39f07429249e5610",
+  "bytes": 432
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_test_place.gd",
+  "sha256": "2f13dbb190ddec0081a54b65f4a3c6f4bc15755238cf3d47c4e109a75cdf6a5a",
+  "bytes": 1301
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_test_restart.gd",
+  "sha256": "68f4820065714d3afb80a2a7d6c7952986745e79b5492565d1de3a48e0e3f259",
+  "bytes": 2858
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_test_state.gd",
+  "sha256": "af20216d3869c4500a0e0eac92072259db7d411ee2c941c304e7388a79ed0211",
+  "bytes": 957
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_test_windows.gd",
+  "sha256": "395bcd89ea197587b05c384dd66aa5d60db5d5b1b1dcdf631cd11899844355a0",
+  "bytes": 132
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/33_windows.gd",
+  "sha256": "75fc07b681b098fc37655b7a75f16ffb52f3b6a3ac20e5240e27effd30a0331a",
+  "bytes": 6709
+ },
+ {
+  "path": "jobs/33_flamehorn/project/tests/verify.gd",
+  "sha256": "74fa14257ff1e40953f5020b5d88e322f1f11f3a32b6de608063dfe29e0a6c39",
+  "bytes": 23386
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_check_existing.py",
+  "sha256": "bea29832aea2b8a4dc6189a495d85b88f883bd4283108a58765b49a8de1b7be4",
+  "bytes": 5218
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_craft.py",
+  "sha256": "34a04ae3dcc7081b1d82f666203a46afc55601560c503d13269059ae0b59d478",
+  "bytes": 18918
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_dress.py",
+  "sha256": "fbfe8472be1f8b963fd16f8a4a4acf948e22d95552f855f0b0671cf2af3a268b",
+  "bytes": 4933
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_env.ps1",
+  "sha256": "a15d4561c0fcff9e393287fc39f5909c14e7c193f381a7bb744cf14f5c7f54b7",
+  "bytes": 1384
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_finish.py",
+  "sha256": "67cb5bc74d691e647d0c5d200d4fea134e98145dd71ced0fd044152beb6f2731",
+  "bytes": 3339
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_grade.py",
+  "sha256": "961a36329ac29fd64268049617ff89eaa76cde9ef33f7a70e0c0073d39cdac8a",
+  "bytes": 1512
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_land.py",
+  "sha256": "ba1eaf1ebb9f335138290293d88c6a6badd404e8c48927d27acd73752c8d1470",
+  "bytes": 7921
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_masonry.py",
+  "sha256": "e67bc339c2fe252f82ad51103565d385424e329826d76f37c8f4a9f7f1c26504",
+  "bytes": 15503
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_objects.py",
+  "sha256": "79063ec79c9bd1b8777f7f6baf611666461c1102b62662a8ee9677d48113af09",
+  "bytes": 10041
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_sound.py",
+  "sha256": "23851b05ccd193a480804b62ca70b9c9063becbdc2e32964eee784c2e599e338",
+  "bytes": 7484
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_verify.ps1",
+  "sha256": "35cbcbd43d157903c1639eefd2477e0fde629f8baf7a92b18f5a61b267f9fc90",
+  "bytes": 5791
+ },
+ {
+  "path": "jobs/34_caravan/licenses/34_entry.md",
+  "sha256": "cd941962be2da9e2dcb151d3a86783f664d0ffc1b0c8a6808dc8333d9be698ca",
+  "bytes": 1869
+ },
+ {
+  "path": "jobs/34_caravan/project/demo/34_guest.gd",
+  "sha256": "b5bf81158b01a20856fb798bc275091ad2bce29d83f6466257281770a1f7d53f",
+  "bytes": 11679
+ },
+ {
+  "path": "jobs/34_caravan/project/demo/34_guest.tscn",
+  "sha256": "83858f0c7aaac5ce06544e70aa044452ada0f4c6bebd224a59ed5b169ca7fe3f",
+  "bytes": 1661
+ },
+ {
+  "path": "jobs/34_caravan/project/demo/34_slot.gd",
+  "sha256": "ea00fe431ce079db1d5def693c74c87811255e6c338fe5f72a0e109db632fd77",
+  "bytes": 3290
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_breath.gdshader",
+  "sha256": "be57fc6b7cbe52bec92670759a36995335f28d491633e349907087a7296d8d7c",
+  "bytes": 595
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_glaze.gdshader",
+  "sha256": "0808f5b34d1a92c14f6a3a94c1c9f2f53f007d3a0cc7f0be4ebb905af614af65",
+  "bytes": 5674
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_ground.gd",
+  "sha256": "461bb1e3b958ff4346471d03183088d456d79f49a18742798d120698e831b8bb",
+  "bytes": 8177
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_loom.gd",
+  "sha256": "90105336dcaaab73aca6bdfc3322b285c462a6f6c9c714fab8875502b74a1d6c",
+  "bytes": 3070
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_module.gd",
+  "sha256": "c43c6eaf48faf1f2b2c2877da0cfd35e5df703e31db88b72f914e34f92c55f4b",
+  "bytes": 4639
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_roads.gd",
+  "sha256": "9a844036df300e3a56c776b301e867811598d4c22750fe6f348963148bc86139",
+  "bytes": 11658
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_sites.gd",
+  "sha256": "13543ca76c36a24dcded16c1f7e3f450fd86c94d8f148e71ef214f3aa70e4abf",
+  "bytes": 10631
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/34_stage.gd",
+  "sha256": "ce94d0cf1b898814892f55906d0c446d015dc087338f003a1d6388cb3f4dd8ea",
+  "bytes": 8780
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_bench.res",
+  "sha256": "48463e1be7407830a6a961d377a2bec6a8cd9f8c6a92a1142950ab7feb9f7b13",
+  "bytes": 18783
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_bowl.res",
+  "sha256": "5f28c898d170e87798a58df286182745a56bebe3991183ab8317614d8c42c0c2",
+  "bytes": 23450
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_brow.res",
+  "sha256": "5ab12f5a1dd24f00297fc7d4e3a8b514b74be00e2e6a28bd2673c459e7ecdc48",
+  "bytes": 48453
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_cart.res",
+  "sha256": "a87e44aa3c0a2b159a933275b5ff4962566c89eb3aa0307f8565a7abfd6e3b1b",
+  "bytes": 37609
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_chest.res",
+  "sha256": "8aea666f6f70f96552c12b2d95bb26968ddaa95657458e38be7699f98b6986fb",
+  "bytes": 33398
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_eaves_far.res",
+  "sha256": "0238cad14aa5d7a3e6b675940c77496ed38024472c26748cb14574bcf303eefc",
+  "bytes": 17903
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_fern.res",
+  "sha256": "db24c7cdb594f5a1694806b715fb45f8427d75133031fdce3155a77bef31fbab",
+  "bytes": 24649
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_fore.res",
+  "sha256": "534acfb76b0e7950d115e06a62df362a480238efd960bbabf671b31ca79079f0",
+  "bytes": 3240
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_hall.res",
+  "sha256": "70dc1944c0135aaa00efb170538c693d85dd9e0bea304269c52508912dede35c",
+  "bytes": 230850
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_herd.res",
+  "sha256": "044123f6ba065d6c3d7b8e8826ada1c2762d4ddf51799cfc60ff9c90ed4091d0",
+  "bytes": 65102
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_hind.res",
+  "sha256": "64df5dfd350f18084411018a7d9bba7a6fd1b0e62c1cb2101c3b553df87f96a6",
+  "bytes": 3236
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_lantern.res",
+  "sha256": "54a9a94b8e0b66e6b920d86d775bb7569c26a2d3128c02f018ba7d5d80f05f5e",
+  "bytes": 25320
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_lantern_far.res",
+  "sha256": "d3e1ebf118557880b9598a42f0e2305bbbd2af7bb9e80fada587c97f3615c8e8",
+  "bytes": 5480
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_laundry.res",
+  "sha256": "6c34d744a9ec9364af453efc97d31c2ab5f05958dc6f83179e7514823dc1a8fd",
+  "bytes": 40567
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_ledger.res",
+  "sha256": "7cc80d66ed5de35411a8e37df024259f9485ee3614fa0b87104aa466ecc86038",
+  "bytes": 36794
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_meal.res",
+  "sha256": "a6dab998630226c19e8dfd565da138703f9a39598454e5420a557ea8e5b25739",
+  "bytes": 106699
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_preserves.res",
+  "sha256": "5093f470f7689b616278df3a527648877ea519c79aca63d72d461b5b6b3ca4f9",
+  "bytes": 110415
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_repair.res",
+  "sha256": "5b25e41f34d512dc3848e3a20edcd3d4a5a690df7644a3b565079cba5095a467",
+  "bytes": 25031
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_roof.res",
+  "sha256": "64148b37399dc716978b120e3f9c2c6bc0fe2fa6833e171f0dd98f771561fb52",
+  "bytes": 225541
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_roof_earth.res",
+  "sha256": "77eacd28eb96b4d7ca32fdd96f7573dafc8c7b6efd82ec942d1d318f681f4add",
+  "bytes": 198675
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_roof_wind.res",
+  "sha256": "d113da18cd906cbee06b029098a76851872507f297e4e66e8807094afa314e3b",
+  "bytes": 225552
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_shank.res",
+  "sha256": "ad3c0f5d336f721a9e95b64354971d9f91b8b9f385ae6b906c08f40e14fdad75",
+  "bytes": 4404
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_sprig.res",
+  "sha256": "c4c68be3bfb714d3b4d60046f741ad483ed0909dae5943a5e9c1777b716917e7",
+  "bytes": 20080
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_stall.res",
+  "sha256": "99a03e8dd579401492ee2e164acd4177c379be4dd84d2842c841fe22f663056c",
+  "bytes": 25920
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_steamer.res",
+  "sha256": "09443d586f84446d17c33ea1b18b175df7553cf9aa845b5eb976aaa49b9a4b24",
+  "bytes": 101864
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_valance.res",
+  "sha256": "755584ec68d18bc218cb6e6bf22a47dbe3034139be78db735e085587895b40de",
+  "bytes": 20203
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_valance_teal.res",
+  "sha256": "942a4fcdfeaea684a01dd117c6a3ef606ce6878db3b86ab73a863134a82204c5",
+  "bytes": 20215
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_wheel.res",
+  "sha256": "874f34fed16b51c0b16461e568464c34d4a2e85945a1b673466506f3c61b8860",
+  "bytes": 52062
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/art/34_wick.res",
+  "sha256": "a6daf36e0155bfe1b8e5e4d2ffddf5a9afde2f2444a30917152ffd48af9faf31",
+  "bytes": 17104
+ },
+ {
+  "path": "jobs/34_caravan/project/districts/glass_deep/34_caravan/module.tscn",
+  "sha256": "072a04b55063e4e0abeb400449344a0ce8e216405f29b8e24e38a9934555ed96",
+  "bytes": 629
+ },
+ {
+  "path": "jobs/34_caravan/project/project.godot",
+  "sha256": "4c6186283ccc4d34c89ac6f571936fd00637d727cf35e77050146480b0e33d7f",
+  "bytes": 936
+ },
+ {
+  "path": "jobs/34_caravan/project/tests/34_clearance.gd",
+  "sha256": "4a6d12d7a06d984ccd84dba9b420dc47a3f26045913ec3f0d178b25cd726555c",
+  "bytes": 1135
+ },
+ {
+  "path": "jobs/34_caravan/project/tests/34_pack.gd",
+  "sha256": "5a346ca49002d6adaec1f5893eeffed8fc696b6728d5b2aad124c41bc317bd0c",
+  "bytes": 2502
+ },
+ {
+  "path": "jobs/34_caravan/project/tests/34_survey.gd",
+  "sha256": "deb63e94fa46a230a3c8c0310a3db5d2c7f86f1a5d2db29b3929aa511f52987b",
+  "bytes": 1607
+ },
+ {
+  "path": "jobs/34_caravan/project/tests/34_tracks.gd",
+  "sha256": "266ad4203acabf24d88581507085b739973436512f8c21999f5c24b9edab02f7",
+  "bytes": 1158
+ },
+ {
+  "path": "jobs/34_caravan/project/tests/verify.gd",
+  "sha256": "8796f659c349a94d5763c9a928ec78b6bb498630e821e1a876cb2cc21aa7ec18",
+  "bytes": 18029
+ },
+ {
+  "path": "jobs/34_caravan/sources/art/34_craft.py",
+  "sha256": "3006bd5b2475202f02831b54e3cb6b42d252b7c5381b4651f9831fa2fd71a7dd",
+  "bytes": 11943
+ },
+ {
+  "path": "jobs/34_caravan/sources/art/34_hearth.py",
+  "sha256": "debade7a686abd0e1aa28e628e95b71916fee54f6606956ecaa3592a7bb71902",
+  "bytes": 9520
+ },
+ {
+  "path": "jobs/34_caravan/sources/art/34_houses.py",
+  "sha256": "0d20657bd686c07802ebce1120fe067b76a5ebf22dff8cefbbd29c742b00b87f",
+  "bytes": 7848
+ },
+ {
+  "path": "jobs/34_caravan/sources/art/34_living.py",
+  "sha256": "83421b4c09295f1884da9b7f8c6aa2803eddd06c99c69f0a2fc80779b8c4ec5a",
+  "bytes": 6995
+ },
+ {
+  "path": "jobs/34_caravan/sources/art/34_travel.py",
+  "sha256": "712f0a86dbd51c3dfab53e28075ca8743c160a90eb4b0fcc0e55706472ed47af",
+  "bytes": 5958
+ },
+ {
+  "path": "jobs/34_caravan/sources/research/34_methods.md",
+  "sha256": "2e958e409d920fcbff179b8f57fce3b8d1e0caeb15b4d0295879a19dec725343",
+  "bytes": 4765
+ },
+ {
+  "path": "jobs/34_caravan/sources/tools/34_entry.ps1",
+  "sha256": "6f44fa79d89945d63043cfe482be0dbf972f2baca26bf0a425e35e0219aacd0f",
+  "bytes": 2765
+ },
+ {
+  "path": "jobs/34_caravan/sources/tools/34_env.ps1",
+  "sha256": "0eb14059c38489afd3d890abc18fa4ec4e4ffd98bc034f49eea0c5798bced8a1",
+  "bytes": 1576
+ },
+ {
+  "path": "jobs/35_reunion/licenses/35_本次来源.md",
+  "sha256": "aed69bbec00984f5776646c745624d28ddfebe9f51f13624f8a4b56358c87597",
+  "bytes": 1366
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/35_banquet.gd",
+  "sha256": "7cb4f06e9cb58e2804e08c965dc07fb72c7a693d291bf064455d62cfc939d8d7",
+  "bytes": 18805
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/35_ground.gd",
+  "sha256": "dc8e10f8035aedd1acd1bc00844b1770c5bac9bddb83eb9f5969f77a1ba78f9c",
+  "bytes": 6922
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/35_link.gd",
+  "sha256": "5be180634d1c887da14343c935c60469a29452f063878dea19685b19b677bd15",
+  "bytes": 13609
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/35_module.gd",
+  "sha256": "566aa9ea6f1da58d906019a4b7315f9722cfd97bb98664a277c585f913caa9ae",
+  "bytes": 6961
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/35_stage.gd",
+  "sha256": "73d81028a69961c0ce5bb9b052c7880dee2c419d4549098cf2336e1598f4363b",
+  "bytes": 9259
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/art/35_steam.gdshader",
+  "sha256": "4677bd08e180e50c8aa9a893ae67f2772902912dd6e7c58811bf50349a2cd426",
+  "bytes": 898
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/art/35_surface.gdshader",
+  "sha256": "dddd22308d29c6dd8a5474d089dd86df8765cb999a167d7f2c08bb88005cd5bb",
+  "bytes": 5200
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/data/35_atlas.json",
+  "sha256": "83bfe6bf5463ce16aee38b4b3b43c1d1b2bb75fe90609ffbbb5de5f2a79e73a3",
+  "bytes": 250524
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/demo/35_cabinet.gd",
+  "sha256": "ba66d7be81e1c24cc05eff7f53257bdcf4d4eb7d128472eda647b59dd36e10f7",
+  "bytes": 3717
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/demo/35_demo.gd",
+  "sha256": "1b8c362a8a0c7c684882f2b055312087ed624e0977e507352170801e00094e9e",
+  "bytes": 21997
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/demo/35_demo.tscn",
+  "sha256": "97d14f5c6db9b7ab65dc042ef62037540bae05dabc80b882a19e568456122fe5",
+  "bytes": 1542
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/demo/35_lens.gd",
+  "sha256": "dbd9651337558d3accd3c36700681d8b105854486c351dc522816ac5e30ee7cd",
+  "bytes": 1343
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/demo/35_view.gd",
+  "sha256": "634bbce548b32e7b186e1bea304feef5f6a75fd71ff0af8dbfc1a51d472cd71c",
+  "bytes": 6895
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/demo/35_walk.gd",
+  "sha256": "7df725d4404f35fad3eeb38fb9799454702fc33c4dffa3a582c04347d364f7bd",
+  "bytes": 3122
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_D30_35_cord.res",
+  "sha256": "8e792e149a6b04ebc609c502164b39bc9fc3187333faa62892589e68a42b5693",
+  "bytes": 17821
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_D30_35_deck.res",
+  "sha256": "f76e9066bdef82a39239b1304a30ab53f23117f3dd647c19377dd074e815aa21",
+  "bytes": 681
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_D30_35_roof.res",
+  "sha256": "9845b9b3b116d6c1f2e160aa0c62d1fbd27eb2a58326d4a5484fd97315a716a7",
+  "bytes": 754
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_D34_35_cord.res",
+  "sha256": "e48714409760a06592dcb8d476c1f730ce0251013d0e9d8a1dab5158765bdd2d",
+  "bytes": 18308
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_D34_35_deck.res",
+  "sha256": "e22dcaea8af2a33c99a3fdc623dd4f14eb892888ac097df36cce0a89bdf5f5ae",
+  "bytes": 691
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_D34_35_roof.res",
+  "sha256": "6fa85e5d315582e8d32934c54acafa6e605729cd7338e45c78b50a3866918e31",
+  "bytes": 755
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_ancestral_osmanthus.res",
+  "sha256": "c6b374a436c3ae4de51d7d93b26ff827a837f5f6c6a532abe2cfa0bb022cc08f",
+  "bytes": 354140
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_blossom_trug.res",
+  "sha256": "aac75efbe44970dd2eade0a3aa36db4c47df15280481d8698396b5faf4abfd99",
+  "bytes": 113308
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_brocade_stool.res",
+  "sha256": "c35f4bd764fc662c2b51f7964b5a6386401c4956389de8a2cffaefbebc16729c",
+  "bytes": 15566
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_carry_basket.res",
+  "sha256": "209fd3b7fc5b06044ece4214721d0299b34ba77a1b6e31fd6d81aec2d83a62d3",
+  "bytes": 28258
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_00.res",
+  "sha256": "6427a3af17e493d1fbffbedc3f2f470f0f8ebadadc96e9052f5b40e066f6a644",
+  "bytes": 31727
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_01.res",
+  "sha256": "91edcdb3ac5532fca01b2e3d1e9fb08017ecec57b939987f87527edae0532ecf",
+  "bytes": 28835
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_02.res",
+  "sha256": "79861ab713d9d44d8da202aa0bfe033b37657ecef2b4f83f28255b8074a42985",
+  "bytes": 32677
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_10.res",
+  "sha256": "ebf66c10cf9d82f7e849b3743e54a8eebe488008f12084ec85dcd62b5c357460",
+  "bytes": 35302
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_11.res",
+  "sha256": "b427ac951760b5863fecc90fdec4f50f2b37cbc75d7017e07561604d52ee0e88",
+  "bytes": 32127
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_12.res",
+  "sha256": "b70dd0c17be1d63648e287159438efe093265074870c50c12bea8dd076f76bdc",
+  "bytes": 32669
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_20.res",
+  "sha256": "33a4486b3e21c0f62e3c201c375be2cfb41245c840f630bfc50c1c4faee623b3",
+  "bytes": 32034
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_21.res",
+  "sha256": "3a377b53711da53f1dc74a32e3844ed303a1aa4f54e28cd5d71efcce8abd3d1d",
+  "bytes": 28842
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_course_22.res",
+  "sha256": "3aca3dd35b5ed75cfa9db22be96506b330b55955f62322f85d212a4ecd0a7969",
+  "bytes": 39425
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_court.res",
+  "sha256": "7098e3f9a89d910ed788734bf6ab4251025e08868e778ee387803f6d478c869a",
+  "bytes": 341645
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_court_inlay.res",
+  "sha256": "f7a6bcf816da8703d05f55314cd5f896b363de82750f8f6291c942da71167af2",
+  "bytes": 112458
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_echo_bell.res",
+  "sha256": "60ef22ef217ad610ce731a68d513a19b11e9bf0b0c01f70f07c4f65705c9525d",
+  "bytes": 68698
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_fern.res",
+  "sha256": "b501fa372dcd05b71e5fb23c78dcc171069cc7f3c4b85dccdcd7369738f83bdb",
+  "bytes": 14896
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_ferry_hall.res",
+  "sha256": "41b42b21222f9a89c06a1bd3b0a6d251b63e836bab50dba739269464952ea977",
+  "bytes": 262841
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_gallery_bench.res",
+  "sha256": "88935f34ee173ed9425392803e5bc27adfa9f3544221f36589c1263bb632d512",
+  "bytes": 3525
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_guest_letter.res",
+  "sha256": "d54d5f69722b1752d9e26e3b0e8acdfb8e199bb26dd5d56a2ca6762e38ace721",
+  "bytes": 5639
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_gui_cloud.res",
+  "sha256": "56b961c52aa75f5f8fcdd1b0a784e47950ad1e98dde309932a535bc6ad321e28",
+  "bytes": 8308
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_gui_plume.res",
+  "sha256": "fc0c915158303044919485aa7f89b974c03bec443dd2b1299c4d8f63807f60e8",
+  "bytes": 30785
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_inlaid_table.res",
+  "sha256": "7a72251b4103ae7c4e3ef44970208ed14cf482f5381baa747b17c8fe61d78c94",
+  "bytes": 165145
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_kilns.res",
+  "sha256": "ea5a294cd7fcbda2009403a7abf2b8634f427688d4416b557daa96ca5e77cefe",
+  "bytes": 1738
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_kilns_rim.res",
+  "sha256": "cfd1fce55470b2bd520a5b32ed9f9c1ad92f9eadf009867640a08abb3b666138",
+  "bytes": 11155
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_pier.res",
+  "sha256": "88c4747c69499a27bcce6148b412d9ec0ddf5fba4179dd1730fe8ac41ebcbc33",
+  "bytes": 1697
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_pier_rim.res",
+  "sha256": "42ec72e3b359ec920944bd8b252d23fe855169828504084f1407759ce347a763",
+  "bytes": 11253
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_ridge.res",
+  "sha256": "05fdb26445e949bb1ef973dcb70cd9c6a09f1a43c024c6f8fc71d0137358d660",
+  "bytes": 1921
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_ridge_rim.res",
+  "sha256": "0be3bceb40bdd4055bfacc35b44a77b30075f0f912ef613fd771e8263231f771",
+  "bytes": 11551
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_turn.res",
+  "sha256": "d3be0554241079d7309441a4c175d26efb13a9be43c8f7320943dcdd67726a41",
+  "bytes": 1737
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_joint_turn_rim.res",
+  "sha256": "3aaea7667b1e2443ac3407c1451ec1a31fc90924557cf9b4195255d219c596dd",
+  "bytes": 11216
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_loose_flower.res",
+  "sha256": "52fec61d0c1663e4aebe327ff42b3fb37d19e2041603525855ce8f655fe68fe7",
+  "bytes": 767
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_lotus_well.res",
+  "sha256": "7fd576f47efceabacebc1290397ce15cd50a6559a76b0a4e92fa8e671495b354",
+  "bytes": 42008
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_lumen_reed.res",
+  "sha256": "d0c867279e605e34070aad7f4fe575e021668e44f8bfb9b7beb6d9d15a6f0a4a",
+  "bytes": 9939
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_marrow_lamp.res",
+  "sha256": "c2b8101d274624f29938e83613b3d35aa83919ec647c35a500ea1c17425ead5c",
+  "bytes": 17754
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_moon_stove.res",
+  "sha256": "f0436c24aae682c8adfd033d3a5318b6d6c6b06be1a0392f38f1949a24d6c4ff",
+  "bytes": 73998
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_motif_bridge_00.res",
+  "sha256": "2bba206c0edeca3c3050cc2e6793aca9702852aacc889953ab66b2b16658bdc7",
+  "bytes": 12703
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_motif_bridge_54.res",
+  "sha256": "20416c6d3e36d91c99487a0ca191ed3b2ac2396a542ce065d2eeb2e3e4a75780",
+  "bytes": 48770
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_ochre_hall.res",
+  "sha256": "46c8618a85fe23bb202b9dad3cab5253d95f133956e6dcb58e33d5eeea832edc",
+  "bytes": 262654
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_path_light.res",
+  "sha256": "297da69acc8b08bf2128833aae6d48df4ad82236b706067e9e7be8684a1f8a8c",
+  "bytes": 4890
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_picking_branch.res",
+  "sha256": "7b3894282cbe96cae570d42b100203608376e45ebb2f40024c5374b571bd394d",
+  "bytes": 127651
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_bridge_00.res",
+  "sha256": "430640de3a87141682d808e9a5f1514dd1f32e81d0bcc510532f6d4fa529f987",
+  "bytes": 59121
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_bridge_108.res",
+  "sha256": "998fbc0473966993e36d66a558b9043a5c63669265f548b36a64bd1c31c579df",
+  "bytes": 69519
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_bridge_162.res",
+  "sha256": "73be04102275681ce4b176e42325414b72ae993e94bdf506d78f3ee17aa9ea4e",
+  "bytes": 17332
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_bridge_54.res",
+  "sha256": "0a2b323f9bc0aa561eeb671ac3e17d27b6cb5b1bb8cac39400ef4d323f01445f",
+  "bytes": 27103
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_east_00.res",
+  "sha256": "caeb7a4272cb88bdac3afc487cb7c6147696d4ee0223e652bcf6de4c9381c34f",
+  "bytes": 66111
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_east_108.res",
+  "sha256": "e326f376e7915643b1d7404abcf1ba5380011d19abfb3c8d7484fe9c8444a93c",
+  "bytes": 70352
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_east_162.res",
+  "sha256": "1213eae72a2b92f30c30f26a20aa860e1bae28b5d0ac912224556558778a64fc",
+  "bytes": 70820
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_east_216.res",
+  "sha256": "93a41b38c2def53800ed49b87eadfbc3858a6819b615d28e3bd2c54daa91a9cc",
+  "bytes": 71001
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_east_270.res",
+  "sha256": "ca068c10550ef286ebb785c0d439bf2c37a00b1dbfebb16eccb7aadac6d4a5f2",
+  "bytes": 71001
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_east_324.res",
+  "sha256": "1fb340d0da46b939839fc2610774d273ab3668ddc7c58ac0c20adf0781a80115",
+  "bytes": 22755
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_east_54.res",
+  "sha256": "4a436c16f737e5246ff71f351d36749dea4da913c5fb0b7b9d49d9ad92179440",
+  "bytes": 70853
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_kiln_00.res",
+  "sha256": "4a989e08e1c792121ea8a1d002b2fb4eafdf7bd548524d9c6a4ce5af669feb0d",
+  "bytes": 69092
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_kiln_108.res",
+  "sha256": "982df580c8c12b53eaf0c9d4971fd6178f457cfbd237cd442bc8b51894ca02b3",
+  "bytes": 69404
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_kiln_162.res",
+  "sha256": "73137cbd6cb085b24a18b83f6dd4b5ab296c337ce9eb3c18dba3127001245e3b",
+  "bytes": 4734
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_kiln_54.res",
+  "sha256": "c633feaee5f5cf022eb0dcdb0eea866b0c6f9c90252f33657e234e767b5f45c4",
+  "bytes": 69971
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_north_00.res",
+  "sha256": "46dea9b0976476c529165dda1c9e19fcbbf9502a3676ca91414287ecad3e3e12",
+  "bytes": 64863
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_north_108.res",
+  "sha256": "b3bc1ea5ac567c0c4185c56dded2aa8d398e98f7e2f0173a24ba31ed4cc0ba49",
+  "bytes": 20147
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_north_54.res",
+  "sha256": "018bc86d05d4a88d0eac9f1419ce368733d41296ec844122030a6e6e33226a31",
+  "bytes": 71149
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_ridge_00.res",
+  "sha256": "d58fd49af3ea96a247a14bc22182335847b184f71d3725435f953bf7c397d914",
+  "bytes": 63707
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_ridge_108.res",
+  "sha256": "5302106b24a1016963e38d9e2ec60413318fa35f15334f0d9164359de2332907",
+  "bytes": 11041
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_ridge_54.res",
+  "sha256": "81a435101457e6fdbe716578c4b57db43eec632f2d3cce6ccf0bc627ae98a334",
+  "bytes": 65008
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_snow_00.res",
+  "sha256": "c18e2a87d451743e57b3e9620949a1757455aeb5dc906cb4b8c14c1ae0792932",
+  "bytes": 69424
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_snow_108.res",
+  "sha256": "adc41b010ab8bfc7103cc0c29074b2bf1a7ecce4361bb59854cee28ac74956ea",
+  "bytes": 67119
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_snow_54.res",
+  "sha256": "08006e4085033b8a24ca7431c32bf3ea0893105e814b2a5602cc2cf41d85742c",
+  "bytes": 70728
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_water_00.res",
+  "sha256": "9d04449dc3e6a1eb9e809bbdd907cb7d2aca5a443581300a23712acf0fafa101",
+  "bytes": 63777
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_water_108.res",
+  "sha256": "891d187ed8a5fed46e92e70e2f8685ea3c98136588e3635f7d0457da40f000bb",
+  "bytes": 65573
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_water_162.res",
+  "sha256": "127a39a2c13b3a3539924b90c52d09043d31892b0e053512b08521f01f6edc4b",
+  "bytes": 64291
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_water_216.res",
+  "sha256": "9c3e5d57110cc76e772ff3f1541d3f0eab57e08ff7aaf7b756ff0587433140a5",
+  "bytes": 15184
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_water_54.res",
+  "sha256": "9cee425b4d0c6ae6bd82f1b3b2c9f8c0fb16eac56aec2fab7f5666945cfe17d5",
+  "bytes": 65426
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_west_00.res",
+  "sha256": "c45b9b570510068410e012182a93c0fe419d812260f46176723ef79abbb666e5",
+  "bytes": 58365
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_west_54.res",
+  "sha256": "7ab5ac4dc5280c265c3261a6c3b4b2ada87fef275ab3bbfb10cb136ee69347c0",
+  "bytes": 47163
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_wine_00.res",
+  "sha256": "deed21b86a1d70fa2a40fb144bd52f2026a132b74303c50b9b59e2626aac81b9",
+  "bytes": 71592
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_wine_108.res",
+  "sha256": "78f1c7b1ad90bc3acd805eb968b514a0b889a5025e163160b65cb13e8ef51dc2",
+  "bytes": 21506
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_relief_wine_54.res",
+  "sha256": "73d22a01b518de3dcf9b3c6933be6fbdc57d5280efe13c628f89af27b10f975a",
+  "bytes": 71453
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_ribbed_lamp.res",
+  "sha256": "3a65e17d1ad2ba0a967129926ed6dcc812a31fadcee35530bc073061a0db0feb",
+  "bytes": 10196
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_bridge_00.res",
+  "sha256": "fa3788ab836cea0f39440019bcf25ab339514689a3bbab0f2ca8e1c3625bdc5d",
+  "bytes": 48644
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_bridge_108.res",
+  "sha256": "e745b66c5379903924e112003b8ada4c8db7205e35397c983ebf50ea96bb70a5",
+  "bytes": 38444
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_bridge_162.res",
+  "sha256": "6761f9ae2f5e05331524def65a70eb9bb60d25c7092360b4bda3926bd7287c30",
+  "bytes": 14601
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_bridge_54.res",
+  "sha256": "14a3f47c45b60d6530f31d560154e1912b203d84dcabb61c37db743dea020309",
+  "bytes": 104535
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_east_00.res",
+  "sha256": "8595a7e8c7e7ec763b51e9bb3c4e4919fac8da5b9ac308261028825d927dec3e",
+  "bytes": 56408
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_east_108.res",
+  "sha256": "c737fda7df7d36b80581760eb3bd72a4d3fa5962b1f66c976ec22b9546dfd92d",
+  "bytes": 59920
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_east_162.res",
+  "sha256": "8f78c117f40d0f46fa3605da88e54e021ec34869face6942fd56b6dbf360bdaf",
+  "bytes": 59869
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_east_216.res",
+  "sha256": "4f28fc30b970d433030ef10066752b26bc457b37916d5e7b49ebd9aeb031f345",
+  "bytes": 59979
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_east_270.res",
+  "sha256": "5f62cf98d03fd4aa1ec9780baf85f39bd5d59e78b0a296db244c78eef34af655",
+  "bytes": 60134
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_east_324.res",
+  "sha256": "7ae6c401b091bcd179601845f4af154e8682c615aacb41ee3eaab12f326caeaa",
+  "bytes": 19814
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_east_54.res",
+  "sha256": "9b8e958d98c7132d01e97229ed41266562c884ca752dbef77dd2dbe177b3b230",
+  "bytes": 60527
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_kiln_00.res",
+  "sha256": "5494f9a02d775cdbe73aa9fd505f22cd782222df64a755957ce81567012194c1",
+  "bytes": 33705
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_kiln_108.res",
+  "sha256": "9c3a635783e16cd6673a8f81afb2bb2878a9472cf97f50567f287c65d79c9512",
+  "bytes": 35555
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_kiln_162.res",
+  "sha256": "93e38d74877decb9ab22a0d512df2d56476d988295ce2a46ba26f785d84aeba4",
+  "bytes": 801
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_kiln_54.res",
+  "sha256": "fa862dd9ff6c89438002d5e0cda6ab71a7c97028d5e52bbed9070a54711764f4",
+  "bytes": 44223
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_north_00.res",
+  "sha256": "a1451c41768b5c2b02373a31f7bcdaee55acc0af01d88152c99288314e03c92c",
+  "bytes": 27878
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_north_108.res",
+  "sha256": "9a4727db6977ac803be3e49ed2d6b6c4f2650f14229c2cbf1141d594e062bf21",
+  "bytes": 17506
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_north_54.res",
+  "sha256": "fc1bb0f110e0d5f023f8801d93f0a0cdda806c6f681f5d7be7071f80ed17a5e0",
+  "bytes": 53442
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_ridge_00.res",
+  "sha256": "376ea60ad6e1e6552b7ef1c62acd260f71ee0c93b31bb70c616e34fa9b0c9f62",
+  "bytes": 32081
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_ridge_108.res",
+  "sha256": "15fe872532767de34496ef418d82d6ac1427483da4deed98482a16700edc0ff9",
+  "bytes": 1498
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_ridge_54.res",
+  "sha256": "46af52ea05445cad94326f103d9652c325dca65301bc268b979c7d38045bd742",
+  "bytes": 37123
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_snow_00.res",
+  "sha256": "5bdbeca976f1a2ccccb9088b2be4b2f467294191ab00a99c6323e868bff8e76d",
+  "bytes": 30431
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_snow_108.res",
+  "sha256": "7dbc20d5e1f3f6228eedcfcc5a87c077d98a50ec21a7aba1ae56ebddece2ef8c",
+  "bytes": 23096
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_snow_54.res",
+  "sha256": "b6219ca99ae272fc62dbe9df70cd28002235b4156dc7f7099050058132ef0b2f",
+  "bytes": 53499
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_water_00.res",
+  "sha256": "3eb4028cfa4cdb907f784637b4c9ff0e13fa9060ed8f7aecd8af1a86772111b4",
+  "bytes": 31917
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_water_108.res",
+  "sha256": "3d418ca4abeba1b8c24400497ac3eb0cf4666ccffd16dbf8e2f8bda9cc4ec989",
+  "bytes": 76906
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_water_162.res",
+  "sha256": "417e486c4175ed6c170bfb562275c1e9404083b660a929282920582bf3712d6b",
+  "bytes": 32880
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_water_216.res",
+  "sha256": "c03deb352d725c167cfdc885df979c002f5c431fb96540f890033874b01af4cb",
+  "bytes": 13513
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_water_54.res",
+  "sha256": "f9ad620955f939536723bf88a90367795eac1af79e4d5d436862241d2ce6d863",
+  "bytes": 36621
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_west_00.res",
+  "sha256": "8fa6203d66666a2b34b2ac54c9633d309eb0afd34429adca62b4e848101e1717",
+  "bytes": 8084
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_west_54.res",
+  "sha256": "b9f4949b11f935c012f83ed9b925d26655be68b0dda3632cd627814ef3de8629",
+  "bytes": 37576
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_wine_00.res",
+  "sha256": "dad4190c8ef2b7ba18bc64fbd7801d68956c18f27afefabc51a0906caccf5e38",
+  "bytes": 60208
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_wine_108.res",
+  "sha256": "997dd7a4592e3c31837f8c411f3643f56da92fdd48a6a68c4ab69638d7812b94",
+  "bytes": 18505
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_rim_wine_54.res",
+  "sha256": "1ba1217a524140fafa05fa11d86a4fa315fe7ad2444e0152fc514ca3970adc0d",
+  "bytes": 60326
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_scree_0.res",
+  "sha256": "6cc20b30087a7c886e715366fe1af407c82560560791a4d0945752c7b2cf71d2",
+  "bytes": 2047
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_scree_1.res",
+  "sha256": "23881e8568bf050948bc67ac92d9781d0c084d12dacee7fab4c053c0c027bd3e",
+  "bytes": 2279
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_scree_2.res",
+  "sha256": "c4f2c85f1a59c5999bfb776e21dbd7aa9ef48f8fa01b20f88931c2c5866c2c70",
+  "bytes": 2504
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_silk_bridge.res",
+  "sha256": "1c3830d46f1ccc5e4f0af089d5ad4a47624393432b2bad3d4d435e6b43ce75be",
+  "bytes": 84834
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_span.res",
+  "sha256": "fa34ce59e344193db6c135dcd8ed8fdd43aecb6f1809791c0aac4c6a50112d24",
+  "bytes": 7893
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_sugar_works.res",
+  "sha256": "e578619745a588de056fbccb751280902d074f000928bc9056c28071cb89be50",
+  "bytes": 29054
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_tall_lamp.res",
+  "sha256": "85c2166dfd30315257b5e8a2557f4490cb0ab4d3563ccdb6616f9e99c92234f9",
+  "bytes": 8970
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_tea_hall.res",
+  "sha256": "85aae5ca61cd54c93b36485cd5d87e656c4f2aa7f4b385d75dd684029357d27c",
+  "bytes": 263495
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_vault.res",
+  "sha256": "a35f56540cfa315204d9f41f7dc7abccfe63739305c84dd46e5cd294abb1c21d",
+  "bytes": 13349
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_bridge_00.res",
+  "sha256": "338121db704423a69c2bea6a96a37b1a2cf28988b784d46bcdbd5838136e0999",
+  "bytes": 8890
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_bridge_108.res",
+  "sha256": "b6eb3b95ab8b310025a3e4a054dc5d02136453efd8cba9d2f971a548a93cc5ed",
+  "bytes": 8635
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_bridge_162.res",
+  "sha256": "b40f953d1792320f69ae30378c397bccf92098bf5b5373364a6158813edc567f",
+  "bytes": 2173
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_bridge_54.res",
+  "sha256": "d759d7e3fda89725a877508d45c0ea00baec2b67e56c71a9bbce96008c2c9f9a",
+  "bytes": 8515
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_east_00.res",
+  "sha256": "fff1a098f02b2378be1bebfeb536999f299f005084e791e8cea56e63b1f1a549",
+  "bytes": 8917
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_east_108.res",
+  "sha256": "cbe2557feaf867d727f394d831ea8abf6a551dc85d950361745d2059463945ec",
+  "bytes": 8872
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_east_162.res",
+  "sha256": "383a99e97ef2e0f16dfffd234fbb78641b96fcf3a662884358ae408d82b0ad11",
+  "bytes": 8900
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_east_216.res",
+  "sha256": "d6c0c95247e8796d50328be1a699b098f2ab748f4ed2b44ba223bedded960cf7",
+  "bytes": 8857
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_east_270.res",
+  "sha256": "770b233bc07e8834d132f399c4d55f37c88a8cf24a147f9ed3ba2fd3d44a9cd4",
+  "bytes": 8848
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_east_324.res",
+  "sha256": "86af729d91605d3b9b23c0995c01858f62fcbd237ea47dfdcbad530594a4422e",
+  "bytes": 3095
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_east_54.res",
+  "sha256": "5d6599cda12725df728ef73d8d86ee3b82d62bd405753dc3be3a7ddc5c1a3c2b",
+  "bytes": 8926
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_kiln_00.res",
+  "sha256": "8a6b5d76ceeb8a2104e8dc7177cc97bf2c815f618fff1becd5903a927a31cb48",
+  "bytes": 8810
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_kiln_108.res",
+  "sha256": "d7480611dc6878d4b6b7d934c319b2efb07bc1d32da86b90d7e4e4f6a5c34e21",
+  "bytes": 8713
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_kiln_162.res",
+  "sha256": "a76560f61b6925b14aff750ee3337144a9d6d37f841efc9af20b4afa8316990a",
+  "bytes": 935
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_kiln_54.res",
+  "sha256": "f4962355c6bcd9fc73a787b28fd05604472073eb28e6cb7dd49a717b71a286bc",
+  "bytes": 8839
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_north_00.res",
+  "sha256": "b376247a6a49deb194264af4690f6485b23909424f7dd8822e2ef8bc998b3e60",
+  "bytes": 8988
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_north_108.res",
+  "sha256": "ca856b62013477d25876d1bcd1e24e291b128481773effca41e7524e4952a9c1",
+  "bytes": 2886
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_north_54.res",
+  "sha256": "9281ff584c78e1522e513f680ff9988389fa86c4b934d8894bf34ff3a2274580",
+  "bytes": 9078
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_ridge_00.res",
+  "sha256": "57947d8664ce6b8a9050fa1e5d572060dc9e5b9ad33cf3bba56ddcc25d94a25a",
+  "bytes": 8692
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_ridge_108.res",
+  "sha256": "e3e7d61be013295bf157a4be2dd387b4c8c707e68effb2e0ba82767322f696a8",
+  "bytes": 1993
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_ridge_54.res",
+  "sha256": "2601c1292c74c09baeab6617f315f1522e1185b7ca70142785bcc662217a7d66",
+  "bytes": 8773
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_snow_00.res",
+  "sha256": "2e8e4e464b101de191b1416bdea4d1a417600ff47617492b58cb4e223c451722",
+  "bytes": 8797
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_snow_108.res",
+  "sha256": "0e867761185decd59aaabee8400338aa5f109743858ab8a4ed949753e54cdf34",
+  "bytes": 8431
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_snow_54.res",
+  "sha256": "fe98ccaa396c6892fa399e2f2bf156080f97b1dca7c23774906c5fc01de30cf9",
+  "bytes": 8823
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_water_00.res",
+  "sha256": "41eba1b8308d0ade08a07bd2c5bfa555e5a1cc81e531fa085ca1a3901b4e72f9",
+  "bytes": 8862
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_water_108.res",
+  "sha256": "21a7d86880403dbf8df3063289eee5ff82c625a4303dc8f04f4d70cdc185b5e7",
+  "bytes": 8598
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_water_162.res",
+  "sha256": "f4e6b48459f155412527e597b57d425635aa535971da8bd9b75e232484de9469",
+  "bytes": 9002
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_water_216.res",
+  "sha256": "7409cec70ff989514b91d28c37f75b9f9a711135dbaa0ab690a7364901f9f263",
+  "bytes": 2899
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_water_54.res",
+  "sha256": "23987e3d451c833550feb5b615ea9f9686196651991c0133e9494ae183a77aa6",
+  "bytes": 8768
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_west_00.res",
+  "sha256": "fc54add05b3d2a042d5734345d942c7193040b2162a832ca679a460b6be23cfa",
+  "bytes": 8970
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_west_54.res",
+  "sha256": "7c20a8c29234d2b8d3a2a81fad0b663b44a970ef5b000255bc1a5fbf5237000e",
+  "bytes": 6141
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_wine_00.res",
+  "sha256": "64f3f5a1e59cc8ac9f1d33d10e03fa23fdd1636163023a82049c58dd60fe6866",
+  "bytes": 8912
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_wine_108.res",
+  "sha256": "39b195064cedb124f206cce809e72ed3eaed6d56ec7546f284f21aa554ccb7c6",
+  "bytes": 2983
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_walk_wine_54.res",
+  "sha256": "a825e45389d6f7b72d59dee067a06b0e04a96359372e9a107e2a7e6f4453fcba",
+  "bytes": 8964
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/mesh/35_woven_rice.res",
+  "sha256": "03ccddd900a3d9ff921800b565dcad36b46212e5450c0f4d5c59b41992a358a0",
+  "bytes": 127667
+ },
+ {
+  "path": "jobs/35_reunion/project/districts/glass_deep/35_reunion/module.tscn",
+  "sha256": "490f7b54bbacf59320bcd3030dc1fc7ce430a5dacf629289e9010955cb97cad3",
+  "bytes": 674
+ },
+ {
+  "path": "jobs/35_reunion/project/project.godot",
+  "sha256": "c90d6fb9c30be66c132f09913d639eb34eca7c6d642772908c29e26f94c9357b",
+  "bytes": 1044
+ },
+ {
+  "path": "jobs/35_reunion/project/tests/35_compile.gd",
+  "sha256": "6960375880e21052579d3f5da2a589e8d1c886771b0a9257fe432a43412d53c7",
+  "bytes": 2688
+ },
+ {
+  "path": "jobs/35_reunion/project/tests/35_first.gd",
+  "sha256": "0af3b42dbf3671c73c622a8c2750a34e090988547d2cf11aec2ce6c0f04ef52a",
+  "bytes": 4565
+ },
+ {
+  "path": "jobs/35_reunion/project/tests/35_ledger.gd",
+  "sha256": "6d17ecf215c2b66a0ffcb2971e64f574671da0125506f6589c798e031395ba67",
+  "bytes": 2823
+ },
+ {
+  "path": "jobs/35_reunion/project/tests/35_loopback.gd",
+  "sha256": "47e61181e225336a4ba76869549c0c5d8418ffeb85c250e766e444fe7afe6a52",
+  "bytes": 6788
+ },
+ {
+  "path": "jobs/35_reunion/project/tests/35_replay.gd",
+  "sha256": "7777dd0bc122f671c20c9b769fbfb9bd7409c4910ec023ffec7525522ef51f38",
+  "bytes": 1861
+ },
+ {
+  "path": "jobs/35_reunion/project/tests/verify.gd",
+  "sha256": "76d0cc26452850a38b107218a0452de342e4d91046877254914f19ef5043b4fa",
+  "bytes": 23524
+ },
+ {
+  "path": "jobs/35_reunion/sources/35_env.ps1",
+  "sha256": "2d0b144f17f943e9c9c4cb552b787cdb5520f8d91f7fe1adc60a929ea90a1498",
+  "bytes": 1502
+ },
+ {
+  "path": "jobs/35_reunion/sources/35_mesh_index.json",
+  "sha256": "07e7b9fd05a4135b04052255b15980c1245bfed6f47b96067690a89fbdd1fc14",
+  "bytes": 42156
+ },
+ {
+  "path": "jobs/35_reunion/sources/35_recheck.ps1",
+  "sha256": "a769b7ee08d6a32e1cbe11a8962f8ebb43a1d6f3422540e8e3c3b22d2e9a37a9",
+  "bytes": 4639
+ },
+ {
+  "path": "jobs/35_reunion/sources/35_取材笔记.md",
+  "sha256": "e5aec581b2d013ce30c5daa8fcef12efb4d766e21aa99d6b9bc612e1b19b4281",
+  "bytes": 3890
+ },
+ {
+  "path": "jobs/35_reunion/sources/ww35_atlas.py",
+  "sha256": "526138fb6c8d8120c96b88da904c8498642dcac98bbebafbb363a18ddbdccabf",
+  "bytes": 13742
+ },
+ {
+  "path": "jobs/35_reunion/sources/ww35_craft.py",
+  "sha256": "b67db9acee4a93529134f5ff6e0ac51e8eafea269f58b711863bed69ad20ec37",
+  "bytes": 10128
+ },
+ {
+  "path": "jobs/35_reunion/sources/ww35_feast.py",
+  "sha256": "a0bb89284ef4ccc7d6e2de274a20567d7a5dc998fb5e8be351c354132d3d9c11",
+  "bytes": 12219
+ },
+ {
+  "path": "jobs/35_reunion/sources/ww35_grove.py",
+  "sha256": "f7fe329694bbdeb1d026cece65eb94d165adf3a836ebcf2277ce5359b8e75fff",
+  "bytes": 7591
+ },
+ {
+  "path": "jobs/35_reunion/sources/ww35_mesh.py",
+  "sha256": "82aef046fd38c39931aa9147c65bee4f8b2bc5077b878cd4ae4bf06875f7c436",
+  "bytes": 9788
+ },
+ {
+  "path": "jobs/35_reunion/sources/ww35_roads.py",
+  "sha256": "816a8d6ddc152ea571e138cb0b09cc2cc737e0706a1a03fb737779a27cfda4d5",
+  "bytes": 14226
+ },
+ {
+  "path": "jobs/36_slatequay/licenses/36_原件清册.csv",
+  "sha256": "38d046108da724926bb7449c659cd0a4bb3151c7a4767d2c3a1d2aca5bea8c83",
+  "bytes": 33058
+ },
+ {
+  "path": "jobs/36_slatequay/licenses/36_授权去重.md",
+  "sha256": "e8f2175d200247d1387f214c84b0b97ef377d2152a85cb58310d1523c6927082",
+  "bytes": 4263
+ },
+ {
+  "path": "jobs/36_slatequay/licenses/36_方法来源.md",
+  "sha256": "931385fd85bb8782469cf21e813514c07c61491506d7eb83127efe1ae5b49f79",
+  "bytes": 5393
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_audio.gd",
+  "sha256": "2aef4063395c27c4ab08af100cbb02bba399cdf55354071f21371adad0d1f552",
+  "bytes": 5684
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_chart.gd",
+  "sha256": "3aa8a1aefb931461134abf8c45fe69e640a892ddf66b737e8e80c70f72feb630",
+  "bytes": 8163
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_guest.gd",
+  "sha256": "9fb9ee6d10474602182e82d2f3512bae1637dded45006aac427d73cc4ea17e70",
+  "bytes": 14067
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_guest.tscn",
+  "sha256": "621fd8d641db697b1fe5e38c9742a2b9821ba1e0a53ffa074231596e17946897",
+  "bytes": 347
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_hud.gd",
+  "sha256": "ba9bad6a7f45b1d069f12bff0bc7b1bbad12ef49a918be82cee8326e1c5854a2",
+  "bytes": 20193
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_inputs.gd",
+  "sha256": "0b6ccdd9f0653171ad80b3b73e10b8fd7033c626032c66b399a656b6cea19e36",
+  "bytes": 5381
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_store.gd",
+  "sha256": "30fbe2ac28d68b2437b98ebda5f9622bbcafafb78926bcc9802f38196f1255a0",
+  "bytes": 4760
+ },
+ {
+  "path": "jobs/36_slatequay/project/demo/36_walker.gd",
+  "sha256": "c788741382da29a8df3cdd6338b56835d9f190953ac3dd55946a303f25074338",
+  "bytes": 4502
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_air.gdshader",
+  "sha256": "7fbe4b48e3337e9080c07b1c93258df01c794c9be33d7d1497109d9d4536532a",
+  "bytes": 1032
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_assets.gd",
+  "sha256": "efdc0a6ccb82bab37f5630ad54ab5b6e468b5d59472e407592ed6118bc82eb63",
+  "bytes": 5351
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_effects.gd",
+  "sha256": "8e4093999d1b74cadb381de4c314c08c0eec5ac645ef2abbad75ff1669cf7751",
+  "bytes": 6536
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_ground.gd",
+  "sha256": "60a2833188689c52ba06f96e3fb110dd42192c4c2fa7ec1470b175839255c6bd",
+  "bytes": 5945
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_module.gd",
+  "sha256": "731d229b6677aec67c86105b8edf1867ae70f60c0ed8b20bf81aded611dae65c",
+  "bytes": 13444
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_present.gd",
+  "sha256": "56cef4f09bb642719621796e718be834ac9062b9ff8f1901a23452250b360830",
+  "bytes": 9285
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_surface.gdshader",
+  "sha256": "3cc967af75fad53037785ce189d288b502b48f43f07e3924a626d6141aa2dcf4",
+  "bytes": 5389
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_trace.gdshader",
+  "sha256": "baf7e7885b8690c8a5b1471ee7a319e545d741624af3e56b4f97017de5b47855",
+  "bytes": 997
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/36_water.gdshader",
+  "sha256": "86e5b91240c9b69e2d143e4a73a67710fc811b326d408ff5dabb6a53cf9fd9be",
+  "bytes": 1931
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_arrange.json",
+  "sha256": "b01baf3922e1ad783702edf011547105ffd191f4d0ea41f88b83c90d6b6a61ea",
+  "bytes": 448536
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_catalog.json",
+  "sha256": "90350ac031b2f647ca8754906814f39536e76dcd08552fbaac478cf5ed7311ea",
+  "bytes": 65017
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_collision.json",
+  "sha256": "c451758956de67fa1e80c9d5d0dbf5ba0447d7f2a00383a3aea96b5c3bbf79b8",
+  "bytes": 238584
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_kit.json",
+  "sha256": "997b7e9185f697347b2b8879e3eb7020a39e6f2a0a0c0e987bc8c0b2bb866c38",
+  "bytes": 13812
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_kit.w36",
+  "sha256": "f5dc710fe7b519cb0b6ddd3d527c124a59c5b7b76a019e980fcc5f26006260ce",
+  "bytes": 3321182
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_land.json",
+  "sha256": "6cc208f70207fe54def4731f09cbbf8d3a46acef8d3ee1bec5c7ed0eb9324cf1",
+  "bytes": 77156
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_land.w36",
+  "sha256": "5888244d2fcc7a79f2e3c6211febd5ac23d2e384c205f106aa606bb1cf1672e1",
+  "bytes": 13976797
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_layout.json",
+  "sha256": "236958976f7924bfffd0aafed720bf672ab85ca5ba73be837c4e2d9977eb1e04",
+  "bytes": 139412
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_materials.json",
+  "sha256": "1bd0a4084649e055283af68db6ae189d3138a50eb3d7385a06b8c5100b7b6586",
+  "bytes": 12534
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_pbr.w36",
+  "sha256": "24cfcda1131a8f3388237c519c5291eb04ce96c57fde8765ab7967a0793b84a2",
+  "bytes": 8388608
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_sound.json",
+  "sha256": "6257129e4193a89f7db75f0708530e2288f109823a37902d9155135f77fb61dc",
+  "bytes": 5058
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/data/36_sound.w36",
+  "sha256": "8285984f43675ae90394d8e37fcb2b350df17a5223c6f5b2b3e403dc252f810f",
+  "bytes": 3240478
+ },
+ {
+  "path": "jobs/36_slatequay/project/districts/glass_deep/36_slatequay/module.tscn",
+  "sha256": "0a994aabd857ab66e4059d1a1c8567ac04c4c6a343863415f768c0c7027b121b",
+  "bytes": 649
+ },
+ {
+  "path": "jobs/36_slatequay/project/project.godot",
+  "sha256": "4aa4e4b45971aa2b2a6d7db3ef048ca12c523ac0ab0e07b745f2ed9dee1b06c4",
+  "bytes": 985
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_assets_check.gd",
+  "sha256": "f1ce5eb7c18c9ce19072b8d4d79ba63168475947fc54515d52df0d33019cab49",
+  "bytes": 6161
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_camera.gd",
+  "sha256": "ad443fc7e4087ed660b9a5f61ede57ad076ba6389a5d834e1976f83342289326",
+  "bytes": 3375
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_input_test.gd",
+  "sha256": "d9f35db44a387c8b441237e737a1283e3c70298a6c5bca3f600257b21ffca6a1",
+  "bytes": 8781
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_long.gd",
+  "sha256": "109994dade36f518392f6838eb435a417818f3515c52ee4bc67decb5ecc026e6",
+  "bytes": 5368
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_mount.gd",
+  "sha256": "a28e12b2e2260fd137969f315dc8d85f341f0379646ad42ec3c7d5d81bf52b0d",
+  "bytes": 3378
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_notes.gd",
+  "sha256": "af60b3ed4a44a579d21970169d85746a03b283db3d0c6bed1e343a9374cd64ce",
+  "bytes": 3606
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_port_read.gd",
+  "sha256": "a91308abb11893ef70da22314716489a8f1747a5f0e4137592cb91d639a6dc27",
+  "bytes": 1316
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_reenter.gd",
+  "sha256": "543ac19ab0f14868ec1aa1a29a45dcc5d1b1b7df08a69dd20659a2df7632020f",
+  "bytes": 1945
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_samples.gd",
+  "sha256": "9d38cdfc6e8c9c90cd224bbf1127401946a92b9346defbe7bc3af0cb58dba416",
+  "bytes": 10463
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_sights.json",
+  "sha256": "de1105f6f67c7694e11d48a2503d5f3d2094752fc5124d9d682a09d918b372f8",
+  "bytes": 7982
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_soak.gd",
+  "sha256": "7efc7c40af7d7a92564346e63b8d86cebda3a581b64ef8839a3e9846a545440d",
+  "bytes": 4813
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_soak_logic.gd",
+  "sha256": "7ceb5c4013d807744a856ff298636aa5a6d6a3f1f14e7b53de5800d7400bd01a",
+  "bytes": 989
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_stream.gd",
+  "sha256": "79ba2f2ab00555dc3405cbbe0ded0ebcd98d2429bf3867535d14f23c29783844",
+  "bytes": 11473
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_touch.gd",
+  "sha256": "059a0e7e461dab3a4c62983b178cdb3addebf71cbc6e0274cd89f4e7811a4524",
+  "bytes": 9357
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_ui.gd",
+  "sha256": "9a5bde172f45e4b473f7b66a74348e74c4b70af311d3c5e7de00779c6a29b69d",
+  "bytes": 7699
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_walk_probe.gd",
+  "sha256": "d04b2b908275038726982fab493150383ecb0919260ffdb8484aae22a6a7bd30",
+  "bytes": 3317
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/36_wayfinding.gd",
+  "sha256": "f45b42a53ec4d26b13ca8f0d46f19c0290481e51ad9bbf5fa57c4fecde2ea2cf",
+  "bytes": 5258
+ },
+ {
+  "path": "jobs/36_slatequay/project/tests/verify.gd",
+  "sha256": "0bf5c997dc0454ec96d6c99d497f213e996d075e66d5ec3981b265f80d5cb92f",
+  "bytes": 15550
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_blender.py",
+  "sha256": "c1e3200ff52354e366558f945a31e3c1bfc8141803ced60ba334845500bef989",
+  "bytes": 15060
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_channels.py",
+  "sha256": "2cb8d6625350137d008ae37540c707e50a67ede30335bf68c617eebabe72d030",
+  "bytes": 4905
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_check.ps1",
+  "sha256": "44494a94243508a983f2ebad2321248dc4c38aeeec40c37b87c3c4ddfd1d3428",
+  "bytes": 536
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_check.py",
+  "sha256": "a61bb10cd1d79be34c34d17dba2519fee4ebe0cfb1a29ed10c384c5344376c14",
+  "bytes": 11507
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_clearance.py",
+  "sha256": "cec5ede30ab273f94a0c66d76d614df6dfa6f795b751b716c2eeb935aa77bb64",
+  "bytes": 6674
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_district.py",
+  "sha256": "4886ae83df94261ade603166243e9b35343bfca51371efdbbb1d6da7502c5281",
+  "bytes": 12533
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_fit.py",
+  "sha256": "6fa0a6611aa24f576bfb18e54affffb6497d036fcac927f1a5d33221d84b0352",
+  "bytes": 7036
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_index.py",
+  "sha256": "014c2cc71321248dc644354e08587ab639d58873a2b2c7e9bdbbfc5d8d148249",
+  "bytes": 3432
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_inspect.py",
+  "sha256": "be08893ee0394ddc72debdbe04e79305ba3b318a974cc2944569b6f1e4ad0903",
+  "bytes": 13144
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_local.ps1",
+  "sha256": "d75c6891b31a3faf2fdf10bd3dc77d705d9d15c04b3e989e6c17308e9ed558de",
+  "bytes": 1880
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_release.py",
+  "sha256": "6e7ba5990aae93a512636c9223eabdb7012d3eee08bfa05331b3f813ce79f633",
+  "bytes": 14008
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_restore.py",
+  "sha256": "eada871cf9365448971d1648fb75ee8f9c6f4d0a8fc5331c6f709de9a74c8688",
+  "bytes": 8163
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_sight.py",
+  "sha256": "a72ed6f5cff9f8a0f0994eb06c8b00f2adbf0994019a2387c41cfcf3f8d0f4cf",
+  "bytes": 3623
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_sound.py",
+  "sha256": "0e1f7100bd99f844281f36277eb298c8635e27f38149ec50f904b14e89cc04e6",
+  "bytes": 6052
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_to_game.py",
+  "sha256": "d487f93eb964c86932919820c6a1e6316d86980479e8e07f24434e6c71408748",
+  "bytes": 6816
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_使用说明.md",
+  "sha256": "6112cf1d1ce99b0e085ac835e0d7cc2b7e4534b8474086b7b93bcdf8792e199f",
+  "bytes": 15194
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_craft.py",
+  "sha256": "8aa1df7c37c907afbbf7259a14afda8055a56377e599f0b6b8e3031a590a193e",
+  "bytes": 6426
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_geometry.py",
+  "sha256": "55d4d6dccca919f427fc2779321d2e1d92c43bcaedaf4290fa881cc682b71bf2",
+  "bytes": 12297
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_masters.py",
+  "sha256": "b74a4285843416a133292bfe69217622ca3332f137f80cbb6dca6674e7c674c6",
+  "bytes": 29433
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_materials.py",
+  "sha256": "8b20e3994917c764308232486fa4d0bbdeaf6d82079c7aadb6b73da885457b7c",
+  "bytes": 3721
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_place.py",
+  "sha256": "e8bae06a2f922f282bf5e7d6fab6eb89b12cf0338f8c1b0b42be7f590e7cc847",
+  "bytes": 22534
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_routes.py",
+  "sha256": "3895e765846d5ea1ab28ce52e2102aacd1c6284c7cc8f99bf9720af46f868424",
+  "bytes": 11057
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_signs.py",
+  "sha256": "db7e1353486e5524a943f7b23f6152872794869ff9cd3f58219c4e54ed155b76",
+  "bytes": 7099
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_town.py",
+  "sha256": "8735b1c06fe0f8c449bf9ceaacda4db45b216dd19bcddb9ec71a69c04a7ac13a",
+  "bytes": 14475
+ },
+ {
+  "path": "jobs/36_slatequay/sources/quay36_valley.py",
+  "sha256": "beb85fbf389cf99012f93dfd86fb4803d3d76d15d8e15b3d9efacfb64f4cd116",
+  "bytes": 12799
+ }
+]

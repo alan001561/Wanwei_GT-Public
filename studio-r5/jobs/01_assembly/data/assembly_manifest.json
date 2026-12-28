@@ -1,0 +1,45 @@
+{
+  "contract": "GT-1.1",
+  "owner": "01_assembly",
+  "engine": "Godot 4.7.2 Compatibility",
+  "unit_m": 1,
+  "island_local_bounds_m": {
+    "x": [-16384, 16384],
+    "z": [-16384, 16384]
+  },
+  "world_offset_once": [28672, -0.15, 8192],
+  "tile": {
+    "size_m": 256,
+    "count_x": 128,
+    "count_z": 128,
+    "address_formula": "ix=floor((X+16384)/256), iz=floor((Z+16384)/256)"
+  },
+  "region_count": 9,
+  "gate_width_m": 128,
+  "navigation_corridor_clearance_m": 24,
+  "deep_floor_height_m": -12,
+  "accepted_handoffs": [
+    {
+      "owner": "12_salt",
+      "version": "1.0.0",
+      "source": "Wanwei_GT/jobs/12_salt/delivery/handoff/1.0.0",
+      "status": "accepted_hash_match",
+      "tiles": ["x023_z104", "x023_z105", "x024_z104", "x024_z105"]
+    }
+  ],
+  "pending_handoffs": [
+    "02_lampspike_harbor",
+    "03_central_route",
+    "04_central_route",
+    "05_celadon_shoal",
+    "06_cloudshoot_crag",
+    "07_condensed_milk_gorge",
+    "08_red_glaze_ring",
+    "09_whale_song_gate",
+    "10_star_salt_abyss",
+    "11_lotus_sugar_bay",
+    "13_sailing",
+    "14_skyline"
+  ],
+  "status": "assembly_ready_with_signed_12_salt_only"
+}

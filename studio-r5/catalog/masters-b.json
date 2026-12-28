@@ -1,0 +1,37 @@
+[
+ {
+  "path": "jobs/31_jadefalls/sources/art/31_workshop.blend",
+  "sha256": "9f2a1aaed441ea201f716e31050ef2c09cc8343ca649a80f3a3f7af92fb0a181",
+  "bytes": 3314740
+ },
+ {
+  "path": "jobs/33_flamehorn/sources/33_石庭造物.blend",
+  "sha256": "6e0976bc8af9697c2fc232d0114f800b77f3c25b59cba3ae4199a52c69853b2b",
+  "bytes": 1271634
+ },
+ {
+  "path": "jobs/34_caravan/sources/masters/34_枣灯工坊.blend",
+  "sha256": "8ffef6f06b0dece0c6498cec93e043b72afc97cbf392f07705610c30a0e9a847",
+  "bytes": 1291021
+ },
+ {
+  "path": "jobs/36_slatequay/sources/36_青砖万阶埠_米制母件.blend",
+  "sha256": "019c41f2fead6b52e00a34af73fcb5ee57b21c1b53e05f4f07285efd49e28a79",
+  "bytes": 29152277
+ },
+ {
+  "path": "jobs/37_carvedbeam/sources/masters/37_百榫木作.blend",
+  "sha256": "603863ec07f32fb6139569e18daa426fb28d35880334af2563d15a2f910b92cb",
+  "bytes": 29570342
+ },
+ {
+  "path": "jobs/38_orchidshade/sources/38_果树园艺册.blend",
+  "sha256": "aaaa2d1b00a617694a43a8b01772c9edbd056cb01b7243701e403b51b97c2223",
+  "bytes": 8574196
+ },
+ {
+  "path": "jobs/38_orchidshade/sources/38_母件.blend",
+  "sha256": "c82464a17991342f279f806c594be9ffc2ed8260c83826f1a96e7cf7d6b77212",
+  "bytes": 3840433
+ }
+]

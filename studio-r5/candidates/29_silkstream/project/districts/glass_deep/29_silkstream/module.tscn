@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/29_silkstream/29_district.gd" id="1_district"]
+
+[node name="29_silkstream" type="Node3D"]
+script = ExtResource("1_district")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(4096, -228, 4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(4096, -228, 4104)
+
+[node name="D28_29" type="Marker3D" parent="."]
+position = Vector3(2048, -276, 4512)
+
+[node name="D29_30" type="Marker3D" parent="."]
+position = Vector3(6144, -312, 4256)
+
+[node name="D24_29" type="Marker3D" parent="."]
+position = Vector3(3808, -312, 2048)
+
+[node name="D29_34" type="Marker3D" parent="."]
+position = Vector3(3808, -324, 6144)

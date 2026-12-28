@@ -1,0 +1,82 @@
+[
+ {
+  "path": "candidates/realism/README.md",
+  "sha256": "0c1bb1b5e7c816f569a21395f52d167e560966ce8a6404a6a859da494cb201d0",
+  "bytes": 939
+ },
+ {
+  "path": "candidates/realism/acceptance.json",
+  "sha256": "b6d3b3789768391de6224602b8270c89c6fefc7df288332972fc50a5f1a7ecdb",
+  "bytes": 1205
+ },
+ {
+  "path": "candidates/realism/overlay/districts/glass_tide/modules/02_harbor/tidal_stone.gdshader",
+  "sha256": "f096363f02ce65a289ce457a46fbd22b3abc19cd1da802d8e4b14205cd5d13fa",
+  "bytes": 10826
+ },
+ {
+  "path": "candidates/realism/overlay/districts/glass_tide/modules/03_streets/joinery.gd",
+  "sha256": "8d438497c93f1a2e6f8844d7b262c885508acd35192b8f9c4be3e1226b684721",
+  "bytes": 12199
+ },
+ {
+  "path": "candidates/realism/overlay/districts/glass_tide/modules/03_streets/orchard.gd",
+  "sha256": "147a5f79168c20273f1fdf8f70aec80f11a6772fa0be38bd3c836dc7d924180f",
+  "bytes": 9508
+ },
+ {
+  "path": "candidates/realism/overlay/districts/glass_tide/modules/03_streets/street_module.gd",
+  "sha256": "ee6aa062df98965b51e58a323c090e635015442e69f2cd9ae2d76b3b1f2e363c",
+  "bytes": 13374
+ },
+ {
+  "path": "candidates/realism/overlay/districts/glass_tide/modules/13_sailing/ocean_surface.gd",
+  "sha256": "2bf174e8b8dd589186d23533a6859eb255fbfe129340fc6dc0e710051fa8c21a",
+  "bytes": 6067
+ },
+ {
+  "path": "candidates/realism/overlay/districts/glass_tide/modules/13_sailing/shaders/ocean_depth.gdshader",
+  "sha256": "76daadddbf8028e4901f90dc062ffbd07f0ff9b29e67d36c294cd4048e8de344",
+  "bytes": 8838
+ },
+ {
+  "path": "candidates/realism/overlay/districts/glass_tide/modules/14_skyline/module.gd",
+  "sha256": "71e7b67a0258ec215cf25037f6be94a15ca6133d5caaded0c6010a356e85ab41",
+  "bytes": 11461
+ },
+ {
+  "path": "candidates/realism/overlay/project.godot",
+  "sha256": "73402c6d31bc3358146cf121f3e4124e721b63250ed38b1b7dc0ec21f939a52d",
+  "bytes": 850
+ },
+ {
+  "path": "candidates/realism/overlay/ready.json",
+  "sha256": "e7c27d6d326479ab85931f8fd9f9b3e2a7be9e16047ff7d0f6cd54b31e659c35",
+  "bytes": 213706
+ },
+ {
+  "path": "candidates/realism/overlay/voyage/art/Diffuse.jpg.import",
+  "sha256": "d556d74a9e22a9acb8fbb50fb1ee06f0bef56fe0c7a8e25bef67ad5579dab226",
+  "bytes": 1040
+ },
+ {
+  "path": "candidates/realism/overlay/voyage/art/Rough.jpg.import",
+  "sha256": "f0bb35ff2cc2ac1a1edcc363267aa1e9b328850d2524941810aa0aeae76df4c0",
+  "bytes": 1034
+ },
+ {
+  "path": "candidates/realism/overlay/voyage/art/nor_gl.jpg.import",
+  "sha256": "d9475f63d8e565cb97562138cf1ca48847fa2d1a2c742c34244fbf18822d4d8b",
+  "bytes": 1037
+ },
+ {
+  "path": "candidates/realism/overlay/voyage/harbor.gd",
+  "sha256": "7a7e6f5c6905582b854605a9691217a49ebbe0e294efc182f31991c46a33f56d",
+  "bytes": 35318
+ },
+ {
+  "path": "candidates/realism/restore.py",
+  "sha256": "647e1841058d7c642c6b611f02a30b9bf87706a9fb8f50eff40a6ce2d63d6158",
+  "bytes": 2638
+ }
+]

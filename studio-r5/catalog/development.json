@@ -1,0 +1,677 @@
+[
+ {
+  "path": "overlays/art/jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/harbor_module.gd",
+  "sha256": "5518c72c15347aef542d0353a331c03f7de124035b3f60abd865c72cb39030a7",
+  "bytes": 6966
+ },
+ {
+  "path": "overlays/art/jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/reef_life.gd",
+  "sha256": "c2aef4182af6068e29c01330e256f0d02287e691fdd72902e51e32464a50ef2f",
+  "bytes": 7506
+ },
+ {
+  "path": "overlays/art/jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/reef_life.gdshader",
+  "sha256": "2cd997c9af77ff01bff98a854404d5dec1fa48a4d7dc38daa1fd39e34782f9bc",
+  "bytes": 934
+ },
+ {
+  "path": "overlays/art/jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/tidal_stone.gdshader",
+  "sha256": "1926ae475cfb859bc214463fece68349643ae1333def1186526462502b2271ff",
+  "bytes": 7525
+ },
+ {
+  "path": "overlays/art/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/clay.gd",
+  "sha256": "48e0107a7cb8d80add2abde55d2431e89d3a77e49d8094a5aa2968160c547928",
+  "bytes": 5168
+ },
+ {
+  "path": "overlays/art/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/kiln_module.gd",
+  "sha256": "eef3d69e17b8beeae4ae8cf7699a4f6bd7005a2bd860525dcb3c2743d6f23446",
+  "bytes": 17278
+ },
+ {
+  "path": "overlays/art/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/workshop.gd",
+  "sha256": "755fc0e12f49f966cda457c4e9baa37ea75e31efde372d2d00e7a0a3c4df7893",
+  "bytes": 16223
+ },
+ {
+  "path": "overlays/art/jobs/10_abyss/project/districts/glass_tide/modules/10_abyss/abyss_module.gd",
+  "sha256": "8c7a402153a80a357e8e8af9c3c718e7d864076ef4d533b5a86f4119055aa93f",
+  "bytes": 4838
+ },
+ {
+  "path": "overlays/art/jobs/10_abyss/project/districts/glass_tide/modules/10_abyss/reef_mesh.gd",
+  "sha256": "03c2eaf72babbca1b1704ace95288b600eafebc87181a6f3bbc386e862690e5d",
+  "bytes": 4351
+ },
+ {
+  "path": "overlays/art/jobs/10_abyss/project/districts/glass_tide/modules/10_abyss/salt_garden.gd",
+  "sha256": "de020b1e78138c908dbee39bde7f34c06dec50ce7bb29d9212fb8364c5ecff51",
+  "bytes": 6529
+ },
+ {
+  "path": "overlays/art/jobs/10_abyss/project/districts/glass_tide/modules/10_abyss/strata.gdshader",
+  "sha256": "c5963d67a98b5f9e9ec61cdf319d741c46c09fdd6be7e7f07b4a9d5ef60d049b",
+  "bytes": 6791
+ },
+ {
+  "path": "overlays/art/jobs/10_abyss/project/districts/glass_tide/modules/10_abyss/tide.gdshader",
+  "sha256": "d807a4b0793d9ed38f9ed48927c84e0d510482412059029101506c5f2cb47fda",
+  "bytes": 2175
+ },
+ {
+  "path": "overlays/art/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/lacquer.gd",
+  "sha256": "a7f9f10405ea3a318f6a4d1dc02b0c439de1c6734bc7a428b104fbb6c681a505",
+  "bytes": 10031
+ },
+ {
+  "path": "overlays/art/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/lagoon_module.gd",
+  "sha256": "434f4ab573074fade45d4db63a21092cb71c64bf8d3c2957cef073fa405782ab",
+  "bytes": 11649
+ },
+ {
+  "path": "overlays/art/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/reeds.gd",
+  "sha256": "6a83708e7d432e8a0bf78b4ebd1130e98b6c9282462ef2f6f78cae24704714b9",
+  "bytes": 8803
+ },
+ {
+  "path": "overlays/art/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/water_lace.gdshader",
+  "sha256": "8a6d6ed4734a73825d8b345f1a1305fbc5051dd797b8cb702307762b79d16f32",
+  "bytes": 1124
+ },
+ {
+  "path": "overlays/art/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/weave.gd",
+  "sha256": "ae694633305c4be48bc856a9f624bb2248a9e18e397ce292989ee53c96f8ee4e",
+  "bytes": 3306
+ },
+ {
+  "path": "overlays/art/jobs/12_salt/project/districts/glass_tide/modules/12_salt/craft.gd",
+  "sha256": "bf948486b37371692386248c6c757dd5e63fea81eba5afda69d07b48344d1858",
+  "bytes": 4048
+ },
+ {
+  "path": "overlays/art/jobs/12_salt/project/districts/glass_tide/modules/12_salt/module.gd",
+  "sha256": "4629a75df7d770c6e5a795e96d73b5b8e76aac0a552d15b78e3ae95b8cd313b7",
+  "bytes": 27721
+ },
+ {
+  "path": "overlays/art/jobs/12_salt/project/districts/glass_tide/modules/12_salt/salt.gdshader",
+  "sha256": "ed1870cbaed8ed9c14ba500e0560323717a616bf8f0ed86cf5aed02d5201b244",
+  "bytes": 5309
+ },
+ {
+  "path": "overlays/art/jobs/13_sailing/project/districts/glass_tide/modules/13_sailing/junk.gd",
+  "sha256": "c3621426a334f3177d998b495b1d52b51e8ff8a6ab98cfd35b1602f688d34d0c",
+  "bytes": 16588
+ },
+ {
+  "path": "overlays/art/jobs/13_sailing/project/districts/glass_tide/modules/13_sailing/shaders/foam.gdshader",
+  "sha256": "0c05be6192730846896c848b3f38afd8a670c2967274fb0c0b9ff1125737f552",
+  "bytes": 2009
+ },
+ {
+  "path": "overlays/art/jobs/13_sailing/project/districts/glass_tide/modules/13_sailing/shaders/lacquer.gdshader",
+  "sha256": "62ed9a747987f812e21944ccbab6f6bc4f1259a6f1ff8e19865c55230e99fd43",
+  "bytes": 1880
+ },
+ {
+  "path": "overlays/art/jobs/13_sailing/project/districts/glass_tide/modules/13_sailing/shaders/rice_sail.gdshader",
+  "sha256": "e36591154af6fa2930c3f4f59a14c06f8e54a69e62c1b2b37cd4a939b0a7bdb9",
+  "bytes": 2681
+ },
+ {
+  "path": "overlays/art/jobs/13_sailing/project/districts/glass_tide/modules/13_sailing/ship_mesh.gd",
+  "sha256": "6e383ecda4bb5f6ca294738b7638fdd43a5acac7243d2f3daed6e3f449d6e02d",
+  "bytes": 3137
+ },
+ {
+  "path": "overlays/art/jobs/13_sailing/project/districts/glass_tide/modules/13_sailing/wake.gd",
+  "sha256": "e7c41a378fc881e555855889a77b08494a8191b08357408e8962fed2da72ee7a",
+  "bytes": 5288
+ },
+ {
+  "path": "overlays/candidate/jobs/01_assembly/project/voyage/attention.gd",
+  "sha256": "99c6329e6724cea09ace2619bb4a439d9f21b5009675a71dc31af0f9fe517ed6",
+  "bytes": 3931
+ },
+ {
+  "path": "overlays/candidate/jobs/01_assembly/project/voyage/attention.gd.uid",
+  "sha256": "937f8bbf3fdb345ca32bb61f1f560492bab33339465b4d467877091a14c13631",
+  "bytes": 20
+ },
+ {
+  "path": "overlays/candidate/jobs/01_assembly/project/voyage/neighbors.gd",
+  "sha256": "8af039d834342366588bbd5c444cad21a011f6a6e9e6f9fa7bc5ac009ae88f7f",
+  "bytes": 9356
+ },
+ {
+  "path": "overlays/candidate/jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/harbor_module.gd",
+  "sha256": "7328dfee81a799d2ed234f6df4512ef0198acb055d4c51a251573229e635cb87",
+  "bytes": 10519
+ },
+ {
+  "path": "overlays/candidate/jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/terrain_profile.gd",
+  "sha256": "9638d69356904cdbbc58d40c7d917e29aa8830c355b2c87b9f3edfb56a660753",
+  "bytes": 14116
+ },
+ {
+  "path": "overlays/candidate/jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/tidal_stone.gdshader",
+  "sha256": "4143724b5d9ff975e867547506442d7444048d749a646fa2666af94bdc4e2d84",
+  "bytes": 12084
+ },
+ {
+  "path": "overlays/candidate/jobs/03_streets/project/districts/glass_tide/modules/03_streets/orchard.gd",
+  "sha256": "6de214a6c6d7bd492d8650710c2e81f25cd6f90e21b0629207fddeace1b604df",
+  "bytes": 10347
+ },
+ {
+  "path": "overlays/candidate/jobs/03_streets/project/districts/glass_tide/modules/03_streets/salt_wind.gdshader",
+  "sha256": "ddba5294e5fd676c78a345931cd1d21d30ee08f6f6b9aeaad0d5dba4e787c904",
+  "bytes": 1579
+ },
+ {
+  "path": "overlays/candidate/jobs/03_streets/project/districts/glass_tide/modules/03_streets/salt_wind.gdshader.uid",
+  "sha256": "535a277deaeb851d0f8b6f7e4d56d92cfb05dac4c55d5a5f05d69b82f5f46942",
+  "bytes": 20
+ },
+ {
+  "path": "overlays/candidate/jobs/03_streets/project/districts/glass_tide/modules/03_streets/wharf/CloudHarbor.glb",
+  "sha256": "7b1f7914ff4b85a5f6cab7bc7b38b7b8021daffce05c706c1147d9f66b6d78e6",
+  "bytes": 6751228
+ },
+ {
+  "path": "overlays/candidate/jobs/03_streets/project/districts/glass_tide/modules/03_streets/wharf/CloudHarbor.glb.import",
+  "sha256": "28ea9d98935fdf3e29aef722ad7e7fe4f46daf68a9e634da52d16cc27bcb4c59",
+  "bytes": 1247
+ },
+ {
+  "path": "overlays/candidate/jobs/14_skyline/project/districts/glass_tide/modules/14_skyline/banks.gdshader",
+  "sha256": "05ae642608629b394d9924db4ab4957f3aa2d5e2201d238b9a276c4306b3dc12",
+  "bytes": 7742
+ },
+ {
+  "path": "overlays/candidate/jobs/14_skyline/project/districts/glass_tide/modules/14_skyline/data/weather_profiles.json",
+  "sha256": "937e75de46fcd5e22aee1f6d1150e2a3385bb5abf30503190c0c7f7bd1fcb51e",
+  "bytes": 3269
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/a/joints.py",
+  "sha256": "108d57b7e424e69e3a8e9b276a13e0f8a189beaa7bd643d7b939aa8dcb00dde2",
+  "bytes": 5450
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/a/make.py",
+  "sha256": "a8565b9a390c6e30e13fac94e3f648c7a69ce95e74a3d5e3288bd75fbbc23540",
+  "bytes": 2538
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/a/models/guokui.glb",
+  "sha256": "bdc94d02f411b31e4549b6bacef3712f423b39d1bc06539085e8cf1b917230ad",
+  "bytes": 8221876
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/a/models/hongshu.glb",
+  "sha256": "8d787bfd7427f096113c418040f116ff28517ec816e72bf51157d94450530a8e",
+  "bytes": 6620472
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/a/models/youtiao.glb",
+  "sha256": "64b64a590ef9483a9794da58d8be5d8b5a4821b1ed5f552909bcfe0fa34e32ae",
+  "bytes": 7678584
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/a/models/zongzi.glb",
+  "sha256": "e4a810f0cd1f8cb258296b13e29ae8e7c8ebbe530dd4519af087fbb5bc1f6d97",
+  "bytes": 8460824
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/a/visage.py",
+  "sha256": "4e7b5492826f04d13aeadd871786e5922bfb907d9280a6161ae9fb02cd1896df",
+  "bytes": 9840
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/b/make.py",
+  "sha256": "05a0447805307e30fcb75bb7430b5e2b59d827fb59f544c481d9e770b23ee7e7",
+  "bytes": 2410
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/b/models/ciba.glb",
+  "sha256": "0125509b415379c7df0f26d2934cfcbebe5b8720f6546dce7fc393e8a34dd8d7",
+  "bytes": 5806684
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/b/models/guihua.glb",
+  "sha256": "5ec43f1fc174b42ccfaa72120cacb2be9c3dd9979cef7b4bb7105f1c3dd733b6",
+  "bytes": 8078108
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/b/models/lvdou.glb",
+  "sha256": "7b5df2f9c65866f900bd9f8c4a6577809efdd2c432e016f8f9564173c928507f",
+  "bytes": 6266280
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/b/models/taohua.glb",
+  "sha256": "08828efff472177f0289ed7298606a3db4d02c252f7aaf14baeb31b634a65919",
+  "bytes": 7417252
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/b/portrait.py",
+  "sha256": "119ad8823d1d6817e2f9906d5821596011e1ed4e8f9a0ef8e91fa8276ad50e63",
+  "bytes": 7958
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/b/rig.py",
+  "sha256": "6a6594629b2eaa6ae8902dba17d7aa8ffe6c71d8247eeecbf1ddb0d81073145b",
+  "bytes": 5550
+ },
+ {
+  "path": "overlays/candidate/jobs/17_characters/expressions.py",
+  "sha256": "da098a59ac315199ec4795179cf89b2be0f72caa2e0dd9872487e05fbd85a300",
+  "bytes": 3176
+ },
+ {
+  "path": "overlays/candidate/tools/cove_art.py",
+  "sha256": "e5880e96ec37785307bc47487b3d44f9dc802241dbc3e5c85c869434e238c6e1",
+  "bytes": 10949
+ },
+ {
+  "path": "overlays/candidate/tools/living_portraits.gd",
+  "sha256": "508aafa8262a5a7675597d1da3a50f36cca892053d6d87ec4d2231a690166099",
+  "bytes": 3790
+ },
+ {
+  "path": "overlays/candidate/tools/west_bank.gd",
+  "sha256": "d39507a966311d6ccc370026e62240501e3538705122826efa1ee59fabb89d0b",
+  "bytes": 1412
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/demo/demo.gd",
+  "sha256": "150e4992884ec7d16ba253d5fc11abc2364eec15e5bee925900e64fa14e48cc7",
+  "bytes": 3440
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/demo/demo.gd.uid",
+  "sha256": "a0408416ddac4a9e132c226091e19b30ad9312b009863c522bfdef9bb4ced2f6",
+  "bytes": 20
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/demo/demo.tscn",
+  "sha256": "f83ef3374cad1fa49de11bc91e96a1494a28f353a70298c64e7da95864016008",
+  "bytes": 173
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/demo/room_smoke.gd",
+  "sha256": "c13d1ead6551007ba593af93179cae729de568415284184eb106f5534957935b",
+  "bytes": 1638
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/demo/room_smoke.gd.uid",
+  "sha256": "820216696d05d7f25bfe05cdb85bf6ceb1b3ee02c0fd3c5e40506288c908ee67",
+  "bytes": 19
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/districts/glass_tide/modules/04_rooms/module.tscn",
+  "sha256": "fe8f9c81a38d25c6a0a733949330f067881e6246e18552b4ab28aaf1c463346f",
+  "bytes": 211
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/districts/glass_tide/modules/04_rooms/room_module.gd",
+  "sha256": "db4630da04fa6d9e0991a0521dc0c03100c4ea29d7d74b40933c27126d85030b",
+  "bytes": 27107
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/districts/glass_tide/modules/04_rooms/room_module.gd.uid",
+  "sha256": "faecd152d0ac4f921f615f2f19d2ed51d96d6e740d01a6047cf709e5670140ce",
+  "bytes": 20
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/districts/glass_tide/modules/04_rooms/rooms.json",
+  "sha256": "13dc1273166e69b9ce9e4561f5463b4d4ec5faa291d390f74b875ea31d9166b8",
+  "bytes": 12913
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/project/project.godot",
+  "sha256": "146de50bace8e27c3290d3f340e498038f1a5970b7263fd99296107ddc5289e9",
+  "bytes": 755
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/tests/room_checklist.md",
+  "sha256": "ab24f201c20b18107f4d6f155928a12e1aec3721e569b715d68ea3a1a04c0258",
+  "bytes": 4486
+ },
+ {
+  "path": "overlays/early/jobs/04_rooms/tests/validate_rooms.ps1",
+  "sha256": "624d1b8c3a215e94a63184ca475efb0044f9aad44b47f8c171c7c615fb7640ea",
+  "bytes": 3923
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/demo/demo.gd",
+  "sha256": "bc0baad67d5a7c59129dd5f560bdfa1a94d6f0abc490b6821e847529df5fce9e",
+  "bytes": 4960
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/demo/main.tscn",
+  "sha256": "59c02d41bae3248ac0f599dc3b3936022e4094cc2de7f4966d0f7671e8f21682",
+  "bytes": 1041
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/demo/player_controller.gd",
+  "sha256": "682e746cfad3ad32ff4b93243680ec76383b0e16b3ef438f20f5b2f21d20d97f",
+  "bytes": 1642
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/modules/05_celadon/anchors.json",
+  "sha256": "cd4aca933f42876fcd26f43e7ee5ab30b6586f7e0903b018cd306587c9be8a95",
+  "bytes": 1146
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/modules/05_celadon/module.gd",
+  "sha256": "99360d5d3e92642216f257b2d6e0bab9dc4b60071704bb2b32d5c0e43aca51de",
+  "bytes": 20964
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/modules/05_celadon/module.tscn",
+  "sha256": "e5049350972c71b7a8cf67187395c2c1ce299f9eeb7628db3c9fe52776033fe2",
+  "bytes": 218
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/modules/05_celadon/route.json",
+  "sha256": "a331c5f133d40365ecb92d4ebb35b6a1d3c1be576714ca161d1bd8941ade918b",
+  "bytes": 1477
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/index.json",
+  "sha256": "2c33406a0d565ce809e2f647d0f5b36251fa5a35c6bc1d4acb9deac77412359d",
+  "bytes": 995
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x023_z063/edges.json",
+  "sha256": "7eb9ae89d84d7e1c641d115a6eee0b34d157055ee802ac98c60539dbcb098d1b",
+  "bytes": 2480
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x023_z063/height_mm.i32",
+  "sha256": "b05afa3822ab7f317227e6a94327aebda29d14d38139780c6ee4dfcbca1e5e1a",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x023_z064/edges.json",
+  "sha256": "1149795e387849598c33f05efec425b5b8329cfc8325d0583fca3989f27e63d1",
+  "bytes": 2477
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x023_z064/height_mm.i32",
+  "sha256": "0935920967490a798010ffec3d1dec53440f176aa4dee070a41c7dd0a555811b",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x024_z063/edges.json",
+  "sha256": "37acb8b2e122c61d1e049d4e6b4a3b77071d4e895e52b3ceb4895954deb00524",
+  "bytes": 2480
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x024_z063/height_mm.i32",
+  "sha256": "84c345005b62172b1ab06973f69e310c0592b3fad7ab7469150d674a5451ef41",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x024_z064/edges.json",
+  "sha256": "f51563e1a272023d2043b2eede698882b343cc0055d1797ea244e19ffa1839a3",
+  "bytes": 2477
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/districts/glass_tide/tiles/x024_z064/height_mm.i32",
+  "sha256": "8e9d245ffdc27a63755a4784c4d0c84523ac5fa854ff14bc61d62f9719500f3e",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/project/project.godot",
+  "sha256": "34ec970e02a288a70886df9968816206693dc6a71094d73b47363db1302653e7",
+  "bytes": 780
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/tools/generate_height_tiles.ps1",
+  "sha256": "90c4a47875ae535e914984233cac349aca599d63a77d2c87cbd8ee8342f4a90d",
+  "bytes": 5075
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/tools/validate.ps1",
+  "sha256": "fe678db5ccb55d9f46dbabd816ad676a25b2d2a0030c0597072f175c961b6ff2",
+  "bytes": 4949
+ },
+ {
+  "path": "overlays/early/jobs/05_celadon/tools/write_ready.ps1",
+  "sha256": "c5829934cb5fc7d3d392c7fb3c1d4fb6d6183b0202dd5c7ddc402e2d87f9144e",
+  "bytes": 2869
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/project/districts/glass_tide/modules/07_glacier/glacier_module.gd",
+  "sha256": "a4832595bc8dda4b3f81636af0c4adc2d8015919c35ad0d044f8e56b11ae987d",
+  "bytes": 17501
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/project/districts/glass_tide/modules/07_glacier/glacier_module.gd.uid",
+  "sha256": "faacbebff0e95c3d85c16b1316f0441d5d35c6391f570e63decbd750ba010538",
+  "bytes": 20
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/project/districts/glass_tide/modules/07_glacier/module.tscn",
+  "sha256": "eb7f2268ad54aa4d529b8e8048b4eae75f8e5994576e01b579f29c94e9467403",
+  "bytes": 226
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/project/main.tscn",
+  "sha256": "3a891d8928e33dc0e9474007873ff2e6f2bef5b25a68972b490ce4834c661689",
+  "bytes": 364
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/project/project.godot",
+  "sha256": "b9a85ae88c7da0932518a1d4f8c974a66531ba726876df114352ab79b06e553b",
+  "bytes": 735
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/project/scripts/demo.gd",
+  "sha256": "b76ea5bf4660a59aeb10463a4a8fd2dfc5f5e15ac454b126c9fe5de3cf8cf17f",
+  "bytes": 3715
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/project/scripts/demo.gd.uid",
+  "sha256": "a6f970e86d47e0370f032ecd56754298529b4aac3bd62693b112ca029b1c4380",
+  "bytes": 20
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x063_z025/edges.json",
+  "sha256": "c665f3d81fa8fd08aa438e01fc8cd067cf49565dd04727e9b53c9c583a760767",
+  "bytes": 2471
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x063_z025/height_mm.i32",
+  "sha256": "6d9791497bbdd9e2cd19628c2b28ca380aca54420a2dfaf1695daf9537a3caa7",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x063_z026/edges.json",
+  "sha256": "a8bd3907ab619baffa3ecbbb80e482d0e32fbf6995887e9a0787f9d1c5add735",
+  "bytes": 2471
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x063_z026/height_mm.i32",
+  "sha256": "9d4fb7e56079f074a0c5f41d23d6f90d772b55b56fd52613acc99502cca62752",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x064_z025/edges.json",
+  "sha256": "d3e32234e0a073aaf25f1d59544e979148ebda9a31ac3dcdb79bb419155aae63",
+  "bytes": 2468
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x064_z025/height_mm.i32",
+  "sha256": "be3b236457700c84ee4a6ff06d9b67eb06d4990fc9bb47ee27e4c8d2ef5ae431",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x064_z026/edges.json",
+  "sha256": "7f7c2a32d874795397fdb3c33d87dbe2cc011e344e577efa03930dd6e3ebb093",
+  "bytes": 2468
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/terrain/tiles/x064_z026/height_mm.i32",
+  "sha256": "4c00fa98c9293399488555e8c2e8531a402f220bfa0d53c9da279909bbf9e67b",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/tools/build_handoff.ps1",
+  "sha256": "fe8ac50bd12b530414136ecea3f48fbfc02a390b2dbe2cc9ad940893fa6eb5a8",
+  "bytes": 8001
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/tools/run_demo.ps1",
+  "sha256": "9a9a86742aad447d1b99f8fb9ad98b081fe3946590f781e1145151d896ada5dc",
+  "bytes": 550
+ },
+ {
+  "path": "overlays/early/jobs/07_glacier/tools/validate.ps1",
+  "sha256": "16322148bba3903d1a072721ba6f25e6dd80d00208b9d31591432e744a04a5f3",
+  "bytes": 3445
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/demo/demo_main.gd",
+  "sha256": "29d2a35637081668f61efd3233cc282dd3b2cdb225e2eb108d575e89b8487518",
+  "bytes": 3374
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/demo/demo_main.gd.uid",
+  "sha256": "31552efbf566bf8d2981f9dc5823580d8767e84d3a2e5eb65f5ef01d76a0b36e",
+  "bytes": 19
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/index.json",
+  "sha256": "6565f571c760b1a1de2bbf6c8e6fb6a1df0bf76fd8ec4fdfd267436e250f60f5",
+  "bytes": 371
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x104_z022/edges.json",
+  "sha256": "9c4be2569963378ddc0186eccba8efb021527fe51fc6cca283ac535f8cc8c7c0",
+  "bytes": 2505
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x104_z022/height_mm.i32",
+  "sha256": "c3f421cbcd3ed98093e893e590786cef7008ea0a05c0fa23991eb9db91899480",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x104_z023/edges.json",
+  "sha256": "fb291ad8f41ace3a2764e957e1f9eed5658ce89b57109195f22c33152849e06f",
+  "bytes": 2505
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x104_z023/height_mm.i32",
+  "sha256": "e7085dfb5d257886f1b59ca4691ab73458821813f3d569f2588ec993d6585a9f",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x105_z022/edges.json",
+  "sha256": "b67ee86abc9e8f42bf63e6d0cf5ac8fff54821f70366f1313dd0df492e57c640",
+  "bytes": 2505
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x105_z022/height_mm.i32",
+  "sha256": "9bdaffb00e3ee1003a2103d243aaa09a3e30e4d326f7956a629e8b237ae334a2",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x105_z023/edges.json",
+  "sha256": "2f4088aee91586613e2159a86a5a7939036d0b058a4ad62333d0ce6e21bcebc1",
+  "bytes": 2505
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/data/tiles/x105_z023/height_mm.i32",
+  "sha256": "88b78361f6a5a535b5868e0206690c5f1f4e71d511e36d7041b800957a3c2c96",
+  "bytes": 264196
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/kiln_module.gd",
+  "sha256": "5fccaed7c14bb9e705c7a4d46fdafd7fbba9678dec3e80bf238f38dc45bb0ae3",
+  "bytes": 22272
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/kiln_module.gd.uid",
+  "sha256": "810d39c4277ac276040bf1d1d0be805f2c1f881197b8f69b5f9113654f28a5c5",
+  "bytes": 20
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/module.tscn",
+  "sha256": "f9f31e23f0a30f03dd283851fecb02f9e45a182f970b6a24ea4c5cbd979b09df",
+  "bytes": 209
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/districts/glass_tide/modules/08_kiln/module_contract.json",
+  "sha256": "23fa88ebb9e65fe8d4b90aceacaa1d9c2339ca0c6761b4103dcc08984ccc8f48",
+  "bytes": 1847
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/main.tscn",
+  "sha256": "1d819753ef55fa007fdfcf9ce33d4c0f89baa789df7f3da3efd09fe884c6f8a3",
+  "bytes": 176
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/project/project.godot",
+  "sha256": "14d072141e7f9eed6d3a82736f4cb51fe5fa82c5aed6385401b3b4daa3facd65",
+  "bytes": 834
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/tools/build_tile_data.ps1",
+  "sha256": "b952ea0880f3a9b18dc67355328fc6107309ff07da96603a71a55e1846ff3145",
+  "bytes": 5753
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/tools/validate.ps1",
+  "sha256": "05366f7035ab5008427dfd4cd9d76615f738c1fda4e601ba70af0418c9487b0b",
+  "bytes": 2849
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/tools/verify_scenario.ps1",
+  "sha256": "9db55b48d824cb125ba5ec8f224eccf32555cbc85d05dcd93d7b637c175080f7",
+  "bytes": 1481
+ },
+ {
+  "path": "overlays/early/jobs/08_kiln/tools/write_handoff.ps1",
+  "sha256": "94730bd11ab2c7fe8b27224958e3660d26adfeac03834b71cdfed727e45c4af9",
+  "bytes": 4973
+ },
+ {
+  "path": "overlays/early/jobs/11_lagoon/project/demo/lagoon_demo.gd",
+  "sha256": "d13684abfef076da914de34db3f86c01b914146af9fb464ec945c6f3e2499547",
+  "bytes": 4018
+ },
+ {
+  "path": "overlays/early/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/data/routes.json",
+  "sha256": "9c3f2e8b0c05afe1ef2d312580084692b4d2df2866e0dd0299fdc68b07ca2200",
+  "bytes": 1217
+ },
+ {
+  "path": "overlays/early/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/data/tide_states.json",
+  "sha256": "842e18decd7ff7c44f63bedd56f3e42b2f3d0d8cbdf29adef5dd157c81d6f1a3",
+  "bytes": 551
+ },
+ {
+  "path": "overlays/early/jobs/11_lagoon/project/districts/glass_tide/modules/11_lagoon/lagoon_module.gd",
+  "sha256": "119d184d3a022bf6ed6e5c159f8225458d213154b9c22c41e43def255b014719",
+  "bytes": 21042
+ },
+ {
+  "path": "overlays/early/jobs/11_lagoon/tools/make_handoff.ps1",
+  "sha256": "005a49ccb381cd0e6371f00048a0b328b0764f3b68dad8fba5871df16353280b",
+  "bytes": 4011
+ },
+ {
+  "path": "overlays/early/jobs/11_lagoon/tools/validate.ps1",
+  "sha256": "a6ee80cf86fbc7c600095882d4eee757bb10008aa372a4bf5fad4eb11c85fb3b",
+  "bytes": 5098
+ },
+ {
+  "path": "overlays/early/jobs/11_lagoon/tools/verify_routes.ps1",
+  "sha256": "d17d73c10ec5f07e133be80b734718f053fb5726c9961400835d66c90c181a93",
+  "bytes": 3903
+ }
+]
