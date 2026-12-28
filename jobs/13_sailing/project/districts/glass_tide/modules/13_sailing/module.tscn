@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource path="res://districts/glass_tide/modules/13_sailing/sailing_module.gd" type="Script" id="1_module"]
+[ext_resource path="res://districts/glass_tide/modules/13_sailing/ocean_surface.gd" type="Script" id="2_ocean"]
+[ext_resource path="res://districts/glass_tide/modules/13_sailing/route_layer.gd" type="Script" id="3_routes"]
+
+[node name="SailingModule" type="Node3D"]
+script = ExtResource("1_module")
+
+[node name="OceanSurface" type="Node3D" parent="."]
+script = ExtResource("2_ocean")
+
+[node name="RouteLayer" type="Node3D" parent="."]
+script = ExtResource("3_routes")
+

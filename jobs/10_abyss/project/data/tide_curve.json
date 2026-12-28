@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "unit": "meters",
+  "water_level_y_m": 0.0,
+  "samples": [
+    {"phase": "pre_low", "minute": -18, "water_level_y_m": -0.46, "current_strength": 0.22},
+    {"phase": "low", "minute": 0, "water_level_y_m": -0.62, "current_strength": 0.16},
+    {"phase": "rising", "minute": 32, "water_level_y_m": -0.12, "current_strength": 0.44},
+    {"phase": "mid", "minute": 64, "water_level_y_m": 0.00, "current_strength": 0.67},
+    {"phase": "high", "minute": 96, "water_level_y_m": 0.48, "current_strength": 0.82},
+    {"phase": "falling", "minute": 128, "water_level_y_m": 0.18, "current_strength": 0.56},
+    {"phase": "post_high", "minute": 160, "water_level_y_m": -0.05, "current_strength": 0.38}
+  ],
+  "player_readability": {
+    "wet_edge_height_marks_m": [-0.5, 0.0, 0.5],
+    "safe_breath_platforms": [
+      "10_abyss_breath_01",
+      "10_abyss_breath_02",
+      "10_abyss_breath_03"
+    ],
+    "return_side_paths": [
+      "10_abyss_return_side_a",
+      "10_abyss_return_side_b"
+    ]
+  }
+}
+

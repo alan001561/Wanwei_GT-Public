@@ -1,0 +1,35 @@
+{
+  "contract": "GT-1.1",
+  "owner": "14_skyline",
+  "engine": "Godot 4.7.2 Compatibility",
+  "unit_meters": 1,
+  "local_world": {
+    "x_min": -16384,
+    "x_max": 16384,
+    "z_min": -16384,
+    "z_max": 16384,
+    "sea_level_y": 0
+  },
+  "injection_offset": {
+    "x": 28672,
+    "y": -0.15,
+    "z": 8192
+  },
+  "module_root": "project/districts/glass_tide/modules/14_skyline/module.tscn",
+  "interfaces": [
+    "set_focus(p: Vector3)",
+    "set_night(amount: float)",
+    "set_low_detail(enabled: bool)",
+    "floor_height(p: Vector3) -> float",
+    "blocked(p: Vector3) -> bool",
+    "anchors() -> Array"
+  ],
+  "runtime_policy": {
+    "creates_global_environment": false,
+    "creates_second_sun": false,
+    "owns_ground_collision": false,
+    "uses_volumetric_fog": false,
+    "chromatic_aberration": false,
+    "continuous_dizziness": false
+  }
+}

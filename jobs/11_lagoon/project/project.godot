@@ -1,0 +1,23 @@
+; 11_lagoon｜南区莲糖湾与水上村落
+config_version=5
+
+[application]
+
+config/name="万味山海｜11_lagoon 莲糖湾"
+run/main_scene="res://demo/lagoon_demo.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/size/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.025, 0.09, 0.12, 1)
+

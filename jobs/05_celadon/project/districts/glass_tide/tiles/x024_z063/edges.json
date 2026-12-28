@@ -1,0 +1,57 @@
+{
+  "edges": {
+    "E": {
+      "edge_id": "V025_063",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "normal_sha256": "aa769cad1646020e7cdea3fde4871e4ccab8197ccf5ec23adc95e5826d53f931",
+      "order": "+Z",
+      "roads": [],
+      "waterways": []
+    },
+    "N": {
+      "edge_id": "H024_063",
+      "material_sha256": "7db5b2d081313be89322bfab573dabef9d9a90ebbab8c2b91e7ec3c3c4e02a37",
+      "normal_sha256": "aa769cad1646020e7cdea3fde4871e4ccab8197ccf5ec23adc95e5826d53f931",
+      "order": "+X",
+      "roads": [],
+      "waterways": [
+        {
+          "id": "05_celadon_bay",
+          "offset_mm": 12000,
+          "width_mm": 24000,
+          "y_mm": 0
+        }
+      ]
+    },
+    "S": {
+      "edge_id": "H024_064",
+      "material_sha256": "1f0c3d76b99d537914275f621f7d80850b1f061aecb86f7a1c926c3b1ba0bdf6",
+      "normal_sha256": "28615d1cf6e67ed04a373110b16b1f24173eba554eaa510fd702db6a79ba3e1d",
+      "order": "+X",
+      "roads": [],
+      "waterways": []
+    },
+    "W": {
+      "edge_id": "V024_063",
+      "material_sha256": "247aa4608bf2dde76ef16a3541b3462e68a7514f612e6cae81883359cd990ef0",
+      "normal_sha256": "6338aa010132834cc878854effe1fbec7b8b1ab7cec47c4713a5785527c6a2af",
+      "order": "+Z",
+      "roads": [
+        {
+          "id": "05_celadon_lane",
+          "offset_mm": 192000,
+          "width_mm": 32000,
+          "y_mm": 2400
+        }
+      ],
+      "waterways": []
+    }
+  },
+  "has_ground": true,
+  "origin_xz_m": [
+    -10240,
+    -256
+  ],
+  "tile_id": "x024_z063",
+  "version": 1
+}

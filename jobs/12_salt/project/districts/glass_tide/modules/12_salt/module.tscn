@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource path="res://districts/glass_tide/modules/12_salt/module.gd" type="Script" id="1_salt"]
+
+[node name="SaltVillage12Salt" type="Node3D"]
+script = ExtResource("1_salt")

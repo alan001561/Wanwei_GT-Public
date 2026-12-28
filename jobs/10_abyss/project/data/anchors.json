@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "module": "10_abyss",
+  "anchors": [
+    {"id": "10_abyss_supply_platform", "kind": "supply_platform", "position": [9140.0, 2.2, 10016.0]},
+    {"id": "10_abyss_exterior_reef", "kind": "reef_corridor", "position": [9288.0, 2.0, 10030.0]},
+    {"id": "10_abyss_fishing_hut", "kind": "fishing_hut", "position": [9368.0, 2.8, 10022.0]},
+    {"id": "10_abyss_salt_crystal_court", "kind": "salt_crystal_court", "position": [9524.0, 2.4, 10218.0]},
+    {"id": "10_abyss_breath_01", "kind": "breath_platform", "position": [9304.0, 2.1, 10086.0]},
+    {"id": "10_abyss_breath_02", "kind": "breath_platform", "position": [9482.0, 1.7, 10182.0]},
+    {"id": "10_abyss_breath_03", "kind": "breath_platform", "position": [9596.0, 2.4, 10342.0]},
+    {"id": "10_abyss_return_side_a", "kind": "return_side_path", "position": [9380.0, 2.8, 10042.0]},
+    {"id": "10_abyss_return_side_b", "kind": "return_side_path", "position": [9672.0, 2.7, 10416.0]},
+    {"id": "10_abyss_deep_lookout", "kind": "deep_abyss_lookout", "position": [9752.0, 3.1, 10412.0]},
+    {"id": "10_abyss_tide_gate_es", "kind": "water_gate", "position": [10496.0, 0.0, 4096.0]},
+    {"id": "10_abyss_tide_gate_se", "kind": "water_gate", "position": [4096.0, 0.0, 9984.0]},
+    {"id": "10_abyss_tide_mouth", "kind": "risk_boundary", "position": [9216.0, 2.4, 10048.0]},
+    {"id": "10_abyss_upper_bridge", "kind": "bridge_deck", "position": [9482.0, 16.0, 10182.0]},
+    {"id": "10_abyss_air_pocket", "kind": "air_pocket", "position": [9482.0, 4.2, 10182.0]},
+    {"id": "10_abyss_fold_wall", "kind": "turn", "position": [9398.0, 1.8, 10120.0]},
+    {"id": "10_abyss_return_flow", "kind": "swim_channel", "position": [9476.3427734375, 0.0, 10187.6572265625]},
+    {"id": "10_abyss_star_salt", "kind": "rare_salt", "position": [9527.53515625, 2.4, 10214.46484375]},
+    {"id": "10_abyss_rescue", "kind": "teammate_rescue", "position": [9594.5859375, 2.4, 10340.5859375]}
+  ]
+}
+

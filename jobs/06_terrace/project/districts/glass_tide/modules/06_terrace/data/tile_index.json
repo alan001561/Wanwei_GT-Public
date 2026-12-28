@@ -1,0 +1,12 @@
+{
+  "contract": "GT-1.1",
+  "owner": "06_terrace",
+  "tiles": [
+    {"tile_id": "x026_z023", "ix": 26, "iz": 23, "origin_xz_m": [-9728, -10496], "has_ground": true},
+    {"tile_id": "x027_z023", "ix": 27, "iz": 23, "origin_xz_m": [-9472, -10496], "has_ground": true},
+    {"tile_id": "x026_z024", "ix": 26, "iz": 24, "origin_xz_m": [-9728, -10240], "has_ground": true},
+    {"tile_id": "x027_z024", "ix": 27, "iz": 24, "origin_xz_m": [-9472, -10240], "has_ground": true}
+  ],
+  "reserved_ocean": "all other island tiles"
+}
+

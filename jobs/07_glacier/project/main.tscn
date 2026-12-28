@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource path="res://scripts/demo.gd" type="Script" id="1_demo"]
+[ext_resource path="res://districts/glass_tide/modules/07_glacier/module.tscn" type="PackedScene" id="2_glacier"]
+
+[node name="GlacierDemo" type="Node3D"]
+script = ExtResource("1_demo")
+
+[node name="GlacierModule" parent="." instance=ExtResource("2_glacier")]

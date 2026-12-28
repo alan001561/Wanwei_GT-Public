@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_tide/modules/05_celadon/module.gd" id="1_celadon"]
+
+[node name="CeladonModule" type="Node3D"]
+script = ExtResource("1_celadon")
