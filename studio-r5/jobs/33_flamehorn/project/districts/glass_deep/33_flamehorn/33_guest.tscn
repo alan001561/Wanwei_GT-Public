@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/33_flamehorn/33_guest.gd" id="1_demo"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/33_flamehorn/module.tscn" id="2_district"]
+[ext_resource type="Script" path="res://districts/glass_deep/33_flamehorn/33_camera.gd" id="3_camera"]
+[ext_resource type="Script" path="res://districts/glass_deep/33_flamehorn/33_mixer.gd" id="4_sound"]
+[ext_resource type="Script" path="res://districts/glass_deep/33_flamehorn/33_hud.gd" id="5_hud"]
+
+[node name="33_独立旅程" type="Node3D"]
+script = ExtResource("1_demo")
+
+[node name="District" parent="." instance=ExtResource("2_district")]
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(0.47, -225.566, 8196.52)
+rotation = Vector3(-0.191, 0, 0)
+script = ExtResource("3_camera")
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -38, 0)
+light_color = Color(0.94, 0.968, 1, 1)
+shadow_enabled = true
+directional_shadow_max_distance = 82.0
+
+[node name="Bounce" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-23, 141, 0)
+light_color = Color(1, 0.659, 0.413, 1)
+
+[node name="Sound" type="Node" parent="."]
+script = ExtResource("4_sound")
+
+[node name="Canvas" type="CanvasLayer" parent="."]
+
+[node name="Hud" type="Control" parent="Canvas"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("5_hud")
