@@ -1,0 +1,49 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://districts/glass_deep/38_orchidshade/module.tscn" id="1_zone"]
+[ext_resource type="Script" path="res://demo/38_guest.gd" id="2_guest"]
+
+[sub_resource type="Environment" id="Environment_cave"]
+background_mode = 1
+background_color = Color(0.35, 0.478, 0.494, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.807, 0.877, 0.938, 1)
+ambient_light_energy = 0.61
+reflected_light_source = 1
+tonemap_mode = 2
+tonemap_white = 5.0
+fog_enabled = true
+fog_light_color = Color(0.47, 0.613, 0.628, 1)
+fog_light_energy = 0.68
+fog_density = 0.0052
+fog_sky_affect = 0.73
+
+[node name="38_独立试玩" type="Node3D"]
+script = ExtResource("2_guest")
+
+[node name="38_orchidshade" parent="." instance=ExtResource("1_zone")]
+
+[node name="38_山岚" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_cave")
+
+[node name="38_天隙" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -32, 0)
+light_color = Color(1, 0.863, 0.68, 1)
+light_energy = 1.26
+shadow_enabled = true
+shadow_bias = 0.042
+shadow_normal_bias = 1.1
+directional_shadow_max_distance = 85.0
+directional_shadow_fade_start = 0.78
+
+[node name="38_行走参考" type="Node3D" parent="."]
+position = Vector3(0, -228, -12288)
+
+[node name="38_宿主角色挂点" type="Marker3D" parent="38_行走参考"]
+
+[node name="38_行旅镜头" type="Camera3D" parent="."]
+position = Vector3(0, -226.5, -12288)
+near = 0.06
+far = 389.0
+current = true
+fov = 69.0
