@@ -1,0 +1,67 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/41_cedarpiazza/41_walk.gd" id="1_walk"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/41_cedarpiazza/module.tscn" id="2_city"]
+[ext_resource type="Script" path="res://districts/glass_deep/41_cedarpiazza/41_traveler.gd" id="3_body"]
+[ext_resource type="Script" path="res://districts/glass_deep/41_cedarpiazza/41_guide.gd" id="4_guide"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial_41"]
+sky_top_color = Color(0.236, 0.453, 0.562, 1)
+sky_horizon_color = Color(0.856, 0.796, 0.666, 1)
+sky_curve = 0.28
+ground_bottom_color = Color(0.183, 0.18, 0.174, 1)
+ground_horizon_color = Color(0.773, 0.723, 0.636, 1)
+sun_angle_max = 6.2
+
+[sub_resource type="Sky" id="Sky_41"]
+sky_material = SubResource("SkyMaterial_41")
+radiance_size = 1
+
+[sub_resource type="Environment" id="Cavern_41"]
+background_mode = 2
+sky = SubResource("Sky_41")
+ambient_light_source = 2
+ambient_light_color = Color(0.796, 0.842, 0.888, 1)
+ambient_light_sky_contribution = 0.0
+ambient_light_energy = 0.64
+tonemap_mode = 2
+tonemap_white = 3.2
+fog_enabled = true
+fog_light_color = Color(0.794, 0.835, 0.829, 1)
+fog_light_energy = 0.66
+fog_density = 0.00165
+fog_sky_affect = 0.23
+
+[node name="41_Walk" type="Node3D"]
+script = ExtResource("1_walk")
+
+[node name="City" parent="." instance=ExtResource("2_city")]
+
+[node name="Skywell" type="WorldEnvironment" parent="."]
+environment = SubResource("Cavern_41")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-51, -39, 0)
+light_color = Color(1, 0.91, 0.777, 1)
+light_energy = 1.13
+shadow_enabled = true
+shadow_bias = 0.038
+shadow_normal_bias = 1.1
+directional_shadow_max_distance = 107.0
+directional_shadow_fade_start = 0.76
+directional_shadow_blend_splits = true
+
+[node name="Traveler" type="CharacterBody3D" parent="."]
+script = ExtResource("3_body")
+
+[node name="Overlay" type="CanvasLayer" parent="."]
+
+[node name="Guide" type="Control" parent="Overlay"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("4_guide")
