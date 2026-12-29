@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://demo/32_guest.gd" id="1_guest"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/32_lacquer/module.tscn" id="2_site"]
+
+[node name="32_Guest" type="Node3D"]
+script = ExtResource("1_guest")
+
+[node name="32_lacquer" parent="." instance=ExtResource("2_site")]

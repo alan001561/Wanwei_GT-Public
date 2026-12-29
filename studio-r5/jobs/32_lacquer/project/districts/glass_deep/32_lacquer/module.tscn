@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/32_lacquer/32_module.gd" id="1_main"]
+
+[node name="32_lacquer" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, 8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, 8200)
+
+[node name="D31_32" type="Marker3D" parent="."]
+position = Vector3(-6144, -300, 7648)
+
+[node name="D32_33" type="Marker3D" parent="."]
+position = Vector3(-2048, -252, 8864)
+
+[node name="D27_32" type="Marker3D" parent="."]
+position = Vector3(-3680, -252, 6144)
+
+[node name="32_Basin" type="Node3D" parent="."]
+position = Vector3(-4096, -228, 8192)
