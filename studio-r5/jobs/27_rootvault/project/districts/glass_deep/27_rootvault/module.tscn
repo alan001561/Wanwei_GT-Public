@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/27_rootvault/logic/27_module.gd" id="1_27"]
+
+[node name="27_rootvault" type="Node3D"]
+script = ExtResource("1_27")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, 4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, 4104)
+
+[node name="D26_27" type="Marker3D" parent="."]
+position = Vector3(-6144, -288, 3552)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D27_28" type="Marker3D" parent="."]
+position = Vector3(-2048, -324, 4768)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="D22_27" type="Marker3D" parent="."]
+position = Vector3(-3680, -324, 2048)
+
+[node name="D27_32" type="Marker3D" parent="."]
+position = Vector3(-3680, -252, 6144)
+rotation = Vector3(0, 3.14159265, 0)
