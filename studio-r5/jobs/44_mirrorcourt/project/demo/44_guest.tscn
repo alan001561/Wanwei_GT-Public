@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://districts/glass_deep/44_mirrorcourt/module.tscn" id="1_44"]
+[ext_resource type="Script" path="res://demo/44_guest.gd" id="2_44"]
+
+[node name="44_北庭独立试游" type="Node3D"]
+script = ExtResource("2_44")
+
+[node name="44_mirrorcourt" parent="." instance=ExtResource("1_44")]

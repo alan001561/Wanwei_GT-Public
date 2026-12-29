@@ -1,0 +1,4549 @@
+{
+ "owner": "44_mirrorcourt",
+ "version": "44.1.0",
+ "units": "岛内米，X 东，Y 上，Z 南。单件初始位移与旋转为零，缩放为一。依次为近、中、远档。挂点依次为单件内坐标与方向。",
+ "origin": "本组参数造型与材质，无外取条目。各档简化、烘入顶点的材料色、重复摆放及三份母件不再另计。使用范围见同目录 44_rights.md。",
+ "textures": "sources/workshop/maps/44_fields.json",
+ "models": [
+  {
+   "id": "44_casement",
+   "name": "冰梅支摘长窗",
+   "use": "花窗换景与入室，左下合页原点，右扇以旋转装配",
+   "master": "sources/masters/44_casement.blend",
+   "source": "sources/workshop/hero44.py",
+   "levels": [
+    {
+     "triangles": 11018,
+     "dimensions": [
+      2.653,
+      2.7,
+      0.244546
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 4912,
+     "dimensions": [
+      2.646,
+      2.7,
+      0.242324
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 528,
+     "dimensions": [
+      2.646,
+      2.7,
+      0.172
+     ],
+     "fields": [
+      "brass",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "shell/c9dfc0",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/963f31",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "上枢": [
+     [
+      0,
+      2.48,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "下枢": [
+     [
+      0,
+      0.22,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "窗扣": [
+     [
+      2.47,
+      1.16,
+      0.103
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "观景": [
+     [
+      1.3,
+      1.55,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 16
+  },
+  {
+   "id": "44_pod",
+   "name": "朝露莲房",
+   "use": "池边采莲，整枝原点落在泥面，手可及的莲子挂点",
+   "master": "sources/masters/44_pod.blend",
+   "source": "sources/workshop/hero44.py",
+   "levels": [
+    {
+     "triangles": 5788,
+     "dimensions": [
+      0.350579,
+      1.319632,
+      0.38194
+     ],
+     "fields": [
+      "brass",
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 1452,
+     "dimensions": [
+      0.350066,
+      1.319026,
+      0.286593
+     ],
+     "fields": [
+      "brass",
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 324,
+     "dimensions": [
+      0.291733,
+      1.31946,
+      0.25912
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/d7a257",
+    "leaf/235338",
+    "leaf/347a53",
+    "leaf/669751",
+    "leaf/ffdcca",
+    "pastry/cbd17c",
+    "pastry/d99239"
+   ],
+   "sockets": {
+    "采莲": [
+     [
+      0.0651144581339253,
+      1.2771981531604117,
+      0.07788363149119236
+     ],
+     [
+      0.16918234906699603,
+      0.8831356919124245,
+      0.4375484915235526
+     ]
+    ]
+   },
+   "placements": 1
+  },
+  {
+   "id": "44_cake",
+   "name": "八瓣镜花糕",
+   "use": "制成与自由摆席的实物，原点为碟足接触面",
+   "master": "sources/masters/44_cake.blend",
+   "source": "sources/workshop/hero44.py",
+   "levels": [
+    {
+     "triangles": 8064,
+     "dimensions": [
+      0.402272,
+      0.123,
+      0.402272
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 2714,
+     "dimensions": [
+      0.402272,
+      0.123,
+      0.402272
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 864,
+     "dimensions": [
+      0.39936,
+      0.123,
+      0.39936
+     ],
+     "fields": [
+      "celadon",
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/d7a257",
+    "celadon/93c1ad",
+    "leaf/ffdcca",
+    "pastry/843c49",
+    "pastry/cbd17c",
+    "pastry/d99239",
+    "pastry/f3d7a0"
+   ],
+   "sockets": {
+    "捧碟": [
+     [
+      0,
+      0.019,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "点心": [
+     [
+      0,
+      0.122,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 0
+  },
+  {
+   "id": "44_lily",
+   "name": "承露荷叶",
+   "use": "放射叶脉、开缺与蓄水叶面",
+   "master": null,
+   "source": "sources/workshop/hero44.py",
+   "levels": [
+    {
+     "triangles": 2100,
+     "dimensions": [
+      1.16601,
+      0.287937,
+      1.033396
+     ],
+     "fields": [
+      "leaf",
+      "shell"
+     ]
+    },
+    {
+     "triangles": 416,
+     "dimensions": [
+      1.159502,
+      0.264038,
+      1.025111
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 44,
+     "dimensions": [
+      1.153125,
+      0.25182,
+      0.997547
+     ],
+     "fields": [
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/347a53",
+    "leaf/90ac61",
+    "shell/c9dfc0"
+   ],
+   "sockets": {
+    "叶柄": [
+     [
+      0,
+      0.016,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 119
+  },
+  {
+   "id": "44_lotus",
+   "name": "晓露红莲",
+   "use": "梁下水面花丛与盆景",
+   "master": null,
+   "source": "sources/workshop/hero44.py",
+   "levels": [
+    {
+     "triangles": 4934,
+     "dimensions": [
+      0.51201,
+      0.761793,
+      0.487011
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 1120,
+     "dimensions": [
+      0.51201,
+      0.754552,
+      0.487011
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 216,
+     "dimensions": [
+      0.486716,
+      0.702717,
+      0.499174
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/347a53",
+    "leaf/e67482",
+    "leaf/ffadab",
+    "leaf/ffdcca",
+    "leaf/fff0cc",
+    "pastry/cbd17c",
+    "pastry/d99239"
+   ],
+   "sockets": {
+    "花心": [
+     [
+      0,
+      0.665,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 28
+  },
+  {
+   "id": "44_bowl",
+   "name": "缸荷石座",
+   "use": "临池采莲台，层叠圈足与矮口盆",
+   "master": null,
+   "source": "sources/workshop/hero44.py",
+   "levels": [
+    {
+     "triangles": 7504,
+     "dimensions": [
+      1.598,
+      0.716,
+      1.598
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 2536,
+     "dimensions": [
+      1.598,
+      0.716,
+      1.598
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 516,
+     "dimensions": [
+      1.58,
+      0.716,
+      1.540386
+     ],
+     "fields": [
+      "celadon",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/d7a257",
+    "celadon/285e67",
+    "celadon/468c83",
+    "celadon/93c1ad",
+    "slate/686f68"
+   ],
+   "sockets": {
+    "水面": [
+     [
+      0,
+      0.67,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "莲房": [
+     [
+      0,
+      0.192,
+      0.1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 4
+  },
+  {
+   "id": "44_hall",
+   "name": "藕香穿堂",
+   "use": "八园公用厅身，前后穿堂与左右落地长窗，瓦顶独立",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 8624,
+     "dimensions": [
+      12.58,
+      3.876,
+      9.409692
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wall",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 4720,
+     "dimensions": [
+      12.58,
+      3.876,
+      9.104
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wall",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1568,
+     "dimensions": [
+      12.58,
+      3.876,
+      9.104
+     ],
+     "fields": [
+      "slate",
+      "wall",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "slate/424f53",
+    "slate/686f68",
+    "slate/9c9c90",
+    "slate/ccc5aa",
+    "wall/dbd0b5",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/963f31",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "屏后景": [
+     [
+      -3.28,
+      1.473,
+      -4
+     ],
+     [
+      0,
+      0,
+      -1
+     ]
+    ],
+    "窗枢-1": [
+     [
+      -4.62,
+      0.024,
+      4
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "窗内-1": [
+     [
+      -3.31,
+      1.5,
+      2.35
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "窗外-1": [
+     [
+      -3.31,
+      1.5,
+      5.76
+     ],
+     [
+      0,
+      0,
+      -1
+     ]
+    ],
+    "窗枢1": [
+     [
+      4.62,
+      0.024,
+      4
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "窗内1": [
+     [
+      3.31,
+      1.5,
+      2.35
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "窗外1": [
+     [
+      3.31,
+      1.5,
+      5.76
+     ],
+     [
+      0,
+      0,
+      -1
+     ]
+    ],
+    "灯檐-1": [
+     [
+      -1.872,
+      3.414,
+      4.56
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    "灯檐1": [
+     [
+      1.872,
+      3.414,
+      4.56
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    "正门": [
+     [
+      0,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "后扉": [
+     [
+      0,
+      0,
+      -4
+     ],
+     [
+      0,
+      0,
+      -1
+     ]
+    ],
+    "合屋面": [
+     [
+      0,
+      3.981,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_roof",
+   "name": "翘角歇山顶",
+   "use": "穿堂屋顶，吻兽与瓦当近距可辨",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 20268,
+     "dimensions": [
+      15.127982,
+      3.129724,
+      11.261372
+     ],
+     "fields": [
+      "brass",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 3868,
+     "dimensions": [
+      15.128594,
+      3.129653,
+      11.255032
+     ],
+     "fields": [
+      "brass",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 516,
+     "dimensions": [
+      14.597604,
+      3.099364,
+      10.962
+     ],
+     "fields": [
+      "tile",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/d7a257",
+    "tile/345359",
+    "tile/527371",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "合梁": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "脊饰": [
+     [
+      0,
+      2.45,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_walk",
+   "name": "美人靠游廊",
+   "use": "沿局部 Z 轴接续的半开坐廊，净宽三米六",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 14116,
+     "dimensions": [
+      6.639982,
+      5.34835,
+      7.137692
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 4252,
+     "dimensions": [
+      6.640594,
+      5.348278,
+      6.51703
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1252,
+     "dimensions": [
+      6.273086,
+      5.348424,
+      6.224
+     ],
+     "fields": [
+      "slate",
+      "tile",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "brass/d7a257",
+    "slate/686f68",
+    "tile/345359",
+    "tile/527371",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/963f31",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "接廊前": [
+     [
+      0,
+      0,
+      3.05
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "接廊后": [
+     [
+      0,
+      0,
+      -3.05
+     ],
+     [
+      0,
+      0,
+      -1
+     ]
+    ]
+   },
+   "placements": 26
+  },
+  {
+   "id": "44_pavilion",
+   "name": "听荷六柱水榭",
+   "use": "临池三面可通行的独立水榭",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 19080,
+     "dimensions": [
+      10.079984,
+      7.048,
+      8.10737
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 5400,
+     "dimensions": [
+      10.080594,
+      7.048,
+      8.10103
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1462,
+     "dimensions": [
+      9.514284,
+      7.048,
+      7.830896
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "brass/d7a257",
+    "slate/686f68",
+    "tile/345359",
+    "tile/527371",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/963f31",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "悬灯": [
+     [
+      0,
+      4.13,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    "听荷": [
+     [
+      0,
+      1.5,
+      2.31
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 2
+  },
+  {
+   "id": "44_moon",
+   "name": "嵌石月洞门",
+   "use": "月形透空的园门，石额、灰墙与落地压脚",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 20292,
+     "dimensions": [
+      10.395984,
+      5.404528,
+      1.76537
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "tile",
+      "wall",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 5348,
+     "dimensions": [
+      10.396594,
+      5.403703,
+      1.75903
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "tile",
+      "wall",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1032,
+     "dimensions": [
+      9.848488,
+      5.348074,
+      1.466
+     ],
+     "fields": [
+      "slate",
+      "tile",
+      "wall",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/d7a257",
+    "slate/686f68",
+    "slate/9c9c90",
+    "slate/ccc5aa",
+    "tile/345359",
+    "tile/527371",
+    "wall/dbd0b5",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "门心": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 32
+  },
+  {
+   "id": "44_wall",
+   "name": "海棠漏景粉垣",
+   "use": "中留花漏的矮粉墙，青瓦压顶",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 3664,
+     "dimensions": [
+      6,
+      3.036811,
+      0.773502
+     ],
+     "fields": [
+      "slate",
+      "tile",
+      "wall",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1416,
+     "dimensions": [
+      6,
+      3.034471,
+      0.771764
+     ],
+     "fields": [
+      "slate",
+      "tile",
+      "wall",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 400,
+     "dimensions": [
+      6,
+      3.028,
+      0.578
+     ],
+     "fields": [
+      "slate",
+      "tile",
+      "wall"
+     ]
+    }
+   ],
+   "materials": [
+    "slate/424f53",
+    "slate/686f68",
+    "slate/9c9c90",
+    "slate/ccc5aa",
+    "tile/345359",
+    "tile/527371",
+    "wall/dbd0b5",
+    "wood/69392f"
+   ],
+   "sockets": {
+    "漏景": [
+     [
+      0,
+      1.59,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 17
+  },
+  {
+   "id": "44_rail",
+   "name": "折桥花栏",
+   "use": "两米栏段，透雕云肩和莲柱",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 1308,
+     "dimensions": [
+      2.047,
+      1.202,
+      0.292
+     ],
+     "fields": [
+      "brass",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 564,
+     "dimensions": [
+      2.047,
+      1.202,
+      0.292
+     ],
+     "fields": [
+      "slate"
+     ]
+    },
+    {
+     "triangles": 300,
+     "dimensions": [
+      2.047,
+      1.202,
+      0.292
+     ],
+     "fields": [
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "slate/686f68",
+    "slate/9c9c90",
+    "slate/ccc5aa"
+   ],
+   "sockets": {
+    "下节": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "placements": 61
+  },
+  {
+   "id": "44_pier",
+   "name": "分水石墩",
+   "use": "石桥梁下迎水楔，泥脚至盖梁 4.35 米",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 564,
+     "dimensions": [
+      3.99,
+      4.35,
+      2.989088
+     ],
+     "fields": [
+      "slate"
+     ]
+    },
+    {
+     "triangles": 292,
+     "dimensions": [
+      3.99,
+      4.35,
+      3.019322
+     ],
+     "fields": [
+      "slate"
+     ]
+    },
+    {
+     "triangles": 148,
+     "dimensions": [
+      3.99,
+      4.35,
+      2.038
+     ],
+     "fields": [
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "slate/686f68",
+    "slate/9c9c90"
+   ],
+   "sockets": {
+    "合梁": [
+     [
+      0,
+      4.35,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 4
+  },
+  {
+   "id": "44_lantern",
+   "name": "菱纱缨灯",
+   "use": "廊檐挂灯，挂钩为原点，双层缨穗",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 3836,
+     "dimensions": [
+      0.711982,
+      1.523921,
+      0.69413
+     ],
+     "fields": [
+      "brass",
+      "pastry",
+      "shade",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1820,
+     "dimensions": [
+      0.711982,
+      1.480095,
+      0.711982
+     ],
+     "fields": [
+      "brass",
+      "shade",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 366,
+     "dimensions": [
+      0.69,
+      1.482,
+      0.69
+     ],
+     "fields": [
+      "brass",
+      "shade",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "brass/d7a257",
+    "pastry/d99239",
+    "shade/ffc277",
+    "wood/69392f",
+    "wood/963f31",
+    "wood/b54b38"
+   ],
+   "sockets": {
+    "挂钩": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 57
+  },
+  {
+   "id": "44_beacon",
+   "name": "夹道石灯",
+   "use": "路肩高脚石灯，带龛和莲瓣刹",
+   "master": null,
+   "source": "sources/workshop/house44.py",
+   "levels": [
+    {
+     "triangles": 1212,
+     "dimensions": [
+      1.026,
+      2.432,
+      0.888542
+     ],
+     "fields": [
+      "brass",
+      "shade",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 876,
+     "dimensions": [
+      1.026,
+      2.432,
+      0.888542
+     ],
+     "fields": [
+      "brass",
+      "shade",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 368,
+     "dimensions": [
+      1.026,
+      2.432,
+      0.888542
+     ],
+     "fields": [
+      "brass",
+      "shade",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "shade/ffc277",
+    "slate/686f68",
+    "slate/9c9c90",
+    "slate/ccc5aa"
+   ],
+   "sockets": {
+    "灯心": [
+     [
+      0,
+      1.6,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 197
+  },
+  {
+   "id": "44_feast",
+   "name": "合欢八仙长案",
+   "use": "归席区布置，案面 2.7 米乘 1.16 米，高 0.805 米",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 2680,
+     "dimensions": [
+      2.7,
+      0.808,
+      1.164
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 504,
+     "dimensions": [
+      2.7,
+      0.8055,
+      1.164
+     ],
+     "fields": [
+      "brass",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 168,
+     "dimensions": [
+      2.7,
+      0.805,
+      1.16
+     ],
+     "fields": [
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "shell/c9dfc0",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "案面": [
+     [
+      0,
+      0.805,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 9
+  },
+  {
+   "id": "44_bench",
+   "name": "竹节方凳",
+   "use": "坐具，角牙与棕编面",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 1100,
+     "dimensions": [
+      0.517,
+      0.4845,
+      0.517
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 480,
+     "dimensions": [
+      0.517,
+      0.4845,
+      0.517
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 120,
+     "dimensions": [
+      0.517,
+      0.4825,
+      0.517
+     ],
+     "fields": [
+      "silk",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "silk/bd8856",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "坐面": [
+     [
+      0,
+      0.484,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 27
+  },
+  {
+   "id": "44_prep",
+   "name": "粉案",
+   "use": "压糕工作台，案槽、竹尺、托板",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 1416,
+     "dimensions": [
+      2.347,
+      0.981,
+      1.0065
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 576,
+     "dimensions": [
+      2.347,
+      0.981,
+      1.0065
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 156,
+     "dimensions": [
+      2.347,
+      0.981,
+      1.0065
+     ],
+     "fields": [
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "slate/ccc5aa",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/a06943",
+    "wood/c39561"
+   ],
+   "sockets": {
+    "糕模": [
+     [
+      -0.111,
+      0.929,
+      0.039
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "蒸笼": [
+     [
+      0.742,
+      0.891,
+      0.015
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "粉罐": [
+     [
+      -0.807,
+      0.891,
+      -0.144
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_mold",
+   "name": "梅心糕印",
+   "use": "花瓣型木模，木柄穿绳眼和阴刻花瓣",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 2716,
+     "dimensions": [
+      0.545,
+      0.086705,
+      0.34
+     ],
+     "fields": [
+      "brass",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1240,
+     "dimensions": [
+      0.545,
+      0.086614,
+      0.34
+     ],
+     "fields": [
+      "brass",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 252,
+     "dimensions": [
+      0.545,
+      0.083,
+      0.34
+     ],
+     "fields": [
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "压花": [
+     [
+      0,
+      0.03,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "握柄": [
+     [
+      0.291,
+      0.044,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_basket",
+   "name": "叠篾蒸笼",
+   "use": "上下两层蒸格，编织笼盖和曲竹把手",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 2848,
+     "dimensions": [
+      0.456,
+      0.353,
+      0.456
+     ],
+     "fields": [
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1584,
+     "dimensions": [
+      0.456,
+      0.353,
+      0.456
+     ],
+     "fields": [
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 320,
+     "dimensions": [
+      0.446,
+      0.353,
+      0.424172
+     ],
+     "fields": [
+      "silk",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "silk/d0a361",
+    "silk/f4deb3",
+    "wood/69392f",
+    "wood/a06943",
+    "wood/ca905d"
+   ],
+   "sockets": {
+    "提笼": [
+     [
+      0,
+      0.34,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_jar",
+   "name": "开片莲子罐",
+   "use": "剥开的莲子收在釉罐里",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 3688,
+     "dimensions": [
+      0.316,
+      0.297,
+      0.316
+     ],
+     "fields": [
+      "celadon",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 1756,
+     "dimensions": [
+      0.316,
+      0.297,
+      0.312784
+     ],
+     "fields": [
+      "celadon",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 294,
+     "dimensions": [
+      0.30764,
+      0.297,
+      0.310804
+     ],
+     "fields": [
+      "celadon",
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "celadon/285e67",
+    "celadon/93c1ad",
+    "pastry/cbd17c"
+   ],
+   "sockets": {
+    "取籽": [
+     [
+      0,
+      0.286,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 9
+  },
+  {
+   "id": "44_tea",
+   "name": "提梁小壶",
+   "use": "青瓷茶壶、缠绳提梁和中空壶嘴",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 3064,
+     "dimensions": [
+      0.426357,
+      0.406757,
+      0.31
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1832,
+     "dimensions": [
+      0.426079,
+      0.406757,
+      0.31
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 324,
+     "dimensions": [
+      0.426649,
+      0.395969,
+      0.294828
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/d7a257",
+    "celadon/285e67",
+    "celadon/93c1ad",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "提梁": [
+     [
+      0,
+      0.39,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 10
+  },
+  {
+   "id": "44_cup",
+   "name": "莲纹茶盏",
+   "use": "茶汤、开口釉与圈足",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 2808,
+     "dimensions": [
+      0.20097,
+      0.11295,
+      0.20097
+     ],
+     "fields": [
+      "brass",
+      "celadon"
+     ]
+    },
+    {
+     "triangles": 856,
+     "dimensions": [
+      0.20097,
+      0.112902,
+      0.1955
+     ],
+     "fields": [
+      "brass",
+      "celadon"
+     ]
+    },
+    {
+     "triangles": 176,
+     "dimensions": [
+      0.20097,
+      0.112,
+      0.20097
+     ],
+     "fields": [
+      "celadon"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/d7a257",
+    "celadon/285e67",
+    "celadon/be7c37",
+    "celadon/dcd7bf"
+   ],
+   "sockets": {
+    "捧盏": [
+     [
+      0,
+      0.048,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 10
+  },
+  {
+   "id": "44_tray",
+   "name": "漆盘果箧",
+   "use": "两耳、曲角髹金木盘",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 964,
+     "dimensions": [
+      0.858389,
+      0.106418,
+      0.48312
+     ],
+     "fields": [
+      "brass",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 500,
+     "dimensions": [
+      0.857746,
+      0.106608,
+      0.48312
+     ],
+     "fields": [
+      "brass",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 168,
+     "dimensions": [
+      0.856158,
+      0.105408,
+      0.469732
+     ],
+     "fields": [
+      "brass",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/963f31"
+   ],
+   "sockets": {
+    "盘面": [
+     [
+      0,
+      0.022,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 9
+  },
+  {
+   "id": "44_screen",
+   "name": "三折借月屏",
+   "use": "中扇透空、翼扇折向室内，框出后窗与庭树",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 8128,
+     "dimensions": [
+      4.335232,
+      2.256,
+      0.878357
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 3752,
+     "dimensions": [
+      4.335232,
+      2.256,
+      0.878357
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 304,
+     "dimensions": [
+      4.335232,
+      2.256,
+      0.878357
+     ],
+     "fields": [
+      "silk",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "shell/c9dfc0",
+    "silk/3d8377",
+    "silk/f4deb3",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "借景": [
+     [
+      0,
+      1.297,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_curtain",
+   "name": "分水绡帘",
+   "use": "绢帘与束带，同一连续曲面留净宽",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 4060,
+     "dimensions": [
+      3.482,
+      2.489773,
+      0.428633
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 2360,
+     "dimensions": [
+      3.482,
+      2.480828,
+      0.429493
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 156,
+     "dimensions": [
+      3.482,
+      2.446034,
+      0.4161
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "silk/3d8377",
+    "silk/de8563",
+    "wood/69392f",
+    "wood/b54b38"
+   ],
+   "sockets": {
+    "挂帘": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_vase",
+   "name": "贯耳梅瓶",
+   "use": "厅内插梅，淡釉缠枝颈",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 9812,
+     "dimensions": [
+      0.844147,
+      1.333717,
+      0.388
+     ],
+     "fields": [
+      "bark",
+      "brass",
+      "celadon",
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 4500,
+     "dimensions": [
+      0.844147,
+      1.333717,
+      0.388
+     ],
+     "fields": [
+      "bark",
+      "brass",
+      "celadon",
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 264,
+     "dimensions": [
+      0.682117,
+      1.18541,
+      0.382106
+     ],
+     "fields": [
+      "bark",
+      "celadon"
+     ]
+    }
+   ],
+   "materials": [
+    "bark/634639",
+    "brass/d7a257",
+    "celadon/285e67",
+    "celadon/93c1ad",
+    "celadon/dcd7bf",
+    "leaf/e67482",
+    "leaf/ffdcca"
+   ],
+   "sockets": {
+    "瓶口": [
+     [
+      0,
+      0.611,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 16
+  },
+  {
+   "id": "44_mill",
+   "name": "双层石磨",
+   "use": "转芯、木拐与出粉槽",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 2500,
+     "dimensions": [
+      1.203,
+      1.298,
+      1.296
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1248,
+     "dimensions": [
+      1.203,
+      1.298,
+      1.296
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 400,
+     "dimensions": [
+      1.203,
+      1.298,
+      1.0804
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "slate/686f68",
+    "slate/9c9c90",
+    "slate/ccc5aa",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "木拐": [
+     [
+      0.593,
+      1.212,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 9
+  },
+  {
+   "id": "44_gong",
+   "name": "铜镜报席钟",
+   "use": "抵达归程处的钟架，铜面仅材质响应",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 12136,
+     "dimensions": [
+      3.243982,
+      3.04333,
+      1.40537
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 4594,
+     "dimensions": [
+      3.244594,
+      3.043259,
+      1.39903
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 892,
+     "dimensions": [
+      2.986994,
+      3.043404,
+      1.106
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "slate",
+      "tile",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "brass/d7a257",
+    "silk/de8563",
+    "slate/686f68",
+    "tile/345359",
+    "tile/527371",
+    "wood/3c2928",
+    "wood/69392f",
+    "wood/963f31",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "鸣钟": [
+     [
+      0,
+      1.22,
+      0.14
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 2
+  },
+  {
+   "id": "44_sign",
+   "name": "鱼尾引路牌",
+   "use": "可转向引路牌，镶铜箭纹与穿绳",
+   "master": null,
+   "source": "sources/workshop/table44.py",
+   "levels": [
+    {
+     "triangles": 736,
+     "dimensions": [
+      1.880926,
+      2.33,
+      0.502
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 442,
+     "dimensions": [
+      1.886147,
+      2.33,
+      0.502
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 194,
+     "dimensions": [
+      1.886147,
+      2.33,
+      0.502
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "brass/d7a257",
+    "celadon/93c1ad",
+    "slate/686f68",
+    "wood/69392f",
+    "wood/a06943",
+    "wood/b54b38"
+   ],
+   "sockets": {
+    "指路": [
+     [
+      1,
+      1.74,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "placements": 21
+  },
+  {
+   "id": "44_stone",
+   "name": "玲珑皱石",
+   "use": "湖石成组，岩桥间留小孔，苔座贴地",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 5328,
+     "dimensions": [
+      2.108332,
+      2.544637,
+      1.359089
+     ],
+     "fields": [
+      "basalt",
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 1090,
+     "dimensions": [
+      2.101914,
+      2.512808,
+      1.340178
+     ],
+     "fields": [
+      "basalt",
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 350,
+     "dimensions": [
+      2.051652,
+      2.479309,
+      1.317028
+     ],
+     "fields": [
+      "basalt",
+      "moss",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "basalt/404a4a",
+    "basalt/536161",
+    "basalt/566464",
+    "basalt/5f655d",
+    "basalt/7c847a",
+    "basalt/80887e",
+    "leaf/90ac61",
+    "moss/6e864b",
+    "slate/686f68"
+   ],
+   "sockets": {
+    "小孔": [
+     [
+      0.11,
+      0.931,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 9
+  },
+  {
+   "id": "44_crag",
+   "name": "潮蚀叠峰",
+   "use": "峒道与水岸过渡主岩体，深浅岩脉及湿顶",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 4824,
+     "dimensions": [
+      8.83838,
+      9.099493,
+      6.341732
+     ],
+     "fields": [
+      "basalt",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 1078,
+     "dimensions": [
+      8.735354,
+      9.001127,
+      6.270148
+     ],
+     "fields": [
+      "basalt",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 210,
+     "dimensions": [
+      8.726002,
+      8.899996,
+      6.11329
+     ],
+     "fields": [
+      "basalt",
+      "moss",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "basalt/404a4a",
+    "basalt/536161",
+    "basalt/566464",
+    "basalt/5f655d",
+    "basalt/7c847a",
+    "basalt/80887e",
+    "moss/6e864b",
+    "slate/686f68"
+   ],
+   "sockets": {
+    "岩足": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 111
+  },
+  {
+   "id": "44_shore",
+   "name": "雨后石衣",
+   "use": "沿岸细碎冲刷石和蔓草，落在路缘外",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 9036,
+     "dimensions": [
+      2.321876,
+      0.375663,
+      0.909152
+     ],
+     "fields": [
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 1798,
+     "dimensions": [
+      1.936518,
+      0.375663,
+      0.909152
+     ],
+     "fields": [
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 352,
+     "dimensions": [
+      1.934407,
+      0.327431,
+      0.72984
+     ],
+     "fields": [
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/669751",
+    "leaf/90ac61",
+    "moss/6e864b",
+    "slate/686f68",
+    "slate/9c9c90"
+   ],
+   "sockets": {
+    "岸边": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 318
+  },
+  {
+   "id": "44_reed",
+   "name": "秋蒲水草",
+   "use": "水边蒲穗，内外叶高差和卷尖",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 3876,
+     "dimensions": [
+      1.208183,
+      1.713637,
+      1.106802
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 856,
+     "dimensions": [
+      1.170419,
+      1.708434,
+      0.924421
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 148,
+     "dimensions": [
+      1.041423,
+      1.708434,
+      0.781245
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/347a53",
+    "leaf/669751",
+    "leaf/90ac61",
+    "pastry/ae7243"
+   ],
+   "sockets": {
+    "水线": [
+     [
+      0,
+      0.092,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 71
+  },
+  {
+   "id": "44_bamboo",
+   "name": "风篁一丛",
+   "use": "错高竹节、三出竹叶，墙旁漏景",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 30240,
+     "dimensions": [
+      3.695345,
+      5.989295,
+      3.612193
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 3520,
+     "dimensions": [
+      3.014353,
+      5.988543,
+      2.674533
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 624,
+     "dimensions": [
+      2.357816,
+      5.986226,
+      2.576467
+     ],
+     "fields": [
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/347a53",
+    "leaf/669751",
+    "leaf/90ac61"
+   ],
+   "sockets": {
+    "竹影": [
+     [
+      0,
+      2.39,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 78
+  },
+  {
+   "id": "44_plum",
+   "name": "卧枝照水梅",
+   "use": "老干横生，曲枝贴水，花簇附于嫩枝",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 91952,
+     "dimensions": [
+      4.047466,
+      6.00454,
+      4.633624
+     ],
+     "fields": [
+      "bark",
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 11880,
+     "dimensions": [
+      4.047653,
+      6.00454,
+      4.137179
+     ],
+     "fields": [
+      "bark",
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 984,
+     "dimensions": [
+      3.723278,
+      5.893616,
+      4.048968
+     ],
+     "fields": [
+      "bark",
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "bark/634639",
+    "leaf/669751",
+    "leaf/e67482",
+    "leaf/ffdcca",
+    "pastry/d99239"
+   ],
+   "sockets": {
+    "花影": [
+     [
+      0.911,
+      2.517,
+      0.553
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_willow",
+   "name": "桥头垂柳",
+   "use": "沿水向下生长的柳丝与附生窄叶",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 33982,
+     "dimensions": [
+      6.06028,
+      6.230784,
+      6.058842
+     ],
+     "fields": [
+      "bark",
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 8096,
+     "dimensions": [
+      5.686642,
+      6.229686,
+      5.564369
+     ],
+     "fields": [
+      "bark",
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 1624,
+     "dimensions": [
+      5.320317,
+      6.231936,
+      4.900629
+     ],
+     "fields": [
+      "bark",
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "bark/634639",
+    "leaf/347a53",
+    "leaf/669751",
+    "leaf/90ac61"
+   ],
+   "sockets": {
+    "柳梢": [
+     [
+      0,
+      3.644,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 5
+  },
+  {
+   "id": "44_crown",
+   "name": "天井悬月",
+   "use": "地海岩井中上下相扣的巨型玉轮，远处为返园方位标",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 16832,
+     "dimensions": [
+      44.806519,
+      58.436531,
+      6.314352
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "shade"
+     ]
+    },
+    {
+     "triangles": 7900,
+     "dimensions": [
+      44.799423,
+      58.432983,
+      5.987366
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "shade"
+     ]
+    },
+    {
+     "triangles": 2580,
+     "dimensions": [
+      40.085999,
+      56.076271,
+      5.265048
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "shade"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "brass/d7a257",
+    "celadon/93c1ad",
+    "shade/ffc277"
+   ],
+   "sockets": {
+    "月心": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ],
+    "井顶": [
+     [
+      0,
+      36,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 1
+  },
+  {
+   "id": "44_skiff",
+   "name": "剥莲乌篷舫",
+   "use": "池畔系舟，有舱板、肋骨、篷席、水线和短桨",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 3084,
+     "dimensions": [
+      2.186818,
+      1.93,
+      5.525676
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 1464,
+     "dimensions": [
+      2.197006,
+      1.93,
+      5.524884
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 610,
+     "dimensions": [
+      1.653222,
+      1.928735,
+      5.511979
+     ],
+     "fields": [
+      "silk",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/d7a257",
+    "silk/b08955",
+    "wood/69392f",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "水线": [
+     [
+      0,
+      0.271,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "系缆": [
+     [
+      0,
+      1.05,
+      2.711
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 1
+  },
+  {
+   "id": "44_stop",
+   "name": "收渡绳幡",
+   "use": "边口独立终点的可拆横绳、结饰和双告示",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 4036,
+     "dimensions": [
+      11.396,
+      2.155,
+      0.722
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 2500,
+     "dimensions": [
+      11.396,
+      2.155,
+      0.722
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "slate",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 688,
+     "dimensions": [
+      11.396,
+      2.155,
+      0.722
+     ],
+     "fields": [
+      "brass",
+      "slate",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/d7a257",
+    "silk/3d8377",
+    "silk/de8563",
+    "slate/9c9c90",
+    "wood/963f31",
+    "wood/a06943"
+   ],
+   "sockets": {
+    "归程": [
+     [
+      0,
+      1.376,
+      0.19
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_mark",
+   "name": "落英青砖",
+   "use": "临池脚下有雕边与铜印的踏步，磨圆边口",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 852,
+     "dimensions": [
+      1.186,
+      0.11,
+      0.577
+     ],
+     "fields": [
+      "brass",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 484,
+     "dimensions": [
+      1.186,
+      0.11,
+      0.577
+     ],
+     "fields": [
+      "brass",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 36,
+     "dimensions": [
+      1.186,
+      0.11,
+      0.577
+     ],
+     "fields": [
+      "brass",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/946033",
+    "brass/d7a257",
+    "slate/424f53",
+    "slate/9c9c90"
+   ],
+   "sockets": {
+    "地面": [
+     [
+      0,
+      0.106,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 5
+  },
+  {
+   "id": "44_windbell",
+   "name": "滴翠风铎",
+   "use": "枝下悬铃和题诗小笺",
+   "master": null,
+   "source": "sources/workshop/garden44.py",
+   "levels": [
+    {
+     "triangles": 1150,
+     "dimensions": [
+      0.336,
+      1.26,
+      0.336
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 534,
+     "dimensions": [
+      0.336,
+      1.26,
+      0.327576
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 150,
+     "dimensions": [
+      0.306056,
+      1.26,
+      0.313926
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/4e8277",
+    "brass/946033",
+    "brass/d7a257",
+    "silk/f4deb3",
+    "wood/963f31"
+   ],
+   "sockets": {
+    "挂绳": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 36
+  },
+  {
+   "id": "44_taste_0",
+   "name": "莲子破心",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 1176,
+     "dimensions": [
+      0.111832,
+      0.032368,
+      0.121448
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 432,
+     "dimensions": [
+      0.08628,
+      0.03,
+      0.082884
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 72,
+     "dimensions": [
+      0.081904,
+      0.028,
+      0.077868
+     ],
+     "fields": [
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/677f3e",
+    "leaf/a5b969",
+    "leaf/cdd689"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_taste_1",
+   "name": "桂花含露",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 2280,
+     "dimensions": [
+      0.119615,
+      0.013831,
+      0.113567
+     ],
+     "fields": [
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 456,
+     "dimensions": [
+      0.10681,
+      0.013725,
+      0.111193
+     ],
+     "fields": [
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 216,
+     "dimensions": [
+      0.10681,
+      0.013733,
+      0.111193
+     ],
+     "fields": [
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "pastry/efb72e",
+    "pastry/f6ae36",
+    "pastry/ffd59d"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_taste_2",
+   "name": "雪梅渍蜜",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 528,
+     "dimensions": [
+      0.110375,
+      0.036164,
+      0.115662
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 172,
+     "dimensions": [
+      0.11,
+      0.036423,
+      0.115662
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 84,
+     "dimensions": [
+      0.11,
+      0.036443,
+      0.115662
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/f46e85",
+    "pastry/efb72e",
+    "pastry/ffd59d"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_taste_3",
+   "name": "三叶竹青",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 228,
+     "dimensions": [
+      0.121112,
+      0.028715,
+      0.15031
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 120,
+     "dimensions": [
+      0.121112,
+      0.028905,
+      0.15031
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 36,
+     "dimensions": [
+      0.119998,
+      0.027238,
+      0.148213
+     ],
+     "fields": [
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/579650",
+    "leaf/d3cf72"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_taste_4",
+   "name": "卷尖茶芽",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 228,
+     "dimensions": [
+      0.094805,
+      0.053006,
+      0.107428
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 120,
+     "dimensions": [
+      0.094887,
+      0.053232,
+      0.107428
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 36,
+     "dimensions": [
+      0.093499,
+      0.050956,
+      0.105971
+     ],
+     "fields": [
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/337357",
+    "leaf/d3cf72"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_taste_5",
+   "name": "双荚红豆",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 672,
+     "dimensions": [
+      0.110666,
+      0.033,
+      0.0787
+     ],
+     "fields": [
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 288,
+     "dimensions": [
+      0.108752,
+      0.033,
+      0.076508
+     ],
+     "fields": [
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 48,
+     "dimensions": [
+      0.098726,
+      0.032,
+      0.06884
+     ],
+     "fields": [
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "pastry/8e3542",
+    "pastry/e5b089"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_taste_6",
+   "name": "白杏分月",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 208,
+     "dimensions": [
+      0.12114,
+      0.034823,
+      0.141048
+     ],
+     "fields": [
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 136,
+     "dimensions": [
+      0.12072,
+      0.034551,
+      0.141048
+     ],
+     "fields": [
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 24,
+     "dimensions": [
+      0.118534,
+      0.033127,
+      0.141048
+     ],
+     "fields": [
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "pastry/eaaa6e",
+    "pastry/ffddaa"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_taste_7",
+   "name": "橘皮回纹",
+   "use": "手捧糕点、席面和食笺共用的立体点心饰件",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 1176,
+     "dimensions": [
+      0.133964,
+      0.054759,
+      0.132756
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 460,
+     "dimensions": [
+      0.132769,
+      0.05402,
+      0.129305
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    },
+    {
+     "triangles": 108,
+     "dimensions": [
+      0.132062,
+      0.055032,
+      0.134462
+     ],
+     "fields": [
+      "leaf",
+      "pastry"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/679651",
+    "pastry/f08227",
+    "pastry/ffcf7b"
+   ],
+   "sockets": {
+    "米糕花印基面": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 3
+  },
+  {
+   "id": "44_letter",
+   "name": "卷边食笺与青瓷小样",
+   "use": "园席旁可读的旧笺，承托各园实物配料",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 1590,
+     "dimensions": [
+      0.343337,
+      0.030126,
+      0.23
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 796,
+     "dimensions": [
+      0.34,
+      0.03029,
+      0.23
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 196,
+     "dimensions": [
+      0.34,
+      0.029967,
+      0.23
+     ],
+     "fields": [
+      "celadon",
+      "silk",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/966439",
+    "brass/d7a257",
+    "celadon/20434a",
+    "celadon/94bba4",
+    "silk/f1d7a7",
+    "wood/9a643e",
+    "wood/b74935"
+   ],
+   "sockets": {
+    "配料": [
+     [
+      0.042,
+      0.013,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "笺底": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_oar",
+   "name": "桥下收桨架",
+   "use": "桥下桨架、榫销和系船绳，留给晚归的采莲人",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 7014,
+     "dimensions": [
+      2.853,
+      0.593568,
+      0.306205
+     ],
+     "fields": [
+      "brass",
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 2014,
+     "dimensions": [
+      2.853,
+      0.589212,
+      0.297978
+     ],
+     "fields": [
+      "silk",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 300,
+     "dimensions": [
+      2.795,
+      0.59023,
+      0.307257
+     ],
+     "fields": [
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/966439",
+    "silk/963b31",
+    "silk/f1d7a7",
+    "wood/64382e",
+    "wood/9a643e"
+   ],
+   "sockets": {
+    "系船": [
+     [
+      -0.762,
+      0.515,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "足": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 1
+  },
+  {
+   "id": "44_shellcoat",
+   "name": "风吹莲衣",
+   "use": "石孔下留下的半片莲房，薄壁和籽孔可从侧面观看",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 2810,
+     "dimensions": [
+      0.299587,
+      0.125038,
+      0.297731
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 780,
+     "dimensions": [
+      0.293426,
+      0.125925,
+      0.299861
+     ],
+     "fields": [
+      "leaf"
+     ]
+    },
+    {
+     "triangles": 218,
+     "dimensions": [
+      0.293669,
+      0.124051,
+      0.283976
+     ],
+     "fields": [
+      "leaf"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/736134",
+    "leaf/9a743e",
+    "leaf/c29653"
+   ],
+   "sockets": {
+    "壳脚": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 1
+  },
+  {
+   "id": "44_sill",
+   "name": "滴水石与铜莲钱",
+   "use": "雨脚石由深浅两列收边，留半个铜花心指向入园方向",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 1336,
+     "dimensions": [
+      2.835,
+      0.027164,
+      0.416
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 752,
+     "dimensions": [
+      2.835,
+      0.026967,
+      0.416
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 498,
+     "dimensions": [
+      2.835,
+      0.026251,
+      0.416
+     ],
+     "fields": [
+      "brass",
+      "shell",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/538575",
+    "brass/966439",
+    "brass/d7a257",
+    "shell/ddd9b7",
+    "slate/3e4a4d",
+    "slate/676e69"
+   ],
+   "sockets": {
+    "石底": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 18
+  },
+  {
+   "id": "44_buttress",
+   "name": "分水墩驳脚",
+   "use": "从水底岩台承接桥墩，台阶尺度随水深变化",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 308,
+     "dimensions": [
+      4.548,
+      1,
+      2.494774
+     ],
+     "fields": [
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 180,
+     "dimensions": [
+      4.548,
+      1,
+      2.42324
+     ],
+     "fields": [
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 112,
+     "dimensions": [
+      4.548,
+      1,
+      2.5014
+     ],
+     "fields": [
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "moss/5a794e",
+    "slate/3e4a4d",
+    "slate/676e69"
+   ],
+   "sockets": {
+    "落岩": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "墩底": [
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 4
+  },
+  {
+   "id": "44_skirt",
+   "name": "路灯石座",
+   "use": "路肩上沉入坡面的略收分灯础",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 612,
+     "dimensions": [
+      1.25,
+      0.439,
+      1.23101
+     ],
+     "fields": [
+      "slate"
+     ]
+    },
+    {
+     "triangles": 280,
+     "dimensions": [
+      1.25,
+      0.439,
+      1.25
+     ],
+     "fields": [
+      "slate"
+     ]
+    },
+    {
+     "triangles": 60,
+     "dimensions": [
+      1.25,
+      0.439,
+      1.082532
+     ],
+     "fields": [
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "slate/3e4a4d",
+    "slate/676e69"
+   ],
+   "sockets": {
+    "灯座": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 167
+  },
+  {
+   "id": "44_archshoe",
+   "name": "月洞门侧基",
+   "use": "两侧灰墙下方的外挑压脚和沉入山石的柱础",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 816,
+     "dimensions": [
+      9.328,
+      1.88,
+      1.2475
+     ],
+     "fields": [
+      "basalt",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 480,
+     "dimensions": [
+      9.328,
+      1.88,
+      1.2475
+     ],
+     "fields": [
+      "basalt",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 192,
+     "dimensions": [
+      9.328,
+      1.88,
+      1.186
+     ],
+     "fields": [
+      "basalt",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "basalt/434f54",
+    "slate/3e4a4d",
+    "slate/676e69",
+    "slate/c8c1a4"
+   ],
+   "sockets": {
+    "墙底": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 29
+  },
+  {
+   "id": "44_hook",
+   "name": "悬灯短链",
+   "use": "灯罩与檐梁间的吊链，按挂点间距调整",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 3060,
+     "dimensions": [
+      0.064,
+      1,
+      0.064
+     ],
+     "fields": [
+      "brass"
+     ]
+    },
+    {
+     "triangles": 664,
+     "dimensions": [
+      0.064,
+      1,
+      0.064
+     ],
+     "fields": [
+      "brass"
+     ]
+    },
+    {
+     "triangles": 148,
+     "dimensions": [
+      0.062704,
+      1,
+      0.062704
+     ],
+     "fields": [
+      "brass"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/966439",
+    "brass/d7a257"
+   ],
+   "sockets": {
+    "灯钩": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ],
+    "落梁": [
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 32
+  },
+  {
+   "id": "44_lintel",
+   "name": "榫扣八味门额",
+   "use": "八园门额与承帘抱箍，正中嵌本园点心的立体花印",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 6232,
+     "dimensions": [
+      3.11213,
+      0.832312,
+      0.221526
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 2156,
+     "dimensions": [
+      3.114,
+      0.832312,
+      0.223
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "wood"
+     ]
+    },
+    {
+     "triangles": 606,
+     "dimensions": [
+      3.114,
+      0.831762,
+      0.221526
+     ],
+     "fields": [
+      "brass",
+      "celadon",
+      "wood"
+     ]
+    }
+   ],
+   "materials": [
+    "brass/538575",
+    "brass/966439",
+    "brass/d7a257",
+    "celadon/20434a",
+    "wood/64382e",
+    "wood/b74935"
+   ],
+   "sockets": {
+    "合梁": [
+     [
+      0,
+      0,
+      -0.124
+     ],
+     [
+      0,
+      0,
+      -1
+     ]
+    ],
+    "花印": [
+     [
+      0,
+      0,
+      0.059
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "placements": 8
+  },
+  {
+   "id": "44_cattail",
+   "name": "荷埠双生灯草",
+   "use": "路缘低草、小卵石与苔，随近景档拆卸",
+   "master": null,
+   "source": "sources/workshop/44_inlay.mjs",
+   "levels": [
+    {
+     "triangles": 2518,
+     "dimensions": [
+      1.221667,
+      0.474105,
+      0.455369
+     ],
+     "fields": [
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 556,
+     "dimensions": [
+      1.163259,
+      0.4491,
+      0.423291
+     ],
+     "fields": [
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    },
+    {
+     "triangles": 120,
+     "dimensions": [
+      1.141238,
+      0.182708,
+      0.395899
+     ],
+     "fields": [
+      "leaf",
+      "moss",
+      "slate"
+     ]
+    }
+   ],
+   "materials": [
+    "leaf/476933",
+    "leaf/679651",
+    "leaf/885339",
+    "leaf/a9ac58",
+    "moss/5a794e",
+    "slate/676e69"
+   ],
+   "sockets": {
+    "土根": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "placements": 51
+  }
+ ]
+}

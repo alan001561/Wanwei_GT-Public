@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/44_mirrorcourt/44_court.gd" id="1_44"]
+
+[node name="44_mirrorcourt" type="Node3D"]
+script = ExtResource("1_44")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(4096, -228, -8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(4096, -228, -8184)
+
+[node name="D43_44" type="Marker3D" parent="."]
+position = Vector3(2048, -288, -8800)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D44_45" type="Marker3D" parent="."]
+position = Vector3(6144, -312, -7712)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="D39_44" type="Marker3D" parent="."]
+position = Vector3(4320, -300, -10240)
