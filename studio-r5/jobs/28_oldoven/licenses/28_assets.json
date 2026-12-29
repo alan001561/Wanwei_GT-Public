@@ -1,0 +1,1285 @@
+{
+  "contract": "GT-D1.0",
+  "owner": "28_oldoven",
+  "version": "5.1.0",
+  "authority": "本委托原创制作，适用边界见 28_来源与使用.md。清单不含第三方原件。",
+  "external_files_obtained": 0,
+  "external_files_used": 0,
+  "actor_files": 0,
+  "embedded_fonts": 0,
+  "authored_unique_files": 87,
+  "mesh_files": 69,
+  "mesh_triangles": 126454,
+  "unique_position_index": 68,
+  "sound_files": 18,
+  "unique_pcm": 18,
+  "initial_mesh_keys": 47,
+  "combined_mesh_instances_by_key": 69,
+  "assigned_audio": 18,
+  "distinct_geometry_and_sound": 86,
+  "formal_integration_confirmed": 0,
+  "evidence_note": "初始及实放是引擎实例并集，声音是单声道赋流。未核真绘、设备出声和总装可体验数量。",
+  "items": [
+    {
+      "key": "k00",
+      "title": "麦梁木台",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k00.m28",
+      "bytes": 189196,
+      "sha256": "31290e65c0a8069d37ef7f2b4560b902d785090c0df55ef76632c10fdea3f2f8",
+      "triangles": 1616,
+      "geometry_sha256": "aea063d45577967e4452275bf12f2795a6126f4b52118e2ac228be458eab738f",
+      "geometry_primary": "k00",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k01",
+      "title": "页岩石基",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k01.m28",
+      "bytes": 135804,
+      "sha256": "ccf4822f45fecd58d5fb77696974b019c1bace6f8cf0206a7221159b98580372",
+      "triangles": 1012,
+      "geometry_sha256": "6206338d3bc6e3a1b3648ba37300c3eb89c1503d51b86307ec1946147c5e9ae3",
+      "geometry_primary": "k01",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k02",
+      "title": "干砌石墙",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k02.m28",
+      "bytes": 271596,
+      "sha256": "8cf10602db28352dc157b0f4f2379d126116232c8b133a0c2968acb6354be52d",
+      "triangles": 2024,
+      "geometry_sha256": "4ca9ab00190a8d749786ff90a8a566781a0ef69948b64705b21bf50101ec62ea",
+      "geometry_primary": "k02",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k03",
+      "title": "穿斗板壁",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k03.m28",
+      "bytes": 118092,
+      "sha256": "85b23ae2fb9323bc00c34c5fad7f937ff0ab9dc43a8c66451e6c380d72c4f3fb",
+      "triangles": 880,
+      "geometry_sha256": "9619440d328380ec0b03b32f15da54cb7a12e6350c5ff6d2a3f110effa28e3fe",
+      "geometry_primary": "k03",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k04",
+      "title": "锻带木门",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k04.m28",
+      "bytes": 183036,
+      "sha256": "52f399775d766e8e0a17749b24a3c310b9dd54b929e05f16b851426201fdc41c",
+      "triangles": 1364,
+      "geometry_sha256": "a34c268eba900f13440bbe0fa452112d99bb0c1f04992f6b0e44fdb4d6898ba8",
+      "geometry_primary": "k04",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k05",
+      "title": "菱花格窗",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k05.m28",
+      "bytes": 395580,
+      "sha256": "465a5332aa4a174c218b5677b63ec5ca673ca5564b968e5cbf1de04bbddc4bf5",
+      "triangles": 2948,
+      "geometry_sha256": "5e28bf36b878f093ad9c92278b1c8f02e50b9a593d113f238118a27038d3c855",
+      "geometry_primary": "k05",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k06",
+      "title": "窑砖拱门",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k06.m28",
+      "bytes": 285036,
+      "sha256": "b282505c1db64a725b8ba2b47dcb24a50979c1673b7e679bc60cb3fcd64533d7",
+      "triangles": 2136,
+      "geometry_sha256": "40315d19129dee41fa3464d164157f8bf7a427f5f954358337c68f63d024e21b",
+      "geometry_primary": "k06",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k07",
+      "title": "绞绳栏",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k07.m28",
+      "bytes": 85068,
+      "sha256": "6298d4216bb1a3cfee951362f2f5bc451f5083c0475afe10e20ac10b637cd897",
+      "triangles": 872,
+      "geometry_sha256": "a81f78e1764bdc34f24058d1f6ec14d5ea8f2f02ef18ed501f5908109910ae5e",
+      "geometry_primary": "k07",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k08",
+      "title": "杉木撑柱",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k08.m28",
+      "bytes": 41340,
+      "sha256": "f6be2938d45116f3c2e55174d0c21c40ce84cc035f88bed47873e051fb851933",
+      "triangles": 308,
+      "geometry_sha256": "fbe1051b1b9fa40ba333fbd24a7883dac0889f3b96b5ef08725afbf5259c8c13",
+      "geometry_primary": "k08",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k09",
+      "title": "石墩柱",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k09.m28",
+      "bytes": 47244,
+      "sha256": "d6167a48e918c51d863be8c50a74acb97e46f5e44fd7c0225adb51486a9e236a",
+      "triangles": 352,
+      "geometry_sha256": "ab5c55e45f263d8f839c8d7a9608559102cab2a57edac7578b5047d1f07fafc1",
+      "geometry_primary": "k09",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k10",
+      "title": "系梁",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k10.m28",
+      "bytes": 21116,
+      "sha256": "79e4f9c8296d4a409ee864c917af61bc0c8a9554dc2cf8a9ae37fa5f59c70b67",
+      "triangles": 172,
+      "geometry_sha256": "7fcbcdc184c16cc51cbf64c53cdcffc9f370a22bf77e6e320a30177c9c4795a6",
+      "geometry_primary": "k10",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k11",
+      "title": "穿榫楼板",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k11.m28",
+      "bytes": 189196,
+      "sha256": "ce35d4a0344cccabc5fc1db0324076d8e269be84c0eb1f846e5cb652dfbddb11",
+      "triangles": 1616,
+      "geometry_sha256": "aea063d45577967e4452275bf12f2795a6126f4b52118e2ac228be458eab738f",
+      "geometry_primary": "k00",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k12",
+      "title": "直跑楼梯",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k12.m28",
+      "bytes": 490044,
+      "sha256": "da25a605fb63b9bdc18bdbaae361eb3bcfdc0d0872adcd41391d5ceb7007ae20",
+      "triangles": 3652,
+      "geometry_sha256": "733e16a08a014808293ad629096af8a6390edbc1a7f568c2ab3ad355ac8aa530",
+      "geometry_primary": "k12",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k13",
+      "title": "折返楼梯",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k13.m28",
+      "bytes": 590412,
+      "sha256": "2b16d6d377b13be8c5827c38a4232261a565bb406b9af61ba1154681f52ac430",
+      "triangles": 4400,
+      "geometry_sha256": "c7521c6c86ac2c5ceeb651dfbab013c48170f89a877c73dedad2be640f917867",
+      "geometry_primary": "k13",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k14",
+      "title": "单坡赭瓦棚",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k14.m28",
+      "bytes": 170844,
+      "sha256": "330aebc48c704c7a06c6ac25adc056aba74cd70eb0784ee43a0f746796193913",
+      "triangles": 1748,
+      "geometry_sha256": "551440a8c51abe7dfa226cc2909876d52e34e4a72a18193eea1b6fb4e0dd5e69",
+      "geometry_primary": "k14",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k15",
+      "title": "束麦人字顶",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k15.m28",
+      "bytes": 278300,
+      "sha256": "b3c24ff2553e45686d996be7ce0b8f6d01b780e20cb91fe8be62aee866f8ac26",
+      "triangles": 2648,
+      "geometry_sha256": "1316767b89a2febdb882356c9336601cf08fed07ff4a1bb876a5e39cd8bc3ffb",
+      "geometry_primary": "k15",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k16",
+      "title": "铜脊筒瓦顶",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k16.m28",
+      "bytes": 324348,
+      "sha256": "330f0c9609081d4cfe9013672e3c37cbd077ed675532c68cc8572a566e4a7205",
+      "triangles": 3424,
+      "geometry_sha256": "c30e2afd8b5c059c20eab6b4dc454a31cda2575b855996a684d0d65a1342837f",
+      "geometry_primary": "k16",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k17",
+      "title": "接雨天沟",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k17.m28",
+      "bytes": 78836,
+      "sha256": "fdc4c48baa403409bc767564934e4ad1ffb252109972781b4d9a420af316dc86",
+      "triangles": 1062,
+      "geometry_sha256": "1943d9af03475500a5309d8c4a85a972833b2623f7364489091352521b518bd5",
+      "geometry_primary": "k17",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k18",
+      "title": "陶膛面包窑",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k18.m28",
+      "bytes": 330268,
+      "sha256": "dbc27b2396e848b0dd5ffaa15a62070a037d5a4af82b2f16305b62ef3f41abf5",
+      "triangles": 3040,
+      "geometry_sha256": "28a2a4e5adb8770852cb52906c8a2422792f19a551fca286d58411c10cdea5bd",
+      "geometry_primary": "k18",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k19",
+      "title": "揉面长案",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k19.m28",
+      "bytes": 91964,
+      "sha256": "b36c1d4f537a27f4730338eeba651f6c326e58da8f553392d427594f258c238e",
+      "triangles": 700,
+      "geometry_sha256": "f0531e83bd7c91c8c27ebcd64f3d9b7f97d784b8b98f9035e66ad0906f1f97ec",
+      "geometry_primary": "k19",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k20",
+      "title": "醒面架",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k20.m28",
+      "bytes": 226532,
+      "sha256": "007493912597c01b527d66f29d75e070566e8dc8518d033d608706e80d43f6c4",
+      "triangles": 2870,
+      "geometry_sha256": "51ef1a39b3bf629c1fca713b81478d56c69fb0fc710c5d8f09ef2bde2bca0e95",
+      "geometry_primary": "k20",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k21",
+      "title": "手摇石磨",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k21.m28",
+      "bytes": 97980,
+      "sha256": "93affd1ab3d86300ab76c1fd50024ce51381148672ea466f4192c66e1c62db44",
+      "triangles": 1164,
+      "geometry_sha256": "cfdcd0e258e14a6f19b3c4d7ad72f7e1eb39ab02c8441e71b353ced0df6f4f6a",
+      "geometry_primary": "k21",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k22",
+      "title": "束口麦囤",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k22.m28",
+      "bytes": 179812,
+      "sha256": "ca456174b5349db8a84792f388af3fbac6c1981920f9e1e9c1e0eccb114fbd4b",
+      "triangles": 1996,
+      "geometry_sha256": "bb8bde2fbf03d2ffa8f4a42fbcfe5f7085ba21339678c8f01e69488b15b583ac",
+      "geometry_primary": "k22",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k23",
+      "title": "榫卯条凳",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k23.m28",
+      "bytes": 56540,
+      "sha256": "8bfacf0a10b4606173be3f5b977cae10e97f78dca638d4a7afb2cadb7089d914",
+      "triangles": 436,
+      "geometry_sha256": "43ede14825bf219a176be0eeb6bc7287f0484ab3d3747c4169c613753dd8db24",
+      "geometry_primary": "k23",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k24",
+      "title": "折饼食桌",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k24.m28",
+      "bytes": 421980,
+      "sha256": "5ee776a5b3b42db62dd601a43b883f27b6524daf15905bf4c5acdd7f9bfc32ea",
+      "triangles": 4000,
+      "geometry_sha256": "e61be4e7eaef6f9f91ebd2ce79f5df59eb946d8089657a0d37ef652ba5731fcf",
+      "geometry_primary": "k24",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k25",
+      "title": "谷灯",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k25.m28",
+      "bytes": 26796,
+      "sha256": "c3104dd4fd37cfb844a9911e3d55194e906f872870f2e5b039ac5b4c81193b19",
+      "triangles": 300,
+      "geometry_sha256": "790a021d87554ee346a057e37438e68a81d8220b79d808c840008114d2676065",
+      "geometry_primary": "k25",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k26",
+      "title": "迎客踏步",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k26.m28",
+      "bytes": 29532,
+      "sha256": "aa9925a0ff585026e614f946848c66c0fa5de3eeb6ece6df7e1d08487269e1c7",
+      "triangles": 220,
+      "geometry_sha256": "88dfbd447d9912f0ba87f5b18247cf12860639cfed419d3b628296fef9d81c45",
+      "geometry_primary": "k26",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "k27",
+      "title": "晒麦篱",
+      "category": "建筑件",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_k27.m28",
+      "bytes": 128876,
+      "sha256": "cc368b902a176b6b08e67a7ac456c62e28f6ab4dfc9a5ef014004b566400b587",
+      "triangles": 1508,
+      "geometry_sha256": "23a487e07a7798e7462428a46516533659f571617a7448243fd8ae8235329edb",
+      "geometry_primary": "k27",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "door",
+      "title": "铁环门扇 · 左枢",
+      "category": "机关",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_door.m28",
+      "bytes": 131356,
+      "sha256": "3ea3b103584b248a481ad557963e987d7bad9f1c57e4c6e053cec5d353c008e9",
+      "triangles": 1276,
+      "geometry_sha256": "cb3156fe28ca16c81aada8b882ea37110428fd095513ad11d1c059f9e90f7591",
+      "geometry_primary": "door",
+      "evidence": [
+        "28_structures"
+      ]
+    },
+    {
+      "key": "grind",
+      "title": "放射磨沟与摇柄",
+      "category": "机关",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_grind.m28",
+      "bytes": 55948,
+      "sha256": "3ee066d1ce81ec2e5a11c11e255071f38db3f110d790f70265ee40c2ea9f4105",
+      "triangles": 704,
+      "geometry_sha256": "a54dadad6e680440bda1f4487f393ff05d74a376fb6258adf72fa2d4d8e5cb5a",
+      "geometry_primary": "grind",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "embers",
+      "title": "榆柴炭床",
+      "category": "机关",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_embers.m28",
+      "bytes": 28812,
+      "sha256": "cf286bd4360ce31db1ec6399b9fb5213813db42d1ad8d6cb15235cb462309431",
+      "triangles": 384,
+      "geometry_sha256": "b8bfe35b047e6c4fd877c1d0de4d21db0cc8b152de54af6591ae342c7728496e",
+      "geometry_primary": "embers",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "flame",
+      "title": "窑膛内焰",
+      "category": "机关",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_flame.m28",
+      "bytes": 17652,
+      "sha256": "823890f42612907209fc406d3ec3b6d7ca6b94cecff571741efdbaba6fc4161d",
+      "triangles": 98,
+      "geometry_sha256": "3915a8c98417160a5486dc970e1befa273ff462d300f0b5a7df3c49d917fff8b",
+      "geometry_primary": "flame",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "loaf",
+      "title": "麦叶刀花 · 出炉",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_loaf.m28",
+      "bytes": 180468,
+      "sha256": "293ba77739484b1add18045fb6a9062bc234876e898a2da5bfd7e00c1779470a",
+      "triangles": 3264,
+      "geometry_sha256": "5774876bcc08ffb4ed77a2a368998a5abd761fa5f6ac292eba0e429922980da6",
+      "geometry_primary": "loaf",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "cut",
+      "title": "斜割面坯",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_cut.m28",
+      "bytes": 145140,
+      "sha256": "84d953d2b16bf8eddea9edd30ae296674925691a93da27aa1bda265f69b7b2de",
+      "triangles": 2784,
+      "geometry_sha256": "961db0f6ce37754726ecdf759869548d34f453f7b2cf6e80609b7ab7f597c9bf",
+      "geometry_primary": "cut",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "dough",
+      "title": "胀起的生面",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_dough.m28",
+      "bytes": 49596,
+      "sha256": "a4023d2f3227ee7c5651a49a7de49412acaaeee7ec87924371f1a6ae1ed0b99d",
+      "triangles": 800,
+      "geometry_sha256": "cde6e838cc83351fe391b1514b23b2b4ea1036d40030f7c98e4bed448919dedb",
+      "geometry_primary": "dough",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "fold",
+      "title": "卷唇焦边的双折薄饼",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_fold.m28",
+      "bytes": 257356,
+      "sha256": "8588346a9ae76a57dfb7684f67927f688bcb20572dc6103111c24c14aec19c03",
+      "triangles": 2256,
+      "geometry_sha256": "4365abbcaf57efa5fe86c639a5c659fd98c4971d7b31da3195e2ea51d4fb7bc3",
+      "geometry_primary": "fold",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "tray",
+      "title": "回礼柳木盘",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_tray.m28",
+      "bytes": 73836,
+      "sha256": "3beae28319ea0824189a01077552acf31307285cd5c13ca9c9c233abfecd846d",
+      "triangles": 1056,
+      "geometry_sha256": "269173624e3c28368f2950ef0feaae8fa0b2f94d1e039cd0d65a085de07fbbd5",
+      "geometry_primary": "tray",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "feast",
+      "title": "两双陶碗与蒜叶",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_feast.m28",
+      "bytes": 171072,
+      "sha256": "edc698fa6031bee345e969f0d5ca288e66fe50c9c9012cb7dd1e080265ffde99",
+      "triangles": 1753,
+      "geometry_sha256": "aca25bc1d5022431d59321bb7965c943d31b1790583b0b7b267ed29056786608",
+      "geometry_primary": "feast",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "kneaded",
+      "title": "揉面案上的余粉",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_kneaded.m28",
+      "bytes": 49340,
+      "sha256": "a0ae0bdaef3078f598542fb3397b802a6c569e5c51269612c89e76a09098b153",
+      "triangles": 676,
+      "geometry_sha256": "ccb3c742f094b3621e9210b161cb5aa3ea51be4c751ad257d9c8e70dc7b4690d",
+      "geometry_primary": "kneaded",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "basket",
+      "title": "藤箩与麻布衬里",
+      "category": "食物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_basket.m28",
+      "bytes": 160780,
+      "sha256": "14e342b63f0e84c74d4a005a108c78375d18385cdcfcaf06943a3d20e7531d8f",
+      "triangles": 2216,
+      "geometry_sha256": "5ad4c04704af866116552f386ae06459773db1835873ebd8797a61766a177e41",
+      "geometry_primary": "basket",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "house0",
+      "title": "赭脊窑房",
+      "category": "窑居",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_house0.m28",
+      "bytes": 620644,
+      "sha256": "cd8b787357191d0046cd7fc0f3c5bd35e760c23a16bb17f167fc2bc115f8853f",
+      "triangles": 4712,
+      "geometry_sha256": "344d7f5aa21c5c9a6439eac9449248bc419a4c2185f735d2d48d54f1dc20d04e",
+      "geometry_primary": "house0",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "cap0",
+      "title": "垂檐陶瓦顶",
+      "category": "窑居",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_cap0.m28",
+      "bytes": 394716,
+      "sha256": "65d59dec9755fe1e0babd0625c10c39600bcb26d446cac437743ad518f762f7e",
+      "triangles": 4248,
+      "geometry_sha256": "c0d34cb234e2188fc9453a05bf44ea4c5f43de61a2cf926562a3865d554efacb",
+      "geometry_primary": "cap0",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "house1",
+      "title": "石灰仓廊",
+      "category": "窑居",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_house1.m28",
+      "bytes": 626548,
+      "sha256": "5fb5894e8ed2290a1a0e637139524b926be8b1a611cbea1be4b91bf3a17e76fe",
+      "triangles": 4756,
+      "geometry_sha256": "ab2f6b22caa984b9f69c22d3083cb667ad2b6a2de68940505b4ab64957445808",
+      "geometry_primary": "house1",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "cap1",
+      "title": "厚捆茅顶",
+      "category": "窑居",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_cap1.m28",
+      "bytes": 304188,
+      "sha256": "31380875a8b5d0354c9af08deaac7520818df7199b1d059716c486c9ede4e7ab",
+      "triangles": 2976,
+      "geometry_sha256": "4282c202ee88ea7ebcef3dd46852f4539be24ecb784dfe23407c1b24b66811e4",
+      "geometry_primary": "cap1",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "house2",
+      "title": "双烟道烤房",
+      "category": "窑居",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_house2.m28",
+      "bytes": 645060,
+      "sha256": "2a844094d9af0210a2f569d6d7a3e63af90fa2201353ffc00a8325c22d24e357",
+      "triangles": 5048,
+      "geometry_sha256": "d1f9fe85054616c11cfae7dce5dd205c6c152cedb23adfbb382e83169032b08f",
+      "geometry_primary": "house2",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "cap2",
+      "title": "环拱瓦顶",
+      "category": "窑居",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_cap2.m28",
+      "bytes": 1133340,
+      "sha256": "31a001cae1070257e05d0f30a7827b0fd4e650e0425daf03c32b566ca2129460",
+      "triangles": 9100,
+      "geometry_sha256": "2f06ed6fff97a6fcce17eb2a03ce3dfe0c7e7103a6ce65aeb1c0a6856bf6123a",
+      "geometry_primary": "cap2",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "cart",
+      "title": "双轮谷车与补丁帆布",
+      "category": "陈设",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_cart.m28",
+      "bytes": 356388,
+      "sha256": "fd08753f54e2dcbd5d99d893c30570299140ab84fe4143f20a2f6708640c7d19",
+      "triangles": 3630,
+      "geometry_sha256": "adf3eb31177935a68c9bce9176bdcf7475d8f587d9acb6eb89c30ad45498788a",
+      "geometry_primary": "cart",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "sails",
+      "title": "十二帆穿峡风轮",
+      "category": "奇观",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_sails.m28",
+      "bytes": 1567596,
+      "sha256": "6d97832282db510323a1e222dbd30f537a390d9c7ad544fdf23519e1abaf7081",
+      "triangles": 14124,
+      "geometry_sha256": "33854b5ed96c3194fa113df89d2145f49e76878a2adf35170c5e815f857b843b",
+      "geometry_primary": "sails",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "mill_tower",
+      "title": "风轴榫架与石砌底座",
+      "category": "奇观",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_mill_tower.m28",
+      "bytes": 168652,
+      "sha256": "084a5253e61fe5ea5aa732711dc7e0b2bb2780cada81c9efdbc3785122abdc8f",
+      "triangles": 1276,
+      "geometry_sha256": "e43f78d6dbc42a221202c91add44b11e23d1c463ee761cbabbd684e13da8c333",
+      "geometry_primary": "mill_tower",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "ears",
+      "title": "饱实金麦穗",
+      "category": "田野",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_ears.m28",
+      "bytes": 127608,
+      "sha256": "ec5ee5334ef2208f70f796babbd705998edbd12e6e78f493a7e1c56f6a6c14ea",
+      "triangles": 735,
+      "geometry_sha256": "f6d16d2e621bc87ec627866c9afb92412c6d2f55ae2ea5bd7e8f4f9d80b50b4e",
+      "geometry_primary": "ears",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "straw",
+      "title": "风下短麦茬",
+      "category": "田野",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_straw.m28",
+      "bytes": 40140,
+      "sha256": "5e4f4b9cc6e7aff494bcb3e056f09a0b3aed3af2f188a61833447c90eb68138a",
+      "triangles": 264,
+      "geometry_sha256": "c1978830c867fa72e751e75da04288df56d7069f3438991e81d9c28cb427effd",
+      "geometry_primary": "straw",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "rock0",
+      "title": "层状页岩",
+      "category": "田野",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_rock0.m28",
+      "bytes": 17256,
+      "sha256": "54d24acb69b3132bb0b05a9dbd6898a44b239993af81cda56c93d9a12c037ccf",
+      "triangles": 135,
+      "geometry_sha256": "fceb6ed216bbe6abc8f5b2aabbc0e1090f737db9b197de79ef6fd73ff60e2a62",
+      "geometry_primary": "rock0",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "rock1",
+      "title": "崩塌断柱",
+      "category": "田野",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_rock1.m28",
+      "bytes": 17256,
+      "sha256": "900a2d1151c3a0ea483772d75612a52ae06471b9126453ae5a2b927ef59b8762",
+      "triangles": 135,
+      "geometry_sha256": "719654815ca4f46f2fb11fd5a69429b5ad02a2c685fced67c7b28dbc8725323c",
+      "geometry_primary": "rock1",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "rock2",
+      "title": "盐晶夹层",
+      "category": "田野",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_rock2.m28",
+      "bytes": 17256,
+      "sha256": "5aeb5b8d9fa28ebd0fd8ccb06786e4e442403b20c7c691f250c2ddde662c285a",
+      "triangles": 135,
+      "geometry_sha256": "335b8bfd829fb353ecca7c047c48b6c505c7e2c7159570128b556eb8fa59c451",
+      "geometry_primary": "rock2",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "fern",
+      "title": "石缝的蕨和金盏草",
+      "category": "田野",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_fern.m28",
+      "bytes": 20364,
+      "sha256": "b38167a492aa598f4d8bdc29dbd4462e61a8a755c8bafbdd0ac81be9dcf53de9",
+      "triangles": 184,
+      "geometry_sha256": "2798b479c12a9b8059b33710dc7c4b2273f676de67e04adb2419e8470e25361b",
+      "geometry_primary": "fern",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "way",
+      "title": "麦芒路标与归途铃",
+      "category": "路具",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_way.m28",
+      "bytes": 96116,
+      "sha256": "087a029f9005034ad02740d273739df683eb33d84f64ad2b51211c732c92eeaf",
+      "triangles": 766,
+      "geometry_sha256": "3cdf74273c2d149a7f31978f02813804683ef5b69ef418d24db2580b5c158804",
+      "geometry_primary": "way",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "archway",
+      "title": "归窑门楣与红绳",
+      "category": "路具",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_archway.m28",
+      "bytes": 180384,
+      "sha256": "583aae5485c1f532f1da85409d623b5e37efc1a76168fdebac57c3debbc96ea1",
+      "triangles": 1577,
+      "geometry_sha256": "95432e282c8fc99567c1144af4c8bb4ecae55ea9497e6543318d3856d15ff88f",
+      "geometry_primary": "archway",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "post",
+      "title": "木桥望柱",
+      "category": "路具",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_post.m28",
+      "bytes": 23628,
+      "sha256": "97724645c7e644d2a3b726f346301e98dd03a04e9b9364b4557666757935ac64",
+      "triangles": 176,
+      "geometry_sha256": "b608f3ecbbee19fbc0c55e4b705817603dec2efba10b209093a57e24653019e8",
+      "geometry_primary": "post",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "loom",
+      "title": "半幅织机",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_loom.m28",
+      "bytes": 73412,
+      "sha256": "d0e5cd97602208e5c9d38781bcb6f7e42707cc1edd6a4b24c7b555ac0071cfec",
+      "triangles": 666,
+      "geometry_sha256": "34c7bdf3e66099f7a233996631ad386bf72498f830b9f9a95ac03653c24e1a3d",
+      "geometry_primary": "loom",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "yoke",
+      "title": "空扁担与汲水桶",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_yoke.m28",
+      "bytes": 58044,
+      "sha256": "5d7f2639fedab84315670975dc50961a433df396857cafb699a64def01c549a6",
+      "triangles": 748,
+      "geometry_sha256": "919eb951fc64bba032ea597b73145cbcbaae73bdac62eb36077680101468a97b",
+      "geometry_primary": "yoke",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "balance",
+      "title": "缺一枚砝码的杆秤",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_balance.m28",
+      "bytes": 37100,
+      "sha256": "75ef5c50884961883b522ef11c490c509759ef1716946fb4bab39a295328f1a8",
+      "triangles": 412,
+      "geometry_sha256": "7bdd027ff2de53735b0688f154998447d4fecb866ed04be5a9a0cbaf24b8cbe7",
+      "geometry_primary": "balance",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "sheaf",
+      "title": "扎红绳的秋收束",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_sheaf.m28",
+      "bytes": 99020,
+      "sha256": "47e788e0e571938bb19bfe18349fc452aa8ade64900e99146a6dffb1befdec15",
+      "triangles": 1232,
+      "geometry_sha256": "ab46990e142b20b5eb5d43cc1282204bafd24d9d117201614274fa55cca42879",
+      "geometry_primary": "sheaf",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "pour",
+      "title": "青釉汤罐",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_pour.m28",
+      "bytes": 43484,
+      "sha256": "eea87fce45eb986fe5f6f477d422342621d4d5e61699cf4c386f0f768055d27a",
+      "triangles": 608,
+      "geometry_sha256": "66e713c709d104aebdbb7c857091fec2370cb6bb75f328ce5e26d6e05df47636",
+      "geometry_primary": "pour",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "barrel",
+      "title": "漏水的旧酱缸",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_barrel.m28",
+      "bytes": 47196,
+      "sha256": "395393091494f172cdc9d5e45965824f196bad60bd5ea97e6c4bcb0324f6c87f",
+      "triangles": 656,
+      "geometry_sha256": "34933a631e10c58541e80f5e6191b6a7c0e220b92bf08939c034d59898edb30f",
+      "geometry_primary": "barrel",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "script",
+      "title": "焦木计量牌",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_script.m28",
+      "bytes": 76764,
+      "sha256": "2240b59667a977aa75d9a1d228c0c5b585b674ad64f1ca81a50263bf51e92000",
+      "triangles": 572,
+      "geometry_sha256": "803ca67c24efad2037f93b32b2f2d4d0cc971ca1df5d362180ed96d1d034eb6e",
+      "geometry_primary": "script",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "kneel",
+      "title": "卷起的麻席",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_kneel.m28",
+      "bytes": 20012,
+      "sha256": "e3a820ed5e4665d462f45bf2d57d0057aab8c588637727c0bb24b5b1ab3d7c44",
+      "triangles": 276,
+      "geometry_sha256": "7b3ba41b2e3d5b6db37a1b0f3389cc1275df6e23f1435fead160d5d0abd4712d",
+      "geometry_primary": "kneel",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "broken",
+      "title": "换下的车轮",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_broken.m28",
+      "bytes": 60284,
+      "sha256": "60e91a9a2830b70436eff5461f583fd84c5968e1f6e9a1086f8e4c23b157f06a",
+      "triangles": 692,
+      "geometry_sha256": "2752b5692e21e20f043ba12d9220f15b1eb57002164159d4df41e591584d7c3f",
+      "geometry_primary": "broken",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "peel",
+      "title": "面包铲与隔热柄",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_peel.m28",
+      "bytes": 16908,
+      "sha256": "0cdeac1a68cbe8580fc59f8a7de6eb1fc6f83b5f3f44db43ab99f695808fdaac",
+      "triangles": 148,
+      "geometry_sha256": "99580cd44fa1819ca1146d9e455ac8570c1f2432cd10260609ad678a2e10e18a",
+      "geometry_primary": "peel",
+      "evidence": [
+        "28_module"
+      ]
+    },
+    {
+      "key": "brazier",
+      "title": "路亭炭钵",
+      "category": "旧物",
+      "path": "project/districts/glass_deep/28_oldoven/forms/28_brazier.m28",
+      "bytes": 47324,
+      "sha256": "5613923dae6b9764a7c5ce668a3062b9c1e9a0f46d5deae19b253022f24e5412",
+      "triangles": 732,
+      "geometry_sha256": "aca8e10a2caf4ddfab7d482c6994f80f6e64650d4da4512f1896d2a39b03fd94",
+      "geometry_primary": "brazier",
+      "evidence": [
+        "28_module",
+        "28_structures"
+      ]
+    },
+    {
+      "key": "wind",
+      "title": "石隙风和麦芒",
+      "category": "循环",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_wind.a28",
+      "bytes": 672016,
+      "sha256": "a26752f794d4d97509cb4e40a76f499588186008037d9f63e6f1d6bacc54ad1c",
+      "pcm_sha256": "d95b88702582b4132e339a4b167860b1f92a9402d5662bc6ed1ba80f49657a1d",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 336000,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "axle",
+      "title": "双榫轮轴",
+      "category": "循环",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_axle.a28",
+      "bytes": 384016,
+      "sha256": "c614e0e739f05fb6f7e5f58f086658443f5d3ff000eb9137d43f395d9e9ca79f",
+      "pcm_sha256": "d93d3e68c0330e7f4c2f005227843118593db163593125a5b06ab53a285b0b42",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 192000,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "hearth",
+      "title": "炭床明灭",
+      "category": "循环",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_hearth.a28",
+      "bytes": 432016,
+      "sha256": "3d5ab3e3e34f3eda009fe366418bbc382f44bd5b322d9c1301639aa33f74ceb4",
+      "pcm_sha256": "f8a87ff76f8089f0f2f62c0a40fc56a3785c581a62423d1921ea132396c9c351",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 216000,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "lute",
+      "title": "等一炉 · 松弦",
+      "category": "循环",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_lute.a28",
+      "bytes": 1728016,
+      "sha256": "708bc927eebde3bfe005f49482986426d829196a0ad3f53257da344028b3d924",
+      "pcm_sha256": "0263ccad26c11100ad91389374bbe70438cd4314d035854896b23e145db28a9a",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 864000,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "flute",
+      "title": "等一炉 · 邻桌应答",
+      "category": "循环",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_flute.a28",
+      "bytes": 1728016,
+      "sha256": "dd3e203aa4e35b7e0e85997b6964adbdf1680172661ecc1803bce8e2607ab7e1",
+      "pcm_sha256": "f36ffc02a8dffae40cfc78ce3132769a664f4395ff3a568e6455759bbba6c3e2",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 864000,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "wood",
+      "title": "木榫落定",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_wood.a28",
+      "bytes": 27520,
+      "sha256": "a4fc5b6b0610c4adcd9ac6399df954afd4aeaf4b9ed87517c0f88db9b0701366",
+      "pcm_sha256": "15c2f53d51321172bd065222d3147c9e9299499d746729b6a570a487b83910ee",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 13752,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "clay",
+      "title": "陶土脚步",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_clay.a28",
+      "bytes": 27520,
+      "sha256": "533cd90e4c52d1c06b32a48ee0e7b4c2e4a1f6e11a4f36e82a81a711f03902c0",
+      "pcm_sha256": "99ea5f639f529220081287f6936be88577ac0b4747ad0df38d1547b4e583a9db",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 13752,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "boards",
+      "title": "楼面脚步",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_boards.a28",
+      "bytes": 27520,
+      "sha256": "b286cbc9bf0b861c634d19461c84a591e0c6a72b9dcfde5077f9d13230f6a5ba",
+      "pcm_sha256": "b1d8a672099e8b37edfdd424b0cc9fa09115fb5c9aecd886954266e00e13edc6",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 13752,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "knead",
+      "title": "折压面团",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_knead.a28",
+      "bytes": 27520,
+      "sha256": "435fc32702c0b8c95c5fcbb4e876b53da5550381660a5dd62e7fa5f57864c675",
+      "pcm_sha256": "f5ae0d463e650e1f967c44808696d50fe7898a9df4b516e2c5b9254b06eaa645",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 13752,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "paper",
+      "title": "揭开麻布",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_paper.a28",
+      "bytes": 22288,
+      "sha256": "d04c2c871826d3fba79f9a57668858dd7da088fc9a4a5a2dc3af0ac802a97cbf",
+      "pcm_sha256": "c69a12b49e2e09034d6b1b3894b8e3ecd0e0b7210dc10fe568af9e574c942b8b",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 11136,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "grain",
+      "title": "残麦入箩",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_grain.a28",
+      "bytes": 35104,
+      "sha256": "057a1344a6bd12f65960fa4c18086aefbedba21be10192514252d2ac84950e0f",
+      "pcm_sha256": "6804afab7f33aa2c09eab1e70002ca44f0f8558f666ecef6a20e39fedde94c2d",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 17544,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "cut",
+      "title": "刀口分三叶",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_cut.a28",
+      "bytes": 39856,
+      "sha256": "4a2ec46a740abfb441102e66d6f7aab6d72cabb4799ace9bb87a856f283ed539",
+      "pcm_sha256": "8a8734a9a3a48bee1d9772acda84e82d97754149a9d59e6ef9d88cac5e7bd7d6",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 19920,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "crack",
+      "title": "焦壳轻裂",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_crack.a28",
+      "bytes": 27280,
+      "sha256": "f8d37d7987c5fde7644a17760741ad5b69b416bbcdadb4b533d725c9423cd426",
+      "pcm_sha256": "e2a473c8899ccf4da93ae94765cf9ecfc57396d7bbd8698094437921d440b0a2",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 13632,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "fire",
+      "title": "推铲进炉",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_fire.a28",
+      "bytes": 63376,
+      "sha256": "63ccaa3b0b3b3ca2fc245bb321ad565e2ea03b28d2efe6e56c6a0e9cc634c322",
+      "pcm_sha256": "98d5ef2911f782697ce88f2e7eefbab89f2eb33235ddf1e527c8656b8f47b0be",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 31680,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "mill",
+      "title": "磨石近声",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_mill.a28",
+      "bytes": 117952,
+      "sha256": "9a560589a32babf785cef65724076d05a216694660426462ba65ad5bca987f12",
+      "pcm_sha256": "eaed4d428fb6c5b216c45d4cbe7793b3a84c2285e252b0556f3d8541fcf6d84c",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 58968,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "shared",
+      "title": "添席四声",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_shared.a28",
+      "bytes": 119056,
+      "sha256": "b8cf84dae6586371291c8dae46c15a7f092954ba70e40652b3ac5497210a4de7",
+      "pcm_sha256": "892e17da146f39f26688ae695009151d19ecd786988e1efca1e5c2c41662e720",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 59520,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "bell",
+      "title": "归途铜铃",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_bell.a28",
+      "bytes": 119056,
+      "sha256": "bf6f33c0b61cadd5cc50150e5b2016e79e86dc0ddadcd71892c343f135428891",
+      "pcm_sha256": "65d361333ac9b7f6eb082068157f81b98c3630166e906d24fb1e3599fce7c6fa",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 59520,
+      "evidence": [
+        "28_controls"
+      ]
+    },
+    {
+      "key": "water",
+      "title": "陶杯山泉",
+      "category": "单次",
+      "path": "project/districts/glass_deep/28_oldoven/sound/28_water.a28",
+      "bytes": 57664,
+      "sha256": "35cfa394b489349e5ae80476fd81b056ec583a4368ea828a8efc91bf607d2d62",
+      "pcm_sha256": "ebdd5b489004ced390f2ddb2026ded120150fe7e225f54f312dc314ca4b9389e",
+      "hz": 24000,
+      "channels": 1,
+      "frames": 28824,
+      "evidence": [
+        "28_controls"
+      ]
+    }
+  ]
+}

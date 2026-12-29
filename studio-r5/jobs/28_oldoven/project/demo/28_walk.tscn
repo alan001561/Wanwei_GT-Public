@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://demo/28_walk.gd" id="1_demo"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/28_oldoven/module.tscn" id="2_area"]
+
+[node name="28_窑乡独立漫游" type="Node3D"]
+script = ExtResource("1_demo")
+
+[node name="District" parent="." instance=ExtResource("2_area")]
+
+[node name="Rig" type="Node3D" parent="."]
+
+[node name="Look" type="Camera3D" parent="Rig"]
+current = true
+near = 0.052
+far = 778.0
+fov = 61.5
+
+[node name="Air" type="WorldEnvironment" parent="."]
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -35, 0)
+light_color = Color(1, 0.8078, 0.604, 1)
+light_energy = 1.03
+shadow_enabled = true
+shadow_bias = 0.048
+shadow_normal_bias = 1.6
+directional_shadow_mode = 1
+directional_shadow_max_distance = 103.0
+
+[node name="Fill" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-31, 142, 0)
+light_color = Color(0.518, 0.681, 1, 1)
+light_energy = 0.246
+sky_mode = 1
+
+[node name="Screen" type="CanvasLayer" parent="."]
