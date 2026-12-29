@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/35_reunion/35_module.gd" id="1_root"]
+
+[node name="35_reunion" type="Node3D"]
+script = ExtResource("1_root")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(8192, -228, 8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(8192, -228, 8199)
+
+[node name="D34_35" type="Marker3D" parent="."]
+position = Vector3(6144, -324, 8352)
+rotation = Vector3(0, 1.57079632679, 0)
+
+[node name="D30_35" type="Marker3D" parent="."]
+position = Vector3(7648, -276, 6144)
+
+[node name="35_Cavern" type="Node3D" parent="."]
+position = Vector3(8192, -228, 8192)
