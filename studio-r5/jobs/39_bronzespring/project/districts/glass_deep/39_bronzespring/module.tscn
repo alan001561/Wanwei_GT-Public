@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/39_bronzespring/39_module.gd" id="1_39"]
+
+[node name="39_bronzespring" type="Node3D"]
+script = ExtResource("1_39")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(4096, -228, -12288)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(4096, -228, -12280)
+
+[node name="D38_39" type="Marker3D" parent="."]
+position = Vector3(2048, -288, -12896)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D39_40" type="Marker3D" parent="."]
+position = Vector3(6144, -312, -11808)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="D39_44" type="Marker3D" parent="."]
+position = Vector3(4320, -300, -10240)
+rotation = Vector3(0, 3.14159265, 0)
