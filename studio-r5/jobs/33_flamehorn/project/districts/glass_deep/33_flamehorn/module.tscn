@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/33_flamehorn/33_module.gd" id="1_zone"]
+
+[node name="33_flamehorn" type="Node3D"]
+script = ExtResource("1_zone")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0,-228,8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(0,-228,8200)
+
+[node name="D32_33" type="Marker3D" parent="."]
+position = Vector3(-2048,-252,8864)
+rotation = Vector3(0,1.57079632679,0)
+
+[node name="D33_34" type="Marker3D" parent="."]
+position = Vector3(2048,-288,8608)
+rotation = Vector3(0,-1.57079632679,0)
+
+[node name="D28_33" type="Marker3D" parent="."]
+position = Vector3(160,-288,6144)
