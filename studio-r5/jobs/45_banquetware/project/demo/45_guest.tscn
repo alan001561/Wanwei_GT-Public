@@ -1,0 +1,70 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://demo/45_guest.gd" id="1_guest"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/45_banquetware/module.tscn" id="2_module"]
+[ext_resource type="Script" path="res://demo/45_hud.gd" id="3_hud"]
+
+[sub_resource type="Environment" id="45_underground"]
+background_mode = 1
+background_color = Color(0.19, 0.32, 0.35, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.76, 0.845, 0.865, 1)
+ambient_light_energy = 0.61
+tonemap_mode = 2
+fog_enabled = true
+fog_light_color = Color(0.445, 0.614, 0.597, 1)
+fog_light_energy = 0.63
+fog_density = 0.0023
+fog_sky_affect = 0.76
+
+[sub_resource type="CapsuleShape3D" id="45_footprint"]
+radius = 0.30
+height = 1.72
+
+[node name="45_Guest" type="Node3D"]
+script = ExtResource("1_guest")
+
+[node name="District" parent="." instance=ExtResource("2_module")]
+
+[node name="45_LocalAir" type="WorldEnvironment" parent="."]
+environment = SubResource("45_underground")
+
+[node name="45_Shaft" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -33, -10)
+light_color = Color(1, 0.825, 0.636, 1)
+light_energy = 1.11
+shadow_enabled = true
+shadow_bias = 0.045
+shadow_normal_bias = 0.6
+directional_shadow_mode = 2
+directional_shadow_max_distance = 44.0
+
+[node name="45_Walker" type="CharacterBody3D" parent="."]
+position = Vector3(8192, -227.98, -8192)
+collision_layer = 2
+collision_mask = 1
+floor_snap_length = 0.24
+floor_stop_on_slope = true
+safe_margin = 0.002
+
+[node name="45_Capsule" type="CollisionShape3D" parent="45_Walker"]
+position = Vector3(0, 0.86, 0)
+shape = SubResource("45_footprint")
+
+[node name="45_View" type="Camera3D" parent="."]
+current = true
+near = 0.023
+far = 684.0
+fov = 65.0
+
+[node name="45_DemoOnly" type="CanvasLayer" parent="."]
+
+[node name="45_Hud" type="Control" parent="45_DemoOnly"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_hud")
