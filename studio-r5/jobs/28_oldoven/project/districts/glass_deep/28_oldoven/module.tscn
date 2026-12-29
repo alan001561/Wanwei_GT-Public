@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/28_oldoven/28_module.gd" id="1_district"]
+
+[node name="28_oldoven" type="Node3D"]
+script = ExtResource("1_district")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0, -228, 4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(0, -228, 4104)
+
+[node name="D27_28" type="Marker3D" parent="."]
+position = Vector3(-2048, -324, 4768)
+rotation = Vector3(0, 1.57079632679, 0)
+
+[node name="D28_29" type="Marker3D" parent="."]
+position = Vector3(2048, -276, 4512)
+rotation = Vector3(0, -1.57079632679, 0)
+
+[node name="D23_28" type="Marker3D" parent="."]
+position = Vector3(160, -276, 2048)
+
+[node name="D28_33" type="Marker3D" parent="."]
+position = Vector3(160, -288, 6144)
+rotation = Vector3(0, 3.14159265359, 0)
