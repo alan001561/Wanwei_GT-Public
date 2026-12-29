@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/38_orchidshade/38_orchard.gd" id="1_garden"]
+
+[node name="38_orchidshade" type="Node3D"]
+script = ExtResource("1_garden")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0, -228, -12288)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(0, -228, -12281)
+
+[node name="D37_38" type="Marker3D" parent="."]
+position = Vector3(-2048, -264, -12064)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D38_39" type="Marker3D" parent="."]
+position = Vector3(2048, -288, -12896)
+rotation = Vector3(0, -1.57079633, 0)
+
+[node name="D38_43" type="Marker3D" parent="."]
+position = Vector3(736, -276, -10240)
+rotation = Vector3(0, 3.14159265, 0)
+
+[node name="38_谷地" type="Node3D" parent="."]
+position = Vector3(0, -228, -12288)
