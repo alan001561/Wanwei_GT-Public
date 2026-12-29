@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/41_cedarpiazza/41_module.gd" id="1_module"]
+
+[node name="41_cedarpiazza" type="Node3D"]
+script = ExtResource("1_module")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, -8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, -8184.74)
+
+[node name="D41_42" type="Marker3D" parent="."]
+position = Vector3(-6144, -300, -7456)
+
+[node name="D36_41" type="Marker3D" parent="."]
+position = Vector3(-7712, -288, -10240)
+
+[node name="41_City" type="Node3D" parent="."]
+position = Vector3(-8192, -228, -8192)
