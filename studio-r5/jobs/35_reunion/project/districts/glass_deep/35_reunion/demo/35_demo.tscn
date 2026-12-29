@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/35_reunion/demo/35_demo.gd" id="1_demo"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/35_reunion/module.tscn" id="2_area"]
+[ext_resource type="Script" path="res://districts/glass_deep/35_reunion/35_link.gd" id="3_link"]
+[ext_resource type="Script" path="res://districts/glass_deep/35_reunion/demo/35_view.gd" id="4_view"]
+
+[sub_resource type="Environment" id="35_cool_cavern"]
+background_mode = 1
+background_color = Color(0.081, 0.147, 0.191, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.673, 0.795, 0.913, 1)
+ambient_light_energy = 0.64
+tonemap_mode = 2
+tonemap_exposure = 1.03
+fog_enabled = true
+fog_light_color = Color(0.215, 0.312, 0.361, 1)
+fog_light_energy = 0.68
+fog_density = 0.0056
+fog_sky_affect = 0.86
+
+[node name="35_LongTable" type="Node3D"]
+script = ExtResource("1_demo")
+
+[node name="35_Sky" type="WorldEnvironment" parent="."]
+environment = SubResource("35_cool_cavern")
+
+[node name="35_GuiLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -34, 0)
+light_color = Color(1, 0.847, 0.681, 1)
+light_energy = 1.21
+shadow_enabled = true
+shadow_bias = 0.047
+directional_shadow_max_distance = 73.0
+
+[node name="35_reunion" parent="." instance=ExtResource("2_area")]
+
+[node name="35_Room" type="Node" parent="."]
+
+[node name="35_Link" type="Node" parent="35_Room"]
+script = ExtResource("3_link")
+
+[node name="35_View" type="CanvasLayer" parent="."]
+script = ExtResource("4_view")
