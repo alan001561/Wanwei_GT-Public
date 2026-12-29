@@ -1,0 +1,4113 @@
+{
+  "contract": "GT-D1.1-N",
+  "owner": "39_bronzespring",
+  "version": "R5.1.0",
+  "运行装配": {
+    "materials": [
+      "amber",
+      "bark",
+      "black",
+      "bluestone",
+      "brick",
+      "cast",
+      "coal",
+      "darkrock",
+      "deep_slate_01",
+      "ember",
+      "fern",
+      "gilt",
+      "indigo",
+      "jade",
+      "lacquer",
+      "lake",
+      "leaf",
+      "linen",
+      "moss",
+      "ochre",
+      "oxidized",
+      "paper",
+      "paving",
+      "paving_wet",
+      "pearl",
+      "plait",
+      "plum",
+      "porous",
+      "reed",
+      "rock",
+      "rose",
+      "rubbed",
+      "salt",
+      "sumi",
+      "tea",
+      "teal",
+      "tile",
+      "timber",
+      "tufa",
+      "vermilion",
+      "wet"
+    ],
+    "models": [
+      "bath",
+      "beast",
+      "bowl00",
+      "bowl01",
+      "bowl02",
+      "bowl03",
+      "bowl04",
+      "bowl05",
+      "bowl06",
+      "bowl07",
+      "bowl08",
+      "bowl09",
+      "bowl10",
+      "bowl11",
+      "ding00",
+      "ding01",
+      "ding02",
+      "ding03",
+      "ding04",
+      "ding05",
+      "ding06",
+      "ding07",
+      "ding08",
+      "flavor00",
+      "flavor01",
+      "flavor02",
+      "flavor03",
+      "flavor04",
+      "flavor05",
+      "flavor06",
+      "flavor07",
+      "flavor08",
+      "hall",
+      "jugs",
+      "lantern",
+      "linens",
+      "outcrop0",
+      "outcrop1",
+      "outcrop2",
+      "pier",
+      "portico",
+      "reeds",
+      "roof",
+      "shelf",
+      "stand",
+      "stool",
+      "stove",
+      "table",
+      "valve"
+    ],
+    "sound": [
+      "bath",
+      "cascade",
+      "deny",
+      "fire",
+      "lift",
+      "note",
+      "pour",
+      "read",
+      "select",
+      "serve",
+      "simmer",
+      "splash",
+      "spring",
+      "step",
+      "string",
+      "turn"
+    ],
+    "textures": [
+      "bronze",
+      "cedar",
+      "gilt",
+      "glaze",
+      "leaf",
+      "pave",
+      "silk",
+      "slate",
+      "tile",
+      "travertine"
+    ]
+  },
+  "计数": {
+    "本组唯一原件": 75,
+    "运行原件实例化": 75,
+    "外部素材取得": 0,
+    "外部素材实例化": 0,
+    "正式总装体验": 0
+  },
+  "首场材质数量": 41,
+  "材质配方总数": 43,
+  "未在首次装配引用的配方": [
+    "earth",
+    "wick"
+  ],
+  "原件": [
+    {
+      "id": "39_mesh_bowl00",
+      "名称": "青梅盏",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl00.39mesh",
+          "bytes": 89569,
+          "sha256": "76ac781331224cae928887e241981407e59091cf58663affe1c26cfe1ba4bd40"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl00_low.39mesh",
+          "bytes": 8888,
+          "sha256": "218c179692a728a6aefe0c044c610d95ec100e5b2c1e3e806060296290412384"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.256,
+          0.095,
+          0.256
+        ],
+        "高低档面数": [
+          5320,
+          576
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.03713,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.08,
+            0
+          ],
+          "InnerRim": [
+            0.108496,
+            0.08,
+            0
+          ],
+          "Pour": [
+            0,
+            0.094,
+            0.127
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl01",
+      "名称": "绯莲钵",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl01.39mesh",
+          "bytes": 103349,
+          "sha256": "89c337aca259a6f0cb99dbc52ac61cc8c6e71d2cf2312f760264d962ce47f47b"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl01_low.39mesh",
+          "bytes": 14886,
+          "sha256": "69350019bb491bbbae86d1181c4a9849df0e4767479a1381bd9013fe1859a74c"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.385548,
+          0.11,
+          0.296296
+        ],
+        "高低档面数": [
+          5562,
+          774
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.043055,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.095,
+            0
+          ],
+          "InnerRim": [
+            0.120489,
+            0.095,
+            0
+          ],
+          "Pour": [
+            0,
+            0.109,
+            0.142
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl02",
+      "名称": "杏黄提杯",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl02.39mesh",
+          "bytes": 103554,
+          "sha256": "d1f188ec02049ed5cd9ba73e0cfd9b82029270df998c3bb1a5972d5e72f3d7a0"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl02_low.39mesh",
+          "bytes": 10751,
+          "sha256": "9f00dc47a20cecf9b9e9ac0390cfc1438901386772c4b61bb6eec34c7168d821"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.27271,
+          0.129,
+          0.222
+        ],
+        "高低档面数": [
+          5936,
+          646
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.05056,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.114,
+            0
+          ],
+          "InnerRim": [
+            0.093791,
+            0.114,
+            0
+          ],
+          "Pour": [
+            0,
+            0.128,
+            0.11
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl03",
+      "名称": "玄羽浅釜",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl03.39mesh",
+          "bytes": 113444,
+          "sha256": "53aeea0e2e0c1b1ed0fae56e9c23c97cc34d0a07bc5a34a413647bafaa0c4b4f"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl03_low.39mesh",
+          "bytes": 15552,
+          "sha256": "dde048b435b66c1bc48a8453bb7bd39269ecd7028341fcb7bbdfe2ee4621cbd3"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.409571,
+          0.098086,
+          0.3069
+        ],
+        "高低档面数": [
+          6584,
+          928
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.03555,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.076,
+            0
+          ],
+          "InnerRim": [
+            0.123882,
+            0.076,
+            0
+          ],
+          "Pour": [
+            0,
+            0.09,
+            0.149
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl04",
+      "名称": "雾蓝深盅",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl04.39mesh",
+          "bytes": 107333,
+          "sha256": "999ddbb8a589935f214edf5c31decf599d56af9f499e0e8432bc76ce2385f788"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl04_low.39mesh",
+          "bytes": 12186,
+          "sha256": "33e7a5b0193cd5b2133cd6766ef875315ef62b84c2ea3a0f992ebac88e8b7bf3"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.340556,
+          0.137,
+          0.24944
+        ],
+        "高低档面数": [
+          6114,
+          716
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.05372,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.122,
+            0
+          ],
+          "InnerRim": [
+            0.10166,
+            0.122,
+            0
+          ],
+          "Pour": [
+            0,
+            0.136,
+            0.118
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl05",
+      "名称": "竹影温盘",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl05.39mesh",
+          "bytes": 112942,
+          "sha256": "cbdb0a8cfc7fb35b8dc7b02b7eabcadbd7d9fdce0956e1247380a9de8890cce0"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl05_low.39mesh",
+          "bytes": 15342,
+          "sha256": "1e91729265a68d98cfe6cff28d264286a94bab63030f6e722e6bc82d0a65b339"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.379718,
+          0.11947,
+          0.291934
+        ],
+        "高低档面数": [
+          5637,
+          727
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.045425,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.101,
+            0
+          ],
+          "InnerRim": [
+            0.122139,
+            0.101,
+            0
+          ],
+          "Pour": [
+            0,
+            0.115,
+            0.145
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl06",
+      "名称": "葡萄耳盏",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl06.39mesh",
+          "bytes": 151310,
+          "sha256": "8ab0463160fb4abf24bec0aa1511d6711950556ab5ddac9ee7448f63ee604d0d"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl06_low.39mesh",
+          "bytes": 20546,
+          "sha256": "73e91f607f4d94aa1cd86c7cfe9da996cd8e726c5dcaf786af64c8a5a97dd419"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.317893,
+          0.109,
+          0.266465
+        ],
+        "高低档面数": [
+          7215,
+          965
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.04266,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.094,
+            0
+          ],
+          "InnerRim": [
+            0.114517,
+            0.094,
+            0
+          ],
+          "Pour": [
+            0,
+            0.108,
+            0.132
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl07",
+      "名称": "月魄小盏",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl07.39mesh",
+          "bytes": 79591,
+          "sha256": "8ac76d893f24240a602547684a729ed4d7a698fbb79c5433fe2379c362ec92d4"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl07_low.39mesh",
+          "bytes": 9091,
+          "sha256": "68aad81858b21cc32229670d8247a52a770b6de5a617f82d592384ab6d638ceb"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.236664,
+          0.083,
+          0.236664
+        ],
+        "高低档面数": [
+          4736,
+          576
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.03239,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.068,
+            0
+          ],
+          "InnerRim": [
+            0.088934,
+            0.068,
+            0
+          ],
+          "Pour": [
+            0,
+            0.082,
+            0.113
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl08",
+      "名称": "碧鳞双耳釜",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl08.39mesh",
+          "bytes": 148149,
+          "sha256": "01388a80d0c280cca15676bd67aa8e0825876e4352227fda6203a9c0b587984c"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl08_low.39mesh",
+          "bytes": 19902,
+          "sha256": "2e9a2af6b4d7ff726beb0dd8cccde19c0e97b62a541802d24a4ebb2fe301cd7e"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.419299,
+          0.125489,
+          0.31682
+        ],
+        "高低档面数": [
+          7902,
+          1102
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.046215,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.103,
+            0
+          ],
+          "InnerRim": [
+            0.134559,
+            0.103,
+            0
+          ],
+          "Pour": [
+            0,
+            0.117,
+            0.154
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl09",
+      "名称": "琥珀回口钵",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl09.39mesh",
+          "bytes": 106046,
+          "sha256": "837bc1a25ec2e64e8f5017af21f78d3e957d2b751b74b82fb7753fcc59202232"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl09_low.39mesh",
+          "bytes": 12625,
+          "sha256": "33b446c312cf12799f21152b8a150e8843f7b7c624d88235eb507e8039d64514"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.367718,
+          0.127294,
+          0.28478
+        ],
+        "高低档面数": [
+          6132,
+          756
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.048585,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.109,
+            0
+          ],
+          "InnerRim": [
+            0.122217,
+            0.109,
+            0
+          ],
+          "Pour": [
+            0,
+            0.123,
+            0.139
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl10",
+      "名称": "桃瓣汤盏",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl10.39mesh",
+          "bytes": 113574,
+          "sha256": "b5c45971c1f763b2e518fa72c8290f2623bcf19f0654b0cf02e9ac1e8ec2eaf3"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl10_low.39mesh",
+          "bytes": 15048,
+          "sha256": "111c3ee04ae8568710df1ee662f222f580241fd3c15ae0ec2cada541d58a89d1"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.252673,
+          0.103,
+          0.249236
+        ],
+        "高低档面数": [
+          5573,
+          721
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.04029,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.088,
+            0
+          ],
+          "InnerRim": [
+            0.103253,
+            0.088,
+            0
+          ],
+          "Pour": [
+            0,
+            0.102,
+            0.123
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bowl11",
+      "名称": "潮生行钵",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_01_vessels.blend",
+          "bytes": 4275202,
+          "sha256": "32e6bf6d8af3feacabafc7471091e0a8b5057ddcb2e92998f2069d6128ca19d6"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl11.39mesh",
+          "bytes": 102461,
+          "sha256": "0e80feb24a9170b91dbd1a95b41018e8c58f9d84a5920b3a324b67b030457894"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bowl11_low.39mesh",
+          "bytes": 14888,
+          "sha256": "eb5d17e27b57e01d3fc3bd1a84291d8ef2bb901ba3786acf6ceafd52a3629759"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.403511,
+          0.132,
+          0.31059
+        ],
+        "高低档面数": [
+          5562,
+          774
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.051745,
+            0
+          ],
+          "Liquid": [
+            0,
+            0.117,
+            0
+          ],
+          "InnerRim": [
+            0.130923,
+            0.117,
+            0
+          ],
+          "Pour": [
+            0,
+            0.131,
+            0.152
+          ],
+          "SetDown": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding00",
+      "名称": "天井·聚沫",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding00.39mesh",
+          "bytes": 401728,
+          "sha256": "0b25a1b83b96a921431e9978ddb6111509570b0c29feed899b6599cd194c7d9b"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding00_low.39mesh",
+          "bytes": 62873,
+          "sha256": "225a39e2218f395cace5e0acfbc5421d35425e495be718a8615ff0ac5993c098"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          12.217108,
+          13.393123,
+          12.213683
+        ],
+        "高低档面数": [
+          23470,
+          3980
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            7.24325,
+            5.79868
+          ],
+          "Water": [
+            0,
+            10.233487,
+            0
+          ],
+          "InnerRim": [
+            4.602634,
+            10.233487,
+            0
+          ],
+          "Steam": [
+            0,
+            10.75,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding01",
+      "名称": "梅烟·抱春",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding01.39mesh",
+          "bytes": 394154,
+          "sha256": "0ff916a56524c7a14494062aa13d99ebc70d33668f5186d11ddec54bbe4167ba"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding01_low.39mesh",
+          "bytes": 53696,
+          "sha256": "c16a414b186057553e90fcad16789416a36f72fd6d6eb6c8e3678bb640a12546"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          7.288993,
+          8.293743,
+          7.632235
+        ],
+        "高低档面数": [
+          22342,
+          3236
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            4.17206,
+            3.60299
+          ],
+          "Water": [
+            0,
+            5.97673,
+            0
+          ],
+          "InnerRim": [
+            2.709585,
+            5.97673,
+            0
+          ],
+          "Steam": [
+            0,
+            6.35,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding02",
+      "名称": "莲房·听雨",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding02.39mesh",
+          "bytes": 353221,
+          "sha256": "8b73f81fd6047c594761bc7930a4e2856513d1d99759b68ce60a4fa8e4d28ad5"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding02_low.39mesh",
+          "bytes": 52054,
+          "sha256": "2903c024885370d291c6c79adb0d90fc1eac21ea77e139d571122ebb9767192b"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          6.790033,
+          9.613078,
+          6.788092
+        ],
+        "高低档面数": [
+          21032,
+          3352
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            5.00352,
+            3.19118
+          ],
+          "Water": [
+            0,
+            7.092198,
+            0
+          ],
+          "InnerRim": [
+            2.559076,
+            7.092198,
+            0
+          ],
+          "Steam": [
+            0,
+            7.45,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding03",
+      "名称": "松脂·含风",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding03.39mesh",
+          "bytes": 359313,
+          "sha256": "2db6c65b5a27030108bd59cdc8de99af580aca1bf45ae50d1dd87f914ee8a10c"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding03_low.39mesh",
+          "bytes": 54672,
+          "sha256": "384b0ae05141b0d992f008ec851c0586b58fea02560081789e197ba7f9be9734"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          8.353573,
+          8.301104,
+          8.353573
+        ],
+        "高低档面数": [
+          21032,
+          3352
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            4.17445,
+            3.70689
+          ],
+          "Water": [
+            0,
+            6.173192,
+            0
+          ],
+          "InnerRim": [
+            2.881611,
+            6.173192,
+            0
+          ],
+          "Steam": [
+            0,
+            6.57,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding04",
+      "名称": "桂露·留香",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding04.39mesh",
+          "bytes": 363437,
+          "sha256": "042d8453580ce06e3661f1423112d1f4e5e00e8f2eaf85572acfae9b68f989f2"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding04_low.39mesh",
+          "bytes": 60906,
+          "sha256": "b8ad6a1497cb856ff36aed800dba4176d4cebf4ca7a2c2b15e6aa7ff07e59472"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          6.630512,
+          8.91076,
+          6.963903
+        ],
+        "高低档面数": [
+          20898,
+          3536
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            4.7587,
+            3.29024
+          ],
+          "Water": [
+            0,
+            6.92901,
+            0
+          ],
+          "InnerRim": [
+            2.339819,
+            6.92901,
+            0
+          ],
+          "Steam": [
+            0,
+            7.27,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding05",
+      "名称": "九曲·归帆",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding05.39mesh",
+          "bytes": 399268,
+          "sha256": "0ef6d09aef6ad5ece1b81dc1c4fbe3f14fa34d8703e5b93a1ecd30a2ceab5c38"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding05_low.39mesh",
+          "bytes": 55417,
+          "sha256": "f13516e8e21bb41f93678f5084c8e15ec24ebf8565600618fae3c3ddc9f30aca"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          7.969122,
+          8.555392,
+          8.057672
+        ],
+        "高低档面数": [
+          20898,
+          2916
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            3.95929,
+            3.94432
+          ],
+          "Water": [
+            0,
+            5.65059,
+            0
+          ],
+          "InnerRim": [
+            2.951382,
+            5.65059,
+            0
+          ],
+          "Steam": [
+            0,
+            6.04,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding06",
+      "名称": "紫苏·踏露",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding06.39mesh",
+          "bytes": 386036,
+          "sha256": "65ec677740ea8fc7c9bead04150834a5a84775aed4ecb9c685c0dc96e72dcef2"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding06_low.39mesh",
+          "bytes": 63835,
+          "sha256": "aa0534d7343c5e5685bf19ea6d35517e86248ebbea619b365a70ee2ce60f8c0a"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          7.677147,
+          8.589499,
+          7.560514
+        ],
+        "高低档面数": [
+          20458,
+          3314
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            4.65963,
+            3.6898
+          ],
+          "Water": [
+            0,
+            6.75749,
+            0
+          ],
+          "InnerRim": [
+            2.600743,
+            6.75749,
+            0
+          ],
+          "Steam": [
+            0,
+            7.12,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding07",
+      "名称": "望潮·孤星",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding07.39mesh",
+          "bytes": 355951,
+          "sha256": "86b71d656535b0323a81bcb24b3f4f0b4b6c09ec0428582ecdc66a86e9dab6a7"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding07_low.39mesh",
+          "bytes": 53286,
+          "sha256": "ee0bab3c43feef12125aa0fe714a7c00a899ef4c0084ea026512aed945e592f8"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          10.274846,
+          11.051421,
+          10.074318
+        ],
+        "高低档面数": [
+          21032,
+          3352
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            5.62295,
+            4.5096
+          ],
+          "Water": [
+            0,
+            7.78527,
+            0
+          ],
+          "InnerRim": [
+            3.912106,
+            7.78527,
+            0
+          ],
+          "Steam": [
+            0,
+            8.25,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_ding08",
+      "名称": "赤霞·夜渡",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding08.39mesh",
+          "bytes": 395291,
+          "sha256": "3e958a39716d3e4f8c4ad47d929f2986df9d012746b89665c6b99a913d99c0e9"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_ding08_low.39mesh",
+          "bytes": 55430,
+          "sha256": "1954a925796d0200ccffcf0f1389c73ebedf49e006eb60e869c59d2380b2a5fa"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          7.96358,
+          9.359819,
+          8.564745
+        ],
+        "高低档面数": [
+          22342,
+          3236
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            4.55724,
+            4.05586
+          ],
+          "Water": [
+            0,
+            6.406555,
+            0
+          ],
+          "InnerRim": [
+            2.994898,
+            6.406555,
+            0
+          ],
+          "Steam": [
+            0,
+            6.8,
+            0
+          ],
+          "Base": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_beast",
+      "名称": "双螭衔泉",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_beast.39mesh",
+          "bytes": 190606,
+          "sha256": "520e7c41ca90f60c2058069745ec511422074cf5a0b11a34c3c65d40cfbdf1c3"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_beast_low.39mesh",
+          "bytes": 42519,
+          "sha256": "69756c3313c405c6e91de37cd273c6bc063e03c895792d338958e3ef8e2c56eb"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          1.4053,
+          1.368316,
+          0.869
+        ],
+        "高低档面数": [
+          9752,
+          2102
+        ],
+        "挂点": {
+          "Jet": [
+            0,
+            -0.21,
+            0.746
+          ],
+          "Mount": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_valve",
+      "名称": "六辐调泉轮",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_valve.39mesh",
+          "bytes": 84284,
+          "sha256": "de7363d9d738fb422caa01862301bdf10f17acc3d73651b4a03010b87c9068b8"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_valve_low.39mesh",
+          "bytes": 21209,
+          "sha256": "cdd612ece919e4ab856ab64d2509629cf90d03576162f29a57b2f91158c3edf9"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.779147,
+          0.777,
+          0.42
+        ],
+        "高低档面数": [
+          5544,
+          1290
+        ],
+        "挂点": {
+          "Grip": [
+            0,
+            0.344,
+            0.158
+          ],
+          "Spindle": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_stove",
+      "名称": "箍铜蓄炭灶",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_02_bronzes.blend",
+          "bytes": 11110390,
+          "sha256": "341ee4c9c4cff8cb0651be53203baed9ff80895d37d4cc620f439dcdca9077a1"
+        },
+        {
+          "path": "sources/masters/q39_vessels.py",
+          "bytes": 13389,
+          "sha256": "70ec9d20ca0ccde38df16f4cabf6526191ee47471b12d7f1335446cdafb3f2c5"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_stove.39mesh",
+          "bytes": 126502,
+          "sha256": "2b7592e3a668db14a309e88de8e96340514c846a65f7fd114457909156d444da"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_stove_low.39mesh",
+          "bytes": 36701,
+          "sha256": "ca9611e7d46fe681dc1252d5a74b467573bcd81abe7db2c88592239b7195ef67"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          1.286688,
+          0.929,
+          1.286688
+        ],
+        "高低档面数": [
+          7636,
+          2364
+        ],
+        "挂点": {
+          "Pot": [
+            0,
+            0.929,
+            0
+          ],
+          "Flame": [
+            0,
+            0.77,
+            0
+          ],
+          "Approach": [
+            0,
+            0,
+            1.38
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_lantern",
+      "名称": "八骨绢灯",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_lantern.39mesh",
+          "bytes": 63606,
+          "sha256": "40e06ddc7bfc5f2daa6acd32a679350a94968613c196ac5fda715043e42e55ad"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_lantern_low.39mesh",
+          "bytes": 17823,
+          "sha256": "f3eaf74630dd3ea4c68712cd0d9117a0f88500eea45b5b98e7f1313658a7d9c4"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.462304,
+          0.641974,
+          0.503867
+        ],
+        "高低档面数": [
+          4320,
+          1112
+        ],
+        "挂点": {
+          "Hang": [
+            0,
+            0.637,
+            0
+          ],
+          "Light": [
+            0,
+            0.274,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_pier",
+      "名称": "泉路灯座",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_pier.39mesh",
+          "bytes": 16428,
+          "sha256": "f890aa34dc56a933ea2d25277fce9f9bbd8f5138ea186db6c4a6366ff762395c"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_pier_low.39mesh",
+          "bytes": 4103,
+          "sha256": "207fcf3b5e657d3112a45b3293f71efe451d1dfb6431e2fb46e4e97359bc8307"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.795164,
+          0.945,
+          0.83108
+        ],
+        "高低档面数": [
+          1038,
+          264
+        ],
+        "挂点": {
+          "Lamp": [
+            0,
+            0.945,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_stand",
+      "名称": "双栓分泉台",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_stand.39mesh",
+          "bytes": 76377,
+          "sha256": "15ec381b8699a6d252fa21bd48d6299212d55c3e45aeef8360c9831a03b26b2d"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_stand_low.39mesh",
+          "bytes": 22994,
+          "sha256": "39d52fdb76fc946d47db75045ab6977d6122f86d057becc9bb6d9549a9fa9841"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          5.12,
+          2.216,
+          1.62
+        ],
+        "高低档面数": [
+          4120,
+          1276
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            1.416,
+            0.335
+          ],
+          "Mix": [
+            -1.603,
+            1.071,
+            0.626
+          ],
+          "Flow": [
+            1.603,
+            1.071,
+            0.626
+          ],
+          "Fill": [
+            0,
+            0.696,
+            1.381
+          ],
+          "Drain": [
+            0,
+            0.38,
+            1.54
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_shelf",
+      "名称": "四列借盏架",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_shelf.39mesh",
+          "bytes": 54603,
+          "sha256": "be6c3b96fed5daf6ae6adeb9598b1af07f00464e5d866bbc44bc4fd42b6261d7"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_shelf_low.39mesh",
+          "bytes": 23451,
+          "sha256": "011284f8f4a0781a3c2a8ed61ce16811c15820c45e335631a756fdc7b0e5012b"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          2.511,
+          1.792,
+          0.714
+        ],
+        "高低档面数": [
+          4480,
+          1656
+        ],
+        "挂点": {
+          "Bowl00": [
+            -0.771,
+            0.592,
+            0.006
+          ],
+          "Bowl01": [
+            -0.257,
+            0.592,
+            0.006
+          ],
+          "Bowl02": [
+            0.257,
+            0.592,
+            0.006
+          ],
+          "Bowl03": [
+            0.771,
+            0.592,
+            0.006
+          ],
+          "Bowl04": [
+            -0.771,
+            0.957,
+            0.006
+          ],
+          "Bowl05": [
+            -0.257,
+            0.957,
+            0.006
+          ],
+          "Bowl06": [
+            0.257,
+            0.957,
+            0.006
+          ],
+          "Bowl07": [
+            0.771,
+            0.957,
+            0.006
+          ],
+          "Bowl08": [
+            -0.771,
+            1.322,
+            0.006
+          ],
+          "Bowl09": [
+            -0.257,
+            1.322,
+            0.006
+          ],
+          "Bowl10": [
+            0.257,
+            1.322,
+            0.006
+          ],
+          "Bowl11": [
+            0.771,
+            1.322,
+            0.006
+          ],
+          "Preview": [
+            0,
+            1.11,
+            0.537
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_table",
+      "名称": "池畔食案",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_table.39mesh",
+          "bytes": 35058,
+          "sha256": "4d113d967c3872523266ccba36fbe3143a408a2f84ba2c49d0c960b430b870e9"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_table_low.39mesh",
+          "bytes": 9951,
+          "sha256": "8eb8a396d3a858ed29d57b4dfe2480d5c83b5c727ed29e464c7a9bf287538a77"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          1.886,
+          0.813,
+          0.893641
+        ],
+        "高低档面数": [
+          2356,
+          896
+        ],
+        "挂点": {
+          "Serve": [
+            0,
+            0.796,
+            0
+          ],
+          "Lamp": [
+            -0.644,
+            0.792,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_roof",
+      "名称": "重垄翘檐",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_roof.39mesh",
+          "bytes": 641251,
+          "sha256": "137c2d284e840fc169c2b716cbb8b3ef65ffd6458262ca2760282fe7ddf7c2ad"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_roof_low.39mesh",
+          "bytes": 67425,
+          "sha256": "f9d708ae49e4b8df9198f5700caf0985e44ce1b0d1356b8d524fcd69bc9d0c82"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          16.728943,
+          4.180363,
+          12.760731
+        ],
+        "高低档面数": [
+          36720,
+          3312
+        ],
+        "挂点": {
+          "EaveL": [
+            -5.86,
+            -0.24,
+            4.52
+          ],
+          "EaveR": [
+            5.86,
+            -0.24,
+            4.52
+          ],
+          "Ridge": [
+            0,
+            2.72,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_hall",
+      "名称": "汤院榫窗与门架",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_hall.39mesh",
+          "bytes": 336645,
+          "sha256": "d9a7fc4fd2b89a14494f686a0c794f8b3046c765ca7b519c9d5386e3c67eaf40"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_hall_low.39mesh",
+          "bytes": 153611,
+          "sha256": "b9dd6de8bf497aa76a74f902d932f5bb6246ac0fcd226dcc848fb587c9fc2022"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          14.233027,
+          3.869,
+          9.495
+        ],
+        "高低档面数": [
+          26206,
+          11254
+        ],
+        "挂点": {
+          "Door": [
+            0,
+            0,
+            4.2
+          ],
+          "WindowL": [
+            -6.2,
+            1.734,
+            2.1
+          ],
+          "WindowR": [
+            6.2,
+            1.734,
+            2.1
+          ],
+          "Roof": [
+            0,
+            3.875,
+            0
+          ],
+          "Sign": [
+            0,
+            3.276,
+            4.404
+          ],
+          "Bath": [
+            0,
+            0,
+            -1.32
+          ],
+          "Story": [
+            4.856,
+            0,
+            0.546
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_bath",
+      "名称": "矿华折沿池",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bath.39mesh",
+          "bytes": 31830,
+          "sha256": "b9d1bc9f1bcca91fd9ec1f58cc7e5ae967b66d07e15324b8d46fd8f08689015b"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bath_low.39mesh",
+          "bytes": 17963,
+          "sha256": "d1badc4de16960b453a210f08c6e7ad00b3c5d7e4ccbe2f8de4e7f6d8d027274"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          5.906664,
+          1.041,
+          4.155
+        ],
+        "高低档面数": [
+          1432,
+          844
+        ],
+        "挂点": {
+          "Mask": [
+            0,
+            0.929,
+            -1.503
+          ],
+          "Water": [
+            0,
+            0.33,
+            0
+          ],
+          "Sit": [
+            0,
+            0.25,
+            1.663
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_portico",
+      "名称": "循灯牌楼",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_03_courts.blend",
+          "bytes": 9457327,
+          "sha256": "1ecba5d7db12f512b78035d96544bc9e9a9f580aff9fcdf95483a27b61b7f2fc"
+        },
+        {
+          "path": "sources/masters/q39_court.py",
+          "bytes": 14364,
+          "sha256": "b06177893dec7680ed1e5cc4612f7521918e5022cb37540e106facd47906c21e"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_portico.39mesh",
+          "bytes": 143109,
+          "sha256": "31f5c67b45a82959ee4e67c43a02012312a8df769384abdd2bd0c6d0784cd286"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_portico_low.39mesh",
+          "bytes": 46839,
+          "sha256": "068d6459314869fb0cab1aaf7550963fa0a9fccf5397b2fd47d182a6499cc2f7"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          13.201094,
+          6.938432,
+          3.124
+        ],
+        "高低档面数": [
+          7776,
+          3020
+        ],
+        "挂点": {
+          "Lintel": [
+            0,
+            4.481,
+            0.342
+          ],
+          "LampL": [
+            -3.673,
+            3.564,
+            0.261
+          ],
+          "LampR": [
+            3.673,
+            3.564,
+            0.261
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor00",
+      "名称": "梅子箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor00.39mesh",
+          "bytes": 87439,
+          "sha256": "f06b1ec3b75f6367157d85f8a35efd8b311d90a8878108b40361e0d48202da54"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor00_low.39mesh",
+          "bytes": 11817,
+          "sha256": "070ccdad2ca1ff17102307d91b0756a56ea2b9f130247497356782f232f6b3da"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.180066,
+          0.398696
+        ],
+        "高低档面数": [
+          4660,
+          676
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor01",
+      "名称": "莲子箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor01.39mesh",
+          "bytes": 106260,
+          "sha256": "d4df581740b51e807c4d2fa1088aa4ada584c61e846feee0299a8f5d64ab899f"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor01_low.39mesh",
+          "bytes": 17099,
+          "sha256": "854cc9718a846ec0612a836364d0cded84ea1dc333cc74d415657f009f02d544"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.136235,
+          0.398696
+        ],
+        "高低档面数": [
+          6474,
+          1072
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor02",
+      "名称": "松仁箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor02.39mesh",
+          "bytes": 114397,
+          "sha256": "4a4878372ad299896a7cba86f49c8d956aa8f587bfffe444977fd4acfd345bb6"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor02_low.39mesh",
+          "bytes": 21797,
+          "sha256": "c356da35b185a8bf53684ef3551501add47ba1f177a3150a7abb46651d2c0c09"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.130349,
+          0.398696
+        ],
+        "高低档面数": [
+          5192,
+          928
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor03",
+      "名称": "桂花箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor03.39mesh",
+          "bytes": 145493,
+          "sha256": "dba64292331c7bab1a5bfafef3d57e2236969de1c3b5bd851567df298d2fefef"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor03_low.39mesh",
+          "bytes": 35808,
+          "sha256": "5b7ed53cf65e594cfa42fe99270462fb67962bb37dd73d80a6d35bf60c1b8cad"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.113582,
+          0.398696
+        ],
+        "高低档面数": [
+          7320,
+          1736
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor04",
+      "名称": "藕片箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor04.39mesh",
+          "bytes": 152526,
+          "sha256": "8989e7925f7ddaae4a748b30ca69c6e59952437cc2453e7a3618a252fa2ad90d"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor04_low.39mesh",
+          "bytes": 28481,
+          "sha256": "94a81e4253cb1fb3d779bfd7089ad83a90d74c1b0890ea4dd78b39a4e126c576"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.1356,
+          0.398696
+        ],
+        "高低档面数": [
+          9372,
+          1744
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor05",
+      "名称": "紫苏箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor05.39mesh",
+          "bytes": 84580,
+          "sha256": "ef665fead0a2c8b04c7bf90a7c2f65f4be8b5c004c991fa231de1b6504685f34"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor05_low.39mesh",
+          "bytes": 13377,
+          "sha256": "d5b9574f268e5770b339046fd902afa3a881b81327cee8aaf0c012b821643c35"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.184326,
+          0.398696
+        ],
+        "高低档面数": [
+          3960,
+          648
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor06",
+      "名称": "栗子箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor06.39mesh",
+          "bytes": 85057,
+          "sha256": "a6225785c44bccc9f298fa3eb53a7519056c0ed4616bc452db940f6404bc75bd"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor06_low.39mesh",
+          "bytes": 17975,
+          "sha256": "757ff21ea2f5992ec97225d85db93897dd59a7bf0c29e6318330962af7a726df"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.174935,
+          0.398696
+        ],
+        "高低档面数": [
+          4710,
+          1018
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor07",
+      "名称": "陈皮箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor07.39mesh",
+          "bytes": 58673,
+          "sha256": "e642f0341a656a97276d01bbf460e76845bc9386163ff572113f9646acb0bbb0"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor07_low.39mesh",
+          "bytes": 9824,
+          "sha256": "4b6830db34732d619f632936dd836c7cabbf8debda8dc2e52ab37c7fb9f08827"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.153,
+          0.398696
+        ],
+        "高低档面数": [
+          3088,
+          564
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_flavor08",
+      "名称": "山笋箩",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor08.39mesh",
+          "bytes": 110451,
+          "sha256": "bf14c1e6ea1688a190921fe17954262b61750e5fc0b05f6b2a6704989878b42b"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_flavor08_low.39mesh",
+          "bytes": 16892,
+          "sha256": "7880fc304fcac7f19d9da369d918e45175b680e2ccaeb3989597c8bd1ee93a9f"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.512,
+          0.181693,
+          0.398696
+        ],
+        "高低档面数": [
+          5125,
+          767
+        ],
+        "挂点": {
+          "Handle": [
+            0.247,
+            0.069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_stool",
+      "名称": "三足供盘凳",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_stool.39mesh",
+          "bytes": 17465,
+          "sha256": "7767e7e75517124b51d979be900bbed6c33051ba1c89fd8ee010ee417453d3ff"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_stool_low.39mesh",
+          "bytes": 7116,
+          "sha256": "5295f0ec951a609e77075aa5a897549fa94f043942bcdd50aa3483d4390d5933"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.656,
+          0.663174,
+          0.656
+        ],
+        "高低档面数": [
+          1008,
+          320
+        ],
+        "挂点": {
+          "Tray": [
+            0,
+            0.658,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "39_mesh_reeds",
+      "名称": "石隙灯心草",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_reeds.39mesh",
+          "bytes": 83500,
+          "sha256": "566fc435d8a0ab0f7fa2cd540b5d3cecfc3a8451430f15115149c0c7549fcb07"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_reeds_low.39mesh",
+          "bytes": 11786,
+          "sha256": "c2cc28775929b6164ec5d3ec7378b4c2baff18f139ff4a7214196ea722c5ca16"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          1.145508,
+          0.750998,
+          1.228819
+        ],
+        "高低档面数": [
+          3448,
+          416
+        ],
+        "挂点": {}
+      }
+    },
+    {
+      "id": "39_mesh_jugs",
+      "名称": "封口药瓮",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_jugs.39mesh",
+          "bytes": 101195,
+          "sha256": "b183e772dc8fae2912e96ded293cb9ef551654633207a13ad6cf911087963ef3"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_jugs_low.39mesh",
+          "bytes": 25043,
+          "sha256": "785a377c8552395b5e7b37a8c90d634ca3c8655a381521b063d977b1bc5eb032"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.966496,
+          0.646,
+          0.76838
+        ],
+        "高低档面数": [
+          5346,
+          1386
+        ],
+        "挂点": {}
+      }
+    },
+    {
+      "id": "39_mesh_linens",
+      "名称": "归还的浴巾与匙",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_linens.39mesh",
+          "bytes": 22175,
+          "sha256": "e6c26889c714b906d50b9bab74cc59038788bfc37efccae30833ca6d80d2ea04"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_linens_low.39mesh",
+          "bytes": 7017,
+          "sha256": "4a9de1c0abe110b455c50155ff44a1e0703dc8bcce985632970b7a61ea45c3f2"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          0.646307,
+          0.296727,
+          0.444405
+        ],
+        "高低档面数": [
+          1136,
+          346
+        ],
+        "挂点": {}
+      }
+    },
+    {
+      "id": "39_mesh_outcrop0",
+      "名称": "泉边矿脊1",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_outcrop0.39mesh",
+          "bytes": 69587,
+          "sha256": "4c2a7147de79426000fd884a7344e40318635efec17dd261c9d14d43c201b8b8"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_outcrop0_low.39mesh",
+          "bytes": 16524,
+          "sha256": "ac2736c8ca8ffef4de5c1261b499dd46a999a2307cab64333383118dd1ef40bd"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          1.792376,
+          0.932347,
+          1.99137
+        ],
+        "高低档面数": [
+          3168,
+          672
+        ],
+        "挂点": {}
+      }
+    },
+    {
+      "id": "39_mesh_outcrop1",
+      "名称": "泉边矿脊2",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_outcrop1.39mesh",
+          "bytes": 70136,
+          "sha256": "2e8139c80dde35c8164b15c52e621566202be67553e662eadd42c7987e5dc5c1"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_outcrop1_low.39mesh",
+          "bytes": 16474,
+          "sha256": "260a1e9d116f39bdc19ddf9ed28236e48e29d12ac0426e45695f625e4cd3a131"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          1.649637,
+          0.775952,
+          1.988552
+        ],
+        "高低档面数": [
+          3168,
+          672
+        ],
+        "挂点": {}
+      }
+    },
+    {
+      "id": "39_mesh_outcrop2",
+      "名称": "泉边矿脊3",
+      "类别": "mesh",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_04_tableland.blend",
+          "bytes": 8300215,
+          "sha256": "6bc8da25b9c4a439529e002100640369b9f3cff45b4f49e00bb84f23254403c9"
+        },
+        {
+          "path": "sources/masters/q39_life.py",
+          "bytes": 8583,
+          "sha256": "67bc46d0b44a41d8ef8de4458544dbb8964dd5f3e9c9c00d29e3435fa35ac6d7"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_outcrop2.39mesh",
+          "bytes": 69597,
+          "sha256": "73ef3b4058481dab30bfffb5bbf1fc359a56bee6c0e14b9a2ce0f519c0e068ec"
+        },
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_outcrop2_low.39mesh",
+          "bytes": 16509,
+          "sha256": "6ae7fb199b77938087208cef68936607da20e229071991def841b05712ad69c1"
+        }
+      ],
+      "参数": {
+        "尺寸米": [
+          1.292672,
+          1.012111,
+          1.856988
+        ],
+        "高低档面数": [
+          3168,
+          672
+        ],
+        "挂点": {}
+      }
+    },
+    {
+      "id": "39_map_bronze",
+      "名称": "铜绿与锤印",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bronze.39map",
+          "bytes": 1108789,
+          "sha256": "050f75ab0289cfe06979f03f888706733717d7cc266499514cbcb51da24392d8"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_gilt",
+      "名称": "鎏金磨耗",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_gilt.39map",
+          "bytes": 914137,
+          "sha256": "f265d5ef0c7fee2c22affaef2082c28f2fd3644d0d56cd65036c31c1a5ab1294"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_glaze",
+      "名称": "开片釉",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_glaze.39map",
+          "bytes": 391943,
+          "sha256": "3488cb6ff7766566f3d04ca7d7a9ce1e56453b339696abcda348719e2582a47a"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_slate",
+      "名称": "层理岩",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_slate.39map",
+          "bytes": 1061559,
+          "sha256": "bb853719bfe33995d19a392db4dba4b1045d20dd5d3fffbceb29d8bcf97dcbb9"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_travertine",
+      "名称": "矿泉钙华",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_travertine.39map",
+          "bytes": 947115,
+          "sha256": "b98ccc703f69e59dca9b69200243970b77b446fe76a1048eb91c1864caa68ec8"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_cedar",
+      "名称": "杉木纹理",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_cedar.39map",
+          "bytes": 846145,
+          "sha256": "e63ea60ab7b024d8d3270e5380a6e1aed7359716887a4e99085c74ac17427e47"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_tile",
+      "名称": "釉瓦",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_tile.39map",
+          "bytes": 893477,
+          "sha256": "4ca012e19bf8dd1b857439e02457ce7b47715e8b1e40e4ba1bce4679df9883a1"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_silk",
+      "名称": "绢布",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_silk.39map",
+          "bytes": 609637,
+          "sha256": "bfac0865c7b01f861d266d94dcd48a84a204a6c985e848da87a7f7b3279097b4"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_leaf",
+      "名称": "叶脉",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_leaf.39map",
+          "bytes": 670604,
+          "sha256": "30dc9d9f5ebe3eb21f4b42fd577f0fb8b223137056feeb78eb3fdaf5a5f6e7d8"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_map_pave",
+      "名称": "湿石铺装",
+      "类别": "map",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_fields.py",
+          "bytes": 5857,
+          "sha256": "32b238b099c2aa5d9df309da746dabd661d56b2d01f2a3bd1d1d4bc142d5bf40"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_pave.39map",
+          "bytes": 987101,
+          "sha256": "5050ca6e2581286536c7eb3062af88c51039c57c125e3edd82624382b2a74ac1"
+        }
+      ],
+      "参数": {
+        "分辨率": [
+          512,
+          512
+        ],
+        "通道": "sRGB 色、线性粗糙度、切线空间法线"
+      }
+    },
+    {
+      "id": "39_sound_spring",
+      "名称": "泉畔水声",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_spring.39snd",
+          "bytes": 292002,
+          "sha256": "2dd32aa09fbe5723b5f081d0ff024920d5808273f31162079a83bd0b9a5d520b"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 6.4,
+        "循环": true
+      }
+    },
+    {
+      "id": "39_sound_cascade",
+      "名称": "开闸落水",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_cascade.39snd",
+          "bytes": 169823,
+          "sha256": "0f3aea42a2294d109b9bc78cd7001235c8f40ec24f5e12be6880ed37a2b7367b"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 3.72,
+        "循环": true
+      }
+    },
+    {
+      "id": "39_sound_string",
+      "名称": "池边拨弦",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_string.39snd",
+          "bytes": 864416,
+          "sha256": "11cc8c495c820281b6a22f7692af351147ca0a173edac6e9c5fabd449b970ff7"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 21.6,
+        "循环": true
+      }
+    },
+    {
+      "id": "39_sound_turn",
+      "名称": "转轮",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_turn.39snd",
+          "bytes": 28744,
+          "sha256": "24fb4f731b06e4492cf70bcdaa5fd79bfbfec67906f7f72bdae0fbc9ddf1a3f2"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.76,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_select",
+      "名称": "移签",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_select.39snd",
+          "bytes": 17654,
+          "sha256": "2d39ac3b8202f9a2e47b8291739776eb7451295efcb4a5abe77018dafcb40b08"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.401,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_lift",
+      "名称": "捧盏",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_lift.39snd",
+          "bytes": 36852,
+          "sha256": "112a6fee4a1b826f309d8258fea8ec613b6ad875069ed4333c0d3e827a7b603a"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.914,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_note",
+      "名称": "留灯",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_note.39snd",
+          "bytes": 36870,
+          "sha256": "56ad393b09aa2e4e9aeade50331d6a58d939ca36cec311cf758fcf311283ec95"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.913,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_deny",
+      "名称": "条件未足",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_deny.39snd",
+          "bytes": 22277,
+          "sha256": "31f00fff3ff7b037cebb8d65f1bcf6597143a419c1e11a406c396a3c61b34c9b"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.528,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_pour",
+      "名称": "注水",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_pour.39snd",
+          "bytes": 61107,
+          "sha256": "55998696db29881f0c7c219498ec62fd5a1dab18d0711e2f553207f4652a5641"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 1.37,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_simmer",
+      "名称": "煨成",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_simmer.39snd",
+          "bytes": 32791,
+          "sha256": "1e5d24bca8d72b66cd3f947e0ddd921a501dc37c3ea92603d5dc5f9d417db40d"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.733,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_fire",
+      "名称": "起火",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_fire.39snd",
+          "bytes": 26297,
+          "sha256": "c43508755a471b96cc76e67a5056c85abd8d6770e282df31614fba0403cb6f8f"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.593,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_bath",
+      "名称": "入院",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_bath.39snd",
+          "bytes": 62621,
+          "sha256": "a72fec21f7ecb1ebe3d167c18dfbb8f06f735ec3891be1f38206bbcba8484692"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 1.413,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_read",
+      "名称": "读札",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_read.39snd",
+          "bytes": 31499,
+          "sha256": "30fea0ae87abcba7eed07756d41749542a91609016ba313fcf2d7cd82ada0aac"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.771,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_serve",
+      "名称": "同席",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_serve.39snd",
+          "bytes": 111700,
+          "sha256": "00e60cd0c06e0172e09aabfb85cab7cf52cf9608667e72c5c1a4791a2b7147c2"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 3.019,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_step",
+      "名称": "步石",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_step.39snd",
+          "bytes": 10118,
+          "sha256": "877917e0350708d1b75edcf46cf99532ef12c8b126d673ee29e42d6dcd9dcae0"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.285,
+        "循环": false
+      }
+    },
+    {
+      "id": "39_sound_splash",
+      "名称": "踩水",
+      "类别": "sound",
+      "来源": "39_bronzespring 本组原创",
+      "版本": "R5.1.0",
+      "授权边界": "本委托工程交付与内部复验，按项目权利人决定改用与再分发，无第三方素材授权依赖",
+      "取得": "本地生成",
+      "独立引擎实例化": true,
+      "正式总装体验": false,
+      "母件或生成器": [
+        {
+          "path": "sources/masters/39_sound.py",
+          "bytes": 5318,
+          "sha256": "d9dd3eeb63784860ff3afcf692e68e8ba868e72bbb8dc0d2ed34ff4bfc68c023"
+        }
+      ],
+      "运行件": [
+        {
+          "path": "project/districts/glass_deep/39_bronzespring/art/39_splash.39snd",
+          "bytes": 10330,
+          "sha256": "21917f50041284bd7636c0566a64e90178e79e646e8ce0f16942dd618d870c61"
+        }
+      ],
+      "参数": {
+        "单声道": true,
+        "采样率": 24000,
+        "时长秒": 0.285,
+        "循环": false
+      }
+    }
+  ]
+}

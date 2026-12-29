@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://demo39/39_main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/39_bronzespring/module.tscn" id="2_part"]
+
+[node name="39_北庭独立试玩" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="39_bronzespring" parent="." instance=ExtResource("2_part")]
+
+[node name="39_行旅镜位" type="Marker3D" parent="."]
+position = Vector3(4096, -228, -12288)
+
+[node name="39_外部角色挂点" type="Marker3D" parent="."]
+position = Vector3(4096, -228, -12288)
+
+[node name="39_行旅界面" type="CanvasLayer" parent="."]
+layer = 3
