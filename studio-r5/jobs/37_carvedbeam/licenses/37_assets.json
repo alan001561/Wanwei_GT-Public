@@ -1,0 +1,3681 @@
+{
+  "owner": "37_carvedbeam",
+  "version": "R5.37.1",
+  "basis": "本区受托原创。授权范围说明见同目录 37_使用与授权.md。",
+  "counts": {
+    "unique_masters": 98,
+    "architectural_seven_families": 56,
+    "lod_forms": 294,
+    "additional_groups_not_counted": 179,
+    "runtime_mesh_files": 813,
+    "static_placements": 8746,
+    "material_sets": 16,
+    "mono_waves": 17,
+    "external_files_adopted": 0,
+    "human_models": 0,
+    "host_integrated": 0
+  },
+  "masters": [
+    {
+      "id": "37_bench",
+      "title": "合榫案",
+      "use": "食材木作交互",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_bench_0.m37",
+        "sha256": "4d0656f3d4590d888e72269065af88815aac8000bc0e53240138b60c8d8842c4",
+        "bytes": 21520
+      },
+      "low_files": [
+        "37_bench_1.m37",
+        "37_bench_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "fit"
+      ],
+      "sizes_m": [
+        2.52,
+        1.06949,
+        1.03
+      ],
+      "materials": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_box0",
+      "title": "赤杉提匣",
+      "use": "持匣与归架",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_box0_0.m37",
+        "sha256": "88db237c57b315b365ff40a2f1f8fea2e00822baa797d9085feee88e8fe705c2",
+        "bytes": 13915
+      },
+      "low_files": [
+        "37_box0_1.m37",
+        "37_box0_2.m37"
+      ],
+      "mounts": [
+        "rest",
+        "carry",
+        "lid",
+        "grip",
+        "pin"
+      ],
+      "sizes_m": [
+        0.609,
+        0.50458,
+        0.4275
+      ],
+      "materials": [
+        0,
+        2,
+        8,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_box1",
+      "title": "香楠提匣",
+      "use": "持匣与归架",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_box1_0.m37",
+        "sha256": "1b76d5162deb182844fb374decefaf71f899bc00c621ad603118bb7d559997fe",
+        "bytes": 14227
+      },
+      "low_files": [
+        "37_box1_1.m37",
+        "37_box1_2.m37"
+      ],
+      "mounts": [
+        "rest",
+        "carry",
+        "lid",
+        "grip",
+        "pin"
+      ],
+      "sizes_m": [
+        0.609,
+        0.50458,
+        0.4275
+      ],
+      "materials": [
+        2,
+        3,
+        8,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_box2",
+      "title": "朱漆提匣",
+      "use": "持匣与归架",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_box2_0.m37",
+        "sha256": "d2c30ea73c9b723743fab1caa525d48809862e0d0ecc639ac025bd2913c4a6f5",
+        "bytes": 14233
+      },
+      "low_files": [
+        "37_box2_1.m37",
+        "37_box2_2.m37"
+      ],
+      "mounts": [
+        "rest",
+        "carry",
+        "lid",
+        "grip",
+        "pin"
+      ],
+      "sizes_m": [
+        0.609,
+        0.50458,
+        0.4275
+      ],
+      "materials": [
+        1,
+        2,
+        8,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster0",
+      "title": "团米斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster0_0.m37",
+        "sha256": "5195292856e0d70cfa43b67a5290d02ea160e49fc753d324509ffff83dcb4645",
+        "bytes": 11163
+      },
+      "low_files": [
+        "37_cluster0_1.m37",
+        "37_cluster0_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        1.63558,
+        0.804,
+        1.21523
+      ],
+      "materials": [
+        1,
+        2,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster1",
+      "title": "双泉斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster1_0.m37",
+        "sha256": "eaca51b7e5f1cefb3d3d5a8515c24fb05f4b6d1d03d6ee3e70517d72a80fea5e",
+        "bytes": 11471
+      },
+      "low_files": [
+        "37_cluster1_1.m37",
+        "37_cluster1_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        1.6932,
+        0.804,
+        1.31154
+      ],
+      "materials": [
+        0,
+        2,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster2",
+      "title": "槐叶斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster2_0.m37",
+        "sha256": "6b23a431926c9977b46552604dfdbd765310b7b5366b7c209c60c69bdcdaa876",
+        "bytes": 11512
+      },
+      "low_files": [
+        "37_cluster2_1.m37",
+        "37_cluster2_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        1.75082,
+        0.804,
+        1.4081
+      ],
+      "materials": [
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster3",
+      "title": "长风斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster3_0.m37",
+        "sha256": "f4655ac06cf10f4bde9e9bbae7448363be161361fcb94b1ad993c2feccccdfbf",
+        "bytes": 11817
+      },
+      "low_files": [
+        "37_cluster3_1.m37",
+        "37_cluster3_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        1.80844,
+        0.804,
+        1.50485
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster4",
+      "title": "锁云斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster4_0.m37",
+        "sha256": "ae58179df42d36697cab743db3320fd03b4cf15a73c099107ddefbbfa8a69124",
+        "bytes": 11857
+      },
+      "low_files": [
+        "37_cluster4_1.m37",
+        "37_cluster4_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        1.86606,
+        0.804,
+        1.21523
+      ],
+      "materials": [
+        0,
+        2,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster5",
+      "title": "碎冰斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster5_0.m37",
+        "sha256": "79af3c7b8baf3c33991cdb5ab9b82a886a5d6e8e29c5fd2ffd3ce0e1e66697f3",
+        "bytes": 11171
+      },
+      "low_files": [
+        "37_cluster5_1.m37",
+        "37_cluster5_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        1.92368,
+        0.804,
+        1.31154
+      ],
+      "materials": [
+        2,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster6",
+      "title": "归舟斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster6_0.m37",
+        "sha256": "361c5c33920d5c3cec7e88e522b389dd7402cfe4a6aed753174baadcd328765f",
+        "bytes": 11419
+      },
+      "low_files": [
+        "37_cluster6_1.m37",
+        "37_cluster6_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        1.9813,
+        0.804,
+        1.4081
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_cluster7",
+      "title": "叠月斗拱",
+      "use": "承托挑檐",
+      "source_family": "cluster",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_cluster7_0.m37",
+        "sha256": "4a6a1eb5c42fbd2d52cd5e3e4a7ff1855bd4324513ad5ab5a821e5bfb9b53d93",
+        "bytes": 11498
+      },
+      "low_files": [
+        "37_cluster7_1.m37",
+        "37_cluster7_2.m37"
+      ],
+      "mounts": [
+        "seat",
+        "eave",
+        "tie"
+      ],
+      "sizes_m": [
+        2.03892,
+        0.804,
+        1.50485
+      ],
+      "materials": [
+        0,
+        2,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_feast",
+      "title": "六盏家席",
+      "use": "食材木作交互",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_feast_0.m37",
+        "sha256": "d7cec3258097b317c4920ea30468a185ac4461190da7b1e16bb6714431e568c4",
+        "bytes": 68073
+      },
+      "low_files": [
+        "37_feast_1.m37",
+        "37_feast_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "dish",
+        "guest"
+      ],
+      "sizes_m": [
+        3.56431,
+        1.40352,
+        1.637
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_fern0",
+      "title": "岩缝蕨",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_fern0_0.m37",
+        "sha256": "4455fd167372874d1f4686b8ee1500fba404fe1214b3a5c818edcae5bb15ade0",
+        "bytes": 23558
+      },
+      "low_files": [
+        "37_fern0_1.m37",
+        "37_fern0_2.m37"
+      ],
+      "mounts": [
+        "soil"
+      ],
+      "sizes_m": [
+        1.14536,
+        0.55529,
+        1.12967
+      ],
+      "materials": [
+        12
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_fern1",
+      "title": "丹穗草",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_fern1_0.m37",
+        "sha256": "10dac38c25f02601361538c35faf74ffacb57b07e26fc40547ee84a39fd6bc1c",
+        "bytes": 28166
+      },
+      "low_files": [
+        "37_fern1_1.m37",
+        "37_fern1_2.m37"
+      ],
+      "mounts": [
+        "soil"
+      ],
+      "sizes_m": [
+        1.06513,
+        0.99104,
+        1.26743
+      ],
+      "materials": [
+        12,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_flag",
+      "title": "谷纹幡",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_flag_0.m37",
+        "sha256": "3399c044330412c3119b6acdd669c9c0bdd4993d27ec01c2ee38fbb45ed97db9",
+        "bytes": 12086
+      },
+      "low_files": [
+        "37_flag_1.m37",
+        "37_flag_2.m37"
+      ],
+      "mounts": [
+        "suspend"
+      ],
+      "sizes_m": [
+        1.08,
+        1.64055,
+        0.1896
+      ],
+      "materials": [
+        2,
+        8,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lamp",
+      "title": "腰鼓灯",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lamp_0.m37",
+        "sha256": "8492f60e1d60198205d57a1b9822aff1854a2c318dd7d40de7c5e70f4f51799c",
+        "bytes": 18495
+      },
+      "low_files": [
+        "37_lamp_1.m37",
+        "37_lamp_2.m37"
+      ],
+      "mounts": [
+        "hook",
+        "light"
+      ],
+      "sizes_m": [
+        0.57,
+        0.97916,
+        0.57
+      ],
+      "materials": [
+        1,
+        2,
+        8,
+        9,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf0",
+      "title": "团米门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf0_0.m37",
+        "sha256": "1e2190ebb2e1cc9e59cace23651025bb834d6df3ce3f756049401bbd45980af0",
+        "bytes": 17734
+      },
+      "low_files": [
+        "37_leaf0_1.m37",
+        "37_leaf0_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        1,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf1",
+      "title": "双泉门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf1_0.m37",
+        "sha256": "4012b4047fb7bd9d543677963e531268eb96f4e2e71b9ab2e7c8977b7cad192b",
+        "bytes": 18074
+      },
+      "low_files": [
+        "37_leaf1_1.m37",
+        "37_leaf1_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        0,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf2",
+      "title": "槐叶门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf2_0.m37",
+        "sha256": "2f662722cf63937a8d6448bea46dddfa283493f2b142a3ea688be81f09d683b7",
+        "bytes": 18188
+      },
+      "low_files": [
+        "37_leaf2_1.m37",
+        "37_leaf2_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf3",
+      "title": "长风门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf3_0.m37",
+        "sha256": "b60c7bab9cffec7a61a4ee8227d247800216e608e89e2bfef12785dfed5a952a",
+        "bytes": 18409
+      },
+      "low_files": [
+        "37_leaf3_1.m37",
+        "37_leaf3_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        1,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf4",
+      "title": "锁云门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf4_0.m37",
+        "sha256": "d8234e8cf43ba489c00ee84d5de15597b9a6fa4355fa3951cf097606db1e9e40",
+        "bytes": 18533
+      },
+      "low_files": [
+        "37_leaf4_1.m37",
+        "37_leaf4_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        0,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf5",
+      "title": "碎冰门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf5_0.m37",
+        "sha256": "545556ca0d575091e30b8a2d964a6b6edb6f191371e7f3ea7ca592229d6f1c1b",
+        "bytes": 17807
+      },
+      "low_files": [
+        "37_leaf5_1.m37",
+        "37_leaf5_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        2,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf6",
+      "title": "归舟门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf6_0.m37",
+        "sha256": "71326432d0b86d14ab50c2539d8e43b199ffe992eeca3f8d7d4d861a9608ba22",
+        "bytes": 18007
+      },
+      "low_files": [
+        "37_leaf6_1.m37",
+        "37_leaf6_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        1,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_leaf7",
+      "title": "叠月门扇",
+      "use": "推门通行",
+      "source_family": "leaf",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_leaf7_0.m37",
+        "sha256": "371b63034644c55f801cc85b2c34093d2ba2b23dbad80337386e30b72eb3a66a",
+        "bytes": 18182
+      },
+      "low_files": [
+        "37_leaf7_1.m37",
+        "37_leaf7_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "handle"
+      ],
+      "sizes_m": [
+        1.527,
+        3.067,
+        0.29814
+      ],
+      "materials": [
+        0,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel0",
+      "title": "团米榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel0_0.m37",
+        "sha256": "0956fbdfb427e120807b3567ec084325a49ab4f098e278e932e48db128485291",
+        "bytes": 11002
+      },
+      "low_files": [
+        "37_lintel0_1.m37",
+        "37_lintel0_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel1",
+      "title": "双泉榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel1_0.m37",
+        "sha256": "507930282a212a47f735bc60e15b810a8f93ee5f214818a2e4c33f201399adad",
+        "bytes": 11357
+      },
+      "low_files": [
+        "37_lintel1_1.m37",
+        "37_lintel1_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel2",
+      "title": "槐叶榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel2_0.m37",
+        "sha256": "bf4d7ac0d9c7f2b37d95f6567dd77440c7a2481070d088365094ac6e277198c9",
+        "bytes": 11225
+      },
+      "low_files": [
+        "37_lintel2_1.m37",
+        "37_lintel2_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel3",
+      "title": "长风榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel3_0.m37",
+        "sha256": "1c2830f42ec0e0ab13a69be9e444d7f22ba87729eabd764687ace70bafdb3b0a",
+        "bytes": 11727
+      },
+      "low_files": [
+        "37_lintel3_1.m37",
+        "37_lintel3_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        1,
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel4",
+      "title": "锁云榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel4_0.m37",
+        "sha256": "38dab740b3e3a70b2d0125606cad4c1ad7f0e53f55b92a855d6c94ae540e4a10",
+        "bytes": 11737
+      },
+      "low_files": [
+        "37_lintel4_1.m37",
+        "37_lintel4_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel5",
+      "title": "碎冰榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel5_0.m37",
+        "sha256": "2c7cdf6041f8fbdf2334dc36fd5196ccf125adcabdb76133fed821a377a7ca36",
+        "bytes": 10907
+      },
+      "low_files": [
+        "37_lintel5_1.m37",
+        "37_lintel5_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        2,
+        3,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel6",
+      "title": "归舟榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel6_0.m37",
+        "sha256": "25156f273f14fceb376995fa1884209820fafec4e25065685d262aa2635cf30e",
+        "bytes": 11328
+      },
+      "low_files": [
+        "37_lintel6_1.m37",
+        "37_lintel6_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        1,
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_lintel7",
+      "title": "叠月榫梁",
+      "use": "搭榫横梁",
+      "source_family": "lintel",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_lintel7_0.m37",
+        "sha256": "6d7f285180fe02e8bf2e64de36dddee472db8d923c81f39f07684dfb99d18e68",
+        "bytes": 11377
+      },
+      "low_files": [
+        "37_lintel7_1.m37",
+        "37_lintel7_2.m37"
+      ],
+      "mounts": [
+        "left_tenon",
+        "right_tenon",
+        "plate"
+      ],
+      "sizes_m": [
+        3.716,
+        0.467,
+        0.408
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan0",
+      "title": "团米筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan0_0.m37",
+        "sha256": "bf8eb90c7c5acf26e569099c4a934320360018e39cf8c4045afbac76d8bb68c6",
+        "bytes": 7212
+      },
+      "low_files": [
+        "37_pan0_1.m37",
+        "37_pan0_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.5753,
+        1.178
+      ],
+      "materials": [
+        8,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan1",
+      "title": "双泉筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan1_0.m37",
+        "sha256": "902c9768f7f395b965f5b0925a7266e38957c25fa2b78e7e6a3e2ebb9cc058e3",
+        "bytes": 7509
+      },
+      "low_files": [
+        "37_pan1_1.m37",
+        "37_pan1_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.5942,
+        1.178
+      ],
+      "materials": [
+        7,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan2",
+      "title": "槐叶筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan2_0.m37",
+        "sha256": "f70005690685ecf9e4d7815f61ca977ed9e99d8fe9c84926c19b0cdd10ac3a6c",
+        "bytes": 7548
+      },
+      "low_files": [
+        "37_pan2_1.m37",
+        "37_pan2_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.6131,
+        1.178
+      ],
+      "materials": [
+        3,
+        7
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan3",
+      "title": "长风筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan3_0.m37",
+        "sha256": "3c49445d728dd15557dd68867095aec05b5919d72646da9493cb3ec49cd0140e",
+        "bytes": 7905
+      },
+      "low_files": [
+        "37_pan3_1.m37",
+        "37_pan3_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.5753,
+        1.178
+      ],
+      "materials": [
+        3,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan4",
+      "title": "锁云筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan4_0.m37",
+        "sha256": "2fb2084a0d297080af2b5d19d6b94d2bb9a6c3ee76de6b6ad93a2f4cc765b569",
+        "bytes": 7897
+      },
+      "low_files": [
+        "37_pan4_1.m37",
+        "37_pan4_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.5942,
+        1.178
+      ],
+      "materials": [
+        7,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan5",
+      "title": "碎冰筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan5_0.m37",
+        "sha256": "a29f8cd8510b9c97f797b88f1aef5f4876f706f048d387958b7a92b5ebed6154",
+        "bytes": 7233
+      },
+      "low_files": [
+        "37_pan5_1.m37",
+        "37_pan5_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.6131,
+        1.178
+      ],
+      "materials": [
+        7,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan6",
+      "title": "归舟筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan6_0.m37",
+        "sha256": "88abee38505084bdcb9d8b11475a5c49076a4f415ab4313a37e99f07224552be",
+        "bytes": 7511
+      },
+      "low_files": [
+        "37_pan6_1.m37",
+        "37_pan6_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.5753,
+        1.178
+      ],
+      "materials": [
+        3,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pan7",
+      "title": "叠月筒瓦",
+      "use": "覆瓦排水",
+      "source_family": "pan",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pan7_0.m37",
+        "sha256": "3e04fb9aa72ebda6212fb6f4bd6c8c82be6b515c8b4c8ef18493afde57be5510",
+        "bytes": 7530
+      },
+      "low_files": [
+        "37_pan7_1.m37",
+        "37_pan7_2.m37"
+      ],
+      "mounts": [
+        "tile_seat",
+        "drip",
+        "lap"
+      ],
+      "sizes_m": [
+        0.73,
+        0.5942,
+        1.178
+      ],
+      "materials": [
+        7,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pile",
+      "title": "捆杉托木",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pile_0.m37",
+        "sha256": "0f4a59ebca26e0306a59bdc36cbc8e67293ea6b5a25a406c42a4b38631d5f7bd",
+        "bytes": 25744
+      },
+      "low_files": [
+        "37_pile_1.m37",
+        "37_pile_2.m37"
+      ],
+      "mounts": [
+        "stock"
+      ],
+      "sizes_m": [
+        2.30658,
+        0.885,
+        1.115
+      ],
+      "materials": [
+        0,
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot0",
+      "title": "团米门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot0_0.m37",
+        "sha256": "4f5dd8b75a2a4f86552ac9604e478bcfaa07d0e13a92d15214381d940e3da79d",
+        "bytes": 15302
+      },
+      "low_files": [
+        "37_pivot0_1.m37",
+        "37_pivot0_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.507,
+        3.08,
+        0.219
+      ],
+      "materials": [
+        2,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot1",
+      "title": "双泉门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot1_0.m37",
+        "sha256": "6f39edfb3a022a080e1bd309a76805a5dcbc56988b96af5d217896006050763c",
+        "bytes": 15788
+      },
+      "low_files": [
+        "37_pivot1_1.m37",
+        "37_pivot1_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.51,
+        3.08,
+        0.222
+      ],
+      "materials": [
+        2,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot2",
+      "title": "槐叶门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot2_0.m37",
+        "sha256": "e9162bc715e0dd5624fd299b12b7c1299cf2d19cec68788660a2a948d7c59bb1",
+        "bytes": 16142
+      },
+      "low_files": [
+        "37_pivot2_1.m37",
+        "37_pivot2_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.513,
+        3.08,
+        0.225
+      ],
+      "materials": [
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot3",
+      "title": "长风门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot3_0.m37",
+        "sha256": "facdf93fcfcdb3764fdec933b4382b094e7827f5d478ca3c1ec2ed04e0289839",
+        "bytes": 16833
+      },
+      "low_files": [
+        "37_pivot3_1.m37",
+        "37_pivot3_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.516,
+        3.08,
+        0.228
+      ],
+      "materials": [
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot4",
+      "title": "锁云门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot4_0.m37",
+        "sha256": "7276323a1c55ad06c3c91e49244495efe25835e4e1fc65ab378b1d1a5b685738",
+        "bytes": 17463
+      },
+      "low_files": [
+        "37_pivot4_1.m37",
+        "37_pivot4_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.507,
+        3.08,
+        0.219
+      ],
+      "materials": [
+        2,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot5",
+      "title": "碎冰门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot5_0.m37",
+        "sha256": "cd6951247c097ae4c73a9ac7fde711e373abacb60912e9ed816dcbce709b5391",
+        "bytes": 15292
+      },
+      "low_files": [
+        "37_pivot5_1.m37",
+        "37_pivot5_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.51,
+        3.08,
+        0.222
+      ],
+      "materials": [
+        2,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot6",
+      "title": "归舟门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot6_0.m37",
+        "sha256": "8415cd09f2e5670e50f4540a33d9559605149496fcb9090d39f898232c7da7cc",
+        "bytes": 15776
+      },
+      "low_files": [
+        "37_pivot6_1.m37",
+        "37_pivot6_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.513,
+        3.08,
+        0.225
+      ],
+      "materials": [
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_pivot7",
+      "title": "叠月门枢",
+      "use": "门扇转轴",
+      "source_family": "pivot",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_pivot7_0.m37",
+        "sha256": "c6dada4ab9ec040248df3218d1599030bbef4dcdf3538e55bdb256579e77220b",
+        "bytes": 16137
+      },
+      "low_files": [
+        "37_pivot7_1.m37",
+        "37_pivot7_2.m37"
+      ],
+      "mounts": [
+        "pivot",
+        "upper",
+        "leaf"
+      ],
+      "sizes_m": [
+        0.516,
+        3.08,
+        0.228
+      ],
+      "materials": [
+        2,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth0",
+      "title": "团米鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth0_0.m37",
+        "sha256": "68b0c6de26813e8980c3046b326040fdb34461977bd0052e41b7d055f0af5094",
+        "bytes": 7011
+      },
+      "low_files": [
+        "37_plinth0_1.m37",
+        "37_plinth0_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.94052,
+        0.42,
+        0.94052
+      ],
+      "materials": [
+        4,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth1",
+      "title": "双泉鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth1_0.m37",
+        "sha256": "ebca87b357064fdada8563303bd32b4d6be2d5a9c7ea470f28a5b09df6075d8b",
+        "bytes": 4733
+      },
+      "low_files": [
+        "37_plinth1_1.m37",
+        "37_plinth1_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.79158,
+        0.42,
+        0.79158
+      ],
+      "materials": [
+        4,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth2",
+      "title": "槐叶鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth2_0.m37",
+        "sha256": "cd4b4da9453eb4434f7940fc32ed164ee430f96abfa50a4373ea8b5017265757",
+        "bytes": 4729
+      },
+      "low_files": [
+        "37_plinth2_1.m37",
+        "37_plinth2_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.89118,
+        0.42,
+        0.89118
+      ],
+      "materials": [
+        3,
+        4
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth3",
+      "title": "长风鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth3_0.m37",
+        "sha256": "454bd26243774838723372303806cb14f94a1125509337bf0748312a898503a4",
+        "bytes": 9225
+      },
+      "low_files": [
+        "37_plinth3_1.m37",
+        "37_plinth3_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.96116,
+        0.42,
+        0.96116
+      ],
+      "materials": [
+        3,
+        4
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth4",
+      "title": "锁云鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth4_0.m37",
+        "sha256": "949c6d42e54f0efbd7819fb8bb9c2c32e68088726ce11276742bd125d86a6116",
+        "bytes": 6981
+      },
+      "low_files": [
+        "37_plinth4_1.m37",
+        "37_plinth4_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.85562,
+        0.42,
+        0.85562
+      ],
+      "materials": [
+        4,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth5",
+      "title": "碎冰鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth5_0.m37",
+        "sha256": "5e3aa3e6da8902ae1e37d6fe65d39060e5c2701b773c30a91613fdf95256166c",
+        "bytes": 4719
+      },
+      "low_files": [
+        "37_plinth5_1.m37",
+        "37_plinth5_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.88582,
+        0.42,
+        0.88582
+      ],
+      "materials": [
+        4,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth6",
+      "title": "归舟鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth6_0.m37",
+        "sha256": "11cd84d5aa2a4050780c4a60522e04838032527910435cd75d5879c6393cb1f3",
+        "bytes": 6973
+      },
+      "low_files": [
+        "37_plinth6_1.m37",
+        "37_plinth6_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.86934,
+        0.42,
+        0.86934
+      ],
+      "materials": [
+        3,
+        4
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_plinth7",
+      "title": "叠月鼓础",
+      "use": "柱脚承重",
+      "source_family": "plinth",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_plinth7_0.m37",
+        "sha256": "831cee494f3e0fa6283a0a5059c0a6a77b5cd5ad8320d837ee88cea115049b8d",
+        "bytes": 9312
+      },
+      "low_files": [
+        "37_plinth7_1.m37",
+        "37_plinth7_2.m37"
+      ],
+      "mounts": [
+        "column_seat",
+        "stone_bottom"
+      ],
+      "sizes_m": [
+        0.8527,
+        0.42,
+        0.8527
+      ],
+      "materials": [
+        4,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post0",
+      "title": "团米梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post0_0.m37",
+        "sha256": "9a3f6928e6b133116502dc7e8448616a95e11a1800caaca2e5d007ac620f69da",
+        "bytes": 16701
+      },
+      "low_files": [
+        "37_post0_1.m37",
+        "37_post0_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.58,
+        3.4,
+        0.58
+      ],
+      "materials": [
+        1,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post1",
+      "title": "双泉梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post1_0.m37",
+        "sha256": "6f8e260d372f92e70bd61bec9a51048a30cf5b361f24e6badf384af1e163473b",
+        "bytes": 18055
+      },
+      "low_files": [
+        "37_post1_1.m37",
+        "37_post1_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.54,
+        3.4,
+        0.54
+      ],
+      "materials": [
+        0,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post2",
+      "title": "槐叶梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post2_0.m37",
+        "sha256": "077c3a19d14e3fd3fd8c186baeca9ccb50185d3622919f5f7a59be03fdd059e5",
+        "bytes": 17881
+      },
+      "low_files": [
+        "37_post2_1.m37",
+        "37_post2_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.56,
+        3.4,
+        0.56
+      ],
+      "materials": [
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post3",
+      "title": "长风梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post3_0.m37",
+        "sha256": "34c420ce7eaf91bd57ceac832dbac09ff5aa4c294ecfdc90bd15ccc23a49c908",
+        "bytes": 19575
+      },
+      "low_files": [
+        "37_post3_1.m37",
+        "37_post3_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.546,
+        3.4,
+        0.546
+      ],
+      "materials": [
+        1,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post4",
+      "title": "锁云梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post4_0.m37",
+        "sha256": "b8c7661b02010562ec303b5df6d32290664ac92c52755c1cb211d6d88806c9f2",
+        "bytes": 17400
+      },
+      "low_files": [
+        "37_post4_1.m37",
+        "37_post4_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.59,
+        3.4,
+        0.59
+      ],
+      "materials": [
+        0,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post5",
+      "title": "碎冰梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post5_0.m37",
+        "sha256": "18b08d43ed3f70b55124b34e63149e5c4dbeb90361ba03bb400f1ef103949b16",
+        "bytes": 17630
+      },
+      "low_files": [
+        "37_post5_1.m37",
+        "37_post5_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.55,
+        3.4,
+        0.55
+      ],
+      "materials": [
+        2,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post6",
+      "title": "归舟梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post6_0.m37",
+        "sha256": "e57f60829cd5bc11c12a83b9baf7d7f7a3c1890cc7b2660bcbb4eab9ebdbe6d2",
+        "bytes": 17902
+      },
+      "low_files": [
+        "37_post6_1.m37",
+        "37_post6_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.53,
+        3.4,
+        0.53
+      ],
+      "materials": [
+        1,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_post7",
+      "title": "叠月梭柱",
+      "use": "柱身承重",
+      "source_family": "post",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_post7_0.m37",
+        "sha256": "2e6b8c705a67c493e8034174249e115fbbded03aa9bf3c496cafcfac8fdde75b",
+        "bytes": 19180
+      },
+      "low_files": [
+        "37_post7_1.m37",
+        "37_post7_2.m37"
+      ],
+      "mounts": [
+        "socket",
+        "beam_seat",
+        "lantern"
+      ],
+      "sizes_m": [
+        0.58,
+        3.4,
+        0.58
+      ],
+      "materials": [
+        0,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_rail",
+      "title": "回纹栏",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_rail_0.m37",
+        "sha256": "6c2af4ad4fa92df1cb80457a508f9e7593872976fe38c13a89a260c6dc4e408f",
+        "bytes": 11063
+      },
+      "low_files": [
+        "37_rail_1.m37",
+        "37_rail_2.m37"
+      ],
+      "mounts": [
+        "first",
+        "next"
+      ],
+      "sizes_m": [
+        2.528,
+        1.338,
+        0.25
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic0",
+      "title": "余尺",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic0_0.m37",
+        "sha256": "a54fff9686470e6ef6351d46b1bc479eed1b7d8d84933c2984b42f7621c52776",
+        "bytes": 24843
+      },
+      "low_files": [
+        "37_relic0_1.m37",
+        "37_relic0_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        0.79082,
+        0.779
+      ],
+      "materials": [
+        1,
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic1",
+      "title": "第三盏",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic1_0.m37",
+        "sha256": "4a4f8189a76e5b6053bd4898a6b96c7c91248f9ebd4d2801d98eb6626af6b0bc",
+        "bytes": 23593
+      },
+      "low_files": [
+        "37_relic1_1.m37",
+        "37_relic1_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        0.8308,
+        0.779
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        8,
+        11,
+        13
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic10",
+      "title": "岭上花",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic10_0.m37",
+        "sha256": "8ad55fd9d33fc38cc031ecf761c00a99c67e56ccbb5481b1a6e6afaf43217323",
+        "bytes": 23902
+      },
+      "low_files": [
+        "37_relic10_1.m37",
+        "37_relic10_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        1.74209,
+        0.779
+      ],
+      "materials": [
+        2,
+        3,
+        8,
+        11,
+        12,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic11",
+      "title": "家书卷",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic11_0.m37",
+        "sha256": "5a1d0332cc939b90511e79479ee3f3245309746012a71e72cb9ee0768e25c6a7",
+        "bytes": 10208
+      },
+      "low_files": [
+        "37_relic11_1.m37",
+        "37_relic11_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        0.91726,
+        0.779
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        10,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic2",
+      "title": "断梳",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic2_0.m37",
+        "sha256": "dc73fc55e91018eec0c4da26dcfddf70a6b87b6c16a5cd264f02afbd01170b19",
+        "bytes": 12219
+      },
+      "low_files": [
+        "37_relic2_1.m37",
+        "37_relic2_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        0.75382,
+        0.779
+      ],
+      "materials": [
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic3",
+      "title": "静铃",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic3_0.m37",
+        "sha256": "d0f0b2840acc423cbe2804a7b968275a7f6387456ddb5fc0d726a7131673c10a",
+        "bytes": 17266
+      },
+      "low_files": [
+        "37_relic3_1.m37",
+        "37_relic3_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        1.36432,
+        0.779
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        8,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic4",
+      "title": "半幅锦",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic4_0.m37",
+        "sha256": "7877aa6bc6e14aaa7f53707b688493b18c0d74dc4d6cde3cb61e22fd9029c148",
+        "bytes": 9752
+      },
+      "low_files": [
+        "37_relic4_1.m37",
+        "37_relic4_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        1.04801,
+        0.779
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        14,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic5",
+      "title": "空灯胎",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic5_0.m37",
+        "sha256": "38545a43cb47e4cce372a0b6ce51e07dbd17ea1901f264a17e8861b7f8ef88be",
+        "bytes": 11538
+      },
+      "low_files": [
+        "37_relic5_1.m37",
+        "37_relic5_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        1.25674,
+        0.779
+      ],
+      "materials": [
+        2,
+        3,
+        9
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic6",
+      "title": "纸渡",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic6_0.m37",
+        "sha256": "769faf561bc5f9d70cf0b1fbe5ba4cd6b3ab8f5bc423129c1b649960d7d6f15a",
+        "bytes": 9791
+      },
+      "low_files": [
+        "37_relic6_1.m37",
+        "37_relic6_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        1.10782,
+        0.779
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        10,
+        15
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic7",
+      "title": "旧辘轳",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic7_0.m37",
+        "sha256": "ee48adb68da90dab109bc04e19c060612d861a1902966cd652ba1d52af27095c",
+        "bytes": 14336
+      },
+      "low_files": [
+        "37_relic7_1.m37",
+        "37_relic7_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        1.41382,
+        0.779
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic8",
+      "title": "两封酒",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic8_0.m37",
+        "sha256": "07beff6b4196cff57696f00827aa4e3b1df0b5f134d9756c5fe8a47a2290abf2",
+        "bytes": 26588
+      },
+      "low_files": [
+        "37_relic8_1.m37",
+        "37_relic8_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        1.24892,
+        0.779
+      ],
+      "materials": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_relic9",
+      "title": "红筹",
+      "use": "留物阅读",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_relic9_0.m37",
+        "sha256": "2d8d9ae2cff04df51c4688c7d612a0a6a0aa2876d38aef7413451059e12c5152",
+        "bytes": 16907
+      },
+      "low_files": [
+        "37_relic9_1.m37",
+        "37_relic9_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "read"
+      ],
+      "sizes_m": [
+        1.35,
+        0.76382,
+        0.779
+      ],
+      "materials": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_rice",
+      "title": "打盹饭团",
+      "use": "食材木作交互",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_rice_0.m37",
+        "sha256": "b7743ec486392f99eca3828a27a5317b8db67a436f98164162fcfd7ee11a94c6",
+        "bytes": 8681
+      },
+      "low_files": [
+        "37_rice_1.m37",
+        "37_rice_2.m37"
+      ],
+      "mounts": [
+        "steam"
+      ],
+      "sizes_m": [
+        0.432,
+        0.30839,
+        0.432
+      ],
+      "materials": [
+        1,
+        2,
+        10,
+        12
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_rock0",
+      "title": "铁锈岩",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_rock0_0.m37",
+        "sha256": "4d20c14b4db75b2e2c5a7a2a649318e35b3d3f52e2d0965b363a763b56e77075",
+        "bytes": 4943
+      },
+      "low_files": [
+        "37_rock0_1.m37",
+        "37_rock0_2.m37"
+      ],
+      "mounts": [],
+      "sizes_m": [
+        1.80086,
+        1.6308,
+        1.62307
+      ],
+      "materials": [
+        5
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_rock1",
+      "title": "丹砂岩",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_rock1_0.m37",
+        "sha256": "dedac4862728bec6fed8d27729d5359dca432e9cc065c7deda72fb216e1148a7",
+        "bytes": 4933
+      },
+      "low_files": [
+        "37_rock1_1.m37",
+        "37_rock1_2.m37"
+      ],
+      "mounts": [],
+      "sizes_m": [
+        2.08439,
+        1.74467,
+        1.79985
+      ],
+      "materials": [
+        5
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_rock2",
+      "title": "潮石",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_rock2_0.m37",
+        "sha256": "6cdd25656a56af6efa1f500c6912f683570196c13d710656d4e1ec12a7731c12",
+        "bytes": 4949
+      },
+      "low_files": [
+        "37_rock2_1.m37",
+        "37_rock2_2.m37"
+      ],
+      "mounts": [],
+      "sizes_m": [
+        1.93479,
+        1.61873,
+        2.10323
+      ],
+      "materials": [
+        4,
+        5
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen0",
+      "title": "团米透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen0_0.m37",
+        "sha256": "bed29edf3d50f475ac20336f1c230573a43308ed1b097ed4bd2b4b60627f7fe7",
+        "bytes": 17562
+      },
+      "low_files": [
+        "37_screen0_1.m37",
+        "37_screen0_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        1,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen1",
+      "title": "双泉透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen1_0.m37",
+        "sha256": "9a37ce87c2cf5aa8823669b08aa4653807bd72a7344558a51b01520a17673f9b",
+        "bytes": 15323
+      },
+      "low_files": [
+        "37_screen1_1.m37",
+        "37_screen1_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        0,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen2",
+      "title": "槐叶透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen2_0.m37",
+        "sha256": "f2705cb3e5bdb55e59196ae194f6d3e1436132fadc422b4a38d4086b60462c57",
+        "bytes": 11793
+      },
+      "low_files": [
+        "37_screen2_1.m37",
+        "37_screen2_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        2,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen3",
+      "title": "长风透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen3_0.m37",
+        "sha256": "99ceea7379c588f32304103426bd7b54ec27dcc037316a5421905acd5874e389",
+        "bytes": 14517
+      },
+      "low_files": [
+        "37_screen3_1.m37",
+        "37_screen3_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        1,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen4",
+      "title": "锁云透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen4_0.m37",
+        "sha256": "4f1ebeeef9a1c79a7da43f6f52e026e65a18fc1179573b8de8dcf1fc35e2a99d",
+        "bytes": 18909
+      },
+      "low_files": [
+        "37_screen4_1.m37",
+        "37_screen4_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        0,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen5",
+      "title": "碎冰透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen5_0.m37",
+        "sha256": "c05916cafbf46efde748428ea9635cf48c65e8b2add6305d42b8d48d452d65c8",
+        "bytes": 12148
+      },
+      "low_files": [
+        "37_screen5_1.m37",
+        "37_screen5_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        2,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen6",
+      "title": "归舟透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen6_0.m37",
+        "sha256": "21a674a7203c4f3a5d6adb75de4b3a6c53b8af51d9402ba4465e53da9d09af1f",
+        "bytes": 13162
+      },
+      "low_files": [
+        "37_screen6_1.m37",
+        "37_screen6_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        1,
+        3
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_screen7",
+      "title": "叠月透窗",
+      "use": "透格分光",
+      "source_family": "screen",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_screen7_0.m37",
+        "sha256": "d3482fae44c0538a0962f93de0daf6cdd25811714c2c78774a4f4462b1989ac4",
+        "bytes": 21099
+      },
+      "low_files": [
+        "37_screen7_1.m37",
+        "37_screen7_2.m37"
+      ],
+      "mounts": [
+        "hinge",
+        "latch",
+        "sill"
+      ],
+      "sizes_m": [
+        1.94,
+        1.84,
+        0.1815
+      ],
+      "materials": [
+        0,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_seat",
+      "title": "矮靠椅",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_seat_0.m37",
+        "sha256": "d3fe573569be811c012cb400256881512e676d088608c361f4e66ced897deb43",
+        "bytes": 9219
+      },
+      "low_files": [
+        "37_seat_1.m37",
+        "37_seat_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "sit"
+      ],
+      "sizes_m": [
+        0.758,
+        0.91135,
+        0.5665
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        14
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_selection",
+      "title": "三木选案",
+      "use": "食材木作交互",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_selection_0.m37",
+        "sha256": "2bd8c7be0fdfc8143953d540c4204955a26dcf24250ccae702656cc04416964a",
+        "bytes": 14848
+      },
+      "low_files": [
+        "37_selection_1.m37",
+        "37_selection_2.m37"
+      ],
+      "mounts": [
+        "surface",
+        "pick_0",
+        "pick_1",
+        "pick_2"
+      ],
+      "sizes_m": [
+        2.38,
+        0.95762,
+        0.974
+      ],
+      "materials": [
+        0,
+        1,
+        2,
+        3,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_shelf0",
+      "title": "食架",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_shelf0_0.m37",
+        "sha256": "09be16695a3ea19c97a2790bc54ce2bb0acc87a2ef6cd6beebbac269ffc7dfbd",
+        "bytes": 42560
+      },
+      "low_files": [
+        "37_shelf0_1.m37",
+        "37_shelf0_2.m37"
+      ],
+      "mounts": [
+        "shelf"
+      ],
+      "sizes_m": [
+        1.88,
+        2.11,
+        0.62
+      ],
+      "materials": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_shelf1",
+      "title": "药架",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_shelf1_0.m37",
+        "sha256": "2ac7da193c253a50b0c067511735c6e01bf126a4c6df1cc5b5ff86da1044b4a1",
+        "bytes": 43493
+      },
+      "low_files": [
+        "37_shelf1_1.m37",
+        "37_shelf1_2.m37"
+      ],
+      "mounts": [
+        "shelf"
+      ],
+      "sizes_m": [
+        1.88,
+        2.11,
+        0.62
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_shelf2",
+      "title": "存料架",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_shelf2_0.m37",
+        "sha256": "4f4286791972d47ea3f50a6994092b312deab0f7e4727a55d5b46e94163986b2",
+        "bytes": 55080
+      },
+      "low_files": [
+        "37_shelf2_1.m37",
+        "37_shelf2_2.m37"
+      ],
+      "mounts": [
+        "shelf"
+      ],
+      "sizes_m": [
+        1.88,
+        2.11,
+        0.62
+      ],
+      "materials": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_sign",
+      "title": "刻铜路引",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_sign_0.m37",
+        "sha256": "3bc5ec22222c664da43604701bda1accdded28ffc254a57e7fe0eb315db4a56e",
+        "bytes": 7623
+      },
+      "low_files": [
+        "37_sign_1.m37",
+        "37_sign_2.m37"
+      ],
+      "mounts": [
+        "way"
+      ],
+      "sizes_m": [
+        1.032,
+        2.074,
+        0.632
+      ],
+      "materials": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    },
+    {
+      "id": "37_stand",
+      "title": "斜挑灯柱",
+      "use": "陈设及环境",
+      "source_family": "props",
+      "high": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_form/37_stand_0.m37",
+        "sha256": "e2196f4a5c8b250049da78a06187bc256a06c506e709a5c07982161a3bc5d56e",
+        "bytes": 5261
+      },
+      "low_files": [
+        "37_stand_1.m37",
+        "37_stand_2.m37"
+      ],
+      "mounts": [
+        "lamp"
+      ],
+      "sizes_m": [
+        1.54,
+        3.481,
+        0.70378
+      ],
+      "materials": [
+        0,
+        2,
+        4,
+        7,
+        8
+      ],
+      "instanced_in_demo": true,
+      "integrated_into_host": false
+    }
+  ],
+  "material_sets": [
+    {
+      "id": 0,
+      "title": "杉木心材",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_00_color.png",
+          "sha256": "849d5a40138182890eae0eb252bba579b72917208c6f3f406ddc3275380ac139",
+          "bytes": 299891
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_00_normal.png",
+          "sha256": "8a27e84cfc9313b86d4e54bcc36b32da27ab370a31fee81296ecb93aed9e0af5",
+          "bytes": 122414
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_00_roughness.png",
+          "sha256": "9a00e79ed66ffe3aa87f104addc7a53a74fc8d70eed569a6c1c9305cbe29557b",
+          "bytes": 183736
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 1,
+      "title": "朱漆榆",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_01_color.png",
+          "sha256": "08a295865de8d1c4a13de24dc2d3992fcd1a6b1db951ef879b4faee18d34f65f",
+          "bytes": 220721
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_01_normal.png",
+          "sha256": "2b39bd0094522a4f0bcd19c1e299b32939b3532d52253f658bf8fcbd44e3392f",
+          "bytes": 118010
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_01_roughness.png",
+          "sha256": "f227111fa58af07688ea1156a8668c79bc6544ad95929ebf0dcca56cf40a7472",
+          "bytes": 182919
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 2,
+      "title": "乌梢木",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_02_color.png",
+          "sha256": "92d4bdf82afb884d32944f6640f1274f611c6dec00a53877732ad398e3409a09",
+          "bytes": 243480
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_02_normal.png",
+          "sha256": "a592ab1069967056e3ff33c0f427a580364309b9e5db6c206b9fac7ea0cee3d9",
+          "bytes": 123274
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_02_roughness.png",
+          "sha256": "99844ae2ad2f200cd86155af6467e69ee6f211b1c90307ac2074bae8cd5259a9",
+          "bytes": 183337
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 3,
+      "title": "香楠",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_03_color.png",
+          "sha256": "191166804c6a501b8673b53dfacab4ceed4c19516a73201b547684e2ed3f87c8",
+          "bytes": 319900
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_03_normal.png",
+          "sha256": "9f80bd6e56eb3ee73b5bf83cbe2d16faea74ffce7d94a4b64315376e33878557",
+          "bytes": 124219
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_03_roughness.png",
+          "sha256": "975a2c0c63efce76fb49f8cfeb71fe0adf49b0b62a275a5e6082d9223e5ea671",
+          "bytes": 182878
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 4,
+      "title": "潮青石",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_04_color.png",
+          "sha256": "0844869048952dc8d5a29f1baa4c163e0d95c6a3263c74dbaa4b5b3c596a6870",
+          "bytes": 209336
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_04_normal.png",
+          "sha256": "13d68a5117da7fc87bcb77927b49dc9b6de4a92d09d7054e30c85cd8a984b40d",
+          "bytes": 249880
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_04_roughness.png",
+          "sha256": "98cfa52eb014ab7e19f833f46fffb9b2b60a42a1ad1d3f643719413919012744",
+          "bytes": 183302
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 5,
+      "title": "赤层岩",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_05_color.png",
+          "sha256": "d6460f6ce2a99d8066d20b5aba5738346762b0bbc366d11eda6480a48e8c2c5b",
+          "bytes": 238193
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_05_normal.png",
+          "sha256": "7f55f18aefb2930c2b5c635538b71395b2402459a407022a1d1fb54e599c3bd1",
+          "bytes": 289936
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_05_roughness.png",
+          "sha256": "51e5244ae1587c35bf591590ffdb7a641552fcdb0b5e4c7915d28c95d8b39a5f",
+          "bytes": 182913
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 6,
+      "title": "泥金灰泥",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_06_color.png",
+          "sha256": "c943dffe7532f27bac54ca344305acd356cac50d38e2a843dafd6c508697c845",
+          "bytes": 166711
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_06_normal.png",
+          "sha256": "29da9812732e97fcb3b61953b0d352aa3c85b5c7837613412b1eaa8bccefa484",
+          "bytes": 192715
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_06_roughness.png",
+          "sha256": "0336e92a6ec7d3c7db83fd9b65d40487e8f254a9a0a6b99c078e855bb7740d73",
+          "bytes": 182719
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 7,
+      "title": "青黛瓦",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_07_color.png",
+          "sha256": "38893aa56552f128838f00cb18bbda1a49b2d379d2ad012dfad28ffa5ff2ef3e",
+          "bytes": 197846
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_07_normal.png",
+          "sha256": "9ae6377c3f7d06d9e318872f5ba1abf49b35b0588ee874eea4efb2dee4c25538",
+          "bytes": 68511
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_07_roughness.png",
+          "sha256": "3ce0c7b22534ed5df6325e42e3cdf28b30f7640c7d03b992a38c81b5169a0204",
+          "bytes": 182612
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 8,
+      "title": "鎏金铜",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_08_color.png",
+          "sha256": "0b2a47648eeb6011e51d6001f79473c69c18f681f4f8d178b119aab042632ce9",
+          "bytes": 278063
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_08_normal.png",
+          "sha256": "63fd757ee4c4f1290cf269ee0c3d1db0ec1b50733d5db84bed06c738578f0b84",
+          "bytes": 108256
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_08_roughness.png",
+          "sha256": "08ded16d69f165d8941a8caf41981c2806d024fc12898298a57b7caea595e320",
+          "bytes": 183192
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 9,
+      "title": "织罗灯纱",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_09_color.png",
+          "sha256": "5e01f1c564cf2241a61382d76decbe471b756e7e81dab9b412e9239270cc78ae",
+          "bytes": 249891
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_09_normal.png",
+          "sha256": "003e8cb1309cddc54feb32197d3c46c12084b7d15d601f9513f4273daf498733",
+          "bytes": 245434
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_09_roughness.png",
+          "sha256": "d13d96ac3dccecc3c55a72302dfa67e66c0b0234a7f345c944cc89383adf71e4",
+          "bytes": 183085
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 10,
+      "title": "麦饭",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_10_color.png",
+          "sha256": "36e92dc787d7f503c9e715cebc3f5c2114ebc635ca05515925c389152d2269cb",
+          "bytes": 208287
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_10_normal.png",
+          "sha256": "90c9e3c883242a79e3ecb798e77c67d3692e3f615ff9e1985ddb27d23d67f6b1",
+          "bytes": 309930
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_10_roughness.png",
+          "sha256": "2c68e51427f5f94eafb6f16a2d7f376f120892b8c5f25c2806573502d8041546",
+          "bytes": 182413
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 11,
+      "title": "青釉",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_11_color.png",
+          "sha256": "d70de73dcc63a13fe39f5d6e812b1ddf6d1f33eabc93907de4d3449a0ebf068f",
+          "bytes": 239153
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_11_normal.png",
+          "sha256": "7a5c03a0f58bc0ac5a13263f062928af75c62d3d4f3ae2002d95f1f34d4edad8",
+          "bytes": 66106
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_11_roughness.png",
+          "sha256": "1bfb441bf7bedad3cc61e8e1948d7cc8c1670057a921c2cc2a05abbd9d1f9ea4",
+          "bytes": 182756
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 12,
+      "title": "石蕨",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_12_color.png",
+          "sha256": "82d9806742c74e71cf28e124a037b863af52f25f78905cfff97ddac8f7568443",
+          "bytes": 176398
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_12_normal.png",
+          "sha256": "64e018801bace32362d94610b19ed668c3afcea2e6a3be70a86daf73fa0cb0e1",
+          "bytes": 151097
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_12_roughness.png",
+          "sha256": "b71356937a100956a52b3b894406b0e921b1794a2ead52de449892ccb4cdd3a9",
+          "bytes": 183506
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 13,
+      "title": "潭水",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_13_color.png",
+          "sha256": "4329764e47b0bec0590ba09106c5142b1efd68beb86b1f8b84cd19f2414f5faf",
+          "bytes": 113221
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_13_normal.png",
+          "sha256": "739a0137952e26ea70e52c39d59b76b5893aa3c8d21dc04a6ebaab0da08f0215",
+          "bytes": 260180
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_13_roughness.png",
+          "sha256": "6ac3b5f010b829f31b5bbe02e785afd3cf9ed6799e64380aa414e864d6259a23",
+          "bytes": 183146
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 14,
+      "title": "墨绿绦",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_14_color.png",
+          "sha256": "491258105ae2dbb20eb9c2c7ebe48253a5d68547a378377c62ac27ed4f1df0db",
+          "bytes": 219320
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_14_normal.png",
+          "sha256": "e363b5b1dfb6a20e1a1765647bbb6f87ca2a4b9415cc0b012c393d4795b57556",
+          "bytes": 244316
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_14_roughness.png",
+          "sha256": "32b89041970751ab991058a29e38c3a82564dd813006a4faae5a4407c160e6fc",
+          "bytes": 182832
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    },
+    {
+      "id": 15,
+      "title": "烟霞绢",
+      "files": [
+        {
+          "path": "sources/masters/37_surfaces/37_15_color.png",
+          "sha256": "f9bc5e3da8a53136e8dc1697efa290dafe58eff7f4c9b0a301618863e1066716",
+          "bytes": 229136
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_15_normal.png",
+          "sha256": "2173d14373694f435b546ecda886732466cdf08b1a54dd60a1cab197048c941f",
+          "bytes": 242587
+        },
+        {
+          "path": "sources/masters/37_surfaces/37_15_roughness.png",
+          "sha256": "40a482fa3884e73bc470fad85062e8288a7448ba7802c74d73f38a89dc91691d",
+          "bytes": 183005
+        }
+      ],
+      "atlas_matches": true,
+      "verified_padding_pixels": 16,
+      "channels": "sRGB 本色，线性切线法线和粗糙度"
+    }
+  ],
+  "audio": [
+    {
+      "id": "37_chime",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_chime.pcm37",
+        "sha256": "8cd83209bb4a0e02b10d66977cb13c218029b2bd5f7ab745a72dc622a6af5b1e",
+        "bytes": 154080
+      },
+      "seconds": 3.21,
+      "loop": false
+    },
+    {
+      "id": "37_dinner",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_dinner.pcm37",
+        "sha256": "a527971ae2b5ba7b05d49f0f526563a22615ddbda1bafcc5768a74f134c24ad0",
+        "bytes": 76800
+      },
+      "seconds": 1.6,
+      "loop": false
+    },
+    {
+      "id": "37_door",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_door.pcm37",
+        "sha256": "9353a5a8cb06f60cd4ce5d02ce94ef8c5d769fb022c533aac865137dd93ccf91",
+        "bytes": 39360
+      },
+      "seconds": 0.82,
+      "loop": false
+    },
+    {
+      "id": "37_foot",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_foot.pcm37",
+        "sha256": "708aed1e0cb8f6e723e0e4a477909a553be650d402dda87b79e02a82c39d905d",
+        "bytes": 39360
+      },
+      "seconds": 0.82,
+      "loop": false
+    },
+    {
+      "id": "37_join",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_join.pcm37",
+        "sha256": "bb5f65d095c1af38338dc202f570bc48c2ccfd81e0c7bba4a211f74cd9501243",
+        "bytes": 39360
+      },
+      "seconds": 0.82,
+      "loop": false
+    },
+    {
+      "id": "37_paper",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_paper.pcm37",
+        "sha256": "671135279277b80f4ae6f42de0976959a65e5dfd9af3a55d8ff31164b5b32beb",
+        "bytes": 36288
+      },
+      "seconds": 0.756,
+      "loop": false
+    },
+    {
+      "id": "37_plum",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_plum.pcm37",
+        "sha256": "a02c5a5dea102e5b750bf3517ce076668e8ea6a7fd9a6aed72a36f5a7a78e5b7",
+        "bytes": 57168
+      },
+      "seconds": 1.191,
+      "loop": false
+    },
+    {
+      "id": "37_rain",
+      "role": "环境",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_rain.pcm37",
+        "sha256": "65f37e0ca58d80ecd51081c4ce8e4ffe37a71c4a77f71e74b013c38ab8453ab7",
+        "bytes": 720000
+      },
+      "seconds": 15.0,
+      "loop": true
+    },
+    {
+      "id": "37_slate",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_slate.pcm37",
+        "sha256": "fcab73baecc41ec72bddf0d14912642a808408793dd8fc1f6025ccc7a1c411dc",
+        "bytes": 39360
+      },
+      "seconds": 0.82,
+      "loop": false
+    },
+    {
+      "id": "37_song",
+      "role": "配乐",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_song.pcm37",
+        "sha256": "b360c98d985297db644d261ba36ed009381da8269274be948b4e818eb3081363",
+        "bytes": 1248000
+      },
+      "seconds": 26.0,
+      "loop": true
+    },
+    {
+      "id": "37_spring",
+      "role": "环境",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_spring.pcm37",
+        "sha256": "a7c54a188593363bbad33e7f43b9ce77f0a28044bcec48c0e146c5487e3a47f2",
+        "bytes": 720000
+      },
+      "seconds": 15.0,
+      "loop": true
+    },
+    {
+      "id": "37_stamp",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_stamp.pcm37",
+        "sha256": "9d9d24daff03d1f2d1def16236950a5295a8d75437c4b0519d4ba39d63f87517",
+        "bytes": 30912
+      },
+      "seconds": 0.644,
+      "loop": false
+    },
+    {
+      "id": "37_stop",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_stop.pcm37",
+        "sha256": "8fc726e8c38e88c32a234fc3bf7d5e7783b4fd1822ab9aba998df94ea4a77aa4",
+        "bytes": 76800
+      },
+      "seconds": 1.6,
+      "loop": false
+    },
+    {
+      "id": "37_tea",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_tea.pcm37",
+        "sha256": "0ce3724be8420a32df7b8f03551e450c530d4598bd9a6b83a6fccf85222f835c",
+        "bytes": 68640
+      },
+      "seconds": 1.43,
+      "loop": false
+    },
+    {
+      "id": "37_thread",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_thread.pcm37",
+        "sha256": "2555c31e675c95e31ebd75d2c74ae6013c2279cb68e9d14eaadad12334dae20b",
+        "bytes": 60048
+      },
+      "seconds": 1.251,
+      "loop": false
+    },
+    {
+      "id": "37_turn",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_turn.pcm37",
+        "sha256": "8f5924da3f80315884422d4f874c010365a00301f9bbf16f9eb6a358f368dee2",
+        "bytes": 39360
+      },
+      "seconds": 0.82,
+      "loop": false
+    },
+    {
+      "id": "37_wood",
+      "role": "动作",
+      "file": {
+        "path": "project/districts/glass_deep/37_carvedbeam/37_sound/37_wood.pcm37",
+        "sha256": "bb393e7c7b36ea97ba5aa9772f5c39dfe9217bfb53b842d2d958dae37d4a7041",
+        "bytes": 39360
+      },
+      "seconds": 0.82,
+      "loop": false
+    }
+  ]
+}
