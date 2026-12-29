@@ -1,0 +1,59 @@
+﻿{
+    "version":  1,
+    "tile_id":  "x064_z025",
+    "has_ground":  true,
+    "origin_xz_m":  [
+                        0,
+                        -9984
+                    ],
+    "edges":  {
+                  "N":  {
+                            "edge_id":  "H064_025",
+                            "order":  257,
+                            "material_sha256":  "300eac7f23d9777412b1a2430da86e26de7b138178192fa739df806aa9284a1a",
+                            "normal_sha256":  "7c962f929d3bff82d65a39e54e4d4f4a200601edc23e4c739c837e83e0efacc8",
+                            "roads":  [
+
+                                      ],
+                            "waterways":  [
+
+                                          ]
+                        },
+                  "E":  {
+                            "edge_id":  "V065_025",
+                            "order":  257,
+                            "material_sha256":  "3e3d8e219f269a23ea0ce3c497291dec56be306ae60eab217af210d83647ee60",
+                            "normal_sha256":  "e431be0bcfcfb286cf5ef3ca435e88f8e4537187f4dd614f96e085f34fe7dbd4",
+                            "roads":  [
+
+                                      ],
+                            "waterways":  [
+
+                                          ]
+                        },
+                  "S":  {
+                            "edge_id":  "H064_026",
+                            "order":  257,
+                            "material_sha256":  "ff8d78838968724c08ad5f8384dfe87564ebe179e6ae269f200699c612a37009",
+                            "normal_sha256":  "cc253e5482d554b6ea8453ea91ee3b05f3c964e93162139745c60fec2224b76b",
+                            "roads":  [
+
+                                      ],
+                            "waterways":  [
+
+                                          ]
+                        },
+                  "W":  {
+                            "edge_id":  "V064_025",
+                            "order":  257,
+                            "material_sha256":  "a6dd5a13d782c0c21065bf420a16da4c9bb02ae145d00b3c87071141b7f59017",
+                            "normal_sha256":  "a474ac31f30be06d32d7b8db3c711cd53f53dacfd5be7bfc8f0c71c2935eaf29",
+                            "roads":  [
+
+                                      ],
+                            "waterways":  [
+
+                                          ]
+                        }
+              }
+}

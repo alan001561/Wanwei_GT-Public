@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://demo/demo.gd" id="1_demo"]
+[ext_resource type="PackedScene" path="res://districts/glass_tide/modules/05_celadon/module.tscn" id="2_module"]
+[ext_resource type="Script" path="res://demo/player_controller.gd" id="3_player"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
+radius = 0.45
+height = 1.8
+
+[node name="CeladonDemo" type="Node3D"]
+script = ExtResource("1_demo")
+
+[node name="CeladonModule" parent="." instance=ExtResource("2_module")]
+
+[node name="Player" type="CharacterBody3D" parent="."]
+position = Vector3(-10184, 6.8, 40)
+script = ExtResource("3_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
+position = Vector3(0, 0.9, 0)
+shape = SubResource("CapsuleShape_player")
+
+[node name="Body" type="MeshInstance3D" parent="Player"]
+position = Vector3(0, 0.95, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Player"]
+position = Vector3(0, 8.5, 14)
+rotation_degrees = Vector3(-22, 0, 0)
+current = true
+fov = 55.0

@@ -1,0 +1,31 @@
+﻿{
+    "version":  1,
+    "contract":  "GT-1.1",
+    "tiles":  [
+                  {
+                      "tile_id":  "x023_z063",
+                      "ix":  23,
+                      "iz":  63,
+                      "content":  "ground"
+                  },
+                  {
+                      "tile_id":  "x024_z063",
+                      "ix":  24,
+                      "iz":  63,
+                      "content":  "ground"
+                  },
+                  {
+                      "tile_id":  "x023_z064",
+                      "ix":  23,
+                      "iz":  64,
+                      "content":  "ground"
+                  },
+                  {
+                      "tile_id":  "x024_z064",
+                      "ix":  24,
+                      "iz":  64,
+                      "content":  "ground"
+                  }
+              ],
+    "ocean_policy":  "unmade ocean remains indexed only and has no fabricated height file"
+}

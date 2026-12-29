@@ -1,0 +1,12 @@
+﻿{
+    "version":  1,
+    "tile_size_m":  256,
+    "actual_tiles":  [
+                         "x104_z022",
+                         "x105_z022",
+                         "x104_z023",
+                         "x105_z023"
+                     ],
+    "ocean_reserved":  true,
+    "unmade_tiles":  "pure ocean is indexed by the host and has no terrain file"
+}

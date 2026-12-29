@@ -1,0 +1,62 @@
+{
+  "contract": "wanwei_gt.kiln_module.v1",
+  "owner": "08_kiln",
+  "coordinate_system": {
+    "root": "island_local_origin",
+    "unit_m": 1,
+    "up": "Y",
+    "east": "+X",
+    "north": "-Z",
+    "sea_level_y": 0
+  },
+  "tiles": [
+    {"ix": 104, "iz": 22, "origin_xz_m": [10240, -10752]},
+    {"ix": 105, "iz": 22, "origin_xz_m": [10496, -10752]},
+    {"ix": 104, "iz": 23, "origin_xz_m": [10240, -10496]},
+    {"ix": 105, "iz": 23, "origin_xz_m": [10496, -10496]}
+  ],
+  "gates": [
+    {"id": "gt_gate_NE", "position": [4096, 0, -9600], "width_m": 128, "water_y": 0},
+    {"id": "gt_gate_EN", "position": [10496, 0, -4096], "width_m": 128, "water_y": 0}
+  ],
+  "routes": [
+    {
+      "id": "08_kiln_safe_route",
+      "kind": "safe",
+      "sequence": ["08_kiln_guesthouse_start", "08_kiln_steam_band", "08_kiln_rest_cooling", "08_kiln_cooling_exit"],
+      "fallback": "reverse_to_cooling_exit"
+    },
+    {
+      "id": "08_kiln_challenge_route",
+      "kind": "challenge",
+      "sequence": ["08_kiln_cooling_exit", "08_kiln_kiln_house_a", "08_kiln_rest_kiln", "08_kiln_lookout"],
+      "fallback": "reverse_to_rest_kiln"
+    }
+  ],
+  "hazards": [
+    {
+      "id": "08_kiln_hazard_steam_forewarning",
+      "stage": "approach",
+      "trigger": "enter_steam_forewarning_band",
+      "warning_seconds": 2.5,
+      "avoid_gap_m": 12,
+      "cover": "08_kiln_cover_slab_01",
+      "recovery": "08_kiln_rest_cooling"
+    },
+    {
+      "id": "08_kiln_hazard_kiln_fireline",
+      "stage": "challenge",
+      "trigger": "cross_kiln_fireline",
+      "warning_seconds": 1.7,
+      "avoid_gap_m": 8,
+      "cover": "08_kiln_cover_slab_02",
+      "recovery": "08_kiln_rest_kiln"
+    }
+  ],
+  "counts": {
+    "actual_land_tiles": 4,
+    "tested_water_gates": 2,
+    "reserved_ocean_tiles": "all other island tiles",
+    "characters_added": 0
+  }
+}

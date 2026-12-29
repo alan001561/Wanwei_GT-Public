@@ -1,0 +1,42 @@
+[
+ {
+  "path": "README.md",
+  "sha256": "7741b968f20c3bfea149c25763ae7249bae5a85605f5ee54036cf91d64c848a3",
+  "bytes": 2844
+ },
+ {
+  "path": "jobs/18_snowcell/sources/author/s18_delivery_check.py",
+  "sha256": "d2bbc4315182078a1e9d59070c91332303b5214234ee7dc670ca797f223ca951",
+  "bytes": 8908
+ },
+ {
+  "path": "jobs/24_fanwood/sources/24_delivery.ps1",
+  "sha256": "5650793b1f563b043ae81b02599e9f283eb763f308dab4540a8cc011ce40ffe6",
+  "bytes": 15326
+ },
+ {
+  "path": "jobs/44_mirrorcourt/licenses/44_rights.md",
+  "sha256": "587903aeacb0c19d8bf46c3da374189e307de333ebe1497751ca0a280cfbf73e",
+  "bytes": 4232
+ },
+ {
+  "path": "jobs/44_mirrorcourt/sources/44_manual.md",
+  "sha256": "112641a01ee5016e7dd35a2ac613398fd8d2cb0ee3c07d06f9a78f809c8cfb08",
+  "bytes": 10966
+ },
+ {
+  "path": "jobs/44_mirrorcourt/sources/tools/44_accept.mjs",
+  "sha256": "6e8fb829b4653d3f1e764cb14ddf767567c7bb0e6277e9ce6a4180b83378a87b",
+  "bytes": 7302
+ },
+ {
+  "path": "jobs/44_mirrorcourt/sources/tools/44_volumes.mjs",
+  "sha256": "2c2e24ef59244c029ca9ff1cae03f730c79afdab7074b0209a15598ded67b478",
+  "bytes": 9484
+ },
+ {
+  "path": "verify_studio.py",
+  "sha256": "e274163abfb5a542f334558a6b6ee590c3a63e8bcc72aa1d899ec30f99b57778",
+  "bytes": 4418
+ }
+]

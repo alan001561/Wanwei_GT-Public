@@ -1,0 +1,14 @@
+[
+  {"id": "05_celadon_citrus_01", "kind": "citrus_harvest", "position": [-10174.0, 5.4, -6.0]},
+  {"id": "05_celadon_citrus_02", "kind": "citrus_harvest", "position": [-10138.0, 6.2, 18.0]},
+  {"id": "05_celadon_citrus_03", "kind": "citrus_harvest", "position": [-10105.0, 5.5, 52.0]},
+  {"id": "05_celadon_shell_01", "kind": "shell_pickup", "position": [-10206.0, 1.1, -128.0]},
+  {"id": "05_celadon_shell_02", "kind": "shell_pickup", "position": [-10174.0, 1.0, -148.0]},
+  {"id": "05_celadon_water_01", "kind": "fresh_water", "position": [-10074.0, 2.8, -22.0]},
+  {"id": "05_celadon_shelter_01", "kind": "rain_shelter", "position": [-10128.0, 3.2, 92.0]},
+  {"id": "05_celadon_campfire_01", "kind": "temporary_campfire", "position": [-10096.0, 2.5, 78.0]},
+  {"id": "05_celadon_boat_deck_01", "kind": "boat_deck", "position": [-10186.0, 1.8, -206.0]},
+  {"id": "05_celadon_high_watch_01", "kind": "high_watch", "position": [-10054.0, 9.1, 178.0]},
+  {"id": "05_celadon_return_01", "kind": "return_beacon", "position": [-10186.0, 0.8, -178.0]},
+  {"id": "05_celadon_return_02", "kind": "return_beacon", "position": [-10068.0, 0.8, -152.0]}
+]

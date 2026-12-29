@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "module": "11_lagoon",
+  "routes": [
+    {
+      "id": "11_lagoon_route_home_loop",
+      "kind": "settlement",
+      "points": [[-422.0, 1.7, 9954.0], [-500.0, 3.0, 10010.0], [-476.0, 8.2, 10035.0], [-510.0, 5.8, 10072.0], [-482.0, 5.5, 10093.0], [-410.0, 2.2, 9952.0]],
+      "width_m": 3.6,
+      "tide_risk": "低",
+      "surface": "木栈桥与浮台",
+      "boat_clearance_m": 2.3,
+      "boat_probe_points": [[-425.0, 9980.0], [-410.0, 9952.0]]
+    },
+    {
+      "id": "11_lagoon_route_root_tide",
+      "kind": "adventure",
+      "points": [[-395.0, 1.5, 10080.0], [-330.0, 1.7, 10038.0], [-300.0, 0.5, 10110.0], [-216.0, 2.3, 10162.0]],
+      "width_m": 2.4,
+      "tide_risk": "中",
+      "surface": "根林潮沟边缘",
+      "boat_clearance_m": 1.6,
+      "boat_probe_points": [[-395.0, 10080.0], [-300.0, 10110.0]]
+    },
+    {
+      "id": "11_lagoon_route_root_return",
+      "kind": "return",
+      "points": [[-340.0, 1.5, 10110.0], [-420.0, 2.0, 10070.0], [-500.0, 3.0, 10010.0]],
+      "width_m": 2.8,
+      "tide_risk": "低",
+      "surface": "根桥与村桥",
+      "boat_clearance_m": 1.8,
+      "boat_probe_points": [[-340.0, 10110.0], [-420.0, 10070.0]]
+    }
+  ]
+}
+
