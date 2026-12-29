@@ -1,0 +1,2517 @@
+{
+  "owner": "42_inkreef",
+  "contract": "GT-D1.1-N",
+  "author": "42_inkreef 本组原创制作",
+  "license": "licenses/42_rights.md",
+  "project_use": "本项目内编辑、组装、离线移交，随原委托约定。未授予公共素材库许可。",
+  "count_by_unique_source": {
+    "models": 35,
+    "core": 24,
+    "maps": 22,
+    "audio": 16,
+    "external_copied": 0,
+    "confirmed_in_host": 0
+  },
+  "engine": {
+    "instantiated_model_keys": [
+      "arch",
+      "basket",
+      "bowl",
+      "canopy",
+      "drying",
+      "fan0",
+      "fan1",
+      "fan2",
+      "fan3",
+      "fan4",
+      "fan5",
+      "fan6",
+      "fan7",
+      "kelp",
+      "lamp",
+      "shell0",
+      "shell1",
+      "shell2",
+      "shell3",
+      "shell4",
+      "shell5",
+      "shell6",
+      "shell7",
+      "stone0",
+      "stone1",
+      "stone2",
+      "stone3",
+      "stone4",
+      "stone5",
+      "stone6",
+      "stone7",
+      "stove",
+      "table",
+      "urn",
+      "bell"
+    ],
+    "instantiated_mesh_variants": 70,
+    "deployed_textures": 22,
+    "pcm_decoded": 16,
+    "local_life_audio_ids": [
+      "chime",
+      "cook",
+      "craft",
+      "dry",
+      "kettle",
+      "leaf",
+      "need",
+      "page",
+      "rain",
+      "ribbon",
+      "served",
+      "shell",
+      "shore",
+      "wet",
+      "window"
+    ],
+    "visual_device_tested": false
+  },
+  "editable": {
+    "path": "sources/atelier/42_editable.blend",
+    "sha256": "33b28a37e75c18741418096a21886f51bcc4bacae70d80151c914e2b22ce33c7",
+    "validation": "结构回读，待 Blender 再打开"
+  },
+  "models": [
+    {
+      "id": "shell0",
+      "title": "绯纹栉扇",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell0_H.bin",
+        "bytes": 215384,
+        "sha256": "b3d4ee5b22db07aa35f84bb01eff41d77675a99dad8fec48af93e0f696773c42",
+        "triangles": 6076,
+        "size_m": [
+          0.31764,
+          0.07684,
+          0.29871
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.08080000000000001,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell0_L.bin",
+        "bytes": 48532,
+        "sha256": "3fd3836c4e43212fdf6d7dca11036e90e8ef3c36bd05c2f46725f60b2118d3c5",
+        "triangles": 1276,
+        "size_m": [
+          0.31764,
+          0.07911,
+          0.29437
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.08080000000000001,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "shell1",
+      "title": "靛青长蚝",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell1_H.bin",
+        "bytes": 91296,
+        "sha256": "4ba6304556c4e478f2151b801f412e3962ea1d826391a04cd75652d3bc2fbfd7",
+        "triangles": 2548,
+        "size_m": [
+          0.21531,
+          0.0811,
+          0.37755
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.08560000000000001,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell1_L.bin",
+        "bytes": 21328,
+        "sha256": "ef5d1a2c9c63d5090fa31c35fa29550f2598e7d8aa2cc1a3768e162a066859e1",
+        "triangles": 560,
+        "size_m": [
+          0.21531,
+          0.08412,
+          0.37391
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.08560000000000001,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "shell2",
+      "title": "月斑珠贝",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell2_H.bin",
+        "bytes": 312328,
+        "sha256": "e962da25b50ac2f0a788fad0dafff9fcb4843b4aa30f5efa0aae4d4ce970d162",
+        "triangles": 8816,
+        "size_m": [
+          0.36702,
+          0.128,
+          0.26678
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.13360000000000002,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell2_L.bin",
+        "bytes": 68332,
+        "sha256": "cd7a498514f4db2b498a3af8d28f4e53a9b4de8a7682079644db57380cf9efc4",
+        "triangles": 1804,
+        "size_m": [
+          0.36702,
+          0.1311,
+          0.26331
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.13360000000000002,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "shell3",
+      "title": "青棱花蛤",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell3_H.bin",
+        "bytes": 138416,
+        "sha256": "5b28c77fe772ce0a7ceb3f9f377d272bc1f5b4dab0ba33d0eaf23ce848c8eab5",
+        "triangles": 3908,
+        "size_m": [
+          0.2745,
+          0.09942,
+          0.27888
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.1048,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell3_L.bin",
+        "bytes": 28300,
+        "sha256": "82845fe614f520a7f512af1d559c9f13a173326a67ef90eaa1d479aec383f12e",
+        "triangles": 756,
+        "size_m": [
+          0.2745,
+          0.10257,
+          0.27454
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.1048,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "shell4",
+      "title": "乳纹盘螺",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell4_H.bin",
+        "bytes": 204696,
+        "sha256": "13033080997a333fcdcd9e382a54eb1e572bcbc75171fb1674350627c7fbcb04",
+        "triangles": 5772,
+        "size_m": [
+          0.26778,
+          0.25834,
+          0.17602
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.2665105270941979,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell4_L.bin",
+        "bytes": 45144,
+        "sha256": "707e21ad5cb1fbfbf0038ae1b48d9b46b7b8ee207eced205bc33da08997a440c",
+        "triangles": 1210,
+        "size_m": [
+          0.26865,
+          0.24809,
+          0.17105
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.25999220184860744,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "shell5",
+      "title": "霞锥长螺",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell5_H.bin",
+        "bytes": 424104,
+        "sha256": "cf863875e9ef5016a27d581d828c740a5fa6c68628281e74e973c49b0b1ae6d0",
+        "triangles": 12110,
+        "size_m": [
+          0.36352,
+          0.21151,
+          0.2164
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.21338930308818815,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell5_L.bin",
+        "bytes": 92552,
+        "sha256": "735c41422e8f062b48a5064bf44d3ef62ee70c0b55dc8f1d6563f537d277a280",
+        "triangles": 2550,
+        "size_m": [
+          0.35919,
+          0.20734,
+          0.21072
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.2109979125857353,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "shell6",
+      "title": "鹿角骨螺",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell6_H.bin",
+        "bytes": 280224,
+        "sha256": "4d4915e96aac11f5fc06ecee9153db2c5b1c46d974fe227404ce99ba24c7a313",
+        "triangles": 7644,
+        "size_m": [
+          0.34688,
+          0.23218,
+          0.36419
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.21957949131727217,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell6_L.bin",
+        "bytes": 70972,
+        "sha256": "9c58e68286cb43de958afca6def50548a46c485988a4e4dcb0824517f7f4a064",
+        "triangles": 1760,
+        "size_m": [
+          0.34525,
+          0.22558,
+          0.36419
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.2156218472123146,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "shell7",
+      "title": "红冠风螺",
+      "purpose": "拾贝",
+      "family": "shell",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_shell7_H.bin",
+        "bytes": 288156,
+        "sha256": "09bd8e77e1566aa710a644ea2ff6875f471be0501a3bc65a7cb0004c3b8a85f1",
+        "triangles": 8052,
+        "size_m": [
+          0.27238,
+          0.24673,
+          0.32558
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.183385055065155,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_shell7_L.bin",
+        "bytes": 66324,
+        "sha256": "cdf8ea79056b004dab2e9ae5fd06249456cce8623dd7d1bc1dab030dca7315a7",
+        "triangles": 1732,
+        "size_m": [
+          0.27122,
+          0.24294,
+          0.32551
+        ],
+        "materials": [
+          "nacre"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.17970062375068663,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone0",
+      "title": "附藤壶石",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone0_H.bin",
+        "bytes": 42272,
+        "sha256": "5cd472120d64e8aad1111ecbac5f5598bddaea5a298520abde7944f5837434ee",
+        "triangles": 1000,
+        "size_m": [
+          1.49264,
+          0.51754,
+          1.1302
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.5175376084289143,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone0_L.bin",
+        "bytes": 10880,
+        "sha256": "f833e15f31882fb73802da38dd4154979cfbaae488c03769da57c94ad073acaa",
+        "triangles": 232,
+        "size_m": [
+          1.41004,
+          0.51329,
+          1.00436
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.513289269996994,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone1",
+      "title": "盐晶柱",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone1_H.bin",
+        "bytes": 82628,
+        "sha256": "f8e22cd09a8024a3cffef7f7883133c3377f414ca6be316c80df9a5a3e347c75",
+        "triangles": 2020,
+        "size_m": [
+          1.00618,
+          1.63711,
+          0.97174
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.391729713988341,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone1_L.bin",
+        "bytes": 22376,
+        "sha256": "9527fb6fa6f3b814f75fbaa7fa2f60a415e95a05713bc10b1f8a5df4d6f62811",
+        "triangles": 442,
+        "size_m": [
+          0.98735,
+          1.63662,
+          0.9643
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.3912358232188256,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone2",
+      "title": "潮穿环石",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone2_H.bin",
+        "bytes": 74368,
+        "sha256": "aae0cb75f6561eaf3f47c2e0891ba58526953edaf3dedfdbf8af1cbdb29a4fc1",
+        "triangles": 1944,
+        "size_m": [
+          1.7851,
+          1.46203,
+          0.5767
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.0298457300916477,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone2_L.bin",
+        "bytes": 19560,
+        "sha256": "665eeed3a28268b16f91d0fb7ae3023fc9d29735cb27a325442b734c80d11ee8",
+        "triangles": 486,
+        "size_m": [
+          1.78108,
+          1.44387,
+          0.5767
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.0350205271090362,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone3",
+      "title": "千层页岩",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone3_H.bin",
+        "bytes": 90960,
+        "sha256": "5f823bb297a414eb121cf22ada99d944bf0a23c17714d67cfc72ba2c7d18e158",
+        "triangles": 2300,
+        "size_m": [
+          1.84314,
+          0.61848,
+          1.26606
+        ],
+        "materials": [
+          "rock"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.5652159638561053,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone3_L.bin",
+        "bytes": 21120,
+        "sha256": "2e85ffd6e2e422f591a1d0fd0242d97db246f32ddbf756b69933f1ab61c04f11",
+        "triangles": 440,
+        "size_m": [
+          1.7776,
+          0.60836,
+          1.15509
+        ],
+        "materials": [
+          "rock"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.5568239409517162,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone4",
+      "title": "青锥伴礁",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone4_H.bin",
+        "bytes": 64436,
+        "sha256": "5c1188c79f8a3e519287fb923797647f1d2c1551669ff5087f2312945b4ff63b",
+        "triangles": 1560,
+        "size_m": [
+          1.27623,
+          1.26357,
+          0.7408
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.0180494249528864,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone4_L.bin",
+        "bytes": 18152,
+        "sha256": "9be79c65b66536dd0a884752b8e421115ffe258945e0327c35c25248deea336d",
+        "triangles": 354,
+        "size_m": [
+          1.26817,
+          1.26166,
+          0.70725
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.016136959264651,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone5",
+      "title": "磨潮卵",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone5_H.bin",
+        "bytes": 42272,
+        "sha256": "04042c28590e361fa1e3c717fa9308ef655c45f2b0e2380a8ed166540ca0c180",
+        "triangles": 1000,
+        "size_m": [
+          1.11217,
+          0.56854,
+          0.82393
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.5685421301527112,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone5_L.bin",
+        "bytes": 10880,
+        "sha256": "306cb2a63baadce973d4eaaa351c429eff10dfc3801991648d06423eed36acac",
+        "triangles": 232,
+        "size_m": [
+          1.11559,
+          0.56844,
+          0.72765
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.5684383030145834,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone6",
+      "title": "花窗蚀眼",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone6_H.bin",
+        "bytes": 110752,
+        "sha256": "165e1877e6d2dcb19886b6bff317cbb2f48b2e592deb0376e9ea8b33c7770eb0",
+        "triangles": 2864,
+        "size_m": [
+          1.7851,
+          1.71887,
+          1.16845
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.3827916015942345,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone6_L.bin",
+        "bytes": 28008,
+        "sha256": "15884accd25bb2554f674086c5c2c50efc3cf2e5930f9448a489c6060ecb1fc7",
+        "triangles": 662,
+        "size_m": [
+          1.78108,
+          1.69753,
+          1.03436
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            1.3888754845741373,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stone7",
+      "title": "云母阶",
+      "purpose": "蚀礁",
+      "family": "stone",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_stone7_H.bin",
+        "bytes": 64436,
+        "sha256": "1e41c251e0be2d1e07448168b8be15274efe13f31a658e55c90ee7438fdd3aaf",
+        "triangles": 1560,
+        "size_m": [
+          1.28751,
+          0.67188,
+          1.14023
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.5174767479366378,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stone7_L.bin",
+        "bytes": 18152,
+        "sha256": "8a54802a1612674e8ce82f1f21790b4d69e02505bbd5da96da13babceb63ce83",
+        "triangles": 354,
+        "size_m": [
+          1.20023,
+          0.665,
+          1.11903
+        ],
+        "materials": [
+          "rock",
+          "nacre"
+        ],
+        "sockets": {
+          "survey": [
+            0,
+            0.5108743868452069,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan0",
+      "title": "靛蓝羽扇",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan0_H.bin",
+        "bytes": 228860,
+        "sha256": "db52b53ad4510ab527afb3380e0665c6dbeabd0bd1c406cd95d71e9b47668797",
+        "triangles": 4658,
+        "size_m": [
+          1.80201,
+          1.79509,
+          0.3972
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.1606,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan0_L.bin",
+        "bytes": 42592,
+        "sha256": "52c83eb079b222e6aab4415b3d714edfedc8a457c0e4484a6da4764449d34eb6",
+        "triangles": 792,
+        "size_m": [
+          1.64032,
+          1.63823,
+          0.34148
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.1606,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan1",
+      "title": "银穗指礁",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan1_H.bin",
+        "bytes": 126068,
+        "sha256": "da876b026b6ea41f5f81b833b53965cdb2cd2881a7fef45eb7a40cb7c97fb1ca",
+        "triangles": 2780,
+        "size_m": [
+          0.84251,
+          1.72962,
+          0.72797
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.3492,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan1_L.bin",
+        "bytes": 35680,
+        "sha256": "a393cdebecaa007fc6a2f0fa4e5abaac63ef67b4bf3277291a95709c31eac505",
+        "triangles": 766,
+        "size_m": [
+          0.84005,
+          1.72981,
+          0.72672
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.3492,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan2",
+      "title": "孔雀裙扇",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan2_H.bin",
+        "bytes": 126804,
+        "sha256": "3b07359997c1779f97dac2c2a338217840c07296d4cbf079d88fc6a64849dbbe",
+        "triangles": 3340,
+        "size_m": [
+          2.30821,
+          1.2062,
+          2.3318
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            0.8899999999999999,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan2_L.bin",
+        "bytes": 43900,
+        "sha256": "80fafd3cb3ebfdecebd50f5c68951c5706be8e576b50fcc8f8c53e73cc843599",
+        "triangles": 1044,
+        "size_m": [
+          2.3069,
+          1.20355,
+          2.33218
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            0.8899999999999999,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan3",
+      "title": "深蓝柳扇",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan3_H.bin",
+        "bytes": 127916,
+        "sha256": "09aaba595f79237a827347eef231edac809b013e26b53e3aee39c4b15d6c715f",
+        "triangles": 2626,
+        "size_m": [
+          1.21889,
+          1.99474,
+          0.3599
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.4229999999999998,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan3_L.bin",
+        "bytes": 19104,
+        "sha256": "efe6f49133810f5bdede166bb6c70147af70410f761f5ca408e5e33773c94e34",
+        "triangles": 360,
+        "size_m": [
+          1.0989,
+          1.87539,
+          0.31177
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.4229999999999998,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan4",
+      "title": "蜜梢脉扇",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan4_H.bin",
+        "bytes": 187676,
+        "sha256": "cb188a80d4e45b0912ad69b6f57940c6cbbfde62a43fa00867dcfe2c62e8eaeb",
+        "triangles": 3822,
+        "size_m": [
+          1.9706,
+          1.61746,
+          0.42239
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.0457999999999998,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan4_L.bin",
+        "bytes": 34880,
+        "sha256": "f3e7ead3aaecaae348709168e71f1a55e34ea2b0429c4435b5211a66e3a485bd",
+        "triangles": 648,
+        "size_m": [
+          1.79765,
+          1.46336,
+          0.38033
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.0457999999999998,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan5",
+      "title": "浪褶海耳",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan5_H.bin",
+        "bytes": 175348,
+        "sha256": "513c68523b60f0e42386b994b25048a70bcc1ad9849c8a0c8c21dfacf7d4c8a5",
+        "triangles": 4628,
+        "size_m": [
+          1.37826,
+          1.71767,
+          1.36869
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.3,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan5_L.bin",
+        "bytes": 60852,
+        "sha256": "c0c280fe3d1237ba41870369505b328e375199887f467464182ca84928c24844",
+        "triangles": 1452,
+        "size_m": [
+          1.37482,
+          1.71767,
+          1.36336
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.3,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan6",
+      "title": "胭脂管礁",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan6_H.bin",
+        "bytes": 177764,
+        "sha256": "f5a78f0618c9c59735ca0bf1e529d79f35568beb749bb0f17a3227d8beee0d4f",
+        "triangles": 3920,
+        "size_m": [
+          1.9143,
+          1.20381,
+          1.52372
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            0.9063999999999999,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan6_L.bin",
+        "bytes": 50320,
+        "sha256": "948a80ce20344149f375d46a89b833fce125993e7b1b0fc0ef9df35033d40447",
+        "triangles": 1084,
+        "size_m": [
+          1.90959,
+          1.20349,
+          1.52132
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            0.9063999999999999,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "fan7",
+      "title": "冰灯网扇",
+      "purpose": "水生",
+      "family": "fan",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_fan7_H.bin",
+        "bytes": 270044,
+        "sha256": "c89d4ed7237db0117fbe3147fe7ba352e8cdd52d49e9958d8f19b1eebc70de3c",
+        "triangles": 5494,
+        "size_m": [
+          1.74877,
+          2.05574,
+          0.43196
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.3656000000000001,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_fan7_L.bin",
+        "bytes": 50304,
+        "sha256": "37e707df1e41c867f3c96e3c88a7a565665de1173328b95cdf3e8dd0b691b107",
+        "triangles": 936,
+        "size_m": [
+          1.59065,
+          1.89961,
+          0.38418
+        ],
+        "materials": [
+          "rock",
+          "reef"
+        ],
+        "sockets": {
+          "root": [
+            0,
+            0.07,
+            0
+          ],
+          "current": [
+            0,
+            1.3656000000000001,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "kelp",
+      "title": "裙叶海莴苣",
+      "purpose": "采藻",
+      "family": "kelp",
+      "source": "sources/atelier/42_littoral.py",
+      "high": {
+        "entry": "42_kelp_H.bin",
+        "bytes": 55236,
+        "sha256": "29d2d7b93289570c3b0040f71ebcb265fc8f8298d64862775c1b96718629d836",
+        "triangles": 1336,
+        "size_m": [
+          0.81054,
+          1.08106,
+          0.65196
+        ],
+        "materials": [
+          "rock",
+          "leaf"
+        ],
+        "sockets": {
+          "cut": [
+            0,
+            0.29,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_kelp_L.bin",
+        "bytes": 12300,
+        "sha256": "47539d537a7361b64eb608c15f82d813dee52374d6dfb48f11c2041844cb6f4c",
+        "triangles": 244,
+        "size_m": [
+          0.77938,
+          1.06986,
+          0.5233
+        ],
+        "materials": [
+          "rock",
+          "leaf"
+        ],
+        "sockets": {
+          "cut": [
+            0,
+            0.29,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stove",
+      "title": "双耳潮釜",
+      "purpose": "烹煮",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_stove_H.bin",
+        "bytes": 294672,
+        "sha256": "a157b0ce3d5446a01cd9dbcfaebbefc3f986c96b5d1fb60fd56ba82e7462a357",
+        "triangles": 7308,
+        "size_m": [
+          1.38,
+          1.41927,
+          1.43474
+        ],
+        "materials": [
+          "slate",
+          "rock",
+          "wood",
+          "paper",
+          "brass",
+          "glaze",
+          "rice",
+          "leaf"
+        ],
+        "sockets": {
+          "steam": [
+            0,
+            1.076,
+            0
+          ],
+          "serve": [
+            0,
+            1.15,
+            0.48
+          ],
+          "fire": [
+            0,
+            0.41,
+            0.67
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_stove_L.bin",
+        "bytes": 116972,
+        "sha256": "97b4f2cf4e7f58945839613e0ed199acc59c653c2120266c705e642e93a16c23",
+        "triangles": 2616,
+        "size_m": [
+          1.377,
+          1.41835,
+          1.43519
+        ],
+        "materials": [
+          "slate",
+          "rock",
+          "wood",
+          "paper",
+          "brass",
+          "glaze",
+          "rice",
+          "leaf"
+        ],
+        "sockets": {
+          "steam": [
+            0,
+            1.076,
+            0
+          ],
+          "serve": [
+            0,
+            1.15,
+            0.48
+          ],
+          "fire": [
+            0,
+            0.41,
+            0.67
+          ]
+        }
+      }
+    },
+    {
+      "id": "bowl",
+      "title": "青釉鲜粥",
+      "purpose": "携回",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_bowl_H.bin",
+        "bytes": 104076,
+        "sha256": "99839a27216894d7d9e4638c2f09da444541fc1f5e4aa9e876e977be308a702a",
+        "triangles": 2458,
+        "size_m": [
+          0.44145,
+          0.23447,
+          0.372
+        ],
+        "materials": [
+          "glaze",
+          "brass",
+          "rice",
+          "nacre",
+          "leaf",
+          "wood"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.095,
+            0.02
+          ],
+          "steam": [
+            0,
+            0.164,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_bowl_L.bin",
+        "bytes": 31988,
+        "sha256": "b85ec6379c29ce805369fde28d703d0f9915d7bd653c44cfb5c72a922b5a0a8b",
+        "triangles": 704,
+        "size_m": [
+          0.44145,
+          0.23515,
+          0.36635
+        ],
+        "materials": [
+          "glaze",
+          "brass",
+          "rice",
+          "nacre",
+          "leaf",
+          "wood"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.095,
+            0.02
+          ],
+          "steam": [
+            0,
+            0.164,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "lamp",
+      "title": "六曲潮灯",
+      "purpose": "引导",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_lamp_H.bin",
+        "bytes": 112912,
+        "sha256": "577dec0f6e6fb483273d7b4b2fcc9bc971b1ac9fb7478082e2f52ffa2de86500",
+        "triangles": 2780,
+        "size_m": [
+          0.68,
+          1.594,
+          0.68
+        ],
+        "materials": [
+          "slate",
+          "brass",
+          "paper",
+          "glaze"
+        ],
+        "sockets": {
+          "wick": [
+            0,
+            1.046,
+            0
+          ],
+          "ground": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_lamp_L.bin",
+        "bytes": 44072,
+        "sha256": "9f8092a0c0fb142d6217d6a65e5fdb6be1b033286724b3778ece0bc9e332a147",
+        "triangles": 974,
+        "size_m": [
+          0.68,
+          1.594,
+          0.66295
+        ],
+        "materials": [
+          "slate",
+          "brass",
+          "paper",
+          "glaze"
+        ],
+        "sockets": {
+          "wick": [
+            0,
+            1.046,
+            0
+          ],
+          "ground": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "table",
+      "title": "双箍共食案",
+      "purpose": "共食",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_table_H.bin",
+        "bytes": 80952,
+        "sha256": "6cf82f6ed6be259bf51d6138665b6a2c385211e6b6152ceeb26294e3c8f4d43b",
+        "triangles": 1840,
+        "size_m": [
+          2.36,
+          0.74742,
+          1.022
+        ],
+        "materials": [
+          "wood",
+          "brass"
+        ],
+        "sockets": {
+          "seat_w": [
+            -0.51,
+            0.7439211642257869,
+            0
+          ],
+          "seat_e": [
+            0.51,
+            0.7439211642257869,
+            0
+          ],
+          "dish": [
+            0,
+            0.7439211642257869,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_table_L.bin",
+        "bytes": 48600,
+        "sha256": "395870c719509a19c57ba1a15f3c128d1f4fa0241e0e7c52ca2ce2b9f9ad9411",
+        "triangles": 992,
+        "size_m": [
+          2.36,
+          0.74621,
+          1.022
+        ],
+        "materials": [
+          "wood",
+          "brass"
+        ],
+        "sockets": {
+          "seat_w": [
+            -0.51,
+            0.7427070413604379,
+            0
+          ],
+          "seat_e": [
+            0.51,
+            0.7427070413604379,
+            0
+          ],
+          "dish": [
+            0,
+            0.7427070413604379,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "urn",
+      "title": "潮丝储瓮",
+      "purpose": "储藏",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_urn_H.bin",
+        "bytes": 158704,
+        "sha256": "c83a9d8a6025b2d02e1fa670ea411bd0cd8491191ee7efbd99475e34cc637af6",
+        "triangles": 4264,
+        "size_m": [
+          0.774,
+          0.8,
+          0.632
+        ],
+        "materials": [
+          "glaze",
+          "hemp",
+          "brass"
+        ],
+        "sockets": {
+          "neck": [
+            0,
+            0.79,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_urn_L.bin",
+        "bytes": 49148,
+        "sha256": "55c0ec613ef6c88a6c82a7580094778f94e5242ebc9732943c09cc03348724f3",
+        "triangles": 1232,
+        "size_m": [
+          0.774,
+          0.8,
+          0.632
+        ],
+        "materials": [
+          "glaze",
+          "hemp",
+          "brass"
+        ],
+        "sockets": {
+          "neck": [
+            0,
+            0.79,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "basket",
+      "title": "折枝提篓",
+      "purpose": "采集",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_basket_H.bin",
+        "bytes": 234176,
+        "sha256": "f3af85c5ee4328c893736797ca610aaee6230553170160cc0964d143d6350ed5",
+        "triangles": 5992,
+        "size_m": [
+          0.73793,
+          0.70793,
+          0.73443
+        ],
+        "materials": [
+          "hemp",
+          "wood"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.6879250205308199,
+            0
+          ],
+          "tray": [
+            0,
+            0.24292502053081988,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_basket_L.bin",
+        "bytes": 35772,
+        "sha256": "6b94923e85ea2f29a8ff7cc29d494254b1aa3476b41dcbe90fcf2991171bf18a",
+        "triangles": 792,
+        "size_m": [
+          0.73596,
+          0.70793,
+          0.734
+        ],
+        "materials": [
+          "hemp",
+          "wood"
+        ],
+        "sockets": {
+          "pickup": [
+            0,
+            0.6879250205308199,
+            0
+          ],
+          "tray": [
+            0,
+            0.24292502053081988,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "arch",
+      "title": "嵌铜券窗",
+      "purpose": "门窗",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_arch_H.bin",
+        "bytes": 404864,
+        "sha256": "a534d4af709a7ab37f7fcf0c9353e60a0c40371e3e717301989d52af0ff22cd4",
+        "triangles": 10228,
+        "size_m": [
+          7.62,
+          6.10603,
+          1.31604
+        ],
+        "materials": [
+          "slate",
+          "brass",
+          "rock",
+          "glaze",
+          "paper"
+        ],
+        "sockets": {
+          "jamb_w": [
+            -3,
+            0,
+            0
+          ],
+          "jamb_e": [
+            3,
+            0,
+            0
+          ],
+          "lintel": [
+            0,
+            5.222,
+            0
+          ],
+          "door": [
+            0,
+            0,
+            0
+          ],
+          "sill": [
+            0,
+            0.211,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_arch_L.bin",
+        "bytes": 159504,
+        "sha256": "1fcfd57a83702889a266b70774949277f787f3e1e92562b675462edc35e2d93f",
+        "triangles": 3436,
+        "size_m": [
+          7.62,
+          6.09028,
+          1.30754
+        ],
+        "materials": [
+          "slate",
+          "brass",
+          "rock",
+          "glaze",
+          "paper"
+        ],
+        "sockets": {
+          "jamb_w": [
+            -3,
+            0,
+            0
+          ],
+          "jamb_e": [
+            3,
+            0,
+            0
+          ],
+          "lintel": [
+            0,
+            5.222,
+            0
+          ],
+          "door": [
+            0,
+            0,
+            0
+          ],
+          "sill": [
+            0,
+            0.211,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "canopy",
+      "title": "回潮小灶亭",
+      "purpose": "进出",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_canopy_H.bin",
+        "bytes": 848632,
+        "sha256": "be571fa3094860db440ef05e99d11b7dd711bd037a96700864ef1ac3d44c2e01",
+        "triangles": 21014,
+        "size_m": [
+          8.77349,
+          6.11707,
+          6.51768
+        ],
+        "materials": [
+          "slate",
+          "wood",
+          "brass",
+          "glaze"
+        ],
+        "sockets": {
+          "door": [
+            0,
+            0,
+            2.375
+          ],
+          "eave": [
+            0,
+            3.326,
+            2.57
+          ],
+          "window": [
+            -3.134,
+            1.53,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_canopy_L.bin",
+        "bytes": 293984,
+        "sha256": "988ebe07305be6b7c7aeb7047445c75794a19f3be1a0e854c853984d6ae6a524",
+        "triangles": 6510,
+        "size_m": [
+          8.77324,
+          6.11709,
+          6.51737
+        ],
+        "materials": [
+          "slate",
+          "wood",
+          "brass",
+          "glaze"
+        ],
+        "sockets": {
+          "door": [
+            0,
+            0,
+            2.375
+          ],
+          "eave": [
+            0,
+            3.326,
+            2.57
+          ],
+          "window": [
+            -3.134,
+            1.53,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "drying",
+      "title": "晾藻架",
+      "purpose": "晾晒",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_drying_H.bin",
+        "bytes": 66784,
+        "sha256": "962da13c8923d61c1de3ffa41d3119bc221acb3bfacc995afc5e699cc9b672b9",
+        "triangles": 1466,
+        "size_m": [
+          3.091,
+          2.22145,
+          0.531
+        ],
+        "materials": [
+          "wood",
+          "rock",
+          "hemp",
+          "leaf"
+        ],
+        "sockets": {
+          "twine": [
+            0,
+            1.89185220875917,
+            0.056
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_drying_L.bin",
+        "bytes": 32216,
+        "sha256": "94d52092a0b0e654e57685dc68bad62769994055df23d98b11c1298e0102f552",
+        "triangles": 646,
+        "size_m": [
+          3.091,
+          2.22145,
+          0.531
+        ],
+        "materials": [
+          "wood",
+          "rock",
+          "hemp",
+          "leaf"
+        ],
+        "sockets": {
+          "twine": [
+            0,
+            1.89185220875917,
+            0.056
+          ]
+        }
+      }
+    },
+    {
+      "id": "bell",
+      "title": "报汐铜铃",
+      "purpose": "报潮",
+      "family": "craft",
+      "source": "sources/atelier/42_craft.py",
+      "high": {
+        "entry": "42_bell_H.bin",
+        "bytes": 124540,
+        "sha256": "e8c0950eb0f3b5c2b3da9b9ccb312b5d096a4032ceddf52f7422e95b6b44770f",
+        "triangles": 3276,
+        "size_m": [
+          0.766,
+          0.994,
+          0.766
+        ],
+        "materials": [
+          "brass",
+          "glaze",
+          "hemp",
+          "wood"
+        ],
+        "sockets": {
+          "hang": [
+            0,
+            0.993,
+            0
+          ],
+          "strike": [
+            0.291,
+            0.319,
+            0
+          ]
+        }
+      },
+      "low": {
+        "entry": "42_bell_L.bin",
+        "bytes": 36060,
+        "sha256": "d06cc04d509189c5a4bcef23a3b7c88c3318cf9e526b62cc48f410796dd3da8d",
+        "triangles": 860,
+        "size_m": [
+          0.766,
+          0.99174,
+          0.766
+        ],
+        "materials": [
+          "brass",
+          "glaze",
+          "hemp",
+          "wood"
+        ],
+        "sockets": {
+          "hang": [
+            0,
+            0.993,
+            0
+          ],
+          "strike": [
+            0.291,
+            0.319,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "slate",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_slate_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 404738,
+      "sha256": "778e8dac643c45823ff6d003f7758dea6e5ad6f0fb6c6db097773f43e4b07f4c",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "slate",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_slate_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 627154,
+      "sha256": "4859decfa58fc400d4d017293032255d0c0ff4d419c928a59cfb4b9567c34c96",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "rock",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_rock_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 344549,
+      "sha256": "a61c337de294f14294eaee07db7053d101884c4f29b8117c04f0bee98d67364b",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "rock",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_rock_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 642666,
+      "sha256": "e0b529e06434a444d6a028d8948c5ed53d2474149f14a40648ef9e602ccff97c",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "nacre",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_nacre_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 466334,
+      "sha256": "bd7c806663ed8e988aa0874e0cc082222ecc515fdf821870653aea9a72b5768a",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "nacre",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_nacre_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 474653,
+      "sha256": "c1aafa58c9b6be87e4aa642b5acaaab1f601d47cc264a48546cf4cca9d55c5d7",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "reef",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_reef_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 191022,
+      "sha256": "8c6f84ace9ed4735ced317c2deaa879ff06d9f65e4d292dd7a244612db39fa70",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "reef",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_reef_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 525251,
+      "sha256": "27700d76551a736132568b67803abb4d067273d85ec2dbda1124b15931f35d9c",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "brass",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_brass_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 384043,
+      "sha256": "f2769c5c0ad3d54ed92f30d715e1ce151f5c8dd903f337b954279f65ac43cce3",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "brass",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_brass_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 330783,
+      "sha256": "96f9f6cda1891fbf612a2d541e9d6a9a865221665c1a6d09ca6f8e1196d8c2ab",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "glaze",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_glaze_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 265161,
+      "sha256": "3a15d9c39828d8ad9dad40f525f9cea03571599b716d812898aa98b2e8bd1356",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "glaze",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_glaze_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 271325,
+      "sha256": "691b7e0c0b90684912ddcc21554c9514b0232758528d5e5cca2c940e392fdeeb",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "wood",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_wood_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 306571,
+      "sha256": "20c60001ac13a55ecbd484585c6ce0e2d7f0b5fbcd99e7affb74b684ed98780b",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "wood",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_wood_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 533104,
+      "sha256": "1f74f817335d5d7c37ff36d8bd73c0565d730a1f69de8a5fcd4ac44b344a4826",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "paper",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_paper_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 249848,
+      "sha256": "87e71e7e8ed7fda5042cc4a782caeda269069d6e363f075231d21d541b5f4d53",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "paper",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_paper_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 56781,
+      "sha256": "30bed93d05eb2347243fbbf2220c569ab08e4a5de620c769481329b6154d711e",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "leaf",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_leaf_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 260019,
+      "sha256": "70653908ded90494d5a1ed90ac324b5184ebe95bc9c075d60c2c824253db69d5",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "leaf",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_leaf_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 320046,
+      "sha256": "408e864006e7369fae4f6bf0ed81ec1971e2b59548365521795e332a4d0c9d22",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "rice",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_rice_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 157392,
+      "sha256": "a94ba69a30bb8d498e8551ac6f35865f7302509910e4e2e8f09567070864d981",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "rice",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_rice_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 266435,
+      "sha256": "8b7e07d84dcb8fd87dfc6b77a4e315d725cf314208478006ff505bc15d0e8a62",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "hemp",
+      "kind": "base",
+      "space": "sRGB",
+      "path": "sources/atelier/42_maps/42_hemp_color.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 252678,
+      "sha256": "b48486e5dfed9a9261fccd55a245c95b37cb9911d37c8dd37409cf8522bbca15",
+      "source": "sources/atelier/42_materials.py"
+    },
+    {
+      "id": "hemp",
+      "kind": "detail",
+      "space": "Non-Color",
+      "path": "sources/atelier/42_maps/42_hemp_rg_rough.png",
+      "width": 512,
+      "height": 512,
+      "bytes": 344103,
+      "sha256": "acf079aa3fc48e677c0213372b517f3c1309df1b336996c68af5e4d6202cb8b6",
+      "source": "sources/atelier/42_materials.py"
+    }
+  ],
+  "counts": {
+    "shell": 8,
+    "stone": 8,
+    "fan": 8,
+    "kelp": 1,
+    "craft": 10
+  },
+  "archive": {
+    "path": "project/districts/glass_deep/42_inkreef/art/42_atelier.reef",
+    "bytes": 10527173,
+    "sha256": "980502e0aa9d1d1a5a84fcd60175fb898b0f6d44bdf35d5cfa56351b480853b1",
+    "entries": 93
+  },
+  "audio_source": "project/districts/glass_deep/42_inkreef/42_score.gd",
+  "audio": [
+    {
+      "id": "shore",
+      "title": "洞口两次返潮",
+      "sha256": "66ae90020b9aad477210e4ca8b8adf78ddf7d99ee4c7437563360696ff10f260",
+      "samples": 172652,
+      "bytes": 345304,
+      "rate": 22050,
+      "loop": true
+    },
+    {
+      "id": "kettle",
+      "title": "灶上米沸",
+      "sha256": "b1dbaeed4780d615ea9e7cead11a4b092f1c44e588b1e0033a5a4e91067d4187",
+      "samples": 62402,
+      "bytes": 124804,
+      "rate": 22050,
+      "loop": true
+    },
+    {
+      "id": "rain",
+      "title": "细雨过瓦",
+      "sha256": "138c416b38317a1c4df65b60460294ea68b14a13bf9270f10b1917a15e3cd627",
+      "samples": 77396,
+      "bytes": 154792,
+      "rate": 22050,
+      "loop": true
+    },
+    {
+      "id": "ribbon",
+      "title": "半盏月 · 拨弦",
+      "sha256": "d9df4d31a211046961e5d8ba0e1327a8def0c6ab5c5a59d39cae864717466d7b",
+      "samples": 396900,
+      "bytes": 793800,
+      "rate": 22050,
+      "loop": true
+    },
+    {
+      "id": "dry",
+      "title": "板岩步",
+      "sha256": "b3f88d4319863952ec7e644696b688a09f788095a0e906a6ee069b5c4fa58424",
+      "samples": 5446,
+      "bytes": 10892,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "wet",
+      "title": "浅汀步",
+      "sha256": "03063ab05f32b8252e364fa5137cd2f018715a9de0e2d2a116dbae44fdb005cd",
+      "samples": 6836,
+      "bytes": 13672,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "shell",
+      "title": "双壳相扣",
+      "sha256": "88af2713e35689f5c940e6a5e2f7263555cc5d62b04954a1a9ee18cfdbe5544a",
+      "samples": 14333,
+      "bytes": 28666,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "leaf",
+      "title": "提起湿藻",
+      "sha256": "9b0ea61a160c6564e7cef46ae3ad1561b26c7fcae5f3be19fe2c4833a2314a0e",
+      "samples": 12789,
+      "bytes": 25578,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "chime",
+      "title": "报汐铃",
+      "sha256": "717cc99db57ec54e6b56cbd5f1e3757380137bae4601acc6bb19e1665313cd06",
+      "samples": 102974,
+      "bytes": 205948,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "cook",
+      "title": "揭釜",
+      "sha256": "f8b9b07a82f55f167ed87c342e73d51b8ff3f6643eda08b88391eee8caae7a4c",
+      "samples": 32855,
+      "bytes": 65710,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "served",
+      "title": "双碗相邀",
+      "sha256": "bc7d30ed926d8c3e7c9d4d6a077de1e7b93988892e1330ac757823bef7a3f1d6",
+      "samples": 57110,
+      "bytes": 114220,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "craft",
+      "title": "铜扣锁合",
+      "sha256": "bdb6c867a091691f6da67d5806e2346cf66a85a19c12db8e8158b2d91e9df729",
+      "samples": 13671,
+      "bytes": 27342,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "page",
+      "title": "翻看旧物",
+      "sha256": "367ac1d60a153b42234db06d81cfbfeb268adb0623cd74065947c4f355120466",
+      "samples": 8710,
+      "bytes": 17420,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "window",
+      "title": "沉窗回音",
+      "sha256": "f12d6f461bd44483b4cb09c32b794a1c7aed62ac67e5399e860731d98b0d44d1",
+      "samples": 40572,
+      "bytes": 81144,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "gate",
+      "title": "界索轻震",
+      "sha256": "65bf7883bebec306d43765ec997748781439b62a61f7fca692ec635c8ed7e477",
+      "samples": 24696,
+      "bytes": 49392,
+      "rate": 22050,
+      "loop": false
+    },
+    {
+      "id": "need",
+      "title": "空勺",
+      "sha256": "ba86b97e57c68c63685e3995a78f8b2713fe32ef83b08e45b0a9b6314452e325",
+      "samples": 8600,
+      "bytes": 17200,
+      "rate": 22050,
+      "loop": false
+    }
+  ]
+}

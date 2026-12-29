@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/42_inkreef/42_module.gd" id="1_module"]
+
+[node name="42_inkreef" type="Node3D"]
+script = ExtResource("1_module")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, -8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, -8185)
+
+[node name="D41_42" type="Marker3D" parent="."]
+position = Vector3(-6144, -300, -7456)
+rotation = Vector3(0, 1.570796327, 0)
+
+[node name="D42_43" type="Marker3D" parent="."]
+position = Vector3(-2048, -264, -7968)
+rotation = Vector3(0, -1.570796327, 0)
+
+[node name="D37_42" type="Marker3D" parent="."]
+position = Vector3(-4448, -312, -10240)
