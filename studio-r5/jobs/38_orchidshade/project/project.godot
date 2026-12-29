@@ -1,0 +1,37 @@
+; 花阴百果园 · 独立演示层
+config_version=5
+
+[application]
+config/name="38_orchidshade_花阴百果园"
+run/main_scene="res://demo/38_guest.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="38_orchidshade_demo_only"
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[audio]
+buses/default_bus_layout="res://demo/38_audio.tres"
+
+[physics]
+common/physics_ticks_per_second=60
+3d/physics_engine="GodotPhysics3D"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.138,0.215,0.241,1)
+anti_aliasing/quality/msaa_3d=1
+textures/default_filters/anisotropic_filtering_level=2
+lights_and_shadows/directional_shadow/size=2048
+
+[debug]
+file_logging/enable_file_logging=false
+file_logging/enable_file_logging.pc=false
