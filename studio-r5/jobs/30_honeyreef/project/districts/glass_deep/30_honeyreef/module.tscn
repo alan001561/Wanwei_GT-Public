@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/30_honeyreef/30_reef.gd" id="1_30"]
+
+[node name="30_honeyreef" type="Node3D"]
+script = ExtResource("1_30")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(8192, -228, 4096)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(8198.4, -228, 4098)
+
+[node name="D29_30" type="Marker3D" parent="."]
+position = Vector3(6144, -312, 4256)
+rotation = Vector3(0, 1.5707964, 0)
+
+[node name="D25_30" type="Marker3D" parent="."]
+position = Vector3(7648, -264, 2048)
+
+[node name="D30_35" type="Marker3D" parent="."]
+position = Vector3(7648, -276, 6144)
+rotation = Vector3(0, 3.1415927, 0)
+
+[node name="30_礁" type="Node3D" parent="."]
+position = Vector3(8192, -228, 4096)
+
+[node name="30_驻地" type="Node3D" parent="30_礁"]
+
+[node name="30_分区" type="Node3D" parent="30_礁"]
