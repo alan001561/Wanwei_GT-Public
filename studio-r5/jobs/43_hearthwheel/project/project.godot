@@ -1,0 +1,35 @@
+; 千轮灶栈独立试玩。运行模块不依赖演示层。
+config_version=5
+
+[application]
+config/name="43 千轮灶栈"
+run/main_scene="res://demo43/43_guest.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/auto_accept_quit=false
+
+[audio]
+buses/default_bus_layout="res://demo43/43_buses.tres"
+
+[debug]
+file_logging/enable_file_logging=false
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+occlusion_culling/use_occlusion_culling=true
+anti_aliasing/quality/msaa_3d=1
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.072, 0.116, 0.152, 1)
+
+[physics]
+common/physics_ticks_per_second=60
+3d/physics_engine="GodotPhysics3D"

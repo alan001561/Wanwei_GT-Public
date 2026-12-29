@@ -1,0 +1,73 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://demo43/43_guest.gd" id="1_guest"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/43_hearthwheel/module.tscn" id="2_mill"]
+[ext_resource type="Script" path="res://demo43/43_dial.gd" id="3_dial"]
+
+[sub_resource type="Environment" id="Environment_43"]
+resource_local_to_scene = true
+background_mode = 1
+background_color = Color(0.125, 0.203, 0.241, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.61, 0.72, 0.8, 1)
+ambient_light_energy = 0.72
+reflected_light_source = 1
+tonemap_mode = 2
+fog_enabled = true
+fog_light_color = Color(0.34, 0.48, 0.5, 1)
+fog_density = 0.0058
+fog_sky_affect = 0.96
+
+[sub_resource type="CapsuleShape3D" id="Capsule_43"]
+radius = 0.37
+height = 1.78
+
+[node name="43_千轮灶栈" type="Node3D"]
+script = ExtResource("1_guest")
+
+[node name="Mill" parent="." instance=ExtResource("2_mill")]
+demo_mix = true
+
+[node name="Cave" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_43")
+
+[node name="KilnLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-41, 34, 0)
+light_color = Color(1, 0.808, 0.576, 1)
+light_energy = 1.12
+shadow_enabled = true
+directional_shadow_max_distance = 72.0
+directional_shadow_normal_bias = 1.0
+
+[node name="Walker" type="CharacterBody3D" parent="."]
+position = Vector3(0, -228, -8192)
+collision_layer = 4
+collision_mask = 3
+floor_snap_length = 0.45
+floor_constant_speed = true
+safe_margin = 0.002
+
+[node name="BodyShape" type="CollisionShape3D" parent="Walker"]
+position = Vector3(0, 0.89, 0)
+shape = SubResource("Capsule_43")
+
+[node name="ActorMount" type="Marker3D" parent="Walker"]
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(0, -225.9, -8188.4)
+current = true
+fov = 68.0
+near = 0.06
+far = 495.0
+
+[node name="Overlay" type="CanvasLayer" parent="."]
+
+[node name="Dial" type="Control" parent="Overlay"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("3_dial")

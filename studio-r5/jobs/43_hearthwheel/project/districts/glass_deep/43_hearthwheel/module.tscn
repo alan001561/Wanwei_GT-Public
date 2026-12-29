@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/43_hearthwheel/43_module.gd" id="1_43"]
+
+[node name="43_hearthwheel" type="Node3D"]
+script = ExtResource("1_43")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0, -228, -8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(0, -228, -8185)
+
+[node name="D42_43" type="Marker3D" parent="."]
+position = Vector3(-2048, -264, -7968)
+rotation = Vector3(0, 1.5707963268, 0)
+
+[node name="D43_44" type="Marker3D" parent="."]
+position = Vector3(2048, -288, -8800)
+rotation = Vector3(0, -1.5707963268, 0)
+
+[node name="D38_43" type="Marker3D" parent="."]
+position = Vector3(736, -276, -10240)
