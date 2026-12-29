@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/37_carvedbeam/37_module.gd" id="1"]
+
+[node name="37_carvedbeam" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, -12288)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-4096, -228, -12280.5)
+
+[node name="D36_37" type="Marker3D" parent="."]
+position = Vector3(-6144, -300, -11552)
+rotation = Vector3(0, 1.570796327, 0)
+
+[node name="D37_38" type="Marker3D" parent="."]
+position = Vector3(-2048, -264, -12064)
+rotation = Vector3(0, -1.570796327, 0)
+
+[node name="D37_42" type="Marker3D" parent="."]
+position = Vector3(-4448, -312, -10240)
+rotation = Vector3(0, 3.141592654, 0)
+
+[node name="37_Local" type="Node3D" parent="."]
+position = Vector3(-4096, -228, -12288)
