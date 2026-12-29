@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://districts/glass_deep/36_slatequay/module.tscn" id="1_q"]
+[ext_resource type="Script" path="res://demo/36_guest.gd" id="2_q"]
+
+[node name="36_青砖万阶埠" type="Node3D"]
+script = ExtResource("2_q")
+
+[node name="36_slatequay" parent="." instance=ExtResource("1_q")]
