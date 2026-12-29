@@ -1,0 +1,200 @@
+[
+  {
+    "key": "wind",
+    "title": "石隙风和麦芒",
+    "rate": 24000,
+    "frames": 336000,
+    "loop": true,
+    "seam": 16,
+    "peak": 0.49,
+    "rms": 0.0713327627219144,
+    "sha256": "a26752f794d4d97509cb4e40a76f499588186008037d9f63e6f1d6bacc54ad1c"
+  },
+  {
+    "key": "axle",
+    "title": "双榫轮轴",
+    "rate": 24000,
+    "frames": 192000,
+    "loop": true,
+    "seam": 6,
+    "peak": 0.6900000000000001,
+    "rms": 0.08326588719469614,
+    "sha256": "c614e0e739f05fb6f7e5f58f086658443f5d3ff000eb9137d43f395d9e9ca79f"
+  },
+  {
+    "key": "hearth",
+    "title": "炭床明灭",
+    "rate": 24000,
+    "frames": 216000,
+    "loop": true,
+    "seam": 2,
+    "peak": 0.675,
+    "rms": 0.05989104703494277,
+    "sha256": "3d5ab3e3e34f3eda009fe366418bbc382f44bd5b322d9c1301639aa33f74ceb4"
+  },
+  {
+    "key": "lute",
+    "title": "等一炉 · 松弦",
+    "rate": 24000,
+    "frames": 864000,
+    "loop": true,
+    "seam": 0,
+    "peak": 0.67,
+    "rms": 0.12176652723893364,
+    "sha256": "708bc927eebde3bfe005f49482986426d829196a0ad3f53257da344028b3d924"
+  },
+  {
+    "key": "flute",
+    "title": "等一炉 · 邻桌应答",
+    "rate": 24000,
+    "frames": 864000,
+    "loop": true,
+    "seam": 0,
+    "peak": 0.48,
+    "rms": 0.17005145215769651,
+    "sha256": "dd3e203aa4e35b7e0e85997b6964adbdf1680172661ecc1803bce8e2607ab7e1"
+  },
+  {
+    "key": "wood",
+    "title": "木榫落定",
+    "rate": 24000,
+    "frames": 13752,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.6971093950175316,
+    "rms": 0.08566569367777577,
+    "sha256": "a4fc5b6b0610c4adcd9ac6399df954afd4aeaf4b9ed87517c0f88db9b0701366"
+  },
+  {
+    "key": "clay",
+    "title": "陶土脚步",
+    "rate": 24000,
+    "frames": 13752,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.05412098036785676,
+    "sha256": "533cd90e4c52d1c06b32a48ee0e7b4c2e4a1f6e11a4f36e82a81a711f03902c0"
+  },
+  {
+    "key": "boards",
+    "title": "楼面脚步",
+    "rate": 24000,
+    "frames": 13752,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.07235848011870995,
+    "sha256": "b286cbc9bf0b861c634d19461c84a591e0c6a72b9dcfde5077f9d13230f6a5ba"
+  },
+  {
+    "key": "knead",
+    "title": "折压面团",
+    "rate": 24000,
+    "frames": 13752,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.6642704346268329,
+    "rms": 0.08721152630084006,
+    "sha256": "435fc32702c0b8c95c5fcbb4e876b53da5550381660a5dd62e7fa5f57864c675"
+  },
+  {
+    "key": "paper",
+    "title": "揭开麻布",
+    "rate": 24000,
+    "frames": 11136,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.12442626395009371,
+    "sha256": "d04c2c871826d3fba79f9a57668858dd7da088fc9a4a5a2dc3af0ac802a97cbf"
+  },
+  {
+    "key": "grain",
+    "title": "残麦入箩",
+    "rate": 24000,
+    "frames": 17544,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.09973128800296263,
+    "sha256": "057a1344a6bd12f65960fa4c18086aefbedba21be10192514252d2ac84950e0f"
+  },
+  {
+    "key": "cut",
+    "title": "刀口分三叶",
+    "rate": 24000,
+    "frames": 19920,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.09808817410746673,
+    "sha256": "4a2ec46a740abfb441102e66d6f7aab6d72cabb4799ace9bb87a856f283ed539"
+  },
+  {
+    "key": "crack",
+    "title": "焦壳轻裂",
+    "rate": 24000,
+    "frames": 13632,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.08219530725083356,
+    "sha256": "f8d37d7987c5fde7644a17760741ad5b69b416bbcdadb4b533d725c9423cd426"
+  },
+  {
+    "key": "fire",
+    "title": "推铲进炉",
+    "rate": 24000,
+    "frames": 31680,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.08590750430427409,
+    "sha256": "63ccaa3b0b3b3ca2fc245bb321ad565e2ea03b28d2efe6e56c6a0e9cc634c322"
+  },
+  {
+    "key": "mill",
+    "title": "磨石近声",
+    "rate": 24000,
+    "frames": 58968,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.1224832804816489,
+    "sha256": "9a560589a32babf785cef65724076d05a216694660426462ba65ad5bca987f12"
+  },
+  {
+    "key": "shared",
+    "title": "添席四声",
+    "rate": 24000,
+    "frames": 59520,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.12041309535547659,
+    "sha256": "b8cf84dae6586371291c8dae46c15a7f092954ba70e40652b3ac5497210a4de7"
+  },
+  {
+    "key": "bell",
+    "title": "归途铜铃",
+    "rate": 24000,
+    "frames": 59520,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.09501218040629485,
+    "sha256": "bf6f33c0b61cadd5cc50150e5b2016e79e86dc0ddadcd71892c343f135428891"
+  },
+  {
+    "key": "water",
+    "title": "陶杯山泉",
+    "rate": 24000,
+    "frames": 28824,
+    "loop": false,
+    "seam": 0,
+    "peak": 0.71,
+    "rms": 0.1848396018414266,
+    "sha256": "35cfa394b489349e5ae80476fd81b056ec583a4368ea828a8efc91bf607d2d62"
+  }
+]
