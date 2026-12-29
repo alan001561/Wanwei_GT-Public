@@ -1,0 +1,1555 @@
+{
+  "owner": "27_rootvault",
+  "release": "R5.27.1",
+  "authored_sets": 65,
+  "observed_sets": 65,
+  "observed_res": 281,
+  "counts": {
+    "地貌": 4,
+    "环境": 13,
+    "路歇": 4,
+    "植物": 12,
+    "空间": 6,
+    "声音": 14,
+    "旧事": 12
+  },
+  "external_included": 0,
+  "formal_integration_confirmed": 0,
+  "items": {
+    "地貌/林下根群与岸生带": [
+      {
+        "file": "27_arbor_E1.res",
+        "sha256": "8980fad0a670d458685cbb9f4bd1ca0566a9bd1bc37d895ea9ca5bed48d34bae",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_arbor_E2.res",
+        "sha256": "2af677dd793923b27b600e75ce949555acb31faa32a06809b8dcd2394102e1d1",
+        "observed": "27_rootvault.story.07"
+      },
+      {
+        "file": "27_arbor_N1.res",
+        "sha256": "74ea8e9e41ba2dc9fcd2bbe3fabae61323e289309e77605a6e6481ebb25bbd70",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_arbor_N2.res",
+        "sha256": "31c85aca280e3c136f08d314b0e261e821adc676dbe2a18e1e00216667bea257",
+        "observed": "27_rootvault.story.09"
+      },
+      {
+        "file": "27_arbor_S1.res",
+        "sha256": "ade41f03144d91e8ab637e1070b0aac04d7a627b5252a6a67777a8bb0a13a449",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_arbor_S2.res",
+        "sha256": "72b2adbdd3d26e6d07de0c3340669564c53241b3a62cfcea135f23a6a512c24c",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_arbor_W1.res",
+        "sha256": "45d8d91282d7e72a50405813eddd6955811ec913132a581c9bc1c2cca7516ba6",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_arbor_W2.res",
+        "sha256": "47b3449596f7fe8e67a123fe64e179a9c0d04ba9da9f2c0481500a59c3f1c366",
+        "observed": "27_rootvault.story.05"
+      },
+      {
+        "file": "27_bank_0.res",
+        "sha256": "531a5da4cf040fd32dd0c0a1ba1fea4859cf6f348e6f77f4d0533aa74b6e5419",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bank_1.res",
+        "sha256": "70b924d216c2cbe73c5652b01a223613851fa4acf78263b94ecf4343345f9022",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bank_2.res",
+        "sha256": "73600134f0b2c6a334fa1c5e8424a6eeb9fa6f11852563bd8042344efa0489ae",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bank_3.res",
+        "sha256": "8205e2d3abbc86ae11d3099051b0075a8ce4511323375435b826f84c65e96492",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bank_4.res",
+        "sha256": "fe19dec4c338ff1f7742ae8ee28e06f120ad4e9fedb258958836715fe03722e6",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bank_5.res",
+        "sha256": "e940b920a4babd309ab224f04e69d8c7d6980e5fdc331054f836afa979fb3211",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_00.res",
+        "sha256": "0a13ff27c1ee6fbc355972ff3ad95b5d2e1a8fbd05f06fa38f22747f4c34fc1f",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_01.res",
+        "sha256": "8955c0c8ea7c298102f0a0ded0318d2c7db360ad7e4f4f5970d549544012aca7",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_ravine_02.res",
+        "sha256": "eb238f577b9e4ef5e2a547236af782fc1319e75e255b5915fa3aeca3b3b1600f",
+        "observed": "27_rootvault.story.05"
+      },
+      {
+        "file": "27_ravine_03.res",
+        "sha256": "13301a3237c39ddd96e01bc5adf4131f0d8623d894f7582ab697de5644c552f7",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_04.res",
+        "sha256": "f6663873fb7a5f2d33f5323525c959f0a8d68bb6281d1e9e180bc67a9518fae7",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_ravine_05.res",
+        "sha256": "23e118ccbbbc4aa4dcb90cff5f4eeceb3d873b4d55b0159f2ee38127d090befe",
+        "observed": "27_rootvault.story.07"
+      },
+      {
+        "file": "27_ravine_06.res",
+        "sha256": "fa827c425283270e7449fe453678ca728dac3b942b8e581f2725892ccb0be639",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_07.res",
+        "sha256": "e3a480eaa4abfebfc2ed6642bb58ebebe4b9efb6eed31cbdf6d30e4122051c51",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_ravine_08.res",
+        "sha256": "21f4c0323b8d846f6e234bb94c7a780da345648cf18427717af6127f47f5f4ee",
+        "observed": "27_rootvault.story.09"
+      },
+      {
+        "file": "27_ravine_09.res",
+        "sha256": "bd3386a770dddf00c8c9e13dee4455865ba6df03e12c17be84b510875c16ae7d",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_10.res",
+        "sha256": "75166512f9baa2cb399e58d8286aaa0060bef0d7070f45acc3087537f92378ec",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_ravine_11.res",
+        "sha256": "8aefd989a826671e3a4056e09c8b1dc3dce90919b60535b63e4c1dc06fb4e30b",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_ravine_12.res",
+        "sha256": "12147dc176c6657ba816a5a971154ed99bc9cb50e097b1fe421cde26a3c01869",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_13.res",
+        "sha256": "6588efa816c1ba52f44016d2264751296b96e9cca7e4b5451fc8946084b66108",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_14.res",
+        "sha256": "d3e3eed5621957a3a90064acc7469fcf72ae05001dc3ce70b07e1bbb8a0c4ad1",
+        "observed": "入口"
+      },
+      {
+        "file": "27_ravine_15.res",
+        "sha256": "15ad0fe9b6000ff406514533ef8bd802577eb56535c44511f13247178a4ed6b7",
+        "observed": "入口"
+      },
+      {
+        "file": "27_tapers_A.res",
+        "sha256": "85575414aa806580116cc40b1163e1887cbea4444363d478b9963e2f5f7e7724",
+        "observed": "入口"
+      },
+      {
+        "file": "27_tapers_E1.res",
+        "sha256": "43d8be8a54699441c72674f547fbd0ef2a6b4f20ed49d7437b8315380b93af66",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_tapers_E2.res",
+        "sha256": "de67a48b89525413401cb3701bca885c301bb5a6818982ea434bb17e5659200f",
+        "observed": "27_rootvault.story.07"
+      },
+      {
+        "file": "27_tapers_N1.res",
+        "sha256": "dc6c2bba97c976f93d0dab53953401a8a67daaffcb8b33a264f5eb8208bd0c10",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_tapers_N2.res",
+        "sha256": "71bb9b73e4be62585ea909fde05f2c27c70f9820e0eddff6622ff4fb3a78a6b3",
+        "observed": "27_rootvault.story.09"
+      },
+      {
+        "file": "27_tapers_S1.res",
+        "sha256": "de2a3fff8f1c8a487bd0574c3b978cc3df5a972ff00bf6c89dd33e51b1fa96fc",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_tapers_S2.res",
+        "sha256": "9f4349283c11dc8720d4803b7801941de72921eb60d43f5ec97567acb726abe7",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_tapers_W1.res",
+        "sha256": "8d22a3cfadb99e36e2d30f3809d87d258944740da5b89312fda42fa2fe25e4c1",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_tapers_W2.res",
+        "sha256": "b98472efd3e4e8deaefdc2b0977dd12ada91d5558b0d3c0427100e81cfe1cc5d",
+        "observed": "27_rootvault.story.05"
+      }
+    ],
+    "地貌/边口与收束门": [
+      {
+        "file": "27_arch_E.res",
+        "sha256": "8dda9665d222bc7fac0bc4b2ab731e7a0d08f943f56c24cd01d73b8deaff0ae7",
+        "observed": "27_rootvault.story.07"
+      },
+      {
+        "file": "27_arch_N.res",
+        "sha256": "957382758f8063ce7030cc64afb63a1225717a9889000d3010a53825fa39a3bf",
+        "observed": "27_rootvault.story.09"
+      },
+      {
+        "file": "27_arch_S.res",
+        "sha256": "e8a839cb1f9065fb56f422e68c2112aff754353035821413c1448ecda21eb9cc",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_arch_W.res",
+        "sha256": "278553bba3f565676a9f9dba706bb0bc6070a568bcf410fc036a59d262e05ec1",
+        "observed": "27_rootvault.story.05"
+      },
+      {
+        "file": "27_edge_E0.res",
+        "sha256": "ad40a2112a2f460f49f7e0d16701085e9de4475df837867bdfc6875150e4d4e1",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_edge_E1.res",
+        "sha256": "51e2c06726c2f2abc5783bbfb4d69f7af7d91073de6ab683c19b0d3b89fb3307",
+        "observed": "27_rootvault.gate.01"
+      },
+      {
+        "file": "27_edge_N0.res",
+        "sha256": "ce81ca53aee0579a36c5f2f556654d5fd196743d6c8c2711904c4102dac8b3fe",
+        "observed": "27_rootvault.wild.03"
+      },
+      {
+        "file": "27_edge_N1.res",
+        "sha256": "6325d4097ab6dd6c71bf540670955c2d3a735af966512f6a541c2cf6f959d69c",
+        "observed": "27_rootvault.gate.02"
+      },
+      {
+        "file": "27_edge_S0.res",
+        "sha256": "9d85dd2bddebd966e4ff4ecd2dd9d4dcebb935e97bf8d93eea90dd426a30bd9e",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_edge_S1.res",
+        "sha256": "8c38e71c43f1f44d5ad68624d38c5af55789dbb67ed088d02d44d97d69758221",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_edge_W0.res",
+        "sha256": "86fe7ce70793ff6b80ed665541658a7b19cc419ac57ff6e0f777e44eb7cc60fb",
+        "observed": "27_rootvault.gate.00"
+      },
+      {
+        "file": "27_edge_W1.res",
+        "sha256": "cee5b0afce3b403f2362bb4382bef037a852cdf8f43cf47c291a9d0b871ffe24",
+        "observed": "27_rootvault.story.05"
+      },
+      {
+        "file": "27_terminus.res",
+        "sha256": "5f681394de668f2104f601343b410f6cf488201d04aa862f73f8f7e4652eef35",
+        "observed": "入口"
+      }
+    ],
+    "环境/八畦与分种坪": [
+      {
+        "file": "27_bed_frame.res",
+        "sha256": "7bac28a5d728f66b5b01d5fd1109f822c9a6aef9e345932a4f8a07866750027e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bed_nails.res",
+        "sha256": "bfb85759eb0f71af7463e76cf74b2991eb28da85f8b3d42bf20e25b35f0b6d7b",
+        "observed": "入口"
+      },
+      {
+        "file": "27_border_1.res",
+        "sha256": "5afd2f819c65c18595d046ea3fb130b052d2309f59c8cb044d5b0678856f2ded",
+        "observed": "种粒落土 00"
+      },
+      {
+        "file": "27_border_2.res",
+        "sha256": "27bc5d5ff965b978df3f1f58675878cf0519b41491fd53985a8b07833ef1e5e4",
+        "observed": "展叶 00"
+      },
+      {
+        "file": "27_labels.res",
+        "sha256": "5df7503f72bad2e3eb8ba037661793216f040c2d17f50fd2cb0ede924f1f39b4",
+        "observed": "入口"
+      },
+      {
+        "file": "27_shade_0.res",
+        "sha256": "ea6710f498687fb61f415e73c45e24c241e788fb1e569e94a0808e5cafcac342",
+        "observed": "入口"
+      },
+      {
+        "file": "27_shade_1.res",
+        "sha256": "ba11230a22061b418ef4df6d0925f543a424dc09489cfb2a84b3734fcb577365",
+        "observed": "入口"
+      },
+      {
+        "file": "27_shade_2.res",
+        "sha256": "75cabb3e26f2a1701127438da6a48f42358df0e161f94a905191f880a165b447",
+        "observed": "入口"
+      },
+      {
+        "file": "27_soil_0.res",
+        "sha256": "fc95604d30dbb9b57365ff2ee792fd94e8bbf6ad47314a4b8c3a0eb2675a619e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_soil_1.res",
+        "sha256": "7778cc98f95135d28217c3c812daf9d3ed4a2b028bfaac6a1fdfdf06bc40c99e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_soil_2.res",
+        "sha256": "3f1b493373fb359bae16c380eec352474bf254fed8d7f5bd17cbe26f73e93f7a",
+        "observed": "入口"
+      },
+      {
+        "file": "27_wet_soil.res",
+        "sha256": "7a76f5ea06bc932731e532ae88a3ad5578f2e7e658d4def8413925343e6fd60e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_yard.res",
+        "sha256": "1507e5be3551e27fb8d29478e1c84e321bfb9f623a3292a5d08e0bc5c8b0623c",
+        "observed": "入口"
+      }
+    ],
+    "地貌/谷壁路基与石坪": [
+      {
+        "file": "27_bowl_A.res",
+        "sha256": "37e162135544e830b5080b87dd5fd33ac72d2ab0e9bafa328825fdb47778ea1e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bowl_E1.res",
+        "sha256": "ff6efa89ac0baa279a0ee8842220bc030cf81bca0418abe3cca7c53f62b9c121",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bowl_E2.res",
+        "sha256": "905bbb2242c596ed469a02d4f8c2d5d9be390aa767f42a67784d1067455c6fbd",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_bowl_N1.res",
+        "sha256": "56b53aadfa16b1fc64f04dd45aaf3768595b6077d6a611252d5258c9b682c61e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bowl_N2.res",
+        "sha256": "083aa65cb4e22989b7383d446880aaeca0fbccc3d5ebd554e16a32513655bb68",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_bowl_S1.res",
+        "sha256": "ef03b7289d111e735dbf58a2a0eba9fe8f2e5614a80a9aee939f79bc2ba21f13",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bowl_S2.res",
+        "sha256": "a58fb2259a5eea13a2e80020b02767817984aae34f2e87495af96144b1e60280",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_bowl_W1.res",
+        "sha256": "4efd2a3aa80c1a25082109c658672cedba45d2aa140a854eba31d88061cfecff",
+        "observed": "入口"
+      },
+      {
+        "file": "27_bowl_W2.res",
+        "sha256": "264d4ceb924951d7ec5a7c440f6909c4440df4ce0049ba189f4b9a0430aa5452",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_tooth_0.res",
+        "sha256": "2a62415f79da2361120c5765a07c6dd2927d05374bc491125f67e071f84781dd",
+        "observed": "入口"
+      },
+      {
+        "file": "27_tooth_1.res",
+        "sha256": "ae667dbad0da4468049814e13eda2736eda9272dfbd1a86fad840d2e63264324",
+        "observed": "入口"
+      },
+      {
+        "file": "27_tooth_2.res",
+        "sha256": "53885d28fd35c3a1158cf54a81eeb108c3564df3710fef14039fdcbc7341a48e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_00.res",
+        "sha256": "14438b47588db2753e8c79d39a3d96068ed3dc6f296e6e161b15e1c322f957c2",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_01.res",
+        "sha256": "04bb57a5d8ca97677f556545b2ac608fbdd92130eb12f663446798d77dce9742",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_02.res",
+        "sha256": "c04724ac2e3614d90ad2cfd5d9bab7c393c340e13c252489fb074116c4fc967e",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_valley_03.res",
+        "sha256": "f48eace91419ef6554534f042711bbbfc7cf65981f5b5f1bd1acd104304c5d19",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_04.res",
+        "sha256": "ace98454acffbb6567cda7cb5d0838678a6124c55c589e4248d48f576790f1ac",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_05.res",
+        "sha256": "ba73eabd0f51ddeed5b0e51c3d36c08a681d5fecb7caf1ed111a80130c241153",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_valley_06.res",
+        "sha256": "adfca1c6cc4115cbf2f2b7f80f246cd5392e3462bc31220a41b311a3e198f905",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_07.res",
+        "sha256": "09826191f0c63279ec33ef1a4398b919eaf763e89298323c991013634292c6fc",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_08.res",
+        "sha256": "b0ea7851f8ff5d9f4db4c43a8081754f5583d35219d70750de12177bdd3b820b",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_valley_09.res",
+        "sha256": "677652b30870cbd805f2ee3b08db3e9a65e03f026431bdd8a091e088737a3f0b",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_10.res",
+        "sha256": "4d4c5bdffc80f598e5db930461e9125f929069fe3d276005d74a8f247f593032",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_11.res",
+        "sha256": "b2389a5e85ec2b9329dd7b2ad6852c4e873b63effe54acfa5fa498ad0cd7b248",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_valley_12.res",
+        "sha256": "1ef94bbb2f5bcdda7c9515713e338665dd06b8aafd86b8ef57f0520949868a25",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_13.res",
+        "sha256": "27a1d27b58cec499567181f031dc06e94f3f91fdbd6a3ef76df5a77fe3b95779",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_14.res",
+        "sha256": "bf6f7c6f644758736ae1fa9fd40f9a4db4db53af3317fee06aec9197af154ae3",
+        "observed": "入口"
+      },
+      {
+        "file": "27_valley_15.res",
+        "sha256": "08851ca67924a72a02b7aa9c3cdf419aa04d30e0a965438e81ec0419edea8b9f",
+        "observed": "入口"
+      },
+      {
+        "file": "27_walkable.res",
+        "sha256": "bc7d33724e6611e4a37939ec5a916cd938534f4a387108b3dd17497726c45968",
+        "observed": "入口"
+      }
+    ],
+    "环境/古根与悬药轮": [
+      {
+        "file": "27_burls.res",
+        "sha256": "548dd48a2b1ffbcf93257edc82366c012eaba9209cd7c28f25e47ade7bfdcfa0",
+        "observed": "入口"
+      },
+      {
+        "file": "27_heartwood.res",
+        "sha256": "bfded80708066f867c25e8e6907dd15f9d4f9998bbbec2e43c62e0f0d32aa54f",
+        "observed": "入口"
+      },
+      {
+        "file": "27_wheel.res",
+        "sha256": "4cd97dfcb54bf31937be339d65f497b5ee7a1799dccf342bf489a9ed79f16ebd",
+        "observed": "入口"
+      },
+      {
+        "file": "27_wheel_leaf.res",
+        "sha256": "ca3da0729a56e1c7f103e5998d4226d068a28d885ac7539e93eb3a8e1cb16603",
+        "observed": "27_rootvault.share.01"
+      }
+    ],
+    "环境/手边微粒": [
+      {
+        "file": "27_clod.res",
+        "sha256": "425530932caa065c754f5f68b979c296a8924e90a73ab6bb5afdc3590ddc3990",
+        "observed": "种粒落土 00"
+      },
+      {
+        "file": "27_drop.res",
+        "sha256": "0eb725387c0e01d85df2d299684cdbe1745fb6b06271e904d2df96ab4a3cea50",
+        "observed": "种粒落土 00"
+      },
+      {
+        "file": "27_leaf_chip.res",
+        "sha256": "151e178828370e5361df11bdc2b7c2bd7970f4f2c71cae9f5f630c02d0896405",
+        "observed": "种粒落土 00"
+      },
+      {
+        "file": "27_pollen.res",
+        "sha256": "0f59d439d7fbbfc029317aba7ee41de86282aec7e6be37b01280f05f2fa763c5",
+        "observed": "种粒落土 00"
+      }
+    ],
+    "环境/归程门": [
+      {
+        "file": "27_cord.res",
+        "sha256": "b8c903007031a3dd06883af616e2df357dd158ba5f532fa65266a940233c7c3a",
+        "observed": "入口"
+      },
+      {
+        "file": "27_welcome.res",
+        "sha256": "a378547f54549a448e7fe772963efafd207ecb2767ae47a6b3220043b4a65f66",
+        "observed": "入口"
+      }
+    ],
+    "环境/同席茶盏": [
+      {
+        "file": "27_cup_empty.res",
+        "sha256": "d00691a304925b62b3b1142cc96da5ef51ecc2012faf4210344ad930816f7d49",
+        "observed": "入口"
+      },
+      {
+        "file": "27_tea_dish.res",
+        "sha256": "418b6d7b31b2fd20fbca859ff8b9bcf4c5e66a853e5ba0870050b48b30110e07",
+        "observed": "27_rootvault.share.01"
+      }
+    ],
+    "环境/药柜": [
+      {
+        "file": "27_drawers.res",
+        "sha256": "3d531666a41e0c9c4ac54d0e823e53e30fe9f328f6e62ed5f1017d68dcbfb717",
+        "observed": "入口"
+      },
+      {
+        "file": "27_drawers_far.res",
+        "sha256": "31a184e450843f491d739f822c3a10647f368c75059058b5b6010707896a98b4",
+        "observed": "入口"
+      },
+      {
+        "file": "27_seed_drawer.res",
+        "sha256": "47dc33f34f6041cf16fad8ba42da9fc42892f9c9d524e7cbf3ce991b81772420",
+        "observed": "入口"
+      },
+      {
+        "file": "27_working_cabinet.res",
+        "sha256": "829261abe9f2114482acbe80ccf842370e4761461006d99f78c60478b7db0215",
+        "observed": "入口"
+      }
+    ],
+    "环境/穿柜廊": [
+      {
+        "file": "27_gallery.res",
+        "sha256": "d7512c7494cfd45cc5726949f091396ef09fbe80ae0e1f4ee3d2c47127533605",
+        "observed": "入口"
+      },
+      {
+        "file": "27_gallery_brass.res",
+        "sha256": "885926474328df76e7ac7862126f7ce2eb06a7bb0dcf41e660d83e8a6209ffcc",
+        "observed": "入口"
+      }
+    ],
+    "环境/移栽根团与种粒": [
+      {
+        "file": "27_grain.res",
+        "sha256": "e13ea4d2fb3c53c8c997436b570745bcca7a28952871b7b0cd3b8bed57c2b3e8",
+        "observed": "种粒落土 00"
+      },
+      {
+        "file": "27_root_ball.res",
+        "sha256": "d6cb251922df64f992ab6ae91a9100027f08784fa5d9fb2cc5b313625baa4378",
+        "observed": "带土托根"
+      }
+    ],
+    "环境/路灯与挂灯": [
+      {
+        "file": "27_guide.res",
+        "sha256": "ff7107d687fb2c9cf86a9acc596ebdcbb90ad1e193db33ad4022af38d812e636",
+        "observed": "入口"
+      },
+      {
+        "file": "27_guide_far.res",
+        "sha256": "7859e346a2d7ca04f5912acb635ee10ebe6af9456be28e5e0f170cc957c80f5e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_moon_light.res",
+        "sha256": "da53e6563ac1a912e9accb79f41a7bf54e24a3d41dae79222b79d9fcac0ce568",
+        "observed": "入口"
+      },
+      {
+        "file": "27_reed_light.res",
+        "sha256": "df806e04379a2ab0b2398fe2f6ca557fe0da8720b28b4f064847a6e8e329d7c8",
+        "observed": "入口"
+      }
+    ],
+    "路歇/石叶屉": [
+      {
+        "file": "27_halt_00.res",
+        "sha256": "e3d5a48335dde6ab3149014f53a9fe0d9f4e63d200fce01f08e3b25d2067d56c",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_halt_01.res",
+        "sha256": "90dcfce4535b46c7a9604bcd20ec97ade416156d7dd36dfde07ec0fd37c020d2",
+        "observed": "27_rootvault.story.05"
+      },
+      {
+        "file": "27_halt_02.res",
+        "sha256": "801d068665f8a68242c505ab9108e7b32da664f6f1f3bb1ce87ccee956c980c1",
+        "observed": "27_rootvault.store.04"
+      },
+      {
+        "file": "27_halt_12.res",
+        "sha256": "f95e56248c2acf94b84a94f06a372be66a6b8f35c8e055aacabfc93e8db070e8",
+        "observed": "27_rootvault.store.14"
+      }
+    ],
+    "路歇/转水车": [
+      {
+        "file": "27_halt_03.res",
+        "sha256": "16fda7e4efb0e398606a051cdd773dfa62d040b9d4ffd30572e889d3cb4cbc42",
+        "observed": "27_rootvault.brew.00"
+      },
+      {
+        "file": "27_halt_04.res",
+        "sha256": "deb8891ea5890314cee291cea38408566d68e2242e520297cffc562daf18827d",
+        "observed": "27_rootvault.wild.08"
+      },
+      {
+        "file": "27_halt_05.res",
+        "sha256": "5a4f9fe6b005bbd2f9e666bad490975b2ada84aa6de26a9c396a3042cc3168d3",
+        "observed": "27_rootvault.gate.01"
+      },
+      {
+        "file": "27_halt_14.res",
+        "sha256": "a1bfdc95ecfbe23ad3d9dc647f18f5b24e20413b52524c4c261c0cece4610552",
+        "observed": "27_rootvault.mist.16"
+      },
+      {
+        "file": "27_waterwheel.res",
+        "sha256": "20fd9d0e27e3d62b7c4150edad1d4124b2803f994e51ca3f23955c346f207dc7",
+        "observed": "27_rootvault.mist.05"
+      }
+    ],
+    "路歇/山种柜": [
+      {
+        "file": "27_halt_06.res",
+        "sha256": "3501e9e4d5c5b16a8865d73bd7031ff264844491ea084a3c096b71a1cc84d4a6",
+        "observed": "27_rootvault.seedbank.08"
+      },
+      {
+        "file": "27_halt_07.res",
+        "sha256": "b9043dfb09e57295a3cd75e0b5d9a522c47e9c4ce12241a7c6c70d0583917111",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_halt_08.res",
+        "sha256": "341b09abd2e724ca590f8e05ca207faed1cbd73d6d408f02b2f3738d9f1babf6",
+        "observed": "27_rootvault.gate.02"
+      },
+      {
+        "file": "27_halt_13.res",
+        "sha256": "303da414cc0c501de022b813ebc49e08746276fabd46cf21fcaae17c3b2f9305",
+        "observed": "27_rootvault.seedbank.15"
+      }
+    ],
+    "路歇/风炉": [
+      {
+        "file": "27_halt_09.res",
+        "sha256": "3c3d3d20a8edceb447dcdf6a3e0cf604da6e504d055c9f2a4322616899d196c4",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_halt_10.res",
+        "sha256": "5d156687a4538f59af4e62e2aabc3a86735037cccef8c8263d2489d7bb4bfad7",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_halt_11.res",
+        "sha256": "1f831c9ffe928dcf956f22e9588d76a0aa73e49aba11657e79ce7c576608854a",
+        "observed": "27_rootvault.gate.03"
+      },
+      {
+        "file": "27_halt_15.res",
+        "sha256": "a0ae9dd0f8d05a4912c379b56d4e79460bc610182a30a7b2d40836f430612648",
+        "observed": "27_rootvault.brew.17"
+      },
+      {
+        "file": "27_windreed.res",
+        "sha256": "29b9e94867101c6146b074c0653d0f08733ff49b53a187c55cf44963bf1403d2",
+        "observed": "27_rootvault.brew.11"
+      }
+    ],
+    "植物/灯盏姜": [
+      {
+        "file": "27_herb_00_0.res",
+        "sha256": "e2bf95862f735649a6efb669ba693c5c5606ec137e6aa1a6fae380e78f7cff95",
+        "observed": "播种 00"
+      },
+      {
+        "file": "27_herb_00_1.res",
+        "sha256": "3663484727ed44fda5a9917983bf22d707766c393a0078d3bcef5be58ef8909b",
+        "observed": "种粒落土 00"
+      },
+      {
+        "file": "27_herb_00_2.res",
+        "sha256": "542502f02695807bfe7408c9e741756948a39d8bc1fa6d583d157729c59f246e",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_00_3.res",
+        "sha256": "22e1ff863d2d32aeeccbdd6475342cb8e8a6742e68d8ea056272033feafdd2e9",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_00_4.res",
+        "sha256": "393024c6fb6d5c969c44b9cfde9a70243f834514c080d02bf321b46b2492b180",
+        "observed": "27_rootvault.seedbank.00"
+      }
+    ],
+    "植物/雪齿苏": [
+      {
+        "file": "27_herb_01_0.res",
+        "sha256": "b7e12f06356e8d23468c05b117559527932acc135e380de6ead92893cc7f52da",
+        "observed": "播种 01"
+      },
+      {
+        "file": "27_herb_01_1.res",
+        "sha256": "5d3db7dc74542b49a84e11d6b01d9ec11816042b02d941420649ad4f1579af9d",
+        "observed": "种粒落土 01"
+      },
+      {
+        "file": "27_herb_01_2.res",
+        "sha256": "7a1ab0a1ce12cabf82dabdd265bd860164820694f38e0bbe8a1624d13a45b429",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_01_3.res",
+        "sha256": "2631c3b6b62102de91f36f6fb3085e841a86ca73b1ac9ff47da36708c3b1d414",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_01_4.res",
+        "sha256": "5c3b18714700c14ea281ac865ec455356254b073f7963cf8b339226741d78b1a",
+        "observed": "27_rootvault.seedbank.00"
+      }
+    ],
+    "植物/回潮蕨": [
+      {
+        "file": "27_herb_02_0.res",
+        "sha256": "fff5e60c7126fad014d7b15fd9fb5b3e201b032cfd16fad02322ac00b6109899",
+        "observed": "播种 02"
+      },
+      {
+        "file": "27_herb_02_1.res",
+        "sha256": "949296ee108570b49afafaa627cdbaad65d2cb14088aba1d85c619820149157b",
+        "observed": "种粒落土 02"
+      },
+      {
+        "file": "27_herb_02_2.res",
+        "sha256": "681727d0f022bf91f4e9fca4e7a5b07701415ab4396326317b74b4c77508acc8",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_02_3.res",
+        "sha256": "f842186144ae91200b510280ec7a817223253c30ba15661aa4f43de29ba3d888",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_02_4.res",
+        "sha256": "3ba3125e835fccea060f151a733269b60cfca118bbebadfe4e1c261b15f12d6e",
+        "observed": "27_rootvault.soil.00"
+      }
+    ],
+    "植物/浮月钱": [
+      {
+        "file": "27_herb_03_0.res",
+        "sha256": "13d7a79ba57831ad15e6a606821a4ab0ec8dc96a118f43ada4a3c48fcaeb4b75",
+        "observed": "播种 03"
+      },
+      {
+        "file": "27_herb_03_1.res",
+        "sha256": "2e15a9edd6ff7b2a6af8e2fc56f98ac279133d28a5d9de7a87307a9551d98d8e",
+        "observed": "种粒落土 03"
+      },
+      {
+        "file": "27_herb_03_2.res",
+        "sha256": "bf5c462b98b9dbd59725047cc8d3971b3b97afdc4359ad11fa5c5fdea31f2cf2",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_03_3.res",
+        "sha256": "b862b7307238b5c573aa27d2667fc1865667a2055781891725ac8af36669f46f",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_03_4.res",
+        "sha256": "07d13cff4c43e009b5eb302a9428b17e6b0928b8623eb936feab1182a61b0d93",
+        "observed": "入口"
+      }
+    ],
+    "植物/丹枫芹": [
+      {
+        "file": "27_herb_04_0.res",
+        "sha256": "9c478410f44ed3dc2ca156cd6ddc35c21f68adfabaed2913a954776150b3a77b",
+        "observed": "播种 04"
+      },
+      {
+        "file": "27_herb_04_1.res",
+        "sha256": "8c86ce6d7e9a0df7a95fde9f286964db32d7aeddac031e80fb32608ce98b9e4b",
+        "observed": "种粒落土 04"
+      },
+      {
+        "file": "27_herb_04_2.res",
+        "sha256": "8c672eb1a868bcf2a94d0c7f04a3000feab8611d72956f082a04385d9a50adc9",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_04_3.res",
+        "sha256": "d46dfffea8daa738bd8a46da8e2f64d5f9563eed5d30bc961b6c0af7dc6e617d",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_04_4.res",
+        "sha256": "5a1cf9375fbf4e00f00ccaf8dc9796fe5a3775decc3cfb4568a9cf17f227b402",
+        "observed": "入口"
+      }
+    ],
+    "植物/绡带兰": [
+      {
+        "file": "27_herb_05_0.res",
+        "sha256": "ac3ec9fb9f1efe2be439e60ffeccbd416bb2e9e69216de058515437d43c4d5e7",
+        "observed": "播种 05"
+      },
+      {
+        "file": "27_herb_05_1.res",
+        "sha256": "f8656dbbf3b0059ece3b5800c4bfdedfa7e39dd62ce0c71a60ed48164d83e9da",
+        "observed": "种粒落土 05"
+      },
+      {
+        "file": "27_herb_05_2.res",
+        "sha256": "f79ab3e567efd4d5932be6de30927fc4a0d233ded616721ff8225204a125af5f",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_05_3.res",
+        "sha256": "9fd5003da2504d0b934b1e7342d404a2b2e8e472725026eccc7a0cc9c9cb1225",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_05_4.res",
+        "sha256": "8f59f8f4144b0577735f93fad06156332e4bf18848b29c07ac404eb49b11ef37",
+        "observed": "入口"
+      }
+    ],
+    "植物/紫心藤": [
+      {
+        "file": "27_herb_06_0.res",
+        "sha256": "89c74b94394dfa0fd308819bd9880eeadce312f4a99d9c069cdc4a61ef187bad",
+        "observed": "播种 06"
+      },
+      {
+        "file": "27_herb_06_1.res",
+        "sha256": "8b891d1568d79939df763fb346658f0806bfde9b01dc675480812b22aae95580",
+        "observed": "种粒落土 06"
+      },
+      {
+        "file": "27_herb_06_2.res",
+        "sha256": "02d45ba282dbecdc547f526ae1a90c1b9a9305b34c6071c3b268d89693a64f1d",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_06_3.res",
+        "sha256": "97d1dd2e931822a081bb790eb4374fd287d176605ce11e310a526f637bf6cfa7",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_06_4.res",
+        "sha256": "47d71ee8f96716de982f40b76cc23172b9b0ecac83594b878e4b8abfc6bd892c",
+        "observed": "入口"
+      }
+    ],
+    "植物/节露青": [
+      {
+        "file": "27_herb_07_0.res",
+        "sha256": "13795354a69c559f559374c09d01e5416b04ece016c2fdefed5d2cbcb6ff4561",
+        "observed": "播种 07"
+      },
+      {
+        "file": "27_herb_07_1.res",
+        "sha256": "f6f22eb76da80d8b09b1ade15a14cd5393235088130bd6be69f498d97b3da414",
+        "observed": "种粒落土 07"
+      },
+      {
+        "file": "27_herb_07_2.res",
+        "sha256": "1fe43402b0f7bf1418372bbfccfcf4ba274c6d8e25f49e44dee7637e3c20426b",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_07_3.res",
+        "sha256": "3a44ec3332f4dec6bac84dd48c6904bea760305537eb8ef390f41e33ea4cc71c",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_07_4.res",
+        "sha256": "3add2152e803974d5dacc08a6454b52ae3a2402a5431dc3461bd1344df25af67",
+        "observed": "入口"
+      }
+    ],
+    "植物/赤珠景": [
+      {
+        "file": "27_herb_08_0.res",
+        "sha256": "0d96cc78928d84b6b0ad797e2b5c4abeb93abd2e0d091f62b8b5a9da47cb10d7",
+        "observed": "播种 08"
+      },
+      {
+        "file": "27_herb_08_1.res",
+        "sha256": "6fc4e741a6d02ee16e7edf64e7bf8f286ed3af210d48fa81ac0cfb2e2e3bce48",
+        "observed": "种粒落土 08"
+      },
+      {
+        "file": "27_herb_08_2.res",
+        "sha256": "20cf81d9a3c81da5bf7973b2fdd4947ffb29602594f634aee2b26f274016630c",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_08_3.res",
+        "sha256": "9f0fe949939f23f259180d6a3b044851e8d249e9848e36dfb15c4210bf8b3a6a",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_08_4.res",
+        "sha256": "9af6afb4c6fd3326752e6f10d4a933077742d071a379d5d10e51e89dc8e4d786",
+        "observed": "27_rootvault.brew.00"
+      }
+    ],
+    "植物/三叠香": [
+      {
+        "file": "27_herb_09_0.res",
+        "sha256": "624478f086c15ee6d34612f74d333cee42a242d14a173dbc0ac64f89f7f2cf97",
+        "observed": "播种 09"
+      },
+      {
+        "file": "27_herb_09_1.res",
+        "sha256": "f63f81e938839497480dd1e25e8f2330efaf216691be906b5edcd83dcbf8afa7",
+        "observed": "种粒落土 09"
+      },
+      {
+        "file": "27_herb_09_2.res",
+        "sha256": "cae6a7d37b944c70919cb74d9479e9ca0830252ad53dd33e12c9fc5955bae040",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_09_3.res",
+        "sha256": "1f4a939e6c6813d1db9ec90737396d49bac68af8015992a75248c1ce13f976df",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_09_4.res",
+        "sha256": "3830ecff1b3ad6f280fe026f916cc121e0073e1354789d73b5b6c1e4d6ad4e53",
+        "observed": "27_rootvault.brew.00"
+      }
+    ],
+    "植物/白穗荻": [
+      {
+        "file": "27_herb_10_0.res",
+        "sha256": "49e1b8bae3d0218a02544758141b4a1a6403843ca5091c4a2fcd929a51f48b07",
+        "observed": "播种 10"
+      },
+      {
+        "file": "27_herb_10_1.res",
+        "sha256": "50b75c311992d871a3b19e27461b11cd5d9613bf3a5e274dbb87dc7f2e185c93",
+        "observed": "种粒落土 10"
+      },
+      {
+        "file": "27_herb_10_2.res",
+        "sha256": "50f8bf432313956e6a48f07850f6d588a0afb83338d90f804ad08376e40ce1d5",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_10_3.res",
+        "sha256": "2408f1486114033dd3fd11de5688931b0972fd48c5821c529d0626c51cededab",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_10_4.res",
+        "sha256": "7da636cd4a6709bb7f4aa3b6752a60b65995de5043ec1e34e4c18a90dbe7071d",
+        "observed": "27_rootvault.brew.00"
+      }
+    ],
+    "植物/星砂葵": [
+      {
+        "file": "27_herb_11_0.res",
+        "sha256": "2e9055269fd1297f9e6fdcc6bd69cd12542a991f5ce905e087b0a2f55f9baec9",
+        "observed": "播种 11"
+      },
+      {
+        "file": "27_herb_11_1.res",
+        "sha256": "376a527a46f9bc11632dca40274e20711d1a87b2fb5378b8df3328f5947effab",
+        "observed": "种粒落土 11"
+      },
+      {
+        "file": "27_herb_11_2.res",
+        "sha256": "20da43b4648bf1f980786c26859a68cf9c2f22e8b1dd5b006e27d3b723e78620",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_11_3.res",
+        "sha256": "7902ef0e6dbf278f1a64dcf72ad933168018b564552cb2972fce4876cff8eea9",
+        "observed": "入口"
+      },
+      {
+        "file": "27_herb_11_4.res",
+        "sha256": "d26143659bc3caaedc7b2a04195497d80943a5eb5bb535e220b12705ee44b0fe",
+        "observed": "27_rootvault.soil.00"
+      }
+    ],
+    "空间/露珠温室": [
+      {
+        "file": "27_house_00_frame.res",
+        "sha256": "2bb8038058c66d1ffd2363e49c462e1f225ea56ac5796338187ad81c9fe649ac",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_00_inlay.res",
+        "sha256": "69da68aaebf3d4cd22d56ea49000fbb0310840d24f0e84a0f2aac9e7a618c6f9",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_00_windows.res",
+        "sha256": "7625f0336d02127f63aa6977f37437a4581de0e173423a5e30ca4970c32a6338",
+        "observed": "入口"
+      }
+    ],
+    "空间/围炉茶房": [
+      {
+        "file": "27_house_01_frame.res",
+        "sha256": "72048aeba7585394674884700deb302b45f6c4439f5213c43ce9aa76c8814d32",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_01_inlay.res",
+        "sha256": "b494e012484ada9584e01c7e2b57aeb10fa2e105edf056ef950a70e3135806e1",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_01_tiles.res",
+        "sha256": "c6d99e4aa3e9904fea21c82890ae77975834565d98c6309a3febe5e5e721bf81",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_01_windows.res",
+        "sha256": "e7c675d4ebc27cf85960dec5886c7e4ab8f38a68d63be5b1a03f6d5c40220778",
+        "observed": "入口"
+      }
+    ],
+    "空间/筛泥坊": [
+      {
+        "file": "27_house_02_frame.res",
+        "sha256": "2f3dd15fb8d3a46d20388ab238e4246ddf5430e38b6c025ead8197fcfe0ff144",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_02_inlay.res",
+        "sha256": "769359d0cfe36422e2ce745c012fd7bd23ec0108b8f283e0a725d777a7091052",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_02_tiles.res",
+        "sha256": "ae6ac35d67d87977c810c66605e227ab2defafd3f7349e9ca50f530905243b4d",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_02_windows.res",
+        "sha256": "4c453a193d0c3b555348809a759f8da043cf245626cc5173ddabbc7a413a3548",
+        "observed": "入口"
+      }
+    ],
+    "空间/悬柜种阁": [
+      {
+        "file": "27_house_03_frame.res",
+        "sha256": "1b4c5b485428caba54a8c4065caeb78eb814bc6818437104f373362259362c96",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_03_inlay.res",
+        "sha256": "9b795dc189bb30fae29906fd16decbfc47334d388dc22d673c96f7b7c8260a4d",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_03_tiles.res",
+        "sha256": "ff32144538ebb84b0210e6890b1cc77b123963afeb174bbb4858592ba9ed4d93",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_03_windows.res",
+        "sha256": "782b1677758b665a376a19b5d301811eb267cc5bbd027e5a53c0a8d785d00ee8",
+        "observed": "入口"
+      }
+    ],
+    "空间/阴干楼": [
+      {
+        "file": "27_house_04_frame.res",
+        "sha256": "40e15271e9b606dfd30c356dc5fe4ca7d320a7272ba8649ad050439fc1355f59",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_04_inlay.res",
+        "sha256": "40d68af2c44c68fe6aa0ee0941553cdecde2b050585499f62a4db24199749856",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_04_tiles.res",
+        "sha256": "e903a2085541f4ee749d7b887a00f7b53beaa194377019590af7e557864ed061",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_04_windows.res",
+        "sha256": "6e0a39897b9d5f6716289fec63f805ae9dc86e651a2c58384f38e21401b38bae",
+        "observed": "入口"
+      }
+    ],
+    "空间/同席亭": [
+      {
+        "file": "27_house_05_frame.res",
+        "sha256": "78ae04d1f0bf6661cbc4b70f8bc12d90f285b50484c6609e2d1c992d979ef33f",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_05_inlay.res",
+        "sha256": "afd12f289ca17a84c5bf0ac3ac7fa611781bf72128a2b10aa5ffbe84263aa5ba",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_05_tiles.res",
+        "sha256": "81389b4d2280bab418a3e2e60d6e7208b774dbe2f8a0f4eea41c0e8b33e885b0",
+        "observed": "入口"
+      },
+      {
+        "file": "27_house_05_windows.res",
+        "sha256": "693a9e30c9a16c21a079cb0344bd21218500a8b061b76fe517078b5c329ef81a",
+        "observed": "入口"
+      }
+    ],
+    "环境/藤篮": [
+      {
+        "file": "27_osier.res",
+        "sha256": "90ac5a566f1c753a37c3ccd54735ac4c02edd8ebce1da51cc0ff5be0783eb6e9",
+        "observed": "入口"
+      }
+    ],
+    "地貌/溪潭泉帘": [
+      {
+        "file": "27_runoff_00.res",
+        "sha256": "1aaacde4e5251696f66d83ce69801a05611914d013de4d1de120bd08f5ad40d2",
+        "observed": "入口"
+      },
+      {
+        "file": "27_runoff_01.res",
+        "sha256": "a55ca37926800335b620f20ccaafaa0ab07ad396c0ce236e1d462a17b919aaf5",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_runoff_02.res",
+        "sha256": "25e6cb6dab38be639570e2b33da3bb6d8ea0ed7a6c22a71ab82020ad96b6320f",
+        "observed": "27_rootvault.story.05"
+      },
+      {
+        "file": "27_runoff_03.res",
+        "sha256": "4a00c21ea120314409135e1ba6829ceddf7274d62b94ed47cd1025583e193a44",
+        "observed": "入口"
+      },
+      {
+        "file": "27_runoff_04.res",
+        "sha256": "facc5f2c6637869b170f27ee6a7fb99b9667d781c61c6cc39ea5b838fc8c0afb",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_runoff_05.res",
+        "sha256": "393b552cd2424fe9dc81bba211150d9d015b9946229a60cdc7a18f7ffa688ac2",
+        "observed": "27_rootvault.story.07"
+      },
+      {
+        "file": "27_runoff_06.res",
+        "sha256": "118d82a8d16763d3c9f8429a40c5170657363836299d9a348e11f5dd1f46d5d8",
+        "observed": "入口"
+      },
+      {
+        "file": "27_runoff_07.res",
+        "sha256": "669f2924ed33abc374ce60c7be707b2f8734ee7f69ac490168448d87cf9eae11",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_runoff_08.res",
+        "sha256": "e4698e5ad0c823d044cfe82c39edf78644314ac64a1ac8f37dc9013ac44a78ef",
+        "observed": "27_rootvault.story.09"
+      },
+      {
+        "file": "27_runoff_09.res",
+        "sha256": "7404d298f2338ab11d317861ba6286e2466141f5be81399296195ff748f95afe",
+        "observed": "入口"
+      },
+      {
+        "file": "27_runoff_10.res",
+        "sha256": "b4392b8e8a7ff9a4ffcbeb748914f723c75bc2a4fa5243dc1595b054317ef6d9",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_runoff_11.res",
+        "sha256": "216c6816e0a5e2f62ae1e3eacec884732e44c7cc33fc9900d8785b38842beba7",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_runoff_12.res",
+        "sha256": "912b99ccbc3558bac8034b1c02bd57bfae5d4c321e92b4c90ae2a4f73dad46df",
+        "observed": "入口"
+      },
+      {
+        "file": "27_runoff_13.res",
+        "sha256": "a1283c80c89aa2c0fd0a4a9ccaa9cbf11bc439a415c0b6f4ef57caf0ed8b1438",
+        "observed": "入口"
+      },
+      {
+        "file": "27_runoff_14.res",
+        "sha256": "d0b239b7f57595c11f9340335a930ce7956d8d9889513d91925cbc3c32713b2c",
+        "observed": "入口"
+      },
+      {
+        "file": "27_runoff_15.res",
+        "sha256": "99be9b1da38b17ac7f25d224e48200b2addd8bdec3bf0c0841e46bb380d56f0b",
+        "observed": "入口"
+      },
+      {
+        "file": "27_spring_03.res",
+        "sha256": "af59669e0c26838d4fb2fbc075e5eee71c512294b51dfdfbdea752ed35015f63",
+        "observed": "27_rootvault.brew.00"
+      },
+      {
+        "file": "27_spring_04.res",
+        "sha256": "c40bb9444a7434b7cbb7d0f9e826299ea20dd80edc691b23aadc98cba59939c2",
+        "observed": "27_rootvault.wild.08"
+      },
+      {
+        "file": "27_spring_05.res",
+        "sha256": "a60303c5e439874fb416c03d5cd494e02bd306999eb3b31a385f70814097a670",
+        "observed": "27_rootvault.gate.01"
+      },
+      {
+        "file": "27_spring_14.res",
+        "sha256": "0eab998fdda02a60049e1381b920faab14f6eb000b458a660698170b0d56e45a",
+        "observed": "27_rootvault.mist.16"
+      },
+      {
+        "file": "27_water_A.res",
+        "sha256": "2e686c1ea543beb38600cc77711319afdc4abb1d4a518eca9b73a8471f62efd2",
+        "observed": "入口"
+      },
+      {
+        "file": "27_water_E1.res",
+        "sha256": "9ad500127a42300963993d5a0a604509e47e96cb4f1f5b5a013d4630219c3fea",
+        "observed": "27_rootvault.story.06"
+      },
+      {
+        "file": "27_water_E2.res",
+        "sha256": "1e5277b67f9e2d6f1dfbb4ab349870c8978212dd829046dda99b21cbc82486e6",
+        "observed": "27_rootvault.story.07"
+      },
+      {
+        "file": "27_water_N1.res",
+        "sha256": "c570087d9ff67353c50d8ed280a8247a5629154edae0e73e396e5bade8b7041c",
+        "observed": "27_rootvault.story.08"
+      },
+      {
+        "file": "27_water_N2.res",
+        "sha256": "44827cfc42667799772bc8e312a05070af20c87cf3db2278f16c696dcee3252d",
+        "observed": "27_rootvault.story.09"
+      },
+      {
+        "file": "27_water_S1.res",
+        "sha256": "759916f4b11fd3202d6aae83e81716e28d08c926035df85ff4f01f3cc60ab512",
+        "observed": "27_rootvault.story.10"
+      },
+      {
+        "file": "27_water_S2.res",
+        "sha256": "b035f75c0bc74666871e822cc83b750edd7eb3de5d385f9c5df76fe9acafe212",
+        "observed": "27_rootvault.story.11"
+      },
+      {
+        "file": "27_water_W1.res",
+        "sha256": "ab9201e3f6d4a6db9a0384e9c43262c426ac46b0c93add2b373c5e00c6b0fa9b",
+        "observed": "27_rootvault.story.04"
+      },
+      {
+        "file": "27_water_W2.res",
+        "sha256": "8dd49361d6c034b1a383424728aba16fd7459ec3463db4e5dad451337c27c5d0",
+        "observed": "27_rootvault.story.05"
+      }
+    ],
+    "声音/chime": [
+      {
+        "file": "27_snd_chime.res",
+        "sha256": "abcfab18d9929907fb4c98719b3daa9d94767932e156d32197ac9a39029f8c43",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/fail": [
+      {
+        "file": "27_snd_fail.res",
+        "sha256": "1b00641a739050e7ed45bf912c350c41d820dd51959f087914e611752463fa13",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/harvest": [
+      {
+        "file": "27_snd_harvest.res",
+        "sha256": "451a19212bd9f0826c2a787a3877280a4b9e1577800aec5104ea2669aa66ed21",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/leaf": [
+      {
+        "file": "27_snd_leaf.res",
+        "sha256": "528861c26084d44fac1ca6b15d902a3dbaeebc2312e68dfb5a03b3859cd6e308",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/loop_cup": [
+      {
+        "file": "27_snd_loop_cup.res",
+        "sha256": "6652e1772a6af8fdbcfbf0f3fe025bcabac2db466c996c3a6eb82429f2a1aff1",
+        "observed": "演示层独立循环"
+      }
+    ],
+    "声音/loop_rill": [
+      {
+        "file": "27_snd_loop_rill.res",
+        "sha256": "e7dc3085baf0ca07d2196cd27d4dc7e0b5a124831a117953bd3a7e66a9ef50da",
+        "observed": "演示层独立循环"
+      }
+    ],
+    "声音/paper": [
+      {
+        "file": "27_snd_paper.res",
+        "sha256": "d52d28a4cbb71fb5da3a840fe62f90f16597cc665b74afe5a5995cc553cc29e7",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/plant": [
+      {
+        "file": "27_snd_plant.res",
+        "sha256": "efe416d9ea5e7341a23ac59ea047333cef3485d4a4fa0dc02ba561413c847d8b",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/share": [
+      {
+        "file": "27_snd_share.res",
+        "sha256": "6082868f497ca4e3f55bfcfe5978fcdf9538ea859f922ffde803cedd227bdeba",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/soil": [
+      {
+        "file": "27_snd_soil.res",
+        "sha256": "e91060697ee9730452085f90498c451ee6d29681cbc46144c50bedfd54146324",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/step": [
+      {
+        "file": "27_snd_step.res",
+        "sha256": "0ae25468abfb3e06420c3bc1eea4568a279682b62ebbe311832bfa631bf4ac60",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/tea": [
+      {
+        "file": "27_snd_tea.res",
+        "sha256": "812bdd61288809d6cc16aadfa7e67349f4b547061e9a2f3a1a4f120724bd9368",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/water": [
+      {
+        "file": "27_snd_water.res",
+        "sha256": "b5a359d708fa2ee0d4c9436e3e7026c04589970a965aef43ec0f7777ce572e89",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "声音/wood": [
+      {
+        "file": "27_snd_wood.res",
+        "sha256": "0ab3d01c36ed09cdf4eb7c1da53412f790f019706c03f85d517d586e37c18136",
+        "observed": "动作音路播放请求"
+      }
+    ],
+    "旧事/半只筛": [
+      {
+        "file": "27_tale_00.res",
+        "sha256": "eb013241c8f1992c26c48ad1f288f89126863512a6de10c21c34140cb33d38a1",
+        "observed": "入口"
+      }
+    ],
+    "旧事/错刻的签": [
+      {
+        "file": "27_tale_01.res",
+        "sha256": "efc16119a5e799116261c68ae29645122d09ebe5009dbf32c8e65e4c693f10cc",
+        "observed": "入口"
+      }
+    ],
+    "旧事/一人一盏": [
+      {
+        "file": "27_tale_02.res",
+        "sha256": "ac82686fe721936a9db62926242a33bc4dc5947209d9f9ee5b04c674aafacf2a",
+        "observed": "入口"
+      }
+    ],
+    "旧事/雨声秤": [
+      {
+        "file": "27_tale_03.res",
+        "sha256": "da403d0c8d3ffd42a1dd84626a7fc3d92d3d68635727c72caae32f9848304708",
+        "observed": "入口"
+      }
+    ],
+    "旧事/苔上旧履": [
+      {
+        "file": "27_tale_04.res",
+        "sha256": "5fd016c697850d4f0f0c3d12721cff9c4d0a8df492d521e5d8d114825f15994d",
+        "observed": "27_rootvault.story.04"
+      }
+    ],
+    "旧事/半壁石书": [
+      {
+        "file": "27_tale_05.res",
+        "sha256": "4cc6b126c8df3572b17b1cf89ca6d15a48133bf98182a5724583fe65a82028e1",
+        "observed": "27_rootvault.story.05"
+      }
+    ],
+    "旧事/对响铃": [
+      {
+        "file": "27_tale_06.res",
+        "sha256": "e73e73f32bc6ba1a9dab97b08c01ac341b24bbe9c92d36893f1a3a77788fa2bc",
+        "observed": "27_rootvault.story.06"
+      }
+    ],
+    "旧事/晒晚霞": [
+      {
+        "file": "27_tale_07.res",
+        "sha256": "59f176cc3c544ea61105fb46ade8fdad7ecab73d0d982b898319584a6bc5c3c9",
+        "observed": "27_rootvault.story.07"
+      }
+    ],
+    "旧事/须编小桥": [
+      {
+        "file": "27_tale_08.res",
+        "sha256": "851b1ed8711f69c627e4de24915c8d4d020d6a900a608b8f4dc59a1e61e86a74",
+        "observed": "27_rootvault.story.08"
+      }
+    ],
+    "旧事/鱼鳞灯": [
+      {
+        "file": "27_tale_09.res",
+        "sha256": "c9873d080925c5f8ffab56207502d76e2bf339056aa78dd062baf3f9b0525696",
+        "observed": "27_rootvault.story.09"
+      }
+    ],
+    "旧事/逆风的种": [
+      {
+        "file": "27_tale_10.res",
+        "sha256": "81127f71d260332b30fbfc80c81e11e9b7f7ba1dab8bb3e028b2cba16d984ba1",
+        "observed": "27_rootvault.story.10"
+      }
+    ],
+    "旧事/白穗信": [
+      {
+        "file": "27_tale_11.res",
+        "sha256": "bdcf47417040ff6e8801a53cb56f62888210c13f9a16f765f3aab12837efdcc9",
+        "observed": "27_rootvault.story.11"
+      }
+    ],
+    "环境/石灶茶釜": [
+      {
+        "file": "27_tea_fire.res",
+        "sha256": "8cee75f2ec43c4c18f931825a81ae7cb157df4f08a553dc417b1f4ff8f9aaea2",
+        "observed": "入口"
+      },
+      {
+        "file": "27_tea_mist.res",
+        "sha256": "fd641d81ca26a0a16994674ab4ef60f4ec260dc67a7d4be95d23c583c5f45c3d",
+        "observed": "入口"
+      }
+    ],
+    "环境/釉罐": [
+      {
+        "file": "27_urn_0.res",
+        "sha256": "33702febe45beccb5288aa368c41f9866b6f2424efe015f555eeea4d9458c6d6",
+        "observed": "入口"
+      },
+      {
+        "file": "27_urn_1.res",
+        "sha256": "901fd3d4b6f2c58d11659f064ec39fb1119061807f4e5ae1770ac58fcf9b8824",
+        "observed": "入口"
+      },
+      {
+        "file": "27_urn_2.res",
+        "sha256": "0609aef31e47d13ad8653ae21e4abd7818186cced101151e14c7f51b8bb6d3bf",
+        "observed": "入口"
+      }
+    ],
+    "环境/手作台": [
+      {
+        "file": "27_working_table.res",
+        "sha256": "d954039fe5dbc391c1f4723cfc404d621b3a7daf365af519f4df265a80cc5d4c",
+        "observed": "入口"
+      }
+    ]
+  }
+}

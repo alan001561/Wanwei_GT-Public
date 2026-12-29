@@ -1,0 +1,54 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://demo/27_visit.gd" id="demo"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/27_rootvault/module.tscn" id="zone"]
+
+[sub_resource type="Environment" id="27_hollow"]
+background_mode = 1
+background_color = Color(0.095, 0.222, 0.235, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.769, 0.859, 0.836, 1)
+ambient_light_energy = 0.83
+tonemap_mode = 0
+tonemap_exposure = 1.0
+fog_enabled = true
+fog_light_color = Color(0.27, 0.45, 0.46, 1)
+fog_light_energy = 0.75
+fog_density = 0.0029
+fog_sky_affect = 0.9
+
+[node name="27_游圃" type="Node3D"]
+script = ExtResource("demo")
+
+[node name="Garden" parent="." instance=ExtResource("zone")]
+
+[node name="27_空气" type="WorldEnvironment" parent="."]
+environment = SubResource("27_hollow")
+
+[node name="27_透隙光" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.937, -0.592, 0)
+light_color = Color(1, 0.885, 0.702, 1)
+light_energy = 1.18
+shadow_enabled = true
+shadow_bias = 0.045
+shadow_normal_bias = 1.65
+directional_shadow_max_distance = 71.0
+directional_shadow_fade_start = 0.76
+
+[node name="27_反照" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.32, 2.58, 0)
+light_color = Color(0.48, 0.76, 0.79, 1)
+light_energy = 0.31
+
+[node name="27_脚下" type="Node3D" parent="."]
+position = Vector3(-4096,-228,4096)
+
+[node name="27_来客挂点" type="Node3D" parent="27_脚下"]
+
+[node name="27_跟随" type="Camera3D" parent="."]
+current = true
+near = 0.08
+far = 880.0
+fov = 69.0
+
+[node name="27_手札" type="CanvasLayer" parent="."]
