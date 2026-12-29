@@ -1,0 +1,103 @@
+{
+	"材质场": {
+		"batik": {
+			"bytes": 262144,
+			"file": "40_batik.rgba",
+			"height": 256,
+			"sha256": "228ec1c80299505a6aa8f8cd00c8af9cce1abebcc34515c69cb8a27303aea627",
+			"width": 256
+		},
+		"boards": {
+			"bytes": 589824,
+			"file": "40_boards.rgba",
+			"height": 384,
+			"sha256": "03314932e7f55d15713e10e6cebaddb3c52322027c3192b3a3e0847a3072c45f",
+			"width": 384
+		},
+		"clay": {
+			"bytes": 262144,
+			"file": "40_clay.rgba",
+			"height": 256,
+			"sha256": "d655405cfd30cf53778d13599bdf607420e7d07d032d99272cf77edba4177477",
+			"width": 256
+		},
+		"gneiss": {
+			"bytes": 589824,
+			"file": "40_gneiss.rgba",
+			"height": 384,
+			"sha256": "e7a6f43c8413f34fd1717e6b617dfee68d57a1fb6e163c96930b9ad11ea15bbc",
+			"width": 384
+		},
+		"leaf": {
+			"bytes": 262144,
+			"file": "40_leaf.rgba",
+			"height": 256,
+			"sha256": "11a67fb098707c86f6a3ac2c01f57fccb5a9697f55c2d20585daa07bc21ef438",
+			"width": 256
+		},
+		"lime": {
+			"bytes": 262144,
+			"file": "40_lime.rgba",
+			"height": 256,
+			"sha256": "4dd50e4bc7e456eb12b760775f8a8b60b3e9c7c15ced400be963e72c65ba03e2",
+			"width": 256
+		},
+		"metal": {
+			"bytes": 262144,
+			"file": "40_metal.rgba",
+			"height": 256,
+			"sha256": "b4c20dbabe50a30171f83a936684cf4867d4a710f8b5d0d392a344426cd577ce",
+			"width": 256
+		},
+		"paper": {
+			"bytes": 262144,
+			"file": "40_paper.rgba",
+			"height": 256,
+			"sha256": "c2db47c8a6632e94acafd6ea19ad9cd7ced4b3a94e2ee8046c1d139ace7e5f26",
+			"width": 256
+		},
+		"ripple": {
+			"bytes": 262144,
+			"file": "40_ripple.rgba",
+			"height": 256,
+			"sha256": "2ac96de4437e9e0989f6c5070f50bdd620bb7423057f2244fd1ca64b2465b931",
+			"width": 256
+		},
+		"rockwork": {
+			"bytes": 589824,
+			"file": "40_rockwork.rgba",
+			"height": 384,
+			"sha256": "28f90d2e1de1a2a4f9ace10882146bb533a20f74bbb3a77d0e1b1435a92c0389",
+			"width": 384
+		},
+		"slate": {
+			"bytes": 1048576,
+			"file": "40_slate.rgba",
+			"height": 512,
+			"sha256": "022d57f4cc9475ffee6e4eea00f90233757a147ae4a84465fa87bb0873f21068",
+			"width": 512
+		},
+		"tiles": {
+			"bytes": 262144,
+			"file": "40_tiles.rgba",
+			"height": 256,
+			"sha256": "159f46a78dacdbb4ca97b5f1a28b4c674caa72f1acdd34ed70e6c48e663f0ab6",
+			"width": 256
+		},
+		"timber": {
+			"bytes": 589824,
+			"file": "40_timber.rgba",
+			"height": 384,
+			"sha256": "79ae546dd9d821502f35e0850b86cb6ae37b41c601d0732b8bd417ef57521ec2",
+			"width": 384
+		},
+		"weave": {
+			"bytes": 262144,
+			"file": "40_weave.rgba",
+			"height": 256,
+			"sha256": "e2815c5b0af564c4d6e0c3d182a951d5d32455b6f658c284f08abd3565f35354",
+			"width": 256
+		}
+	},
+	"格式": "RGBA8 无文件头，自顶向下，线性数据。R 明度，GB 取 2x-1 得坡度，A 染色权重。"
+}
