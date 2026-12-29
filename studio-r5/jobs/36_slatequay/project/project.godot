@@ -1,0 +1,32 @@
+; 青砖万阶埠，独立演示。模块不依赖 autoload、插件或工程输入表。
+config_version=5
+
+[application]
+config/name="36_slatequay"
+run/main_scene="res://demo/36_guest.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+run/max_fps=90
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+3d/physics_engine="GodotPhysics3D"
+common/physics_ticks_per_second=60
+
+[debug]
+file_logging/enable_file_logging=false
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/default_filters/anisotropic_filtering_level=2
+anti_aliasing/quality/msaa_3d=2
+occlusion_culling/use_occlusion_culling=true
+environment/defaults/default_clear_color=Color(0.042, 0.085, 0.115, 1)

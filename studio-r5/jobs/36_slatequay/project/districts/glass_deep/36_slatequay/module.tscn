@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/36_slatequay/36_module.gd" id="1_36"]
+
+[node name="36_slatequay" type="Node3D"]
+script = ExtResource("1_36")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(-8192, -228, -12288)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(-8198, -228, -12286)
+
+[node name="D36_37" type="Marker3D" parent="."]
+position = Vector3(-6144, -300, -11552)
+rotation = Vector3(0, -1.5707963267948966, 0)
+
+[node name="D36_41" type="Marker3D" parent="."]
+position = Vector3(-7712, -288, -10240)
+rotation = Vector3(0, 3.141592653589793, 0)
