@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "contract": "GT-1.1",
+  "tile_size_m": 256,
+  "grid_size": 128,
+  "halo_m": 1,
+  "sites": [
+    {"id":"02","rect":[60,60,8,8],"source":["02_harbor/terrain_profile.gd","02_harbor/harbor_module.gd","02_harbor/pad_contact.gd"]},
+    {"id":"05","rect":[23,63,2,2],"source":["05_celadon/shore.gd"]},
+    {"id":"06","rect":[26,23,2,2],"source":["06_terrace/terrace_module.gd"]},
+    {"id":"07","rect":[63,25,2,2],"source":["07_glacier/basin.gd"]},
+    {"id":"08","rect":[104,22,2,2],"source":["08_kiln/ring.gd"]},
+    {"id":"09","rect":[103,65,2,2],"source":["09_arch/module.gd"]},
+    {"id":"10","rect":[100,103,2,2],"source":["10_abyss/reef_layout.gd"]},
+    {"id":"11","rect":[61,102,2,2],"source":["11_lagoon/lagoon_module.gd"]},
+    {"id":"12","rect":[23,104,2,2],"source":["12_salt/relief.gd","12_salt/module.gd"]}
+  ],
+  "coast_transition_m": 192,
+  "open_water_model": "tidal_banks_v1",
+  "required_gates": ["W0","WC","NW","NN","NE","EN","CE","ES","SE","CS","SW","WS","CN"],
+  "required_routes": ["W0_arrival","WC_main","CN_main","CE_main","CS_main","outer_ring"]
+}
