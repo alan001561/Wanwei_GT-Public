@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/45_banquetware/45_yard.gd" id="1_court"]
+
+[node name="45_banquetware" type="Node3D"]
+script = ExtResource("1_court")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(8192, -228, -8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(8192, -228, -8184)
+
+[node name="D44_45" type="Marker3D" parent="."]
+position = Vector3(6144, -312, -7712)
+rotation = Vector3(0, 1.57079633, 0)
+
+[node name="D40_45" type="Marker3D" parent="."]
+position = Vector3(7584, -264, -10240)
+
+[node name="45_Courtyard" type="Node3D" parent="."]
+position = Vector3(8192, -228, -8192)
+
+[node name="45_Masonry" type="StaticBody3D" parent="45_Courtyard"]
+collision_layer = 1
+collision_mask = 1
+
+[node name="45_Service" type="Node3D" parent="45_Courtyard"]
