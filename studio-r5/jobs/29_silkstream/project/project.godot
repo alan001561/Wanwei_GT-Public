@@ -1,0 +1,35 @@
+; 29_silkstream 独立访客层。宿主只实例化 module.tscn。
+config_version=5
+
+[application]
+config/name="万味山海 · 绫泉织坊"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+run/main_scene="res://guest/29_guest.tscn"
+config/auto_accept_quit=false
+
+[audio]
+buses/default_bus_layout="res://guest/29_mix.tres"
+
+[debug]
+file_logging/enable_file_logging=false
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[physics]
+common/physics_ticks_per_second=60
+3d/physics_engine="GodotPhysics3D"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/default_filters/anisotropic_filtering_level=2
+anti_aliasing/quality/msaa_3d=1
+environment/defaults/default_clear_color=Color(0.044, 0.129, 0.172, 1)
