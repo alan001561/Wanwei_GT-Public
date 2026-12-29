@@ -1,0 +1,378 @@
+{
+  "assembly_not_additive": {
+    "instances": 837,
+    "meshes_including_masters": 212
+  },
+  "audio": {
+    "cave_loop": {
+      "bytes": 576044,
+      "channels": 1,
+      "file": "sources/audio/wav/31_cave_loop.wav",
+      "pcm_sha256": "49aa9ad65ee3c75eafc9816e4f0d69a098c5267a92a578b7ab099d43e852f0dd",
+      "rate": 24000,
+      "sha256": "5e90b9fb451ff3c54e4ae54fbb559366c155c1ddeb8281f703640af85ce378d8"
+    },
+    "chime": {
+      "bytes": 116972,
+      "channels": 1,
+      "file": "sources/audio/wav/31_chime.wav",
+      "pcm_sha256": "38948863f001d2b795a56658eb25ce6d1fc65f9521eb26c58f9f937ddb5d201a",
+      "rate": 24000,
+      "sha256": "fdd320027f032187246e5b6918584a2ffee900a795a45b3a9b524633f5fb6fa3"
+    },
+    "fall_loop": {
+      "bytes": 432044,
+      "channels": 1,
+      "file": "sources/audio/wav/31_fall_loop.wav",
+      "pcm_sha256": "e869d42838541cea20222a4248afd2af32c26d7326e9ace38c620510faa34be7",
+      "rate": 24000,
+      "sha256": "3b672a2f429caa689e1d414c9a8b4f96896ef7221e05928b4aab08bbe56504af"
+    },
+    "glide_loop": {
+      "bytes": 144044,
+      "channels": 1,
+      "file": "sources/audio/wav/31_glide_loop.wav",
+      "pcm_sha256": "f8229bc23e5c14dc8085df9953a9cf92c10c9afeac5feaaafe5cc409fcbc6cec",
+      "rate": 24000,
+      "sha256": "eb0bdb60d51c607f192e2e360626117483b5aa3e2ef5a4bb4735de4a01ce9573"
+    },
+    "hook": {
+      "bytes": 87020,
+      "channels": 1,
+      "file": "sources/audio/wav/31_hook.wav",
+      "pcm_sha256": "7163de3c552c3d510ad542acd4677ea6870b4e2e6760359b4abb5ab5e163d077",
+      "rate": 24000,
+      "sha256": "78a0293a166b962e96a7542fec5730738ad8c327468142ed2f56b0c666c39c01"
+    },
+    "meal": {
+      "bytes": 120524,
+      "channels": 1,
+      "file": "sources/audio/wav/31_meal.wav",
+      "pcm_sha256": "d584c68bbc262daf9a419fd9146ee3ed73716ea25fd93bed4699e0ef7639cad7",
+      "rate": 24000,
+      "sha256": "b5cfd3d593666561ca8951a6b2e030f5dbb0c27c117a5cccb2b602a147928519"
+    },
+    "porcelain": {
+      "bytes": 89324,
+      "channels": 1,
+      "file": "sources/audio/wav/31_porcelain.wav",
+      "pcm_sha256": "68eca2e9babb958bec530355bfa11eea534ad616c1b9c43075329e827a8ff298",
+      "rate": 24000,
+      "sha256": "39ee36e7bcb9400ed0617289bd65d1346c4a046a878f26572c538c8936d15210"
+    },
+    "rest": {
+      "bytes": 94604,
+      "channels": 1,
+      "file": "sources/audio/wav/31_rest.wav",
+      "pcm_sha256": "d7187d7691c2f250786607658dd4ac1104f72c80c999106e1a06c0c7ef9059af",
+      "rate": 24000,
+      "sha256": "b60ce866bd6e94905043ae3717c3ee755935c500e83a2842e9bebd4913ae9396"
+    },
+    "splash": {
+      "bytes": 71564,
+      "channels": 1,
+      "file": "sources/audio/wav/31_splash.wav",
+      "pcm_sha256": "64a57b23f684881c1f37ed53bea58e52b33d7b5ea29b60f6f967ea9c777314db",
+      "rate": 24000,
+      "sha256": "324a9a6eb8454819566e93262d506070f4638b2535c1eaff81985f7cb75430d2"
+    },
+    "step": {
+      "bytes": 16892,
+      "channels": 1,
+      "file": "sources/audio/wav/31_step.wav",
+      "pcm_sha256": "49a3a94756611f406a47ab51263d557f2d0ee39e9af4ad3c6b0d4fd9a5952bcb",
+      "rate": 24000,
+      "sha256": "7376f613c3e293fb8a8c9e5d77708d36d78884f5d7e3c63059320bf7e88e1b11"
+    },
+    "string_loop": {
+      "bytes": 2304044,
+      "channels": 2,
+      "file": "sources/audio/wav/31_string_loop.wav",
+      "pcm_sha256": "35ffdd37e4617d776992d40acc04d19bdb80f59b58a179fe35ceedada922e340",
+      "rate": 24000,
+      "sha256": "35b7a79c64c4fc62c8565a418f7ec7f10ea83b40b851a0cddb78b3c9ad2c6122"
+    },
+    "winch_loop": {
+      "bytes": 144044,
+      "channels": 1,
+      "file": "sources/audio/wav/31_winch_loop.wav",
+      "pcm_sha256": "d666632abceedfbe4b6bd64e09d80d3a4520a0015348998e29475ca35416f202",
+      "rate": 24000,
+      "sha256": "ec7650af19de5c5bfa487820fc3dd5fff08ac6ca5f9a006973436ae0f7be4377"
+    }
+  },
+  "dedup": {
+    "clips_by_pcm": 12,
+    "masters_by_vertex_and_index_bytes": 36,
+    "shaders_by_file": 5,
+    "third_party_original_files": 0
+  },
+  "master_source": {
+    "bytes": 3809401,
+    "file": "sources/art/31_workshop.blend",
+    "sha256": "2639bbdc655109af8d31c2f1ef3da4e924e0a7eb78011aac4238c551dbd93e7e"
+  },
+  "masters": {
+    "修桥钉": {
+      "sha256": "f3422fb0c28c494bb154d8dfebbd25c51001bc92a458fb18d4dd9f26f0606c1e",
+      "triangles": 248,
+      "vertices": 432
+    },
+    "双人案": {
+      "sha256": "9c5c3342566b42d95691e213337a6dd0308842dd4ea61e7fe683ef068e2edeca",
+      "triangles": 764,
+      "vertices": 1400
+    },
+    "双槽辘轳": {
+      "sha256": "77111e0a7ca1323ed6eda0a70e04415bac64c82a02c6dc2d019e5c7e1df982a8",
+      "triangles": 3648,
+      "vertices": 6980
+    },
+    "双碗豆花": {
+      "sha256": "8f806cc58c96135dfb585f0664f842b6ecad5681cea3810d188f9a2412bbe76d",
+      "triangles": 3660,
+      "vertices": 7032
+    },
+    "双耳瓮": {
+      "sha256": "7bc5edada4dd62afbd2d756f5f3e180c8b13c2adea3b5479db24a037f6a2d9e6",
+      "triangles": 1192,
+      "vertices": 2312
+    },
+    "合席茶庐": {
+      "sha256": "14d220a77e52388ed51af23185df6aa041fcd7bd27eabde79f824ea3c72a5f74",
+      "triangles": 17864,
+      "vertices": 33032
+    },
+    "回声铃": {
+      "sha256": "3be9019da35a191c4eb4789c4fcc0c7e77e9a525fc4ebd9a6397b19dc37d4927",
+      "triangles": 748,
+      "vertices": 1374
+    },
+    "岩锚": {
+      "sha256": "b0375e09136c93957518e4f978de2c177fc72cf411237bd338b0be0680720907",
+      "triangles": 3448,
+      "vertices": 6736
+    },
+    "引路灯": {
+      "sha256": "6cc23f385d10560706ce43ed36ba55bbd2990cb487ac1b564a64a99c247363b7",
+      "triangles": 1504,
+      "vertices": 2892
+    },
+    "提水篓": {
+      "sha256": "7b96514c247913dd82c5b2bc878282168bcf70929e067779c263c9392cffa3d0",
+      "triangles": 9324,
+      "vertices": 18348
+    },
+    "旧滑轮": {
+      "sha256": "47a023e42ba8e53c9816f92db062183d159ff7473b0a3e0d4395cacee0b3f65b",
+      "triangles": 4222,
+      "vertices": 8118
+    },
+    "晒盐间": {
+      "sha256": "fe4572d7d620c2d1ba685512218893b86fd02c6a9520ea0759c8a21fd6b9283c",
+      "triangles": 17864,
+      "vertices": 33032
+    },
+    "晶簇": {
+      "sha256": "2711802a8dcce9e4763d8c369494293d4ef866db23b9f432b5f972ba671b5220",
+      "triangles": 900,
+      "vertices": 1700
+    },
+    "歇脚凳": {
+      "sha256": "10272124326aa51979bc7adad8c8c77c7f9540e301da4984aaebc73fca0e065a",
+      "triangles": 844,
+      "vertices": 1572
+    },
+    "水烛": {
+      "sha256": "494bd94a3a6a98bc152252e3505a240177ee73dd0f680416f023e7762272bdf3",
+      "triangles": 204,
+      "vertices": 384
+    },
+    "涌泉豆坊": {
+      "sha256": "fe8a565accd64b03e5562b0df36cbb8a441ed4acfcc0b9cb20cc9e840e764c63",
+      "triangles": 17864,
+      "vertices": 33032
+    },
+    "温瓮": {
+      "sha256": "bab30801f145a2a6f97bfc692bce03458a285e2d4a75de7bcab678a49fce0653",
+      "triangles": 1572,
+      "vertices": 3012
+    },
+    "温瓮窑": {
+      "sha256": "8170ca6c5211b3dc1031b54f75017e91071ec0f811a5f7db5098c9aa3252614c",
+      "triangles": 18284,
+      "vertices": 33752
+    },
+    "温碗笼": {
+      "sha256": "fc7abaa266b229aada60c33cf63e8de972277ccbc3955a3ca71aa684802d6121",
+      "triangles": 3092,
+      "vertices": 6012
+    },
+    "点卤盏": {
+      "sha256": "28b815477774e7b3dd2bc74b31c34df4905a148623e1365c2ba5b55a6701e40e",
+      "triangles": 1830,
+      "vertices": 3516
+    },
+    "石磨": {
+      "sha256": "e31efbc317af1194473a91276c020665fa14678f2ee992111507070774ac8082",
+      "triangles": 1592,
+      "vertices": 3084
+    },
+    "石耳": {
+      "sha256": "e615645f0e8f575dcad3437220812b38f72c0f538398e6c56ad4214f4400727f",
+      "triangles": 63,
+      "vertices": 189
+    },
+    "篓中泉": {
+      "sha256": "908f8f8baec8efe7330d401535b82256d50cae34024de5889fb69ece75aa0fdf",
+      "triangles": 408,
+      "vertices": 772
+    },
+    "篾灯": {
+      "sha256": "fee62d9534c49f27ccf7ff01c7f43d69f6672622b2683b13856e1244a4005d6c",
+      "triangles": 760,
+      "vertices": 1478
+    },
+    "织架": {
+      "sha256": "324efc01bdd6bb42189109bb819a6f9dfc754df66ad3235246b1ba03032d1f90",
+      "triangles": 2574,
+      "vertices": 4962
+    },
+    "结索坊": {
+      "sha256": "91980c9d5fdcb4ce9316d92977571b5a2bcf8c44f678ad6c8fe7a2982bb19933",
+      "triangles": 17864,
+      "vertices": 33032
+    },
+    "茶盐筛": {
+      "sha256": "1b984ba007eda2aa140f9e5ac71ccae26bc166256ff6841e886c96e97e67d170",
+      "triangles": 3156,
+      "vertices": 6176
+    },
+    "落籽荚": {
+      "sha256": "f37f5b104029e8fd5dd52e59ba6c780e2a6986291421c2ebb2382ff0eeeec088",
+      "triangles": 1006,
+      "vertices": 2142
+    },
+    "蕨尾": {
+      "sha256": "ae4205b5ddca0d921e97b421c925f88bb1bf2dbbcd218ea7945db3dd0739292c",
+      "triangles": 682,
+      "vertices": 1518
+    },
+    "补网梭": {
+      "sha256": "3a5c9a41642b963ea73f5abd597cfa805125a45d93ecf4bc7fe11e562cfa47e2",
+      "triangles": 1180,
+      "vertices": 2244
+    },
+    "量水竹": {
+      "sha256": "e1cdf79cc08f11de2ab8daee2f5bd94a73f80b4f25b00b1ef26985ea57568267",
+      "triangles": 1160,
+      "vertices": 2278
+    },
+    "闻钟阁": {
+      "sha256": "49da320e615ac2cdc2e185ca310f017fe81886013a99252cdfc0f1c4b7e77322",
+      "triangles": 17864,
+      "vertices": 33032
+    },
+    "陶灯盏": {
+      "sha256": "16c9366a41371f571779592cf09b6cf84f9fd3baa501e94c7a1114816a757cf8",
+      "triangles": 1356,
+      "vertices": 2634
+    },
+    "风干麻": {
+      "sha256": "86b78b9d35b0c235585f4919c90f79d212678116f3255fa6f8bb8d5739e13ecc",
+      "triangles": 868,
+      "vertices": 1644
+    },
+    "风铎": {
+      "sha256": "5476ed98619b74bceb72092b172f3782005d76a78b3997cfd27310e8167d5e60",
+      "triangles": 1684,
+      "vertices": 3208
+    },
+    "飞鱼旗": {
+      "sha256": "0f5a722ec059b54459f32ff3c905c10307a4f84869ef9852bfd742317dfe6eae",
+      "triangles": 282,
+      "vertices": 510
+    }
+  },
+  "owner": "31_jadefalls",
+  "runtime_archive": {
+    "bytes": 14457131,
+    "file": "project/districts/glass_deep/31_jadefalls/art/31_district.res",
+    "sha256": "cd51fc0b1d95d5ac77809a9d1dc3decbbc4dc542a9403c7cd8f7bdda08184fde"
+  },
+  "scope": "本组既有原创素材回读。未纳入第三方原件、人物或字体文件。外部发行授权另行核定。",
+  "shader_include": {
+    "bytes": 729,
+    "file": "project/districts/glass_deep/31_jadefalls/shaders/31_grain.gdshaderinc",
+    "sha256": "3e86bef57311ea156a86fb9c6cee597b69b795926caa02cdc24883bb97b20c1a"
+  },
+  "shaders": [
+    {
+      "bytes": 1329,
+      "file": "project/districts/glass_deep/31_jadefalls/shaders/31_fall.gdshader",
+      "sha256": "e3bb5a2d460dbb27be7128123dba81689959f6960903c94dd2e077e69547ddc3"
+    },
+    {
+      "bytes": 695,
+      "file": "project/districts/glass_deep/31_jadefalls/shaders/31_foam.gdshader",
+      "sha256": "c289845595c15a91d75400af61052cc340d9773de5fac44dc3c37043e56490cb"
+    },
+    {
+      "bytes": 986,
+      "file": "project/districts/glass_deep/31_jadefalls/shaders/31_haze.gdshader",
+      "sha256": "9b28c4644158b8c30a1f4d45d0944af94662f7a1ff5edc350f227924d70bb0e1"
+    },
+    {
+      "bytes": 1217,
+      "file": "project/districts/glass_deep/31_jadefalls/shaders/31_pool.gdshader",
+      "sha256": "1df1075ff240e1ff30d5f1e241816b3f315e7420372394a731d3deaecd8d9b3b"
+    },
+    {
+      "bytes": 3242,
+      "file": "project/districts/glass_deep/31_jadefalls/shaders/31_surface.gdshader",
+      "sha256": "0cbeab7550c6aeed6e3a94a663a9688a34fdcc5fd6b452ad87baa91c271f31f7"
+    }
+  ],
+  "source_scripts": [
+    {
+      "bytes": 5174,
+      "file": "sources/art/31_blender.py",
+      "sha256": "3ab4f5da430db0f9eedb8cff1760e3c494c90abaafe5f0b0c961cf55fb80cfd6"
+    },
+    {
+      "bytes": 13886,
+      "file": "sources/art/31_cavern.py",
+      "sha256": "5128e56608487f946655fcbdf3b44b2dd9704c63d95857f660db79b47881b0da"
+    },
+    {
+      "bytes": 12340,
+      "file": "sources/art/31_craft.py",
+      "sha256": "23d934fc3e0768ed703caba47fcb888f6eb45af2ae75a92c52b79471274cce7d"
+    },
+    {
+      "bytes": 8456,
+      "file": "sources/art/31_houses.py",
+      "sha256": "77d7f78c2e30f09d1e3b757e35ca5c8a9aea93832f637da6425ef739c79995fb"
+    },
+    {
+      "bytes": 8524,
+      "file": "sources/art/31_layout.py",
+      "sha256": "0121a6f9f82a05d360316a1eba7a8b674efeb19176a227dd236b42d3f89d2f4e"
+    },
+    {
+      "bytes": 7568,
+      "file": "sources/art/31_mesh.py",
+      "sha256": "f4dcbd69d280e038ff16cdb4e01985ee8df9d643a57e24c7832570e8e9429a64"
+    },
+    {
+      "bytes": 24214,
+      "file": "sources/art/31_world.py",
+      "sha256": "50c00f40c9a65c73031b56be52da4284783458e355566172eca3744b102cef23"
+    },
+    {
+      "bytes": 7194,
+      "file": "sources/audio/31_score.py",
+      "sha256": "f9fb6149f6718e204f546500d568244e850eb669931d87ba601ab3483f280c9b"
+    }
+  ]
+}

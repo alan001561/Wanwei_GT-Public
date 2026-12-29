@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://demo/31_demo.gd" id="1"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/31_jadefalls/module.tscn" id="2"]
+
+[node name="31_玉乳飞瀑" type="Node3D"]
+script = ExtResource("1")
+
+[node name="31_jadefalls" parent="." instance=ExtResource("2")]
+
+[node name="31_洞天" type="WorldEnvironment" parent="."]
+
+[node name="31_岩隙日光" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-53, -42, 0)
+light_color = Color(0.939, 1, 0.966, 1)
+light_energy = 1.17
+shadow_enabled = true
+shadow_bias = 0.045
+shadow_normal_bias = 1.3
+directional_shadow_max_distance = 59.0
+directional_shadow_blend_splits = true
+
+[node name="31_回光" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-22, 149, 0)
+light_color = Color(0.545, 0.801, 0.93, 1)
+light_energy = 0.33
+
+[node name="31_纸上路引" type="CanvasLayer" parent="."]
+layer = 4
