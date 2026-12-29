@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://districts/glass_deep/34_caravan/34_module.gd" id="1_34"]
+
+[node name="34_caravan" type="Node3D"]
+script = ExtResource("1_34")
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(4096, -228, 8192)
+
+[node name="Return" type="Marker3D" parent="."]
+position = Vector3(4096, -228, 8200)
+
+[node name="D33_34" type="Marker3D" parent="."]
+position = Vector3(2048, -288, 8608)
+
+[node name="D34_35" type="Marker3D" parent="."]
+position = Vector3(6144, -324, 8352)
+
+[node name="D29_34" type="Marker3D" parent="."]
+position = Vector3(3808, -324, 6144)

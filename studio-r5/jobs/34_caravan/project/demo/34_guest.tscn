@@ -1,0 +1,56 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://demo/34_guest.gd" id="1_guest"]
+[ext_resource type="PackedScene" path="res://districts/glass_deep/34_caravan/module.tscn" id="2_caravan"]
+
+[sub_resource type="Environment" id="Environment_34"]
+background_mode = 1
+background_color = Color(0.132, 0.193, 0.243, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.715, 0.79, 0.94, 1)
+ambient_light_energy = 0.7
+tonemap_mode = 2
+tonemap_exposure = 1.04
+fog_enabled = true
+fog_light_color = Color(0.234, 0.331, 0.423, 1)
+fog_density = 0.015
+fog_sky_affect = 0.35
+
+[node name="34_guest" type="Node3D"]
+script = ExtResource("1_guest")
+
+[node name="34_caravan" parent="." instance=ExtResource("2_caravan")]
+
+[node name="34_air" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_34")
+
+[node name="34_sky_light" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-52, -34, 0)
+light_color = Color(1, 0.868, 0.708, 1)
+light_energy = 1.68
+shadow_enabled = true
+directional_shadow_max_distance = 65.0
+
+[node name="34_brazier" type="OmniLight3D" parent="."]
+position = Vector3(4091.64, -226.19, 8184.55)
+light_color = Color(1, 0.552, 0.235, 1)
+light_energy = 3.85
+omni_range = 6.25
+omni_attenuation = 1.55
+
+[node name="34_relight" type="OmniLight3D" parent="."]
+position = Vector3(4098.405, -225.06, 8200)
+light_color = Color(1, 0.58, 0.243, 1)
+light_energy = 3.4
+omni_range = 6.0
+visible = false
+
+[node name="34_handcart" type="Node3D" parent="."]
+
+[node name="34_camera" type="Camera3D" parent="."]
+current = true
+near = 0.075
+far = 332.0
+fov = 61.0
+
+[node name="34_canvas" type="CanvasLayer" parent="."]
