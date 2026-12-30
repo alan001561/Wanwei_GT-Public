@@ -1,0 +1,97 @@
+{
+  "base": "047c8336f8a1de1f2c635e21de0db47bc5a2e86c6579b9ee68ced4d7cc5d9172",
+  "result": "5f16ab7e401a9615af0e8e98727626f4dd789c644da3bf766011cfa37c01ac88",
+  "skin_bones": 34,
+  "triangles_before": 193448,
+  "triangles_after": 217882,
+  "details": {
+    "guokui_Silk_Damask": {
+      "leggings": 6,
+      "coats": 15,
+      "panels": 5,
+      "sleeves": 10,
+      "contour_points": 8600,
+      "rim_edges": 888,
+      "triangles": 113254
+    },
+    "guokui_Hammered_Gold": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 9772
+    },
+    "guokui_Oiled_Leather": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 16552
+    },
+    "guokui_Toasted_Crust": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 19392
+    }
+  },
+  "relief": {
+    "filaments": 4,
+    "inlays": 23
+  },
+  "contact": {
+    "0": [
+      0.4975,
+      1.0
+    ],
+    "1": [
+      0.4095,
+      0.79
+    ],
+    "2": [
+      0.5586,
+      0.85
+    ],
+    "3": [
+      0.4976,
+      0.93
+    ],
+    "6": [
+      0.4398,
+      1.0
+    ],
+    "7": [
+      0.3329,
+      1.0
+    ]
+  },
+  "drape": "83d264d4402ddb5cc7f8affda12544b968b481b0a26247b193413464749ed709",
+  "proportion": {
+    "hip_lift_mm": 48.4,
+    "neck_mm": -4.0,
+    "eye_y": 1.755,
+    "waist_fit": 0.85,
+    "shoulder_fit": 0.914,
+    "skirt_fit": 0.905,
+    "measurements": {
+      "waist": [
+        0.4399,
+        0.3757
+      ],
+      "cheek": [
+        0.1757,
+        0.1636
+      ],
+      "hair": [
+        0.3283,
+        0.3116
+      ]
+    },
+    "max_rest_error": 1.669705271030881e-07,
+    "tracks_fixed": 23,
+    "speech": {
+      "joints": [
+        32,
+        33
+      ],
+      "vertices": 669,
+      "teeth": false,
+      "initial_gap_cm": 0.02
+    }
+  }
+}

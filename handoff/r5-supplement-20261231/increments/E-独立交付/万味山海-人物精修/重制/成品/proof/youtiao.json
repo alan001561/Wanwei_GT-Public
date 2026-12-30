@@ -1,0 +1,97 @@
+{
+  "base": "1f41d7ef30b82a415e1823900fe65d885f0f4161aaabe6045b0af58acb055b44",
+  "result": "4077bdd7a36669b8bfa3c0206ddc4d3aed17153aa46d51042a39b7e2b0b312b3",
+  "skin_bones": 36,
+  "triangles_before": 178496,
+  "triangles_after": 200572,
+  "details": {
+    "youtiao_Silk_Damask": {
+      "leggings": 10,
+      "coats": 14,
+      "panels": 2,
+      "sleeves": 7,
+      "contour_points": 8600,
+      "rim_edges": 453,
+      "triangles": 92528
+    },
+    "youtiao_Hammered_Gold": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 15400
+    },
+    "youtiao_Oiled_Leather": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 14568
+    },
+    "youtiao_Toasted_Crust": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 23598
+    }
+  },
+  "relief": {
+    "filaments": 4,
+    "inlays": 23
+  },
+  "contact": {
+    "0": [
+      0.5871,
+      1.0
+    ],
+    "1": [
+      0.4165,
+      0.79
+    ],
+    "2": [
+      0.5947,
+      0.85
+    ],
+    "3": [
+      0.4114,
+      0.93
+    ],
+    "6": [
+      0.4198,
+      1.0
+    ],
+    "7": [
+      0.459,
+      1.0
+    ]
+  },
+  "drape": "fd82acd02994fa2bb5da8db6f63aa8d70646867bb1e86a6d37790c83a68b2c53",
+  "proportion": {
+    "hip_lift_mm": 45.3,
+    "neck_mm": -4.0,
+    "eye_y": 1.6398,
+    "waist_fit": 0.82,
+    "shoulder_fit": 0.884,
+    "skirt_fit": 0.875,
+    "measurements": {
+      "waist": [
+        0.3887,
+        0.3196
+      ],
+      "cheek": [
+        0.1538,
+        0.142
+      ],
+      "hair": [
+        0.3052,
+        0.2869
+      ]
+    },
+    "max_rest_error": 1.6548207519049893e-07,
+    "tracks_fixed": 25,
+    "speech": {
+      "joints": [
+        34,
+        35
+      ],
+      "vertices": 759,
+      "teeth": true,
+      "initial_gap_cm": 1.02
+    }
+  }
+}

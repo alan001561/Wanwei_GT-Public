@@ -1,0 +1,106 @@
+{
+  "base": "c156853ed2f1cc578dd4e36dd4614abb8b6037aa2b68b55e0745dcae3309233a",
+  "result": "64d7a933e112f74c611a1fd09ed68cbdd9ca8c498a4decc9c23a18f0e2022e5c",
+  "skin_bones": 34,
+  "triangles_before": 152874,
+  "triangles_after": 181595,
+  "details": {
+    "hongshu_Silk_Damask": {
+      "leggings": 2,
+      "coats": 23,
+      "panels": 4,
+      "sleeves": 10,
+      "contour_points": 8600,
+      "rim_edges": 1561,
+      "triangles": 83839
+    },
+    "hongshu_Hammered_Gold": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 10668
+    },
+    "hongshu_Oiled_Leather": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 14296
+    },
+    "hongshu_Toasted_Crust": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 6352
+    },
+    "hongshu_Sugar_Heart": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 12204
+    }
+  },
+  "relief": {
+    "filaments": 4,
+    "inlays": 23
+  },
+  "contact": {
+    "0": [
+      0.5727,
+      1.0
+    ],
+    "1": [
+      0.422,
+      0.79
+    ],
+    "2": [
+      0.5669,
+      0.85
+    ],
+    "3": [
+      0.4885,
+      0.93
+    ],
+    "6": [
+      0.3927,
+      1.0
+    ],
+    "7": [
+      0.3713,
+      1.0
+    ],
+    "8": [
+      0.4492,
+      1.0
+    ]
+  },
+  "drape": "638ed3e8a0dcbe45de77138afb6ee3a63cefa0922dde4cac3b43e3161f60277a",
+  "proportion": {
+    "hip_lift_mm": 43.4,
+    "neck_mm": -4.0,
+    "eye_y": 1.5717,
+    "waist_fit": 0.826,
+    "shoulder_fit": 0.89,
+    "skirt_fit": 0.881,
+    "measurements": {
+      "waist": [
+        0.3337,
+        0.2762
+      ],
+      "cheek": [
+        0.1513,
+        0.1399
+      ],
+      "hair": [
+        0.3068,
+        0.2889
+      ]
+    },
+    "max_rest_error": 1.7080591497359903e-07,
+    "tracks_fixed": 23,
+    "speech": {
+      "joints": [
+        32,
+        33
+      ],
+      "vertices": 759,
+      "teeth": true,
+      "initial_gap_cm": 0.4
+    }
+  }
+}

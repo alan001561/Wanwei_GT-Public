@@ -1,0 +1,118 @@
+{
+  "base": "37489ed418b173570e59e7be202b35af222a7823b93f52e494feb2f178852db5",
+  "result": "0b8de9c9d08e88d3ff7eafa7ee781108c9896fbd85de8232e4a6f8118975a2d5",
+  "skin_bones": 36,
+  "triangles_before": 211308,
+  "triangles_after": 242928,
+  "details": {
+    "zongzi_Silk_Damask": {
+      "leggings": 6,
+      "coats": 25,
+      "sleeves": 6,
+      "contour_points": 8600,
+      "rim_edges": 433,
+      "triangles": 97779
+    },
+    "zongzi_Hammered_Gold": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 6412
+    },
+    "zongzi_Glazed_Jewel": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 5316
+    },
+    "zongzi_Oiled_Leather": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 12592
+    },
+    "zongzi_Bamboo_Leaf": {
+      "leggings": 2,
+      "panels": 8,
+      "sleeves": 8,
+      "mantle": 6,
+      "contour_points": 3100,
+      "rim_edges": 716,
+      "triangles": 50767
+    },
+    "zongzi_Moon_Jade": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 1016
+    }
+  },
+  "relief": {
+    "filaments": 2,
+    "inlays": 20
+  },
+  "contact": {
+    "0": [
+      0.6345,
+      1.0
+    ],
+    "1": [
+      0.4163,
+      0.79
+    ],
+    "2": [
+      0.5567,
+      0.85
+    ],
+    "3": [
+      0.5524,
+      0.93
+    ],
+    "4": [
+      0.6433,
+      1.0
+    ],
+    "7": [
+      0.4352,
+      1.0
+    ],
+    "8": [
+      0.4474,
+      1.0
+    ],
+    "9": [
+      0.517,
+      1.0
+    ]
+  },
+  "drape": "50882ee6b74db36b49b993cdf507adefb7a7ed6d52c7dbf820759f581fedda20",
+  "proportion": {
+    "hip_lift_mm": 46.4,
+    "neck_mm": -4.0,
+    "eye_y": 1.6795,
+    "waist_fit": 0.8059999999999999,
+    "shoulder_fit": 0.87,
+    "skirt_fit": 0.861,
+    "measurements": {
+      "waist": [
+        0.3822,
+        0.309
+      ],
+      "cheek": [
+        0.1504,
+        0.138
+      ],
+      "hair": [
+        0.682,
+        0.6381
+      ]
+    },
+    "max_rest_error": 1.9761314763254733e-07,
+    "tracks_fixed": 25,
+    "speech": {
+      "joints": [
+        34,
+        35
+      ],
+      "vertices": 669,
+      "teeth": false,
+      "initial_gap_cm": 0.07
+    }
+  }
+}

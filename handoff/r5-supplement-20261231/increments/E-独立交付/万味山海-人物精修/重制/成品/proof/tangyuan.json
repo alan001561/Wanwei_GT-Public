@@ -1,0 +1,97 @@
+{
+  "base": "b9910cd0fb42899b823ab0c7b0f3a7de04e9eaa622d472c151f69a231598b17c",
+  "result": "d501257dbebaf76e30d0c756682d0bb68a41df3c04e39460cc02f36315c7587d",
+  "skin_bones": 39,
+  "triangles_before": 221792,
+  "triangles_after": 241257,
+  "details": {
+    "01_Brocade": {
+      "coats": 4,
+      "panels": 4,
+      "sleeves": 5,
+      "contour_points": 3204,
+      "rim_edges": 1605,
+      "triangles": 70893
+    },
+    "04_Gilt": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 60294
+    },
+    "05_HardCandy": {
+      "panels": 1,
+      "contour_points": 0,
+      "rim_edges": 240,
+      "triangles": 33164
+    },
+    "08_Burnished": {
+      "contour_points": 0,
+      "rim_edges": 0,
+      "triangles": 3820
+    }
+  },
+  "relief": {
+    "filaments": 3,
+    "inlays": 22
+  },
+  "contact": {
+    "0": [
+      0.5187,
+      1.0
+    ],
+    "1": [
+      0.4528,
+      0.79
+    ],
+    "2": [
+      0.5867,
+      0.85
+    ],
+    "3": [
+      0.5341,
+      0.93
+    ],
+    "4": [
+      0.5283,
+      1.0
+    ],
+    "7": [
+      0.325,
+      1.0
+    ]
+  },
+  "drape": "7557c87f02698fea8fee73fe601052fca598fcbd44fa11e8cb79c986c89f506c",
+  "proportion": {
+    "hip_lift_mm": 53.2,
+    "neck_mm": 3.0,
+    "eye_y": 1.4584,
+    "waist_fit": 0.782,
+    "shoulder_fit": 0.863,
+    "skirt_fit": 0.829,
+    "measurements": {
+      "waist": [
+        0.3559,
+        0.2801
+      ],
+      "cheek": [
+        0.1692,
+        0.1547
+      ],
+      "hair": [
+        0.4426,
+        0.4129
+      ]
+    },
+    "max_rest_error": 1.3576632687254321e-07,
+    "tracks_fixed": 28,
+    "speech": {
+      "joints": [
+        37,
+        38
+      ],
+      "vertices": 669,
+      "teeth": false,
+      "initial_gap_cm": 0.09
+    }
+  }
+}
