@@ -1,0 +1,2142 @@
+﻿{
+ "46": {
+  "title": "灯穗港·栈桥退水带",
+  "owner": "jobs/GT22R/46_tideline/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/02_harbor/terrain_profile.gd": {
+    "blob": "79072aec8e32259f4b17d91cf8129e390a5b2502",
+    "bytes": 12114
+   },
+   "play/districts/glass_tide/modules/02_harbor/waterways.json": {
+    "blob": "dbd19c0137e3f770957bf249d3c62a616d2e985e",
+    "bytes": 1203
+   },
+   "play/districts/glass_tide/modules/02_harbor/reef_life.gd": {
+    "blob": "f1afb6382143c6503d3392e68686b44e8dfa1f60",
+    "bytes": 7506
+   },
+   "play/districts/glass_tide/modules/02_harbor/module.tscn": {
+    "blob": "065b0c89ecd90c32afeb85db3fda87df8b8aac95",
+    "bytes": 221
+   }
+  }
+ },
+ "47": {
+  "title": "灯穗港·渔市背街",
+  "owner": "jobs/GT22R/47_sidelane/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/03_streets/buildings.json": {
+    "blob": "b21629c7c460274f2582494367add6492793da1f",
+    "bytes": 11261
+   },
+   "play/districts/glass_tide/modules/03_streets/market.gd": {
+    "blob": "a0b4842d608b9b5917c2305ae203ccfd83dc4392",
+    "bytes": 5596
+   },
+   "play/districts/glass_tide/modules/03_streets/shophouse.gd": {
+    "blob": "20c6d17c6102b2de871e6d5f1b574343795b1b50",
+    "bytes": 17183
+   },
+   "play/districts/glass_tide/modules/03_streets/module.tscn": {
+    "blob": "1fbc3bb62b58d9ea457b6d6a2fbc64d4a926f601",
+    "bytes": 224
+   }
+  }
+ },
+ "48": {
+  "title": "潮汤客栈·窗下夜宴",
+  "owner": "jobs/GT22R/48_guestroom/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/04_rooms/rooms.json": {
+    "blob": "8d2bd7705f1444bfa876942d59c66c10b600572b",
+    "bytes": 13386
+   },
+   "play/districts/glass_tide/modules/04_rooms/window_lining.gd": {
+    "blob": "09e3cdcd897bbb87631719e11e752f927797b772",
+    "bytes": 2523
+   },
+   "play/districts/glass_tide/modules/04_rooms/tableware.gd": {
+    "blob": "4fabca20cd3626cf92fed36a333b007c959394c5",
+    "bytes": 6984
+   },
+   "play/districts/glass_tide/modules/04_rooms/module.tscn": {
+    "blob": "3a0b45009df5e9fdb33518d15962264a7b5c6d69",
+    "bytes": 211
+   },
+   "play/voyage/doors_test.gd": {
+    "blob": "660ef3db6187d15ed0712c3fe35ef7c3b0cbf600",
+    "bytes": 5779
+   }
+  }
+ },
+ "49": {
+  "title": "灯穗港·十九户生活谱",
+  "owner": "jobs/GT22R/49_houses/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/04_rooms/room_module.gd": {
+    "blob": "3fd07a433331aac98fab522926b9c4e6adce5c5d",
+    "bytes": 10380
+   },
+   "play/districts/glass_tide/modules/04_rooms/rooms.json": {
+    "blob": "8d2bd7705f1444bfa876942d59c66c10b600572b",
+    "bytes": 13386
+   },
+   "play/districts/glass_tide/modules/04_rooms/furnish.gd": {
+    "blob": "abfab3744100bfc36c8ca3177c99ba25caafff02",
+    "bytes": 14074
+   },
+   "play/districts/glass_tide/modules/04_rooms/module.tscn": {
+    "blob": "3a0b45009df5e9fdb33518d15962264a7b5c6d69",
+    "bytes": 211
+   },
+   "play/voyage/doors_test.gd": {
+    "blob": "660ef3db6187d15ed0712c3fe35ef7c3b0cbf600",
+    "bytes": 5779
+   }
+  }
+ },
+ "50": {
+  "title": "灯穗港·老果铺四时",
+  "owner": "jobs/GT22R/50_fruitstand/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/03_streets/orchard.gd": {
+    "blob": "6b46ed9c1b3f44a1bbbf87db38dfd24f4b3a09ea",
+    "bytes": 7262
+   },
+   "play/districts/glass_tide/modules/03_streets/quay_stock.gd": {
+    "blob": "ec4808bf85c10915ac70075cd26884d41ef1a0b9",
+    "bytes": 2321
+   },
+   "play/districts/glass_tide/modules/03_streets/street_module.gd": {
+    "blob": "4edf74b8100423f1d58cab12dfd88aca9f696588",
+    "bytes": 13375
+   },
+   "play/districts/glass_tide/modules/03_streets/module.tscn": {
+    "blob": "1fbc3bb62b58d9ea457b6d6a2fbc64d4a926f601",
+    "bytes": 224
+   }
+  }
+ },
+ "51": {
+  "title": "云笋岫·山腰寻笋",
+  "owner": "jobs/GT22R/51_terracegreens/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/06_terrace/data/anchors.json": {
+    "blob": "58461c35b1a9656235f64e692065ac78c3538bc8",
+    "bytes": 2572
+   },
+   "play/districts/glass_tide/modules/06_terrace/data/routes.json": {
+    "blob": "9f69df16d3a7c2172c1a3f7010d797eb27973b0a",
+    "bytes": 1456
+   },
+   "play/districts/glass_tide/modules/06_terrace/terrace_module.gd": {
+    "blob": "03c2f74a5f8617b73c5e3de480741b13283436ff",
+    "bytes": 19772
+   },
+   "play/districts/glass_tide/modules/06_terrace/module.tscn": {
+    "blob": "4ae57035f1682acbed1dcdc933e197e5c4faeebc",
+    "bytes": 224
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "52": {
+  "title": "云笋岫·云脊岩羊",
+  "owner": "jobs/GT22R/52_stonegoat/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/06_terrace/data/routes.json": {
+    "blob": "9f69df16d3a7c2172c1a3f7010d797eb27973b0a",
+    "bytes": 1456
+   },
+   "play/districts/glass_tide/modules/06_terrace/festival/footing.gd": {
+    "blob": "add0eb5062fe60f272174faf0ad633a2508a9129",
+    "bytes": 4968
+   },
+   "play/districts/glass_tide/modules/06_terrace/festival/landmark.gd": {
+    "blob": "ef76de12a51f4a934108213d9e79690934deb24b",
+    "bytes": 3873
+   },
+   "play/districts/glass_tide/modules/06_terrace/module.tscn": {
+    "blob": "4ae57035f1682acbed1dcdc933e197e5c4faeebc",
+    "bytes": 224
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "53": {
+  "title": "赤釉环·曜片采壁",
+  "owner": "jobs/GT22R/53_volcanicglass/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/08_kiln/rim.gd": {
+    "blob": "63fa931272311abaff40a4f8ac988cdf3dece413",
+    "bytes": 3707
+   },
+   "play/districts/glass_tide/modules/08_kiln/clay.gd": {
+    "blob": "9c1b52d0990a0ce0638f2702f90cc7400eed69cd",
+    "bytes": 5168
+   },
+   "play/districts/glass_tide/modules/08_kiln/module_contract.json": {
+    "blob": "b6386e6ccc0edfd99bcb50fab285ebe0f3e8b72d",
+    "bytes": 2102
+   },
+   "play/districts/glass_tide/modules/08_kiln/module.tscn": {
+    "blob": "2b992495d818196e3c757cdafc24d74c50465eb0",
+    "bytes": 208
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "54": {
+  "title": "赤釉环·窑前出釉",
+  "owner": "jobs/GT22R/54_kilnstock/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/08_kiln/workshop.gd": {
+    "blob": "c7112d22d29daeb67a2e62fbb7f72a9c55e85138",
+    "bytes": 16006
+   },
+   "play/districts/glass_tide/modules/08_kiln/tea_path.gd": {
+    "blob": "8fbc14be22f95421bc4166cf98857b7f9dce8761",
+    "bytes": 4470
+   },
+   "play/districts/glass_tide/modules/08_kiln/festival/pantry.gd": {
+    "blob": "35b011a9bba7429e62daaf839985453e89c5db31",
+    "bytes": 6301
+   },
+   "play/districts/glass_tide/modules/08_kiln/module.tscn": {
+    "blob": "2b992495d818196e3c757cdafc24d74c50465eb0",
+    "bytes": 208
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "55": {
+  "title": "莲糖湾·菱角浮田",
+  "owner": "jobs/GT22R/55_watercrop/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/11_lagoon/data/layout.json": {
+    "blob": "da192a96623f8ddd138cc2908b4ad0111d3af8c1",
+    "bytes": 618
+   },
+   "play/districts/glass_tide/modules/11_lagoon/data/tide_states.json": {
+    "blob": "e87c1c5a5300d71775ed6a8f02c9b0b1a3ec5142",
+    "bytes": 551
+   },
+   "play/districts/glass_tide/modules/11_lagoon/lagoon_water.gdshader": {
+    "blob": "b8cf28dee503a9832aa308d1f60333fe68f3320c",
+    "bytes": 807
+   },
+   "play/districts/glass_tide/modules/11_lagoon/module.tscn": {
+    "blob": "f3d272ce400c815ca943a8f1cf55b9afc425921a",
+    "bytes": 218
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "56": {
+  "title": "莲糖湾·月桥白鹭",
+  "owner": "jobs/GT22R/56_lowwings/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/11_lagoon/festival/moon_bridge.gd": {
+    "blob": "e12dfd0e24916079c0a4f5f6cf960141b57f1077",
+    "bytes": 8771
+   },
+   "play/districts/glass_tide/modules/11_lagoon/reeds.gd": {
+    "blob": "bb29e89a0c02031564976a1ac88f69eb4ee0fbc0",
+    "bytes": 13283
+   },
+   "play/districts/glass_tide/modules/11_lagoon/data/anchors.json": {
+    "blob": "f4aca668e08a7ded8ac7126387f5e7134a94f09c",
+    "bytes": 1650
+   },
+   "play/districts/glass_tide/modules/11_lagoon/module.tscn": {
+    "blob": "f3d272ce400c815ca943a8f1cf55b9afc425921a",
+    "bytes": 218
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "57": {
+  "title": "桂蜜台·盐畦红梢",
+  "owner": "jobs/GT22R/57_samphire/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/12_salt/relief.gd": {
+    "blob": "54e952bad84438ff2b5e202877e2b30940c4425d",
+    "bytes": 4755
+   },
+   "play/districts/glass_tide/modules/12_salt/salt.gdshader": {
+    "blob": "6a601572d8d5ed82f4cf0063883e410c6c5b0a39",
+    "bytes": 6963
+   },
+   "play/districts/glass_tide/modules/12_salt/millwork.gd": {
+    "blob": "c31e78dcd13fac6ddf3285337c791aa6a48d95cb",
+    "bytes": 3820
+   },
+   "play/districts/glass_tide/modules/12_salt/module.tscn": {
+    "blob": "004082ff18baf992e0943b5c132a629c33956f1e",
+    "bytes": 213
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "58": {
+  "title": "桂蜜台·收盐绞架",
+  "owner": "jobs/GT22R/58_saltharvest/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/12_salt/craft.gd": {
+    "blob": "7f1160dcbd51e6a0a3309377a029eb90b700d989",
+    "bytes": 4048
+   },
+   "play/districts/glass_tide/modules/12_salt/festival/landmark.gd": {
+    "blob": "7b9a2f2c7848a71e8490a9b6b5b2b10319d35fe9",
+    "bytes": 14478
+   },
+   "play/districts/glass_tide/modules/12_salt/module.gd": {
+    "blob": "51bcf88de020e49746cd120ab3c81fe289cf3c54",
+    "bytes": 37066
+   },
+   "play/districts/glass_tide/modules/12_salt/module.tscn": {
+    "blob": "004082ff18baf992e0943b5c132a629c33956f1e",
+    "bytes": 213
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   },
+   "play/voyage/fair_test.gd": {
+    "blob": "6ae8eb65da706c1bf8e008a1d9759d94f5da7fa2",
+    "bytes": 1862
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ },
+ "59": {
+  "title": "青瓷汀·洗釉溪口",
+  "owner": "jobs/GT22R/59_ceramicinlet/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/05_celadon/anchors.json": {
+    "blob": "5d16c9dac9a7d4be7091532a29577d1578721f62",
+    "bytes": 1032
+   },
+   "play/districts/glass_tide/modules/05_celadon/route.json": {
+    "blob": "24666bc73213d8cefb9c88c630d3bc00b01281f6",
+    "bytes": 2194
+   },
+   "play/districts/glass_tide/modules/05_celadon/shore.gd": {
+    "blob": "1c5cfd1c44bce3dc53b5286d3a593e9b0cdaba58",
+    "bytes": 3427
+   },
+   "play/districts/glass_tide/modules/05_celadon/module.tscn": {
+    "blob": "03c1599a95606bec5b1e30772ab7e97bcbe0e1b3",
+    "bytes": 218
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "60": {
+  "title": "青瓷汀·窑背獭群",
+  "owner": "jobs/GT22R/60_tealotter/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/05_celadon/village.gd": {
+    "blob": "48079e277978926eabbcbf01c9ccc49b4b58535c",
+    "bytes": 6754
+   },
+   "play/districts/glass_tide/modules/05_celadon/kiln.gd": {
+    "blob": "1aec73afeefba14dacd4b1dc6bc9de6361ecb619",
+    "bytes": 4746
+   },
+   "play/districts/glass_tide/modules/05_celadon/harbour.gd": {
+    "blob": "70f9a79a94cca725452788a83d248084da32a11b",
+    "bytes": 5468
+   },
+   "play/districts/glass_tide/modules/05_celadon/module.tscn": {
+    "blob": "03c1599a95606bec5b1e30772ab7e97bcbe0e1b3",
+    "bytes": 218
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "61": {
+  "title": "凝酪峡·裂冰蓝墙",
+  "owner": "jobs/GT22R/61_blueice/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/07_glacier/fjord.gd": {
+    "blob": "f80980770f19e279d80375a121d636ca6e538f58",
+    "bytes": 6467
+   },
+   "play/districts/glass_tide/modules/07_glacier/carving.gd": {
+    "blob": "cf3555263e36ac85b15a3edf5e6c3a5d66f874d0",
+    "bytes": 2642
+   },
+   "play/districts/glass_tide/modules/07_glacier/glacier_module.gd": {
+    "blob": "30e3c85017fac2451e387877216e7ffd281d04f8",
+    "bytes": 5409
+   },
+   "play/districts/glass_tide/modules/07_glacier/module.tscn": {
+    "blob": "3e7ba64ae1dc25e1daa5bc33b6b4b86e3257e268",
+    "bytes": 226
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "62": {
+  "title": "凝酪峡·雪兔村坡",
+  "owner": "jobs/GT22R/62_snowglen/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/07_glacier/village.gd": {
+    "blob": "f0e3c5f4deceb329bb959a5b9cbffd3ab9fe9264",
+    "bytes": 6939
+   },
+   "play/districts/glass_tide/modules/07_glacier/basin.gd": {
+    "blob": "46e09f55d0e6991ff192a43a562e110bd66d4297",
+    "bytes": 2916
+   },
+   "play/districts/glass_tide/modules/07_glacier/glacier_module.gd": {
+    "blob": "30e3c85017fac2451e387877216e7ffd281d04f8",
+    "bytes": 5409
+   },
+   "play/districts/glass_tide/modules/07_glacier/module.tscn": {
+    "blob": "3e7ba64ae1dc25e1daa5bc33b6b4b86e3257e268",
+    "bytes": 226
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "63": {
+  "title": "鲸鸣石门·飞瀑岩龛",
+  "owner": "jobs/GT22R/63_archmist/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/09_arch/falls.gd": {
+    "blob": "e00cfd63252a143c6c5a12e29345fe988f15e704",
+    "bytes": 3219
+   },
+   "play/districts/glass_tide/modules/09_arch/headland.gd": {
+    "blob": "748d20480d67bbeba20a2681c5db8094e19cd02e",
+    "bytes": 6500
+   },
+   "play/districts/glass_tide/modules/09_arch/carving.gd": {
+    "blob": "1c34069cadb1fb837f48634d0f5beeae8c835882",
+    "bytes": 4353
+   },
+   "play/districts/glass_tide/modules/09_arch/module.tscn": {
+    "blob": "6d342f75fa38048e31a6a3c5a60570aac147733f",
+    "bytes": 211
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "64": {
+  "title": "鲸鸣石门·玄羽崖巢",
+  "owner": "jobs/GT22R/64_archcolony/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/09_arch/carving.gd": {
+    "blob": "1c34069cadb1fb837f48634d0f5beeae8c835882",
+    "bytes": 4353
+   },
+   "play/districts/glass_tide/modules/09_arch/harbor.gd": {
+    "blob": "26d1fd73180283d01591690cfab5d00084237c6e",
+    "bytes": 12298
+   },
+   "play/districts/glass_tide/modules/09_arch/module.gd": {
+    "blob": "70382fde7d00927517baf418d3107093e6f5671f",
+    "bytes": 5720
+   },
+   "play/districts/glass_tide/modules/09_arch/module.tscn": {
+    "blob": "6d342f75fa38048e31a6a3c5a60570aac147733f",
+    "bytes": 211
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "65": {
+  "title": "星盐渊·潮窗浅礁",
+  "owner": "jobs/GT22R/65_reefwindow/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/10_abyss/reef_layout.gd": {
+    "blob": "0d714189816d172e8d9a9e32908e39996bfe7059",
+    "bytes": 3672
+   },
+   "play/districts/glass_tide/modules/10_abyss/reef_mesh.gd": {
+    "blob": "0c81cf4eb4a1088522eb565d5dc24d12011ee3b7",
+    "bytes": 4351
+   },
+   "play/districts/glass_tide/modules/10_abyss/reef_coast.gd": {
+    "blob": "86d5ad5b2db760b82fd36f1079612d8af0c7eacc",
+    "bytes": 7167
+   },
+   "play/districts/glass_tide/modules/10_abyss/module.tscn": {
+    "blob": "73d1e519fca5c51ac4995690b5d5c658f4899b09",
+    "bytes": 217
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "66": {
+  "title": "星盐渊·石盐晶檐",
+  "owner": "jobs/GT22R/66_saltneedle/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/10_abyss/salt_garden.gd": {
+    "blob": "aedaac2753570d0bab506f6dba689677b5092892",
+    "bytes": 6529
+   },
+   "play/districts/glass_tide/modules/10_abyss/tidal_landing.gd": {
+    "blob": "169955365136d566fbfe6fad711d7691b21bdbb0",
+    "bytes": 7259
+   },
+   "play/districts/glass_tide/modules/10_abyss/abyss_module.gd": {
+    "blob": "174b2d2d252a3e4f9c30e39716f5add19ea42f52",
+    "bytes": 5196
+   },
+   "play/districts/glass_tide/modules/10_abyss/module.tscn": {
+    "blob": "73d1e519fca5c51ac4995690b5d5c658f4899b09",
+    "bytes": 217
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/voyage/pilot.gd": {
+    "blob": "ad6af2b98a226972fd55d92ea4a1016371fb3094",
+    "bytes": 4738
+   }
+  }
+ },
+ "67": {
+  "title": "十线远航·帆布与索具",
+  "owner": "jobs/GT22R/67_lateens/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/13_sailing/junk.gd": {
+    "blob": "2d7928f74c1b1282324a4994795f524b69f04850",
+    "bytes": 16814
+   },
+   "play/districts/glass_tide/modules/13_sailing/loft.gd": {
+    "blob": "89e9c2d47f3b0ecfb86fa44c90c88379fb5ca6b0",
+    "bytes": 2441
+   },
+   "play/districts/glass_tide/modules/13_sailing/shaders/rice_sail.gdshader": {
+    "blob": "96234f12a0cabb644732d86c78a61234361a9039",
+    "bytes": 2681
+   },
+   "play/districts/glass_tide/modules/13_sailing/module.tscn": {
+    "blob": "3d352108d8da83a0c11ad08067ff71ca6da4475c",
+    "bytes": 617
+   }
+  }
+ },
+ "68": {
+  "title": "十线远航·旧漆船腹",
+  "owner": "jobs/GT22R/68_hullfinish/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/13_sailing/ship_mesh.gd": {
+    "blob": "524ff235efd79d32f4e90da8f2cb4fd3e3240a35",
+    "bytes": 3137
+   },
+   "play/districts/glass_tide/modules/13_sailing/shaders/lacquer.gdshader": {
+    "blob": "674ca85d236b8e383580280046578809685cf778",
+    "bytes": 1880
+   },
+   "play/districts/glass_tide/modules/13_sailing/sculls.gd": {
+    "blob": "e1329be15bd41bd74603dd24f835fec7e007b039",
+    "bytes": 8030
+   },
+   "play/districts/glass_tide/modules/13_sailing/module.tscn": {
+    "blob": "3d352108d8da83a0c11ad08067ff71ca6da4475c",
+    "bytes": 617
+   }
+  }
+ },
+ "69": {
+  "title": "十三口门·航标辨岸",
+  "owner": "jobs/GT22R/69_channels/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_manifest.json": {
+    "blob": "9762699e098434e305b0683c310506f3bcd8d2ba",
+    "bytes": 7686
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_layer.gd": {
+    "blob": "3b0a7583e3134bdb0b040576cf5be4b247c74ca6",
+    "bytes": 2564
+   },
+   "play/districts/glass_tide/modules/13_sailing/route_data.gd": {
+    "blob": "f2021692a36c9f7a14dad0e61ecead23ac6e832b",
+    "bytes": 2821
+   },
+   "play/districts/glass_tide/modules/13_sailing/module.tscn": {
+    "blob": "3d352108d8da83a0c11ad08067ff71ca6da4475c",
+    "bytes": 617
+   }
+  }
+ },
+ "70": {
+  "title": "九区远望·山岸接色",
+  "owner": "jobs/GT22R/70_windlayers/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/14_skyline/distant.gd": {
+    "blob": "b97e438c3ac9c09bb7b2245df6f5110f96ee7a9c",
+    "bytes": 3594
+   },
+   "play/districts/glass_tide/modules/14_skyline/data/proxy_manifest.json": {
+    "blob": "88042ad4da6adf842480bda5da0f5147f9788b31",
+    "bytes": 1940
+   },
+   "play/districts/glass_tide/modules/14_skyline/shore.gdshader": {
+    "blob": "4429ce6d9fcdb11d61a361d8f920a424aecbf522",
+    "bytes": 1707
+   },
+   "play/districts/glass_tide/modules/14_skyline/module.tscn": {
+    "blob": "fca358691bbd439b6598233f2abaf9b4e4bc2646",
+    "bytes": 218
+   }
+  }
+ },
+ "71": {
+  "title": "五种天气·港口避雨",
+  "owner": "jobs/GT22R/71_raincover/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/districts/glass_tide/modules/14_skyline/data/weather_profiles.json": {
+    "blob": "af122b757670da8e37d825cd2d993b9f2586d33e",
+    "bytes": 3269
+   },
+   "play/districts/glass_tide/modules/14_skyline/air_layers.gd": {
+    "blob": "7a58f2937633f0221bddc6d7baa8f732f367cac8",
+    "bytes": 2866
+   },
+   "play/districts/glass_tide/modules/14_skyline/module.gd": {
+    "blob": "1580058f39b1085a258c032516679a2b4e19411c",
+    "bytes": 11461
+   },
+   "play/districts/glass_tide/modules/14_skyline/module.tscn": {
+    "blob": "fca358691bbd439b6598233f2abaf9b4e4bc2646",
+    "bytes": 218
+   }
+  }
+ },
+ "72": {
+  "title": "十四来客·视线与问候",
+  "owner": "jobs/GT22R/72_greetings/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/voyage/neighbors.gd": {
+    "blob": "b32af180738d645a8a28b6d98e24552114145a8c",
+    "bytes": 8766
+   },
+   "play/voyage/neighbor_test.gd": {
+    "blob": "2e2d171f460e9de3167208c291d8279cf2b9e77e",
+    "bytes": 4349
+   }
+  }
+ },
+ "73": {
+  "title": "舆图·九区航路图签",
+  "owner": "jobs/GT22R/73_chartink/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/voyage/chart.gd": {
+    "blob": "ee9b325e1093890ff3f64274de0a2afb29ddd01c",
+    "bytes": 12890
+   },
+   "play/voyage/atlas.gd": {
+    "blob": "5bad4ce3721ac7d3a4540c701606729906f6a63a",
+    "bytes": 9316
+   },
+   "play/voyage/navigation.gd": {
+    "blob": "dc09fccda1aef5b0219d231f61e1f92e206ace1c",
+    "bytes": 1526
+   }
+  }
+ },
+ "74": {
+  "title": "归灯宴·首航减压",
+  "owner": "jobs/GT22R/74_firstcourse/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   }
+  }
+ },
+ "75": {
+  "title": "四处接驳·认船归航",
+  "owner": "jobs/GT22R/75_homeward/",
+  "inputs": {
+   "README.md": {
+    "blob": "d1f7e2a19d5dc6b4496048a92159170d4dc53762",
+    "bytes": 4634
+   },
+   "THIRD_PARTY.md": {
+    "blob": "ed7e0d5c3e83d89499fa7ee0a521d25b3e68fe0d",
+    "bytes": 5105
+   },
+   "play/project.godot": {
+    "blob": "a122a005bc5f8a20fc072f9b1fa04afe52c02663",
+    "bytes": 751
+   },
+   "play/voyage/harbor.tscn": {
+    "blob": "0d85d7b56c906b99a6bb6d088cdfd6f0bde1a5f1",
+    "bytes": 1522
+   },
+   "play/voyage/harbor.gd": {
+    "blob": "f6f379310e031452840c8c3725eba7a20f245d99",
+    "bytes": 32806
+   },
+   "play/districts/glass_tide/island.tscn": {
+    "blob": "1b561601ad7633c01a170d52b3a5232c4fa24e21",
+    "bytes": 639
+   },
+   "play/districts/glass_tide/glass_tide_island.gd": {
+    "blob": "b1592ede84dee277dab84106241038a00b0abbc9",
+    "bytes": 16731
+   },
+   "play/districts/glass_tide/glass_tide_streamer.gd": {
+    "blob": "3b176bbfdb7d5838e51cadb708b08cc4faa391b7",
+    "bytes": 14439
+   },
+   "play/voyage/check.gd": {
+    "blob": "5464b045dfeef89e93e93788b70e5a7e912ac286",
+    "bytes": 6130
+   },
+   "play/voyage/journey.gd": {
+    "blob": "cb29a3f3c139bad1a90cf79e5c0e5e6a96fcdc12",
+    "bytes": 19287
+   },
+   "play/voyage/sea_trial.gd": {
+    "blob": "92b0542ff074ecf6091efd0f208c69b6c4368d50",
+    "bytes": 6112
+   },
+   "play/voyage/trail_test.gd": {
+    "blob": "1c0be23f7c97bd9a97ad445085ca38f908f7d320",
+    "bytes": 3548
+   }
+  }
+ }
+}

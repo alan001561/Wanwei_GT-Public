@@ -1,0 +1,45 @@
+﻿《万味山海》第二台电脑专用｜琉璃潮洲 2.2.0 续作｜46–75
+
+请把本文件整段作为第二台总控任务。只在第二台已有工程上做实物；不要索要第一台工程。先找本机已在做的琉璃潮洲：根目录有 README.md、THIRD_PARTY.md、play/project.godot、play/voyage/harbor.tscn。Godot 4.8，原2.2.0对照号c364a73。保留本地后续改动，不强退版本、不重新克隆，不改主分支或旧任务目录，不碰其他游戏、视频和账号，不上传。只读旧项目和已授权的本机素材；可查公开方法、取许可清楚的外部原件，禁止操作用户远端仓库。
+
+请在这台电脑的新会话中把“单发”内30份完整任务各派一次，每个编号只给一个对应游戏岗。核对项目、编号、正在做的事；已有同号则接续，不重复。按实际算力错峰跑重渲染、Blender、导入与实测；可并行的素材、代码和试装不要相互等待。没有会话管理能力时直接按编号分发单文件，不报已开。先核实输入，再制作、看实机、退修、复验。回执、在跑、可复验产物、主线实装分开记录。
+
+这不是30个新项目。只做本版已有九区、航线、来客、门房、节庆与归灯宴的续作。没有地下、北庭、第一台目录或主机服务也能全部开工。禁止另造岛、独立演示游戏、小游戏、替身玩家、第二套世界图、假船、货币或背包；保留已有小游戏但不动。顺序不代表依赖，所有单都直接对同一个未合新件的底本做一次独立实装验证。
+
+可选开工核对：有Python 3.9+时从本包目录执行 python -I -B 琉璃查底.py "第二台含play的工程根" ，末尾加 46 可单查。返回0仅指所列文件字节与原清单一致，1为旧版后本机有变动，读差异接续，2为缺件，查本机同版备份或改名位置。没有Python就按路径表人工查，不安装依赖。测试用隔离存档，原航记不动。
+
+每人只在对应 jobs/GT22R/编号_英文名/ 写入。payload/ 内文件按原相对路径装到总控的旧版试装副本 play/voyage/gt22r/编号_英文名/。每岗自带只加载本单的 tests/probe.gd 与按实际宿主写的挂载差分，在独立旧版副本先验证。二机总控是正式入口唯一合并者，统一管理加载、退场、灯光和输入，先逐单再合组，对同一锚点的改动按功能合入，严禁整文件互盖。重复资源按来源和哈希核重，保留署名和母件。未通过回退本单而非重置整包。
+
+总装实际验证：原始键鼠路径从灯穗港接鱼、潮汤客栈、返港点灯，开门出门、来客追踪、问候换装、登船、十线往返、十三口门、四地接驳、五景、重进读档。确认观景不是实航、换档不闪断、人船不分离。当前参考只有359个逐米数据格，不能把全海图当已测海床。命令在各单末尾。必须交同机位改前改后、低档最差帧、失败用例和复测；封存可回退的本地增量。严禁把已发当在跑、独立展示当已接入。
+
+以下是本轮全部唯一分工：
+GT22R-46　灯穗港·栈桥退水带　02_harbor　jobs/GT22R/46_tideline/
+GT22R-47　灯穗港·渔市背街　03_streets　jobs/GT22R/47_sidelane/
+GT22R-48　潮汤客栈·窗下夜宴　04_rooms　jobs/GT22R/48_guestroom/
+GT22R-49　灯穗港·十九户生活谱　04_rooms　jobs/GT22R/49_houses/
+GT22R-50　灯穗港·老果铺四时　03_streets　jobs/GT22R/50_fruitstand/
+GT22R-51　云笋岫·山腰寻笋　06_terrace　jobs/GT22R/51_terracegreens/
+GT22R-52　云笋岫·云脊岩羊　06_terrace　jobs/GT22R/52_stonegoat/
+GT22R-53　赤釉环·曜片采壁　08_kiln　jobs/GT22R/53_volcanicglass/
+GT22R-54　赤釉环·窑前出釉　08_kiln　jobs/GT22R/54_kilnstock/
+GT22R-55　莲糖湾·菱角浮田　11_lagoon　jobs/GT22R/55_watercrop/
+GT22R-56　莲糖湾·月桥白鹭　11_lagoon　jobs/GT22R/56_lowwings/
+GT22R-57　桂蜜台·盐畦红梢　12_salt　jobs/GT22R/57_samphire/
+GT22R-58　桂蜜台·收盐绞架　12_salt　jobs/GT22R/58_saltharvest/
+GT22R-59　青瓷汀·洗釉溪口　05_celadon　jobs/GT22R/59_ceramicinlet/
+GT22R-60　青瓷汀·窑背獭群　05_celadon　jobs/GT22R/60_tealotter/
+GT22R-61　凝酪峡·裂冰蓝墙　07_glacier　jobs/GT22R/61_blueice/
+GT22R-62　凝酪峡·雪兔村坡　07_glacier　jobs/GT22R/62_snowglen/
+GT22R-63　鲸鸣石门·飞瀑岩龛　09_arch　jobs/GT22R/63_archmist/
+GT22R-64　鲸鸣石门·玄羽崖巢　09_arch　jobs/GT22R/64_archcolony/
+GT22R-65　星盐渊·潮窗浅礁　10_abyss　jobs/GT22R/65_reefwindow/
+GT22R-66　星盐渊·石盐晶檐　10_abyss　jobs/GT22R/66_saltneedle/
+GT22R-67　十线远航·帆布与索具　13_sailing　jobs/GT22R/67_lateens/
+GT22R-68　十线远航·旧漆船腹　13_sailing　jobs/GT22R/68_hullfinish/
+GT22R-69　十三口门·航标辨岸　13_sailing　jobs/GT22R/69_channels/
+GT22R-70　九区远望·山岸接色　14_skyline　jobs/GT22R/70_windlayers/
+GT22R-71　五种天气·港口避雨　14_skyline　jobs/GT22R/71_raincover/
+GT22R-72　十四来客·视线与问候　voyage　jobs/GT22R/72_greetings/
+GT22R-73　舆图·九区航路图签　voyage　jobs/GT22R/73_chartink/
+GT22R-74　归灯宴·首航减压　voyage　jobs/GT22R/74_firstcourse/
+GT22R-75　四处接驳·认船归航　voyage　jobs/GT22R/75_homeward/

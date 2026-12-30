@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src file:; base-uri 'none'; form-action 'none'">
+<title>万味山海 · 人物实机对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101d20;color:#f8efdc;font:16px/1.6 "Microsoft YaHei UI",sans-serif}
+main{width:min(1200px,96vw);margin:auto;padding:18px 0 28px}header,nav,footer,.choices{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between}h1{margin:0;font-size:clamp(21px,3vw,32px);letter-spacing:.04em}
+small,p{color:#b7cbc8}p{margin:4px 0 12px;font-size:14px}button,select{color:inherit;background:#1b3438;border:1px solid #497076;padding:7px 12px;border-radius:9px;font:inherit;cursor:pointer;max-width:100%}
+button:hover,select:hover,button[aria-pressed=true]{background:#356060}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffbf64;outline-offset:3px}
+.stage{position:relative;width:100%;aspect-ratio:16/9;margin:12px 0;background:#071112;overflow:hidden;border-radius:12px;--pos:50%}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#old{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.edge{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff2ce;box-shadow:0 0 4px #102021}
+.edge:before{content:'‹ ›';position:absolute;top:50%;width:44px;text-align:center;line-height:42px;border-radius:100%;background:#fff2ce;color:#17282b;transform:translate(-50%,-50%);font:bold 23px/42px sans-serif}
+.badge{position:absolute;top:3%;left:2%;border-radius:7px;padding:4px 11px;background:#0c1e22df;color:white;font-size:14px}
+.right{left:auto;right:2%;color:#ffd692}#divider{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.stage:focus-within{outline:3px solid #ffbf64;outline-offset:3px}
+.stage[data-side=old] .right,.stage[data-side=new] .left,.stage:not([data-side=both]) .edge{display:none}
+footer{justify-content:space-between}.choices{gap:6px}#status{color:#ffd692;font-variant-numeric:tabular-nums}
+#warning{position:absolute;inset:0;padding:12px;text-align:center;background:#0f1a1d;color:#ffc681}
+#warning:not([hidden]){display:grid;place-items:center}a{color:#bfe2de;text-underline-offset:4px}
+@media(max-width:660px){main{width:94vw}main,button,select{font-size:14px}button,select{padding:7px 8px}
+nav,.choices{gap:6px}.badge{font-size:12px;padding:2px 6px}.edge:before{width:32px;line-height:32px}p{font-size:13px}footer{align-items:start}}
+</style>
+</head>
+<body><main>
+<header><h1>万味山海 · 人物实机对照</h1><small>灯穗港　/　14 位角色 · 15 套造型</small></header>
+<p>拖动分界线，或用下方按钮看完整画面。每组采用相同的机位、姿态和天气。两轮精修都未替换正式版。</p>
+<nav aria-label="选择对照">
+<select id="actor" aria-label="角色与服装"></select>
+<select id="view" aria-label="镜头"></select>
+<select id="version" aria-label="对照版本"><option value="candidate">原版 → 16:01 候选</option><option value="first">原版 → 首轮</option><option value="changes">首轮 → 16:01 候选</option></select>
+<button id="prev">上一组</button><button id="next">下一组</button>
+<span role="status" id="status"></span>
+</nav>
+<div class="stage" data-side="both">
+<img id="candidate" alt="首版候选实机图"><img id="old" alt="原版实机图">
+<span class="badge left">原版 2.2.0</span><span class="badge right">16:01 候选</span>
+<span class="edge" aria-hidden="true"></span>
+<input type="range" min="0" max="100" value="50" id="divider" aria-label="原版占画面百分比">
+<div id="warning" hidden></div>
+</div>
+<footer><div class="choices"><button data-pos="100">只看左图</button><button data-pos="50">左右对照</button><button data-pos="0">只看右图</button></div>
+<div><a id="original" target="_blank" rel="noopener">左图原尺寸 ↗</a>　<a id="edited" target="_blank" rel="noopener">右图原尺寸 ↗</a></div></footer>
+<p>可用键盘左右方向键移动分界线。换角色会优先保留相同镜头；没有对应镜头时切回日间近景。</p>
+<p>本机记录 · 2026-12-28　首轮 14:50（30bf32f2a22a），候选 16:01（14509ab2aa96）。共 69 组实机图，保留在 D 盘。这里固定展示拍摄时的版本，不随开发目录变化。静帧不能证明表情连续性、帧率或最终验收结果。</p>
+</main>
+<script>
+const pairs=[["tanghulu_winter", "糖葫芦 · 冬装", "day", "日间近景"], ["tanghulu_winter", "糖葫芦 · 冬装", "night", "夜间近景"], ["tanghulu_winter", "糖葫芦 · 冬装", "street", "游玩距离"], ["tanghulu_winter", "糖葫芦 · 冬装", "front", "正面"], ["tanghulu_winter", "糖葫芦 · 冬装", "three", "斜侧"], ["tanghulu_winter", "糖葫芦 · 冬装", "side", "侧面"], ["tanghulu_winter", "糖葫芦 · 冬装", "back", "背面"], ["tanghulu_winter", "糖葫芦 · 冬装", "profile", "侧脸"], ["tanghulu_winter", "糖葫芦 · 冬装", "greet", "问候"], ["tanghulu_spring", "糖葫芦 · 春装", "day", "日间近景"], ["tanghulu_spring", "糖葫芦 · 春装", "night", "夜间近景"], ["tanghulu_spring", "糖葫芦 · 春装", "street", "游玩距离"], ["tanghulu_spring", "糖葫芦 · 春装", "front", "正面"], ["tanghulu_spring", "糖葫芦 · 春装", "three", "斜侧"], ["tanghulu_spring", "糖葫芦 · 春装", "side", "侧面"], ["tanghulu_spring", "糖葫芦 · 春装", "back", "背面"], ["tanghulu_spring", "糖葫芦 · 春装", "profile", "侧脸"], ["tanghulu_spring", "糖葫芦 · 春装", "greet", "问候"], ["guihua", "桂花糕", "day", "日间近景"], ["guihua", "桂花糕", "night", "夜间近景"], ["guihua", "桂花糕", "street", "游玩距离"], ["guihua", "桂花糕", "front", "正面"], ["guihua", "桂花糕", "three", "斜侧"], ["guihua", "桂花糕", "side", "侧面"], ["guihua", "桂花糕", "back", "背面"], ["guihua", "桂花糕", "profile", "侧脸"], ["guihua", "桂花糕", "greet", "问候"], ["zongzi", "粽叶粽", "day", "日间近景"], ["zongzi", "粽叶粽", "night", "夜间近景"], ["zongzi", "粽叶粽", "street", "游玩距离"], ["zongzi", "粽叶粽", "front", "正面"], ["zongzi", "粽叶粽", "three", "斜侧"], ["zongzi", "粽叶粽", "side", "侧面"], ["zongzi", "粽叶粽", "back", "背面"], ["zongzi", "粽叶粽", "profile", "侧脸"], ["zongzi", "粽叶粽", "greet", "问候"], ["youtiao", "油条", "day", "日间近景"], ["youtiao", "油条", "night", "夜间近景"], ["youtiao", "油条", "street", "游玩距离"], ["hongshu", "烤红薯", "day", "日间近景"], ["hongshu", "烤红薯", "night", "夜间近景"], ["hongshu", "烤红薯", "street", "游玩距离"], ["guokui", "锅盔烧饼", "day", "日间近景"], ["guokui", "锅盔烧饼", "night", "夜间近景"], ["guokui", "锅盔烧饼", "street", "游玩距离"], ["lvdou", "绿豆糕", "day", "日间近景"], ["lvdou", "绿豆糕", "night", "夜间近景"], ["lvdou", "绿豆糕", "street", "游玩距离"], ["taohua", "桃花酥", "day", "日间近景"], ["taohua", "桃花酥", "night", "夜间近景"], ["taohua", "桃花酥", "street", "游玩距离"], ["ciba", "红糖糍粑", "day", "日间近景"], ["ciba", "红糖糍粑", "night", "夜间近景"], ["ciba", "红糖糍粑", "street", "游玩距离"], ["tangyuan", "芝麻汤圆", "day", "日间近景"], ["tangyuan", "芝麻汤圆", "night", "夜间近景"], ["tangyuan", "芝麻汤圆", "street", "游玩距离"], ["hetao", "红枣核桃", "day", "日间近景"], ["hetao", "红枣核桃", "night", "夜间近景"], ["hetao", "红枣核桃", "street", "游玩距离"], ["xueli", "冰糖雪梨", "day", "日间近景"], ["xueli", "冰糖雪梨", "night", "夜间近景"], ["xueli", "冰糖雪梨", "street", "游玩距离"], ["tuanzi", "抹茶团子", "day", "日间近景"], ["tuanzi", "抹茶团子", "night", "夜间近景"], ["tuanzi", "抹茶团子", "street", "游玩距离"], ["tangou", "桂花糖藕", "day", "日间近景"], ["tangou", "桂花糖藕", "night", "夜间近景"], ["tangou", "桂花糖藕", "street", "游玩距离"]], root="file:///D:/AI%E9%A1%B9%E7%9B%AE%E5%B7%A5%E4%BD%9C%E5%8C%BA/%E4%B8%87%E5%91%B3%E5%B1%B1%E6%B5%B7-%E4%BA%BA%E7%89%A9%E7%B2%BE%E4%BF%AE-%E8%AF%95%E7%8E%A9/";
+const el=id=>document.getElementById(id);
+const actor=el('actor'),view=el('view'),slider=el('divider'),stage=document.querySelector('.stage');
+const choices=[...document.querySelectorAll('[data-pos]')];
+let current=0,request=0;
+for(const [key,name] of new Map(pairs.map(([id,label])=>[id,label])))actor.add(new Option(name,key));
+function position(value){
+  slider.value=value;stage.style.setProperty('--pos',value+'%');
+  stage.dataset.side=value==100?'old':value==0?'new':'both';
+  for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset.pos==value));
+}
+function show(index){
+  current=(index+pairs.length)%pairs.length;
+  const [id,label,v,title]=pairs[current],stamp=++request;
+  actor.value=id;view.replaceChildren();
+  for(const [key,,angle,name] of pairs)if(key===id)view.add(new Option(name,angle));
+  view.value=v;
+  el('status').textContent=`${current+1} / ${pairs.length}　${label} · ${title}`;
+  const file=id+'-'+v+'.jpg',warning=el('warning');
+  warning.hidden=false;warning.textContent='正在读取两张本机原图…';
+  const ver=el('version').value;
+  const original=root+(ver==='changes'?'first/':'baseline/')+file;
+  const edited=(ver==='first'?root+'first/':'file:///D:/AI%E9%A1%B9%E7%9B%AE%E5%B7%A5%E4%BD%9C%E5%8C%BA/%E6%80%BB%E6%8E%A7-%E4%BA%BA%E7%89%A9%E5%AF%B9%E7%85%A7%E9%AA%8C%E8%AF%81/14509ab2aa96/')+file;
+  document.querySelector('.left').textContent=ver==='changes'?'精修首轮':'原版 2.2.0';
+  document.querySelector('.right').textContent=ver==='first'?'精修首轮':'16:01 候选';
+  slider.setAttribute('aria-label',document.querySelector('.left').textContent+'占画面百分比');
+  el('original').href=original;el('edited').href=edited;
+  el('old').src=original;el('candidate').src=edited;
+  Promise.all([el('old').decode(),el('candidate').decode()]).then(()=>{
+    if(stamp===request)warning.hidden=true;
+  }).catch(()=>{if(stamp===request)warning.textContent='本组原图未能读取。请检查 D 盘的试玩与对照验证目录，或切换另一组。'});
+}
+actor.onchange=()=>{
+  const same=pairs.findIndex(([a,,v])=>a===actor.value&&v===view.value);
+  show(same<0?pairs.findIndex(([a])=>a===actor.value):same);
+};
+view.onchange=actor.onchange;
+el('version').onchange=()=>show(current);
+el('prev').onclick=()=>show(current-1);el('next').onclick=()=>show(current+1);
+slider.oninput=()=>position(slider.value);
+for(const b of choices)b.onclick=()=>position(b.dataset.pos);
+position(50);show(0);
+</script></body></html>
