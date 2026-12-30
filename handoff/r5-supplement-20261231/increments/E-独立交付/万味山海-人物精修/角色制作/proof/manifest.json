@@ -1,0 +1,110 @@
+[
+  {
+    "file": "voyage/characters/ciba.glb",
+    "sha256": "34002ac3b078aa09e8dd7d70d713ddc213d4c95479be243a6bbb058a71ad801a",
+    "bytes": 6281492,
+    "base_sha256": "7cb6f04a50f835aec86988c5529348522967efdc49e479cdfd18cec3ea5b4ea1"
+  },
+  {
+    "file": "voyage/characters/guihua.glb",
+    "sha256": "b96dc24c48464ac5971665c6acb8dd996807076320f77e17a66c16332df72d16",
+    "bytes": 8751580,
+    "base_sha256": "18923cf3b0f96d8760ea336c86f920eec4f471b55b063b922aa8e8e11aa4298b"
+  },
+  {
+    "file": "voyage/characters/guokui.glb",
+    "sha256": "2d0822356dff596b46cb941e04d346f6f3e75b8e267097ca05ef9b3838b9b131",
+    "bytes": 8488896,
+    "base_sha256": "126090a121b2c194c5e7652b9e5ed998157683d34478d06c6aaff92c907ff97a"
+  },
+  {
+    "file": "voyage/characters/hetao.glb",
+    "sha256": "faa967bdb27befe58d8f472eeaaa24fab8f7fb36e6b4a14d100dc3bd5cb9fcbc",
+    "bytes": 11733252,
+    "base_sha256": "4797e0db70a06ec06f14b10ca350fb200ece16a36c1d30f59304e032b3429a65"
+  },
+  {
+    "file": "voyage/characters/hongshu.glb",
+    "sha256": "a7f0fec2bfe782df85664f72383ec5db77e628adba08e1638db86e72b440bfdc",
+    "bytes": 6694664,
+    "base_sha256": "5edbdc7436c4765bffe2476171126b2bf1fa333a4b456611a35e4c4a78f4bbc5"
+  },
+  {
+    "file": "voyage/characters/lvdou.glb",
+    "sha256": "fee88fbabc07305011ba3097b7311304f1f99977a5846825905328c53bc5a852",
+    "bytes": 6718084,
+    "base_sha256": "4afd396f94972fd1df8dd5afaeade09e866474367dfb940e8acdbc6fd7ed9cdb"
+  },
+  {
+    "file": "voyage/characters/tanghulu_spring.glb",
+    "sha256": "f3bd80ccb95e645336b80b1e0fa8dc8c480c44b09008d5502e06455e4587ae96",
+    "bytes": 2837436,
+    "base_sha256": "c82f985959147454cf07e8c02cc94d26afc67ee731054a6257f289c92099251a"
+  },
+  {
+    "file": "voyage/characters/tanghulu_winter.glb",
+    "sha256": "ce06b157edf58e98832f1c71f93caaab023b8270426e33c9d60402773fe0571c",
+    "bytes": 3831240,
+    "base_sha256": "25ab82c354badc2609e8ae5cc59a32065cdf9fad7a44c495105188328b74fd7f"
+  },
+  {
+    "file": "voyage/characters/tangou.glb",
+    "sha256": "3f999b289860ce12a837e106dc3f31731400b439a823a6ba64c8cab838035752",
+    "bytes": 10066668,
+    "base_sha256": "1a60ee835080fc62600f807ce76a91460692b3d209404ff94a674c253463003e"
+  },
+  {
+    "file": "voyage/characters/tangyuan.glb",
+    "sha256": "cc9bbf6474a773a8b54768e0605106b6e47781cb40f99c6dfaab93e69e50b55c",
+    "bytes": 8619404,
+    "base_sha256": "4286aabbb0c6094eb99f49987beaef8d60ca1ff7a7dcac4143fcffe08e75e80e"
+  },
+  {
+    "file": "voyage/characters/taohua.glb",
+    "sha256": "d20ef486d030bc62ebb3c97c0847c8c7401d8ca0c5ec8cf21bb25d4e9e3e3019",
+    "bytes": 7953020,
+    "base_sha256": "1d25993652eb098e02e23b987785e5666c8c56b5990b49036200d7a58a026e2f"
+  },
+  {
+    "file": "voyage/characters/tuanzi.glb",
+    "sha256": "328d6911918c16f8f2612995b6717b74d6fcb197c863f26ae33b097a56dad1fb",
+    "bytes": 9121116,
+    "base_sha256": "cf7ec8e7878f7753d02cd077f392f712247d7deede94fb52012f4d116fd9a6c5"
+  },
+  {
+    "file": "voyage/characters/xueli.glb",
+    "sha256": "0584e520989354f7f3e6e2277ac30d39aebd8ad60bfd16f722a9c56c87e88e7b",
+    "bytes": 10506612,
+    "base_sha256": "a02a60b8f802045b4fc24524005ef5d9167dea13c88fe3736eb82e773bd2b590"
+  },
+  {
+    "file": "voyage/characters/youtiao.glb",
+    "sha256": "c575d9bb0bbee7e1f82499d5f20c657ed2514609b997af558b901305b1ceca5b",
+    "bytes": 7894056,
+    "base_sha256": "a76499b8dc356fac3de8d6971b9c67974c1536a59a788ca05e77bf9181d7a962"
+  },
+  {
+    "file": "voyage/characters/zongzi.glb",
+    "sha256": "151569e54a09cec215bc2dee027db8561464dcd070941cf79d34debf4de60b23",
+    "bytes": 9079036,
+    "base_sha256": "dadcb6c09e2cd3570a8fd497c9dc3521eb4f4e34c8ce559e25df808acebd86ba"
+  },
+  {
+    "file": "voyage/neighbors.gd",
+    "sha256": "6e3de2f489d9d779bb145fbbb063af3ad4b2dd200c76305c6000a40e30271449",
+    "bytes": 8952,
+    "base_sha256": "d323038366621e6d39e622788bd0d5b6cdc5d841335692ea42d9ca3534d58c52"
+  },
+  {
+    "file": "voyage/portrait.gd",
+    "sha256": "d8ac2af2571815e2553891d7afbf81356da568161492ea54de5147f0867060ba",
+    "bytes": 4015,
+    "base_sha256": null
+  },
+  {
+    "file": "voyage/portrait.gdshader",
+    "sha256": "2229cbc232866202389c7f92dc7e5c53cfb735e9bc805972842d4c09d1dabccf",
+    "bytes": 7347,
+    "base_sha256": null
+  }
+]

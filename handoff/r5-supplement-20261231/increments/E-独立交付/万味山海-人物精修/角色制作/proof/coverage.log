@@ -1,0 +1,19 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+CHECK youtiao open=11459 partial=7158 closed=0 45=0 side=0 end=11459 idle=1.0 UV=64000
+CHECK hongshu open=12968 partial=8183 closed=0 45=0 side=0 end=12968 idle=1.0 UV=48919
+CHECK guokui open=8006 partial=4884 closed=0 45=0 side=0 end=8006 idle=1.0 UV=83393
+CHECK zongzi open=8253 partial=5018 closed=0 45=0 side=0 end=8253 idle=1.0 UV=101081
+CHECK lvdou open=16386 partial=9983 closed=0 45=0 side=0 end=16386 idle=1.0 UV=42609
+CHECK taohua open=15409 partial=9295 closed=0 45=0 side=0 end=15409 idle=1.0 UV=47824
+CHECK ciba open=15936 partial=9670 closed=0 45=0 side=0 end=15936 idle=0.99999989782061 UV=44012
+CHECK guihua open=15103 partial=9051 closed=0 45=0 side=0 end=15103 idle=1.0 UV=59580
+CHECK tangyuan open=16862 partial=10462 closed=0 45=0 side=0 end=16862 idle=1.0 UV=47687
+CHECK hetao open=10821 partial=6463 closed=0 45=0 side=0 end=10821 idle=1.0 UV=64287
+CHECK xueli open=12429 partial=7576 closed=0 45=0 side=0 end=12429 idle=1.0 UV=57260
+CHECK tuanzi open=19642 partial=12278 closed=0 45=0 side=0 end=19642 idle=1.0 UV=75104
+CHECK tangou open=13941 partial=8565 closed=0 45=0 side=0 end=13941 idle=1.0 UV=57259
+CHECK tanghulu_spring open=16778 partial=10057 closed=0 45=0 side=0 end=16778 idle=1.0 UV=19008
+CHECK tanghulu_winter open=16778 partial=10057 closed=0 45=0 side=0 end=16778 idle=1.0 UV=34540
+DONE 15 errors 0

@@ -1,0 +1,444 @@
+[
+  {
+    "id": "youtiao",
+    "eye_height_m": 1.59081,
+    "source_sha256": "a76499b8dc356fac3de8d6971b9c67974c1536a59a788ca05e77bf9181d7a962",
+    "sha256": "c575d9bb0bbee7e1f82499d5f20c657ed2514609b997af558b901305b1ceca5b",
+    "old_bytes": 7243204,
+    "new_bytes": 7894056,
+    "old_faces": 177082,
+    "faces": 177082,
+    "old_surfaces": 8,
+    "surfaces": 8,
+    "embedded_texture_bytes": 555625,
+    "uv": {
+      "youtiao_Silk_Damask": {
+        "rolled": 49424,
+        "flat": 8328,
+        "projected": 15060,
+        "seam_vertices": 3351,
+        "texcoord": "TEXCOORD_1"
+      },
+      "youtiao_Combed_Hair": {
+        "rolled": 19120,
+        "flat": 0,
+        "projected": 0,
+        "seam_vertices": 917,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "hongshu",
+    "eye_height_m": 1.5256,
+    "source_sha256": "5edbdc7436c4765bffe2476171126b2bf1fa333a4b456611a35e4c4a78f4bbc5",
+    "sha256": "a7f0fec2bfe782df85664f72383ec5db77e628adba08e1638db86e72b440bfdc",
+    "old_bytes": 6240780,
+    "new_bytes": 6694664,
+    "old_faces": 150460,
+    "faces": 150460,
+    "old_surfaces": 9,
+    "surfaces": 10,
+    "embedded_texture_bytes": 555625,
+    "uv": {
+      "hongshu_Silk_Damask": {
+        "rolled": 34038,
+        "flat": 14048,
+        "projected": 9392,
+        "seam_vertices": 1876,
+        "texcoord": "TEXCOORD_1"
+      },
+      "hongshu_Combed_Hair": {
+        "rolled": 18076,
+        "flat": 0,
+        "projected": 0,
+        "seam_vertices": 858,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "guokui",
+    "eye_height_m": 1.70243,
+    "source_sha256": "126090a121b2c194c5e7652b9e5ed998157683d34478d06c6aaff92c907ff97a",
+    "sha256": "2d0822356dff596b46cb941e04d346f6f3e75b8e267097ca05ef9b3838b9b131",
+    "old_bytes": 7742396,
+    "new_bytes": 8488896,
+    "old_faces": 190914,
+    "faces": 190914,
+    "old_surfaces": 8,
+    "surfaces": 8,
+    "embedded_texture_bytes": 555625,
+    "uv": {
+      "guokui_Silk_Damask": {
+        "rolled": 50180,
+        "flat": 7396,
+        "projected": 33344,
+        "seam_vertices": 3488,
+        "texcoord": "TEXCOORD_1"
+      },
+      "guokui_Combed_Hair": {
+        "rolled": 21068,
+        "flat": 0,
+        "projected": 2904,
+        "seam_vertices": 972,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "zongzi",
+    "eye_height_m": 1.62912,
+    "source_sha256": "dadcb6c09e2cd3570a8fd497c9dc3521eb4f4e34c8ce559e25df808acebd86ba",
+    "sha256": "151569e54a09cec215bc2dee027db8561464dcd070941cf79d34debf4de60b23",
+    "old_bytes": 7965736,
+    "new_bytes": 9079036,
+    "old_faces": 200776,
+    "faces": 202168,
+    "old_surfaces": 10,
+    "surfaces": 10,
+    "embedded_texture_bytes": 462655,
+    "uv": {
+      "zongzi_Silk_Damask": {
+        "rolled": 60156,
+        "flat": 1008,
+        "projected": 17158,
+        "seam_vertices": 4307,
+        "texcoord": "TEXCOORD_1"
+      },
+      "zongzi_Combed_Hair": {
+        "rolled": 26496,
+        "flat": 0,
+        "projected": 0,
+        "seam_vertices": 1275,
+        "texcoord": "TEXCOORD_0"
+      },
+      "zongzi_Bamboo_Leaf": {
+        "rolled": 31124,
+        "flat": 9264,
+        "projected": 0,
+        "seam_vertices": 1993,
+        "texcoord": "TEXCOORD_1"
+      }
+    }
+  },
+  {
+    "id": "lvdou",
+    "eye_height_m": 1.46745,
+    "source_sha256": "4afd396f94972fd1df8dd5afaeade09e866474367dfb940e8acdbc6fd7ed9cdb",
+    "sha256": "fee88fbabc07305011ba3097b7311304f1f99977a5846825905328c53bc5a852",
+    "old_bytes": 6213180,
+    "new_bytes": 6718084,
+    "old_faces": 174136,
+    "faces": 174136,
+    "old_surfaces": 9,
+    "surfaces": 10,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 23948,
+        "flat": 12226,
+        "projected": 5768,
+        "seam_vertices": 594,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_InkSilk": {
+        "rolled": 33048,
+        "flat": 0,
+        "projected": 1232,
+        "seam_vertices": 1425,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "taohua",
+    "eye_height_m": 1.43142,
+    "source_sha256": "1d25993652eb098e02e23b987785e5666c8c56b5990b49036200d7a58a026e2f",
+    "sha256": "d20ef486d030bc62ebb3c97c0847c8c7401d8ca0c5ec8cf21bb25d4e9e3e3019",
+    "old_bytes": 7374164,
+    "new_bytes": 7953020,
+    "old_faces": 207268,
+    "faces": 207268,
+    "old_surfaces": 9,
+    "surfaces": 10,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 41568,
+        "flat": 5658,
+        "projected": 7508,
+        "seam_vertices": 1401,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_InkSilk": {
+        "rolled": 28916,
+        "flat": 0,
+        "projected": 1232,
+        "seam_vertices": 1252,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "ciba",
+    "eye_height_m": 1.40893,
+    "source_sha256": "7cb6f04a50f835aec86988c5529348522967efdc49e479cdfd18cec3ea5b4ea1",
+    "sha256": "34002ac3b078aa09e8dd7d70d713ddc213d4c95479be243a6bbb058a71ad801a",
+    "old_bytes": 5764196,
+    "new_bytes": 6281492,
+    "old_faces": 162116,
+    "faces": 162116,
+    "old_surfaces": 9,
+    "surfaces": 10,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 29712,
+        "flat": 260,
+        "projected": 10936,
+        "seam_vertices": 691,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_InkSilk": {
+        "rolled": 36228,
+        "flat": 0,
+        "projected": 520,
+        "seam_vertices": 1501,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "guihua",
+    "eye_height_m": 1.51289,
+    "source_sha256": "18923cf3b0f96d8760ea336c86f920eec4f471b55b063b922aa8e8e11aa4298b",
+    "sha256": "b96dc24c48464ac5971665c6acb8dd996807076320f77e17a66c16332df72d16",
+    "old_bytes": 8024772,
+    "new_bytes": 8751580,
+    "old_faces": 225506,
+    "faces": 225506,
+    "old_surfaces": 9,
+    "surfaces": 10,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 38848,
+        "flat": 5316,
+        "projected": 5816,
+        "seam_vertices": 1227,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_InkSilk": {
+        "rolled": 52200,
+        "flat": 0,
+        "projected": 4312,
+        "seam_vertices": 2366,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "tangyuan",
+    "eye_height_m": 1.39381,
+    "source_sha256": "4286aabbb0c6094eb99f49987beaef8d60ca1ff7a7dcac4143fcffe08e75e80e",
+    "sha256": "cc9bbf6474a773a8b54768e0605106b6e47781cb40f99c6dfaab93e69e50b55c",
+    "old_bytes": 8056276,
+    "new_bytes": 8619404,
+    "old_faces": 226022,
+    "faces": 226022,
+    "old_surfaces": 9,
+    "surfaces": 10,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 39280,
+        "flat": 4452,
+        "projected": 11216,
+        "seam_vertices": 873,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_CombedSilk": {
+        "rolled": 28884,
+        "flat": 0,
+        "projected": 0,
+        "seam_vertices": 1429,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "hetao",
+    "eye_height_m": 1.59124,
+    "source_sha256": "4797e0db70a06ec06f14b10ca350fb200ece16a36c1d30f59304e032b3429a65",
+    "sha256": "faa967bdb27befe58d8f472eeaaa24fab8f7fb36e6b4a14d100dc3bd5cb9fcbc",
+    "old_bytes": 10969136,
+    "new_bytes": 11733252,
+    "old_faces": 310884,
+    "faces": 310884,
+    "old_surfaces": 9,
+    "surfaces": 10,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 26892,
+        "flat": 24432,
+        "projected": 8080,
+        "seam_vertices": 549,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_CombedSilk": {
+        "rolled": 55676,
+        "flat": 0,
+        "projected": 0,
+        "seam_vertices": 2894,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "xueli",
+    "eye_height_m": 1.55188,
+    "source_sha256": "a02a60b8f802045b4fc24524005ef5d9167dea13c88fe3736eb82e773bd2b590",
+    "sha256": "0584e520989354f7f3e6e2277ac30d39aebd8ad60bfd16f722a9c56c87e88e7b",
+    "old_bytes": 9770688,
+    "new_bytes": 10506612,
+    "old_faces": 266606,
+    "faces": 266606,
+    "old_surfaces": 10,
+    "surfaces": 11,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 27096,
+        "flat": 4452,
+        "projected": 6608,
+        "seam_vertices": 643,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_CombedSilk": {
+        "rolled": 61552,
+        "flat": 0,
+        "projected": 1440,
+        "seam_vertices": 3261,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "tuanzi",
+    "eye_height_m": 1.33488,
+    "source_sha256": "cf7ec8e7878f7753d02cd077f392f712247d7deede94fb52012f4d116fd9a6c5",
+    "sha256": "328d6911918c16f8f2612995b6717b74d6fcb197c863f26ae33b097a56dad1fb",
+    "old_bytes": 8248928,
+    "new_bytes": 9121116,
+    "old_faces": 234862,
+    "faces": 234862,
+    "old_surfaces": 8,
+    "surfaces": 9,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 41368,
+        "flat": 672,
+        "projected": 25056,
+        "seam_vertices": 916,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_CombedSilk": {
+        "rolled": 62100,
+        "flat": 0,
+        "projected": 1440,
+        "seam_vertices": 3284,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "tangou",
+    "eye_height_m": 1.49426,
+    "source_sha256": "1a60ee835080fc62600f807ce76a91460692b3d209404ff94a674c253463003e",
+    "sha256": "3f999b289860ce12a837e106dc3f31731400b439a823a6ba64c8cab838035752",
+    "old_bytes": 9422124,
+    "new_bytes": 10066668,
+    "old_faces": 262700,
+    "faces": 262700,
+    "old_surfaces": 10,
+    "surfaces": 11,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 26328,
+        "flat": 1344,
+        "projected": 21504,
+        "seam_vertices": 519,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_CombedSilk": {
+        "rolled": 44512,
+        "flat": 0,
+        "projected": 0,
+        "seam_vertices": 2129,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "tanghulu_spring",
+    "eye_height_m": 1.46174,
+    "source_sha256": "c82f985959147454cf07e8c02cc94d26afc67ee731054a6257f289c92099251a",
+    "sha256": "f3bd80ccb95e645336b80b1e0fa8dc8c480c44b09008d5502e06455e4587ae96",
+    "old_bytes": 2678192,
+    "new_bytes": 2837436,
+    "old_faces": 72304,
+    "faces": 72304,
+    "old_surfaces": 7,
+    "surfaces": 8,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 1940,
+        "flat": 440,
+        "projected": 11695,
+        "seam_vertices": 37,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_InkSilk": {
+        "rolled": 0,
+        "flat": 0,
+        "projected": 14027,
+        "seam_vertices": 0,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  },
+  {
+    "id": "tanghulu_winter",
+    "eye_height_m": 1.46174,
+    "source_sha256": "25ab82c354badc2609e8ae5cc59a32065cdf9fad7a44c495105188328b74fd7f",
+    "sha256": "ce06b157edf58e98832f1c71f93caaab023b8270426e33c9d60402773fe0571c",
+    "old_bytes": 3584340,
+    "new_bytes": 3831240,
+    "old_faces": 95078,
+    "faces": 95078,
+    "old_surfaces": 7,
+    "surfaces": 8,
+    "embedded_texture_bytes": 0,
+    "uv": {
+      "01_Brocade": {
+        "rolled": 1720,
+        "flat": 0,
+        "projected": 26699,
+        "seam_vertices": 37,
+        "texcoord": "TEXCOORD_0"
+      },
+      "03_InkSilk": {
+        "rolled": 0,
+        "flat": 0,
+        "projected": 18029,
+        "seam_vertices": 0,
+        "texcoord": "TEXCOORD_0"
+      }
+    }
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "zongzi",
+    "lod_bias": 1.0,
+    "rendered_primitives": 597222,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "zongzi",
+    "lod_bias": 0.85,
+    "rendered_primitives": 590592,
+    "mean_abs_rgb_from_default": 0.006,
+    "mean_abs_rgb_from_previous": 0.006,
+    "pct_pixels_delta_gt_20_from_default": 0.015
+  },
+  {
+    "id": "zongzi",
+    "lod_bias": 0.65,
+    "rendered_primitives": 590592,
+    "mean_abs_rgb_from_default": 0.006,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.015
+  },
+  {
+    "id": "zongzi",
+    "lod_bias": 0.45,
+    "rendered_primitives": 585726,
+    "mean_abs_rgb_from_default": 0.022,
+    "mean_abs_rgb_from_previous": 0.017,
+    "pct_pixels_delta_gt_20_from_default": 0.048
+  },
+  {
+    "id": "zongzi",
+    "lod_bias": 0.3,
+    "rendered_primitives": 545214,
+    "mean_abs_rgb_from_default": 0.087,
+    "mean_abs_rgb_from_previous": 0.066,
+    "pct_pixels_delta_gt_20_from_default": 0.122
+  },
+  {
+    "id": "zongzi",
+    "lod_bias": 0.2,
+    "rendered_primitives": 523302,
+    "mean_abs_rgb_from_default": 0.199,
+    "mean_abs_rgb_from_previous": 0.139,
+    "pct_pixels_delta_gt_20_from_default": 0.258
+  },
+  {
+    "id": "guihua",
+    "lod_bias": 1.0,
+    "rendered_primitives": 667842,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "guihua",
+    "lod_bias": 0.85,
+    "rendered_primitives": 667842,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "guihua",
+    "lod_bias": 0.65,
+    "rendered_primitives": 657366,
+    "mean_abs_rgb_from_default": 0.011,
+    "mean_abs_rgb_from_previous": 0.011,
+    "pct_pixels_delta_gt_20_from_default": 0.024
+  },
+  {
+    "id": "guihua",
+    "lod_bias": 0.45,
+    "rendered_primitives": 653922,
+    "mean_abs_rgb_from_default": 0.024,
+    "mean_abs_rgb_from_previous": 0.013,
+    "pct_pixels_delta_gt_20_from_default": 0.049
+  },
+  {
+    "id": "guihua",
+    "lod_bias": 0.3,
+    "rendered_primitives": 612084,
+    "mean_abs_rgb_from_default": 0.087,
+    "mean_abs_rgb_from_previous": 0.065,
+    "pct_pixels_delta_gt_20_from_default": 0.113
+  },
+  {
+    "id": "guihua",
+    "lod_bias": 0.2,
+    "rendered_primitives": 502146,
+    "mean_abs_rgb_from_default": 0.596,
+    "mean_abs_rgb_from_previous": 0.515,
+    "pct_pixels_delta_gt_20_from_default": 1.301
+  },
+  {
+    "id": "hetao",
+    "lod_bias": 1.0,
+    "rendered_primitives": 904920,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "hetao",
+    "lod_bias": 0.85,
+    "rendered_primitives": 904920,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "hetao",
+    "lod_bias": 0.65,
+    "rendered_primitives": 866028,
+    "mean_abs_rgb_from_default": 0.032,
+    "mean_abs_rgb_from_previous": 0.032,
+    "pct_pixels_delta_gt_20_from_default": 0.061
+  },
+  {
+    "id": "hetao",
+    "lod_bias": 0.45,
+    "rendered_primitives": 858318,
+    "mean_abs_rgb_from_default": 0.046,
+    "mean_abs_rgb_from_previous": 0.015,
+    "pct_pixels_delta_gt_20_from_default": 0.09
+  },
+  {
+    "id": "hetao",
+    "lod_bias": 0.3,
+    "rendered_primitives": 790224,
+    "mean_abs_rgb_from_default": 0.146,
+    "mean_abs_rgb_from_previous": 0.107,
+    "pct_pixels_delta_gt_20_from_default": 0.24
+  },
+  {
+    "id": "hetao",
+    "lod_bias": 0.2,
+    "rendered_primitives": 513432,
+    "mean_abs_rgb_from_default": 0.72,
+    "mean_abs_rgb_from_previous": 0.588,
+    "pct_pixels_delta_gt_20_from_default": 1.853
+  },
+  {
+    "id": "tanghulu_spring",
+    "lod_bias": 1.0,
+    "rendered_primitives": 212784,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "tanghulu_spring",
+    "lod_bias": 0.85,
+    "rendered_primitives": 212784,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "tanghulu_spring",
+    "lod_bias": 0.65,
+    "rendered_primitives": 203310,
+    "mean_abs_rgb_from_default": 0.011,
+    "mean_abs_rgb_from_previous": 0.011,
+    "pct_pixels_delta_gt_20_from_default": 0.024
+  },
+  {
+    "id": "tanghulu_spring",
+    "lod_bias": 0.45,
+    "rendered_primitives": 201246,
+    "mean_abs_rgb_from_default": 0.013,
+    "mean_abs_rgb_from_previous": 0.002,
+    "pct_pixels_delta_gt_20_from_default": 0.025
+  },
+  {
+    "id": "tanghulu_spring",
+    "lod_bias": 0.3,
+    "rendered_primitives": 196536,
+    "mean_abs_rgb_from_default": 0.049,
+    "mean_abs_rgb_from_previous": 0.037,
+    "pct_pixels_delta_gt_20_from_default": 0.084
+  },
+  {
+    "id": "tanghulu_spring",
+    "lod_bias": 0.2,
+    "rendered_primitives": 181602,
+    "mean_abs_rgb_from_default": 0.138,
+    "mean_abs_rgb_from_previous": 0.095,
+    "pct_pixels_delta_gt_20_from_default": 0.16
+  },
+  {
+    "id": "tanghulu_winter",
+    "lod_bias": 1.0,
+    "rendered_primitives": 285234,
+    "mean_abs_rgb_from_default": 0.0,
+    "mean_abs_rgb_from_previous": 0.0,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "tanghulu_winter",
+    "lod_bias": 0.85,
+    "rendered_primitives": 281106,
+    "mean_abs_rgb_from_default": 0.001,
+    "mean_abs_rgb_from_previous": 0.001,
+    "pct_pixels_delta_gt_20_from_default": 0.0
+  },
+  {
+    "id": "tanghulu_winter",
+    "lod_bias": 0.65,
+    "rendered_primitives": 271428,
+    "mean_abs_rgb_from_default": 0.009,
+    "mean_abs_rgb_from_previous": 0.008,
+    "pct_pixels_delta_gt_20_from_default": 0.019
+  },
+  {
+    "id": "tanghulu_winter",
+    "lod_bias": 0.45,
+    "rendered_primitives": 267144,
+    "mean_abs_rgb_from_default": 0.013,
+    "mean_abs_rgb_from_previous": 0.004,
+    "pct_pixels_delta_gt_20_from_default": 0.023
+  },
+  {
+    "id": "tanghulu_winter",
+    "lod_bias": 0.3,
+    "rendered_primitives": 262290,
+    "mean_abs_rgb_from_default": 0.034,
+    "mean_abs_rgb_from_previous": 0.024,
+    "pct_pixels_delta_gt_20_from_default": 0.068
+  },
+  {
+    "id": "tanghulu_winter",
+    "lod_bias": 0.2,
+    "rendered_primitives": 247530,
+    "mean_abs_rgb_from_default": 0.122,
+    "mean_abs_rgb_from_previous": 0.093,
+    "pct_pixels_delta_gt_20_from_default": 0.148
+  }
+]
