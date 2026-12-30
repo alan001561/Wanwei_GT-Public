@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+LAND grass=37366 raised=0 paved=0 pine=4912 reefs=329
+RIDGE high=191.813842773438 mesh=257157 deep=2241/2241
+SKIFF depth=[-3.59949278831482, -3.83427596092224, -3.92911624908447, -3.48231911659241] travel=0.1052957624197 tether=0.00000005960464
+COAST PASS checks=351 failures=0
