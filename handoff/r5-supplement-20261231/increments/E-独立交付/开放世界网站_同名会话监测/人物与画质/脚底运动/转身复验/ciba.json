@@ -1,0 +1,33 @@
+{
+  "result": {
+    "actor": "ciba",
+    "base": {
+      "bind_error_mm": 0.00341975146511686,
+      "frames": 270,
+      "head_span": 2.62490777228531,
+      "peak_at": 84,
+      "peak_mm": 61.7695599794388,
+      "vertical_mm": 0.0,
+      "vertices": 104
+    },
+    "candidate": {
+      "bind_error_mm": 0.00341975146511686,
+      "frames": 270,
+      "head_span": 2.62250462698664,
+      "peak_at": 0,
+      "peak_mm": 0.0,
+      "vertical_mm": 0.0,
+      "vertices": 104
+    },
+    "frames": 270,
+    "max_yaw_diff": 0.00315911408791614
+  },
+  "model": {
+    "model": "0125509b415379c7df0f26d2934cfcbebe5b8720f6546dce7fc393e8a34dd8d7",
+    "import": "5ab952b5b21785d4e14ca41a1f73c5fddf13867b43ddf33e2b76c21ee8b5a6e1"
+  },
+  "script": "0c83f389547da753c3c501f1f8d433a7d1ccd073a0d50e8846eb91b959a89229",
+  "time": "2026-12-28T15:39:42+08:00",
+  "log": "fb414e72d020dedd29b5d10d9a655ce2e06bdc0a99c8df56123f7289127ef784",
+  "patch": "e01d7552c6e2a47ff091e8abff9ce1d38b3989dadb84355898f68b6289e83417"
+}

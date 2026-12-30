@@ -1,0 +1,52 @@
+--- a/attention.gd
++++ b/attention.gd
+@@ -2,6 +2,8 @@
+ ## 只在原动画之后加上看人、说话和重心。先眼、再颈、最后躯干；
+ ## 不改脚底、肩下关节和握把。骨架的初始轴来自各自的 Blender 绑定。
+ var yaw:=0.
++# 转身由腰和胸椎分担，双脚与骨盆始终保留原来的站姿。
++var body_turn:=0.
+ var tilt:=0.
+ var weight:=0.
+ var eyes:=Vector2.ZERO
+@@ -82,8 +84,8 @@
+ 	_pitch=lerpf(_pitch,tilt+(1.-weight)*(.068+.045*breath),1.-exp(-dt*7.7))
+ 	_spine=lerpf(_spine,_neck,1.-exp(-dt*4.5))
+ 	_lean=lerpf(_lean,shoulder+.036*_neck,1.-exp(-dt*4.4))
+-	_joint(rig,"spine",.014*breath+.037*_respond,_spine*.12,_lean)
+-	_joint(rig,"chest",-.011*breath-.013*_respond,_spine*.13,-.34*_lean+.01*aside)
++	_joint(rig,"spine",.014*breath+.037*_respond,_spine*.12+body_turn*.55,_lean)
++	_joint(rig,"chest",-.011*breath-.013*_respond,_spine*.13+body_turn*.45,-.34*_lean+.01*aside)
+ 	_joint(rig,"neck",.29*_pitch,.33*_neck,-.25*_lean)
+ 	var cock:=.037*sin(phase+1.16*t)+.048*_respond*cos(phase)
+ 	_joint(rig,"head",.61*_pitch-.019*_respond,.57*_neck, cock-.31*_lean)
+--- a/neighbors.gd
++++ b/neighbors.gd
+@@ -156,8 +156,10 @@
+ 		previous.node.name=IDS[i]+"_old"
+ 	node.name=IDS[i]
+ 	node.position=feet[i]
+-	node.rotation.y=previous.node.rotation.y if previous else FACING[i]
++	node.rotation.y=FACING[i]
+ 	add_child(node)
++	if previous:
++		attention.body_turn=previous.attention.body_turn
+ 	anim.play("idle")
+ 	anim.seek(fposmod(i*.71,anim.get_animation("idle").length),true)
+ 	live[i]={"node":node,"anim":anim,"file":asset(i),"attention":attention}
+@@ -271,13 +273,12 @@
+ 		var angle:float=atan2(delta.x,delta.z)
+ 		var diff:=angle_difference(FACING[i],angle)
+ 		var turn:=clampf(diff*.28,-.33,.33)*(1.-smoothstep(1.8,4.3,dist))*(1.-smoothstep(1.2,1.88,absf(diff)))
+-		var actor:Node3D=live[i].node
+-		actor.rotation.y=lerp_angle(actor.rotation.y,FACING[i]+turn,1.-exp(-dt*3.2))
+ 		var pose:Attention=live[i].attention
++		pose.body_turn=lerpf(pose.body_turn,turn,1.-exp(-dt*3.2))
+ 		pose.active=dist<(6. if game.low else 10.)
+ 		if pose.active:
+ 			var reply:float=game.running_time-until+4.3 if talking==i and until>game.running_time else -1.
+-			pose.attend(diff,delta,angle_difference(FACING[i],actor.rotation.y),game.running_time,reply)
++			pose.attend(diff,delta,pose.body_turn,game.running_time,reply)
+ 		if dist<best and absf(delta.y)<.76 and absf(diff)<1.91 and can_see(i,delta):
+ 			best=dist
+ 			current=i

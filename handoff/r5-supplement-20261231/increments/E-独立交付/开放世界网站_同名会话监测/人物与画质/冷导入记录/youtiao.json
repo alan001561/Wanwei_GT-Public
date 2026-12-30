@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T11:16:47+08:00",
+  "verified": true,
+  "model": "youtiao",
+  "sha256": "64b64a590ef9483a9794da58d8be5d8b5a4821b1ed5f552909bcfe0fa34e32ae",
+  "source_bytes": 7678584,
+  "import_size": 4559862,
+  "import_sha256": "17ee1540e4b42d64d429256ec0683b311b24942a0a1470d779a809fd27064c2e",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.70833325386047,
+    "idle": true,
+    "idle_seconds": 4.04166650772095,
+    "joints": 35,
+    "mesh": 1,
+    "name": "youtiao",
+    "peak_lid_bone_m": 0.0679795816540718,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 8
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "youtiao-游戏设置-输出.log",
+  "console": "86041f3d79ab5a29476067008cbf098981e5ac4a0c706ef13d5287c12df087d3"
+}

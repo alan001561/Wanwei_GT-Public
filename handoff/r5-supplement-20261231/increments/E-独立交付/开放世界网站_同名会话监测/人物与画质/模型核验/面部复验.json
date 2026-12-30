@@ -1,0 +1,785 @@
+{
+  "time": "2026-12-28T02:25:07+08:00",
+  "rows": {
+    "youtiao": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 105,
+          "varying": 19,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 105,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "hongshu": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 99,
+          "varying": 17,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 99,
+          "varying": 16,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "guokui": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 99,
+          "varying": 12,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 99,
+          "varying": 12,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "zongzi": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 105,
+          "varying": 19,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 105,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "lvdou": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "taohua": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "ciba": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "guihua": {
+      "constant_colors": [],
+      "has_8_weights": true,
+      "motions": {
+        "greet": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 198,
+          "varying": 18,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "tangyuan": {
+      "constant_colors": [
+        "10_Wisp"
+      ],
+      "has_8_weights": false,
+      "motions": {
+        "greet": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "blink.L",
+        "blink.R"
+      ]
+    },
+    "hetao": {
+      "constant_colors": [
+        "10_Wisp"
+      ],
+      "has_8_weights": false,
+      "motions": {
+        "greet": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "blink.L",
+        "blink.R"
+      ]
+    },
+    "xueli": {
+      "constant_colors": [
+        "10_Wisp"
+      ],
+      "has_8_weights": false,
+      "motions": {
+        "greet": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "blink.L",
+        "blink.R"
+      ]
+    },
+    "tuanzi": {
+      "constant_colors": [],
+      "has_8_weights": false,
+      "motions": {
+        "greet": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "blink.L",
+        "blink.R"
+      ]
+    },
+    "tangou": {
+      "constant_colors": [
+        "10_Wisp"
+      ],
+      "has_8_weights": false,
+      "motions": {
+        "greet": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        },
+        "idle": {
+          "channels": 90,
+          "varying": 19,
+          "facial": [
+            [
+              "blink.R",
+              "scale"
+            ],
+            [
+              "blink.L",
+              "scale"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "blink.L",
+        "blink.R"
+      ]
+    },
+    "tanghulu_winter": {
+      "constant_colors": [],
+      "has_8_weights": false,
+      "motions": {
+        "greet": {
+          "channels": 96,
+          "varying": 23,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle-loop": {
+          "channels": 96,
+          "varying": 23,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "tanghulu_spring": {
+      "constant_colors": [],
+      "has_8_weights": false,
+      "motions": {
+        "greet": {
+          "channels": 93,
+          "varying": 23,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        },
+        "idle-loop": {
+          "channels": 93,
+          "varying": 23,
+          "facial": [
+            [
+              "lidRise",
+              "translation"
+            ],
+            [
+              "lidFall",
+              "translation"
+            ],
+            [
+              "lidDepth",
+              "translation"
+            ],
+            [
+              "lidMask",
+              "translation"
+            ]
+          ]
+        }
+      },
+      "blinks": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    }
+  },
+  "negative": {
+    "fixture": "guokui",
+    "counts": [
+      0,
+      1,
+      0
+    ],
+    "rejected": true,
+    "unchanged": true
+  },
+  "summary": {
+    "vertices": 1548413,
+    "primitives": 131,
+    "triangles": 2966170,
+    "channels": 3678,
+    "varying": 557,
+    "face8": 8,
+    "color_const": {
+      "10_Wisp": 4
+    },
+    "actions": 30
+  }
+}

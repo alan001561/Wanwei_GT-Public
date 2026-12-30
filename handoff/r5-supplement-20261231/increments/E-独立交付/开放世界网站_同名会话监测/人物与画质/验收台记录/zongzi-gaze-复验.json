@@ -1,0 +1,53 @@
+{
+  "time": "2026-12-28T12:18:03+08:00",
+  "subject": "zongzi",
+  "model": "e4a810f0cd1f8cb258296b13e29ae8e7c8ebbe530dd4519af087fbb5bc1f6d97",
+  "mode": 1,
+  "passed": true,
+  "scripts": {
+    "stage.gd": "8d098391a174218c8042219d78a1b2b2798009b53bea28b07cf19538d702b4ee",
+    "attention.gd": "99c6329e6724cea09ace2619bb4a439d9f21b5009675a71dc31af0f9fe517ed6",
+    "expression.gd": "e382e978b8bcbeec6523c4b39c68eb21d0ac8d1eece944475ce7a3213a0bcd2e",
+    "project.godot": "0e9716d7f0fdb9cdc73306d58eef0066d27a7000d56d9c6a85e8a052db8bd497"
+  },
+  "samples": [
+    {
+      "iris.L": 0.00190068408846855,
+      "iris.L_X": 0.00190052017569542,
+      "iris.L_Y": 0.000142388045787811,
+      "iris.R": 0.00190068408846855,
+      "iris.R_X": 0.00190052017569542,
+      "iris.R_Y": 0.000142388045787811,
+      "lidFall": 0.0723152756690979,
+      "lidFall_X": 1.83470678649655e-08,
+      "lidFall_Y": 0.0695328712463379,
+      "lipDown": 0.00394966267049313,
+      "lipDown_X": 0.000653700029943138,
+      "lipDown_Y": 0.00389076396822929,
+      "lipUp": 0.000954590272158384,
+      "lipUp_X": 0.000187332654604688,
+      "lipUp_Y": 0.000932835042476654,
+      "samples": 160
+    },
+    {
+      "iris.L": 0.00190068001393229,
+      "iris.L_X": 0.00189999863505363,
+      "iris.L_Y": 0.000186510384082794,
+      "iris.R": 0.00190068001393229,
+      "iris.R_X": 0.00189999863505363,
+      "iris.R_Y": 0.000186510384082794,
+      "lidFall": 0.0723152756690979,
+      "lidFall_X": 1.83470678649655e-08,
+      "lidFall_Y": 0.0695328712463379,
+      "lipDown": 0.0039496636018157,
+      "lipDown_X": 0.0,
+      "lipDown_Y": 0.0038975328207016,
+      "lipUp": 0.000954590504989028,
+      "lipUp_X": 0.0,
+      "lipUp_Y": 0.000899430364370346,
+      "samples": 160
+    }
+  ],
+  "file": "zongzi-gaze-console.log",
+  "console_hash": "e1a7807f8d94e0581d1cf78bda74a918a8e874058cf60abb710fc9cb75dfd96b"
+}

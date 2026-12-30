@@ -1,0 +1,11 @@
+{
+  "atelier/atelier.py": "7d5209defa1f41597116e9630a7c6572e69c040f4414c0c1a6d72e25a3cfd376",
+  "atelier/portrait.py": "3de1c15150cb49f2003c5506ce515213626f62df4c0dc0c2234e137695889486",
+  "atelier/rigging.py": "75c20a73da2e8ed931265b97a7dc1ef9196a6910cceda2f51d9c26283976e868",
+  "atelier/filigree.py": "4168f61e4ef62082bf5fbd450818c10d4654f20ec0c11aae99d0ad2855946337",
+  "atelier/costume.py": "005267d1725626c5bd2ce17a2b107074cec682472def04ce6294666901f475b5",
+  "atelier/make.py": "9738878ae1e240af810595bdb1710755ee9037483a7bcc731410b6ccb91d833c",
+  "atelier/.gdignore": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "studio/attention.gd": "99c6329e6724cea09ace2619bb4a439d9f21b5009675a71dc31af0f9fe517ed6",
+  "studio/project.godot": "54059972bf4ea39f7d5c6ae08d48e733fadc32dc0cae7dfce6970f55535af050"
+}

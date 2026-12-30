@@ -1,0 +1,3962 @@
+{
+ "project": "01a2b229-3dde-79d3-a77f-d71561597f42",
+ "preview": {
+  "version": "2.2.0+local.character",
+  "stage": "f0b2be13cd7bd4f963f711c11a1b4d8260ebed63057bcccc605494f9781017e9",
+  "manifest": "1b7e5c9a6df03df7c39ccbc8177772cc2a35dc9e512d6652c596001b45e65ff4",
+  "check_at": "2026-12-29T12:24:31+08:00",
+  "files": 1238,
+  "styles": 15,
+  "source": "stage.verify(True)",
+  "viewer": "VIEWER PASS styles=15 errors=0",
+  "script": "bcb6e3b1a290ab2372fa0b94004178e64a8d02b40346e780d400f6c4538c0ae4",
+  "studio": "3fc34b6e2323dc0bfc9c0b93a787667d05d3e81600789ac9e60b1cde86af5769"
+ },
+ "harbor": {
+  "stage": "eddbc324061ef140023d425c422a7f2f773402bc63da2fb9c7964430289000eb",
+  "manifest": "5f00e24d203dd2adbfc14793fc4dd9f28449b02822dfd8e3fcc0aacf9c7e4cd9",
+  "records": 69,
+  "angles_and_motion": "7f6d36d9d261d70c63b249615e429a7379cf312435b8b35fc009929d1f8851c8",
+  "checks": {
+   "journey": "JOURNEY PASS failures=0",
+   "neighbor_test": "GUESTS PASS met=14 styles=15",
+   "check": "VOYAGE PASS failures=0"
+  },
+  "visibility": {
+   "source": {
+    "source": "eddbc324061ef140023d425c422a7f2f773402bc63da2fb9c7964430289000eb",
+    "check": "0a8bcb68e835bd6b0eaba0e96d388563df8f90189625c99657fd5390dd2b9eef",
+    "manifest": "5f00e24d203dd2adbfc14793fc4dd9f28449b02822dfd8e3fcc0aacf9c7e4cd9"
+   },
+   "conditions": "768 x 640, MSAA 4x, 23 degree FOV, d=.69 m, unshaded visibility mask, white=cornea, production visible_iris, threshold >0/255; raw_geometry_45_edge_samples bypasses shader coverage",
+   "masks": [
+    {
+     "id": "zongzi",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 6887,
+     "open_px": 10845
+    },
+    {
+     "id": "guihua",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 9344,
+     "open_px": 15187
+    },
+    {
+     "id": "tanghulu_winter",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 10238,
+     "open_px": 16698
+    },
+    {
+     "id": "tanghulu_spring",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 10281,
+     "open_px": 16764
+    },
+    {
+     "id": "youtiao",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 8190,
+     "open_px": 12838
+    },
+    {
+     "id": "hongshu",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 9044,
+     "open_px": 14062
+    },
+    {
+     "id": "guokui",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 6391,
+     "open_px": 9917
+    },
+    {
+     "id": "lvdou",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 9745,
+     "open_px": 15757
+    },
+    {
+     "id": "taohua",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 8975,
+     "open_px": 14619
+    },
+    {
+     "id": "ciba",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 9720,
+     "open_px": 15739
+    },
+    {
+     "id": "tangyuan",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 10561,
+     "open_px": 16758
+    },
+    {
+     "id": "hetao",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 7267,
+     "open_px": 11656
+    },
+    {
+     "id": "xueli",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 8128,
+     "open_px": 13003
+    },
+    {
+     "id": "tuanzi",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 11946,
+     "open_px": 18901
+    },
+    {
+     "id": "tangou",
+     "closed_45_px": 0,
+     "closed_front_px": 0,
+     "partial_px": 8854,
+     "open_px": 14100
+    }
+   ]
+  }
+ },
+ "engine_mount": {
+  "actors": {
+   "tanghulu_spring": {
+    "materials": {
+     "01_Brocade": {
+      "class": "ShaderMaterial",
+      "design": 14,
+      "name": "Atelier_01_Brocade",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 0
+     },
+     "02_Peach": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_02_Peach",
+      "original": false,
+      "region": 0,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "03_InkSilk": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_03_InkSilk",
+      "original": false,
+      "region": 1,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "04_Gilt": {
+      "class": "ShaderMaterial",
+      "design": 14,
+      "name": "Atelier_04_Gilt",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 2
+     },
+     "05_HardCandy": {
+      "class": "ShaderMaterial",
+      "design": 14,
+      "name": "Atelier_05_HardCandy",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 3
+     },
+     "06_PorcelainInk": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_06_PorcelainInk",
+      "original": false,
+      "region": 5,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "07_Spark": {
+      "class": "StandardMaterial3D",
+      "name": "07_Spark",
+      "original": true
+     },
+     "Iris_ff9d59_9d2535": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_Iris_ff9d59_9d2535",
+      "original": false,
+      "region": 6,
+      "shader": "res://voyage/portrait.gdshader"
+     }
+    }
+   },
+   "tanghulu_winter": {
+    "materials": {
+     "01_Brocade": {
+      "class": "ShaderMaterial",
+      "design": 13,
+      "name": "Atelier_01_Brocade",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 0
+     },
+     "02_Peach": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_02_Peach",
+      "original": false,
+      "region": 0,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "03_InkSilk": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_03_InkSilk",
+      "original": false,
+      "region": 1,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "04_Gilt": {
+      "class": "ShaderMaterial",
+      "design": 13,
+      "name": "Atelier_04_Gilt",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 2
+     },
+     "05_HardCandy": {
+      "class": "ShaderMaterial",
+      "design": 13,
+      "detail": {
+       "by_face": "be3117379b8d8fb3db3a176792d815b914be931b6976469a8c4fe27217e11a07",
+       "distinct": 3278,
+       "faces": 6318,
+       "inverse_bind": [
+        [
+         0.822221994400024,
+         0.444444268941879,
+         -0.355555385351181
+        ],
+        [
+         -0.355555415153503,
+         0.888888716697693,
+         0.28888875246048
+        ],
+        [
+         0.444444268941879,
+         -0.111111097037792,
+         0.888888657093048
+        ],
+        [
+         0.131928786635399,
+         -1.09842193126678,
+         -0.533004522323608
+        ]
+       ],
+       "min_weight": 1.0,
+       "mixed": 0,
+       "other_6": 1782,
+       "prop": 4080,
+       "prop_6": 3141,
+       "surface": 11962,
+       "component_sizes": [
+        139,
+        138,
+        131,
+        135,
+        126,
+        135,
+        293,
+        272,
+        269,
+        99,
+        99,
+        291,
+        273,
+        266,
+        102,
+        96,
+        77,
+        79,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        8,
+        14,
+        3,
+        4,
+        9,
+        4,
+        9,
+        12,
+        10,
+        11,
+        8,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        8,
+        4,
+        11,
+        24,
+        24,
+        24,
+        24,
+        11,
+        13,
+        3,
+        3,
+        15,
+        15,
+        3,
+        15,
+        13,
+        3,
+        3,
+        15,
+        15,
+        3,
+        14,
+        15,
+        3,
+        14,
+        14,
+        3,
+        15,
+        14,
+        17,
+        17,
+        18,
+        16,
+        26,
+        25,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        3,
+        3,
+        3
+       ]
+      },
+      "name": "Atelier_05_HardCandy",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 3
+     },
+     "06_PorcelainInk": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_06_PorcelainInk",
+      "original": false,
+      "region": 5,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "07_Spark": {
+      "class": "StandardMaterial3D",
+      "detail": {
+       "by_face": "724b9c16554dfef64e1ea1829ca55024d4f09f7d37e95ffe79cc05a8125e7705",
+       "distinct": 129,
+       "faces": 234,
+       "inverse_bind": [
+        [
+         0.822221994400024,
+         0.444444268941879,
+         -0.355555385351181
+        ],
+        [
+         -0.355555415153503,
+         0.888888716697693,
+         0.28888875246048
+        ],
+        [
+         0.444444268941879,
+         -0.111111097037792,
+         0.888888657093048
+        ],
+        [
+         0.131928786635399,
+         -1.09842193126678,
+         -0.533004522323608
+        ]
+       ],
+       "min_weight": 1.0,
+       "mixed": 0,
+       "other_6": 0,
+       "prop": 129,
+       "prop_6": 0,
+       "surface": 729,
+       "component_sizes": [
+        23,
+        23,
+        23,
+        20,
+        20,
+        20
+       ]
+      },
+      "name": "07_Spark",
+      "original": true
+     },
+     "Iris_ff9d59_9d2535": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_Iris_ff9d59_9d2535",
+      "original": false,
+      "region": 6,
+      "shader": "res://voyage/portrait.gdshader"
+     }
+    },
+    "motion": {
+     "greet": {
+      "sample_time": 1.125,
+      "samples": [
+       {
+        "angles_deg": {
+         "chest": 0.0,
+         "hand.L": 0.0,
+         "hand.R": 0.0,
+         "head": 0.0,
+         "neck": 0.0,
+         "spear": 0.0
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.0,
+         "hand.R": 0.0
+        },
+        "input_rad": 0.0,
+        "origin_mm": 0.0,
+        "transform": [
+         [
+          0.82354748249054,
+          -0.339742332696915,
+          0.454251736402512
+         ],
+         [
+          0.415330231189728,
+          0.90657901763916,
+          -0.07493856549263
+         ],
+         [
+          -0.386355042457581,
+          0.250379979610443,
+          0.887715756893158
+         ],
+         [
+          0.180478364229202,
+          1.17316174507141,
+          0.299580127000809
+         ]
+        ]
+       },
+       {
+        "angles_deg": {
+         "chest": 15.5101591993523,
+         "hand.L": 14.1061079475241,
+         "hand.R": 14.366025673747,
+         "head": 44.3292083738521,
+         "neck": 26.2864816246035,
+         "spear": 15.03388840098
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.000124894484088145,
+         "hand.R": 8.42936955791629e-05
+        },
+        "input_rad": 1.05,
+        "origin_mm": 94.236820936203,
+        "transform": [
+         [
+          0.914756655693054,
+          -0.340498149394989,
+          0.217443197965622
+         ],
+         [
+          0.380954831838608,
+          0.906174302101135,
+          -0.183635756373405
+         ],
+         [
+          -0.134513854980469,
+          0.250818103551865,
+          0.958642780780792
+         ],
+         [
+          0.253450334072113,
+          1.17300748825073,
+          0.239950895309448
+         ]
+        ]
+       },
+       {
+        "angles_deg": {
+         "chest": 15.5086941237754,
+         "hand.L": 14.1075115513985,
+         "hand.R": 14.3645315698661,
+         "head": 44.3248097320266,
+         "neck": 26.2849858131753,
+         "spear": 15.0335485990688
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.000241311425952517,
+         "hand.R": 0.000238418579101563
+        },
+        "input_rad": -1.05,
+        "origin_mm": 94.3214148283005,
+        "transform": [
+         [
+          0.672317028045654,
+          -0.339057326316834,
+          0.658050239086151
+         ],
+         [
+          0.419367611408234,
+          0.906984627246857,
+          0.0388600379228592
+         ],
+         [
+          -0.610016942024231,
+          0.249838754534721,
+          0.751970410346985
+         ],
+         [
+          0.094143383204937,
+          1.17327630519867,
+          0.337564170360565
+         ]
+        ]
+       },
+       {
+        "angles_deg": {
+         "chest": 0.00141809145021787,
+         "hand.L": 0.00129199287628964,
+         "hand.R": 0.00131000039239319,
+         "head": 0.00143629125298857,
+         "neck": 0.00143715065453728,
+         "spear": 0.00137382914384709
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.000242115220316919,
+         "hand.R": 5.96046447753906e-05
+        },
+        "input_rad": 0.0,
+        "origin_mm": 0.00864334106154274,
+        "transform": [
+         [
+          0.823536336421967,
+          -0.339742302894592,
+          0.454272150993347
+         ],
+         [
+          0.415331959724426,
+          0.90657901763916,
+          -0.0749282687902451
+         ],
+         [
+          -0.38637700676918,
+          0.250379920005798,
+          0.887706160545349
+         ],
+         [
+          0.180471003055573,
+          1.17316174507141,
+          0.299584656953812
+         ]
+        ]
+       }
+      ]
+     },
+     "idle": {
+      "sample_time": 0.37,
+      "samples": [
+       {
+        "angles_deg": {
+         "chest": 0.0,
+         "hand.L": 0.0,
+         "hand.R": 0.0,
+         "head": 0.0,
+         "neck": 0.0,
+         "spear": 0.0
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.0,
+         "hand.R": 0.0
+        },
+        "input_rad": 0.0,
+        "origin_mm": 0.0,
+        "transform": [
+         [
+          0.830368995666504,
+          -0.34776708483696,
+          0.435368597507477
+         ],
+         [
+          0.429892659187317,
+          0.896932184696198,
+          -0.103467144072056
+         ],
+         [
+          -0.354513555765152,
+          0.273077547550201,
+          0.894286870956421
+         ],
+         [
+          0.194291293621063,
+          1.17800545692444,
+          0.287731289863586
+         ]
+        ]
+       },
+       {
+        "angles_deg": {
+         "chest": 15.5166820300097,
+         "hand.L": 14.0595533781413,
+         "hand.R": 15.4455695154661,
+         "head": 44.3362400536027,
+         "neck": 26.2861708509962,
+         "spear": 14.9182908643722
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.000360102831109543,
+         "hand.R": 0.000427743799491509
+        },
+        "input_rad": 1.05,
+        "origin_mm": 94.039298593998,
+        "transform": [
+         [
+          0.916771709918976,
+          -0.347268342971802,
+          0.197319000959396
+         ],
+         [
+          0.38605010509491,
+          0.897133827209473,
+          -0.21474826335907
+         ],
+         [
+          -0.102446146309376,
+          0.273050010204315,
+          0.956529438495636
+         ],
+         [
+          0.264555692672729,
+          1.17815411090851,
+          0.225231036543846
+         ]
+        ]
+       },
+       {
+        "angles_deg": {
+         "chest": 15.515288671419,
+         "hand.L": 14.0564575949,
+         "hand.R": 15.4438124493021,
+         "head": 44.3346793553773,
+         "neck": 26.2847774924056,
+         "spear": 14.9167899303021
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.000360102831109543,
+         "hand.R": 0.00039198835111165
+        },
+        "input_rad": -1.05,
+        "origin_mm": 93.9995497465134,
+        "transform": [
+         [
+          0.683446645736694,
+          -0.348251104354858,
+          0.641577959060669
+         ],
+         [
+          0.442334651947021,
+          0.896715760231018,
+          0.0155392996966839
+         ],
+         [
+          -0.580724358558655,
+          0.273171842098236,
+          0.766900539398193
+         ],
+         [
+          0.109886325895786,
+          1.17787277698517,
+          0.329103976488113
+         ]
+        ]
+       },
+       {
+        "angles_deg": {
+         "chest": 0.00141838972904789,
+         "hand.L": 0.00129031544869731,
+         "hand.R": 0.00141223665991935,
+         "head": 0.0014367438822544,
+         "neck": 0.00143655753615095,
+         "spear": 0.00136480709511234
+        },
+        "hand_local_change_mm": {
+         "hand.L": 0.000120137002568299,
+         "hand.R": 0.000197686247815909
+        },
+        "input_rad": 0.0,
+        "origin_mm": 0.00860050022311043,
+        "transform": [
+         [
+          0.8303582072258,
+          -0.34776708483696,
+          0.435389250516891
+         ],
+         [
+          0.429895281791687,
+          0.896932184696198,
+          -0.103456437587738
+         ],
+         [
+          -0.354535669088364,
+          0.273077547550201,
+          0.894278049468994
+         ],
+         [
+          0.194284155964851,
+          1.17800545692444,
+          0.287736088037491
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   },
+   "zongzi": {
+    "materials": {
+     "Iris_a5e8a6_276c66": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_Iris_a5e8a6_276c66",
+      "original": false,
+      "region": 6,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "zongzi_Bamboo_Leaf": {
+      "class": "ShaderMaterial",
+      "design": 3,
+      "name": "Atelier_zongzi_Bamboo_Leaf",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 1
+     },
+     "zongzi_Combed_Hair": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_zongzi_Combed_Hair",
+      "original": false,
+      "region": 1,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "zongzi_Eye_Paint": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_zongzi_Eye_Paint",
+      "original": false,
+      "region": 5,
+      "shader": "res://voyage/portrait.gdshader"
+     },
+     "zongzi_Glazed_Jewel": {
+      "class": "ShaderMaterial",
+      "design": 3,
+      "name": "Atelier_zongzi_Glazed_Jewel",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 4
+     },
+     "zongzi_Hammered_Gold": {
+      "class": "ShaderMaterial",
+      "design": 3,
+      "name": "Atelier_zongzi_Hammered_Gold",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 2
+     },
+     "zongzi_Moon_Jade": {
+      "class": "ShaderMaterial",
+      "design": 3,
+      "name": "Atelier_zongzi_Moon_Jade",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 4
+     },
+     "zongzi_Oiled_Leather": {
+      "class": "ShaderMaterial",
+      "design": 3,
+      "name": "Atelier_zongzi_Oiled_Leather",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 6
+     },
+     "zongzi_Silk_Damask": {
+      "class": "ShaderMaterial",
+      "design": 3,
+      "name": "Atelier_zongzi_Silk_Damask",
+      "original": false,
+      "shader": "res://voyage/costume.gdshader",
+      "zone": 0
+     },
+     "zongzi_Warm_Porcelain": {
+      "class": "ShaderMaterial",
+      "name": "Portrait_zongzi_Warm_Porcelain",
+      "original": false,
+      "region": 0,
+      "shader": "res://voyage/portrait.gdshader"
+     }
+    }
+   }
+  },
+  "engine": "4.8-stable (official)",
+  "problems": [],
+  "at": "2026-12-29T11:58:53+08:00",
+  "stage": "eddbc324061ef140023d425c422a7f2f773402bc63da2fb9c7964430289000eb",
+  "manifest": "5f00e24d203dd2adbfc14793fc4dd9f28449b02822dfd8e3fcc0aacf9c7e4cd9",
+  "imports": {
+   "zongzi": {
+    "asset": "5450d65f4ccec033e17a8c7b2de0e4035e7d4168d125b1a05925fe668cf9aecd",
+    "file": ".godot/imported/zongzi.glb-6c1bc4240aa80286223c873b06f8be9f.scn",
+    "cache": "2d65efbef1a98974a60319254b9b002e72d469b0601d6d8a3b15df555e9aa0b3"
+   },
+   "tanghulu_winter": {
+    "asset": "934dae1d66ca44c9478983936e1dfb8c5e0b8040545a9c7ded9dc19128b1f8c1",
+    "file": ".godot/imported/tanghulu_winter.glb-84c1f29721a1545d47be696113163b06.scn",
+    "cache": "04fb1e8e887d4d8b0fc2629f9f0425524c204be142514aec47d86cab845fd6ae"
+   },
+   "tanghulu_spring": {
+    "asset": "9f8b6ae31101acc67deb37469b29c8cda07064565627502a457ba54d0ea17362",
+    "file": ".godot/imported/tanghulu_spring.glb-597da21084ebe4702e6a28b8dddf859b.scn",
+    "cache": "c4d0aec0a117fe794183416ad950aab66ba22df1d0bb82c92c7afb2ece1fbdbd"
+   }
+  },
+  "scripts": {
+   "neighbors.gd": "35537b09d0f412b9aa2fbe91ae63afb057a1d9a4f91381548be9937bb136863f",
+   "costume.gd": "79e8da01fe6a3e2d87350418453589229f0455dd06c258aebd866bde6cdc3a2a",
+   "costume.gdshader": "bec7b07f27d0083fc50db7505cef076974a5050c210df960ea096379682a11a7",
+   "portrait.gd": "f638cdbb15a9bd934a68b196cf1eabda5ee95bc44f4fc8b64c118b177752e28f",
+   "portrait.gdshader": "c643555f9437ce5f34c0a00a906f2003583e1691907a9dcad51ac2c56f379955",
+   "poise.gd": "807badec1d0160ab8d9cd9fa111e4f2b72c75f9e6a49f35437ebc5e11d69d62f"
+  },
+  "test": "ba068b6159a6655b2b3c05cab3ae7216e8bed0cc17507299e7384883e3cfeee0"
+ },
+ "geometry": {
+  "numbers": {
+   "05_HardCandy": {
+    "count": 3357,
+    "faces": 6318,
+    "raw_6": 2729,
+    "out_6": 1462,
+    "distinct": 3278,
+    "sha": "be3117379b8d8fb3db3a176792d815b914be931b6976469a8c4fe27217e11a07",
+    "engine": 4080,
+    "engine_6": 3141,
+    "engine_out": 1782
+   },
+   "07_Spark": {
+    "count": 129,
+    "faces": 234,
+    "raw_6": 0,
+    "out_6": 0,
+    "distinct": 129,
+    "sha": "724b9c16554dfef64e1ea1829ca55024d4f09f7d37e95ffe79cc05a8125e7705",
+    "engine": 129,
+    "engine_6": 0,
+    "engine_out": 0
+   }
+  },
+  "rows": [
+   {
+    "action": "idle",
+    "view": "day",
+    "input": 0.0,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       849,
+       312,
+       858,
+       322
+      ],
+      "visible": 44.5,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       853.370786516854,
+       316.82162921348316
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       861,
+       280,
+       893,
+       298
+      ],
+      "visible": 333.5625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       876.140645493723,
+       289.1060755105865
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       936,
+       151,
+       945,
+       161
+      ],
+      "visible": 44.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       940.4789051603905,
+       155.91858437935844
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       948,
+       118,
+       981,
+       136
+      ],
+      "visible": 306.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       963.5708248472505,
+       127.37189409368635
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       1023,
+       0,
+       1034,
+       -2
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       1035,
+       0,
+       1069,
+       -26
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "day",
+    "input": 1.05,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       947,
+       312,
+       958,
+       321
+      ],
+      "visible": 49.1875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       952.580209656925,
+       316.87658831003813
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       957,
+       283,
+       989,
+       300
+      ],
+      "visible": 329.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       972.9902169793443,
+       291.5108726549176
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       1015,
+       168,
+       1026,
+       176
+      ],
+      "visible": 45.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1020.6212068965517,
+       172.0043103448276
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       1025,
+       139,
+       1056,
+       155
+      ],
+      "visible": 285.375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1040.287067455103,
+       147.45860709592642
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       1081,
+       28,
+       1091,
+       37
+      ],
+      "visible": 42.5,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1086.125,
+       32.5
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       1090,
+       1,
+       1121,
+       16
+      ],
+      "visible": 247.9375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1105.071433072851,
+       8.787024199647089
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "day",
+    "input": -1.05,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       712,
+       312,
+       719,
+       322
+      ],
+      "visible": 29.5625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       715.5029069767442,
+       316.86654334038053
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       724,
+       278,
+       750,
+       297
+      ],
+      "visible": 244.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       736.4295059994894,
+       287.6429346438601
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       805,
+       139,
+       812,
+       149
+      ],
+      "visible": 33.4375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       808.0946261682243,
+       143.79929906542057
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       817,
+       101,
+       845,
+       122
+      ],
+      "visible": 247.5625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       830.5911070436758,
+       111.58050366069175
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       903,
+       0,
+       911,
+       -35
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       916,
+       0,
+       948,
+       -64
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "day",
+    "input": 0.0,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       849,
+       312,
+       858,
+       322
+      ],
+      "visible": 44.375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       853.3633802816902,
+       316.8165492957746
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       861,
+       280,
+       893,
+       298
+      ],
+      "visible": 333.4375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       876.1340440487347,
+       289.10508434864107
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       936,
+       151,
+       945,
+       161
+      ],
+      "visible": 44.5,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       940.4501404494382,
+       155.91783707865167
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       948,
+       118,
+       981,
+       136
+      ],
+      "visible": 306.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       963.5575865580448,
+       127.37413441955194
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       1023,
+       0,
+       1034,
+       -2
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       1035,
+       0,
+       1069,
+       -26
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "day",
+    "input": 0.0,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       849,
+       312,
+       858,
+       322
+      ],
+      "visible": 44.421875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       853.3818809356313,
+       316.8186115019346
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       861,
+       280,
+       893,
+       298
+      ],
+      "visible": 333.5625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       876.1532344950347,
+       289.10078227468614
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       936,
+       151,
+       945,
+       161
+      ],
+      "visible": 44.90625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       940.4949982602644,
+       155.8982254697286
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       948,
+       118,
+       981,
+       136
+      ],
+      "visible": 306.984375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       963.5654584669415,
+       127.37479322542882
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       1023,
+       0,
+       1034,
+       -2
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       1035,
+       0,
+       1069,
+       -26
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "day",
+    "input": 1.05,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       947,
+       312,
+       958,
+       321
+      ],
+      "visible": 49.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       952.5682796556123,
+       316.8869180484694
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       957,
+       283,
+       989,
+       300
+      ],
+      "visible": 329.46875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       972.9822097600304,
+       291.5154249264915
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       1015,
+       168,
+       1026,
+       176
+      ],
+      "visible": 45.59375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1020.5963416723783,
+       172.0071967100754
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       1025,
+       139,
+       1056,
+       155
+      ],
+      "visible": 286.078125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1040.283006308373,
+       147.47460606805396
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       1081,
+       28,
+       1091,
+       37
+      ],
+      "visible": 42.46875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1086.126931567329,
+       32.50436902133922
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       1090,
+       1,
+       1121,
+       16
+      ],
+      "visible": 247.703125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       1105.080800952501,
+       8.785880432725667
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "day",
+    "input": -1.05,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       712,
+       312,
+       719,
+       322
+      ],
+      "visible": 29.421875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       715.5070698353691,
+       316.8632833244822
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       724,
+       278,
+       750,
+       297
+      ],
+      "visible": 244.90625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       736.426853387776,
+       287.6397298073242
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       805,
+       139,
+       812,
+       149
+      ],
+      "visible": 33.40625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       808.093720767072,
+       143.79425865294667
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       817,
+       101,
+       845,
+       122
+      ],
+      "visible": 247.6875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       830.5891922154933,
+       111.57870457986374
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       903,
+       0,
+       911,
+       -35
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       916,
+       0,
+       948,
+       -64
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "day",
+    "input": 0.0,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       849,
+       312,
+       858,
+       322
+      ],
+      "visible": 44.4375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       853.370341068917,
+       316.8208069620253
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       861,
+       280,
+       893,
+       298
+      ],
+      "visible": 333.625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       876.137990586362,
+       289.1032924316223
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       936,
+       151,
+       945,
+       161
+      ],
+      "visible": 44.828125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       940.4737495643082,
+       155.9007711746253
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       948,
+       118,
+       981,
+       136
+      ],
+      "visible": 307.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       963.5552028196254,
+       127.37255064128665
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       1023,
+       0,
+       1034,
+       -2
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       1035,
+       0,
+       1069,
+       -26
+      ],
+      "visible": 0.0,
+      "outside": 0.0,
+      "outside_all": 0.0
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": 0.0,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       839,
+       263,
+       845,
+       268
+      ],
+      "visible": 12.9375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       842.2047101449275,
+       265.3798309178744
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       843,
+       248,
+       860,
+       257
+      ],
+      "visible": 82.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       851.42383107089,
+       252.414592760181
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       868,
+       189,
+       873,
+       194
+      ],
+      "visible": 11.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       870.6013157894737,
+       191.4842105263158
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       872,
+       175,
+       887,
+       183
+      ],
+      "visible": 73.125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       879.3698717948718,
+       179.16474358974358
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       895,
+       118,
+       901,
+       123
+      ],
+      "visible": 11.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       897.9474431818181,
+       120.3096590909091
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       899,
+       105,
+       914,
+       112
+      ],
+      "visible": 64.1875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       906.3392161635833,
+       108.61574975657254
+      ]
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": 1.05,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       857,
+       266,
+       862,
+       271
+      ],
+      "visible": 11.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       859.7175414364641,
+       268.59875690607737
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       859,
+       252,
+       874,
+       261
+      ],
+      "visible": 68.0625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       866.6617309458219,
+       256.69570707070704
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       875,
+       199,
+       880,
+       203
+      ],
+      "visible": 10.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       877.6492424242424,
+       200.7931818181818
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       877,
+       186,
+       891,
+       194
+      ],
+      "visible": 58.6875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       884.1923588924387,
+       189.77649094781682
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       892,
+       134,
+       897,
+       139
+      ],
+      "visible": 9.0625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       894.6715517241379,
+       136.5439655172414
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       894,
+       123,
+       907,
+       130
+      ],
+      "visible": 50.75,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       900.820197044335,
+       126.30326354679804
+      ]
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": -1.05,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       800,
+       260,
+       806,
+       265
+      ],
+      "visible": 13.125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       803.1952380952381,
+       262.42261904761904
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       806,
+       243,
+       823,
+       253
+      ],
+      "visible": 89.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       814.033677396781,
+       248.36012946116165
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       838,
+       180,
+       844,
+       185
+      ],
+      "visible": 12.5625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       841.0466417910447,
+       182.1660447761194
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       843,
+       164,
+       860,
+       173
+      ],
+      "visible": 80.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       851.6255795981452,
+       168.395285935085
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       875,
+       101,
+       881,
+       106
+      ],
+      "visible": 11.6875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       878.3108288770053,
+       103.16644385026738
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       880,
+       85,
+       897,
+       94
+      ],
+      "visible": 74.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       888.6254222972973,
+       89.67229729729729
+      ]
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": 0.0,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       839,
+       263,
+       845,
+       268
+      ],
+      "visible": 12.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       842.1941747572815,
+       265.37985436893206
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       843,
+       248,
+       860,
+       257
+      ],
+      "visible": 82.75,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       851.4206948640483,
+       252.4131419939577
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       868,
+       189,
+       873,
+       194
+      ],
+      "visible": 11.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       870.6013157894737,
+       191.4842105263158
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       872,
+       175,
+       887,
+       183
+      ],
+      "visible": 73.125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       879.3698717948718,
+       179.16474358974358
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       895,
+       118,
+       901,
+       123
+      ],
+      "visible": 11.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       897.9474431818181,
+       120.3096590909091
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       899,
+       105,
+       914,
+       112
+      ],
+      "visible": 64.125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       906.3401559454192,
+       108.6125730994152
+      ]
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": 0.0,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       839,
+       263,
+       845,
+       268
+      ],
+      "visible": 13.015625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       842.1992046818727,
+       265.38632953181275
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       843,
+       248,
+       860,
+       257
+      ],
+      "visible": 82.828125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       851.4095571590266,
+       252.41347151480852
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       868,
+       189,
+       873,
+       194
+      ],
+      "visible": 11.953125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       870.5976307189543,
+       191.48080065359477
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       872,
+       175,
+       887,
+       183
+      ],
+      "visible": 73.109375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       879.3837491985468,
+       179.1663683479376
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       895,
+       118,
+       901,
+       123
+      ],
+      "visible": 10.984375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       897.9378556187767,
+       120.32014580369844
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       899,
+       105,
+       914,
+       112
+      ],
+      "visible": 64.546875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       906.3187333575405,
+       108.62531771968047
+      ]
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": 1.05,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       857,
+       266,
+       862,
+       271
+      ],
+      "visible": 11.40625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       859.7119863013698,
+       268.58972602739726
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       859,
+       252,
+       874,
+       261
+      ],
+      "visible": 68.078125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       866.6673886848749,
+       256.6963076658251
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       875,
+       199,
+       880,
+       203
+      ],
+      "visible": 10.21875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       877.6494648318043,
+       200.80351681957185
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       877,
+       186,
+       891,
+       194
+      ],
+      "visible": 58.734375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       884.1914571694599,
+       189.7674747273211
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       892,
+       134,
+       897,
+       139
+      ],
+      "visible": 9.15625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       894.6529436860068,
+       136.5266638225256
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       894,
+       123,
+       907,
+       130
+      ],
+      "visible": 50.703125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       900.8208204930662,
+       126.29416409861325
+      ]
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": -1.05,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       800,
+       260,
+       806,
+       265
+      ],
+      "visible": 13.078125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       803.2166218637993,
+       262.4037485065711
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       806,
+       243,
+       823,
+       253
+      ],
+      "visible": 89.328125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       814.031495976911,
+       248.35636041630227
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       838,
+       180,
+       844,
+       185
+      ],
+      "visible": 12.390625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       841.0478404791929,
+       182.17599306431273
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       843,
+       164,
+       860,
+       173
+      ],
+      "visible": 81.703125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       851.5939591700134,
+       168.42707735704724
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       875,
+       101,
+       881,
+       106
+      ],
+      "visible": 11.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       878.3093584656085,
+       103.1506283068783
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       880,
+       85,
+       897,
+       94
+      ],
+      "visible": 74.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       888.6088735219595,
+       89.68610114020271
+      ]
+     }
+    ]
+   },
+   {
+    "action": "greet",
+    "view": "greet",
+    "input": 0.0,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       839,
+       263,
+       845,
+       268
+      ],
+      "visible": 12.984375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       842.1977286401925,
+       265.3860559566787
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       843,
+       248,
+       860,
+       257
+      ],
+      "visible": 82.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       851.4048584905661,
+       252.41306603773586
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       868,
+       189,
+       873,
+       194
+      ],
+      "visible": 11.9375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       870.5917866492147,
+       191.48134816753927
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       872,
+       175,
+       887,
+       183
+      ],
+      "visible": 73.140625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       879.3845198675497,
+       179.1648552659688
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       895,
+       118,
+       901,
+       123
+      ],
+      "visible": 10.984375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       897.9360775248933,
+       120.31623399715505
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       899,
+       105,
+       914,
+       112
+      ],
+      "visible": 64.5625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       906.3176730396902,
+       108.62388068731849
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": 0.0,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       723,
+       205,
+       726,
+       208
+      ],
+      "visible": 3.125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       724.87,
+       206.395
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       726,
+       197,
+       735,
+       202
+      ],
+      "visible": 20.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       730.4357692307692,
+       199.2596153846154
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       744,
+       165,
+       747,
+       168
+      ],
+      "visible": 2.75,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       745.3636363636364,
+       166.2159090909091
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       747,
+       157,
+       755,
+       162
+      ],
+      "visible": 18.75,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       750.8241666666667,
+       159.27666666666667
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       764,
+       125,
+       767,
+       128
+      ],
+      "visible": 2.625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       765.6607142857143,
+       126.50595238095238
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       767,
+       117,
+       775,
+       122
+      ],
+      "visible": 17.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       770.9598375451263,
+       119.75315884476534
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": 1.05,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       746,
+       209,
+       749,
+       212
+      ],
+      "visible": 3.25,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       747.6394230769231,
+       210.54326923076923
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       748,
+       201,
+       757,
+       206
+      ],
+      "visible": 20.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       752.664039039039,
+       203.90653153153153
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       762,
+       171,
+       766,
+       174
+      ],
+      "visible": 3.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       764.125,
+       172.75
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       765,
+       164,
+       773,
+       169
+      ],
+      "visible": 19.0625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       768.9954918032787,
+       166.39959016393442
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       779,
+       134,
+       782,
+       137
+      ],
+      "visible": 2.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       780.2972222222222,
+       135.89166666666668
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       781,
+       127,
+       789,
+       132
+      ],
+      "visible": 17.25,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       784.9094202898551,
+       129.8034420289855
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": -1.05,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       692,
+       202,
+       695,
+       205
+      ],
+      "visible": 2.4375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       693.4070512820513,
+       203.36858974358975
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       695,
+       193,
+       703,
+       198
+      ],
+      "visible": 17.125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       699.014598540146,
+       195.77828467153284
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       715,
+       159,
+       718,
+       163
+      ],
+      "visible": 2.375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       716.1513157894736,
+       160.89473684210526
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       718,
+       150,
+       726,
+       156
+      ],
+      "visible": 16.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       721.7313218390805,
+       153.32998084291188
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       738,
+       117,
+       740,
+       120
+      ],
+      "visible": 2.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       738.9831081081081,
+       118.24662162162163
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       741,
+       108,
+       749,
+       114
+      ],
+      "visible": 15.4375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       744.4812753036438,
+       110.75253036437248
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": 0.0,
+    "rate": 4,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       723,
+       205,
+       726,
+       208
+      ],
+      "visible": 3.0,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       724.8541666666666,
+       206.38020833333334
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       726,
+       197,
+       735,
+       202
+      ],
+      "visible": 20.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       730.4357692307692,
+       199.2596153846154
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       744,
+       165,
+       747,
+       168
+      ],
+      "visible": 2.75,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       745.3636363636364,
+       166.2159090909091
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       747,
+       157,
+       755,
+       162
+      ],
+      "visible": 18.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       750.811877076412,
+       159.27865448504983
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       764,
+       125,
+       767,
+       128
+      ],
+      "visible": 2.6875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       765.6366279069767,
+       126.51453488372093
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       767,
+       117,
+       775,
+       122
+      ],
+      "visible": 17.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       770.9598375451263,
+       119.75315884476534
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": 0.0,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       723,
+       205,
+       726,
+       208
+      ],
+      "visible": 3.015625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       724.8345207253886,
+       206.4044689119171
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       726,
+       197,
+       735,
+       202
+      ],
+      "visible": 20.203125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       730.4453306264501,
+       199.2608758700696
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       744,
+       165,
+       747,
+       168
+      ],
+      "visible": 2.859375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       745.3623633879781,
+       166.2278005464481
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       747,
+       157,
+       755,
+       162
+      ],
+      "visible": 18.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       750.8192483388705,
+       159.27553986710964
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       764,
+       125,
+       767,
+       128
+      ],
+      "visible": 2.734375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       765.6646428571429,
+       126.53321428571428
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       767,
+       117,
+       775,
+       122
+      ],
+      "visible": 17.28125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       770.9771699819169,
+       119.750226039783
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": 1.05,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       746,
+       209,
+       749,
+       212
+      ],
+      "visible": 3.328125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       747.6082746478874,
+       210.55956572769952
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       748,
+       201,
+       757,
+       206
+      ],
+      "visible": 20.796875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       752.6588561232156,
+       203.9048178061608
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       762,
+       171,
+       766,
+       174
+      ],
+      "visible": 3.0625,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       764.1473214285714,
+       172.75191326530611
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       765,
+       164,
+       773,
+       169
+      ],
+      "visible": 18.8125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       768.9985465116279,
+       166.38143687707642
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       779,
+       134,
+       782,
+       137
+      ],
+      "visible": 2.875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       780.2697010869565,
+       135.9110054347826
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       781,
+       127,
+       789,
+       132
+      ],
+      "visible": 17.203125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       784.9342075386013,
+       129.7969459582198
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": -1.05,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       692,
+       202,
+       695,
+       205
+      ],
+      "visible": 2.375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       693.4120065789474,
+       203.34046052631578
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       695,
+       193,
+       703,
+       198
+      ],
+      "visible": 17.109375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       699.023801369863,
+       195.76215753424657
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       715,
+       159,
+       718,
+       163
+      ],
+      "visible": 2.359375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       716.1651490066225,
+       160.86382450331126
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       718,
+       150,
+       726,
+       156
+      ],
+      "visible": 16.25,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       721.7034855769231,
+       153.33449519230768
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       738,
+       117,
+       740,
+       120
+      ],
+      "visible": 2.3125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       738.9847972972973,
+       118.25591216216216
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       741,
+       108,
+       749,
+       114
+      ],
+      "visible": 15.46875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       744.4631313131313,
+       110.77209595959596
+      ]
+     }
+    ]
+   },
+   {
+    "action": "idle",
+    "view": "front",
+    "input": 0.0,
+    "rate": 8,
+    "spots": [
+     {
+      "ball": 1,
+      "points": 20,
+      "box": [
+       723,
+       205,
+       726,
+       208
+      ],
+      "visible": 3.03125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       724.8311855670103,
+       206.40141752577318
+      ]
+     },
+     {
+      "ball": 1,
+      "points": 23,
+      "box": [
+       726,
+       197,
+       735,
+       202
+      ],
+      "visible": 20.203125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       730.4453306264501,
+       199.2608758700696
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 20,
+      "box": [
+       744,
+       165,
+       747,
+       168
+      ],
+      "visible": 2.859375,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       745.3623633879781,
+       166.2278005464481
+      ]
+     },
+     {
+      "ball": 2,
+      "points": 23,
+      "box": [
+       747,
+       157,
+       755,
+       162
+      ],
+      "visible": 18.796875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       750.8085515378222,
+       159.27498960931007
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 20,
+      "box": [
+       764,
+       125,
+       767,
+       128
+      ],
+      "visible": 2.703125,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       765.6614884393064,
+       126.52926300578035
+      ]
+     },
+     {
+      "ball": 3,
+      "points": 23,
+      "box": [
+       767,
+       117,
+       775,
+       122
+      ],
+      "visible": 17.296875,
+      "outside": 0.0,
+      "outside_all": 0.0,
+      "center": [
+       770.9755532971997,
+       119.74960478771455
+      ]
+     }
+    ]
+   }
+  ],
+  "code": "6a5bae836d715674634fe09bf01985530f89d1174afa213419fa50c772bf40cc",
+  "depth": "633ff47d7fb75ccfdb29280f4ccca0ad837ad3a1c20ce19ceac140f038a07e79",
+  "input": "3908125c2a8260bfc14924e575843f224262aa81b5f3599606a9b4a9613c55dc",
+  "lens": "7f6d36d9d261d70c63b249615e429a7379cf312435b8b35fc009929d1f8851c8",
+  "checked_on": [
+   "f0b2be13cd7bd4f963f711c11a1b4d8260ebed63057bcccc605494f9781017e9",
+   "1b7e5c9a6df03df7c39ccbc8177772cc2a35dc9e512d6652c596001b45e65ff4"
+  ]
+ },
+ "local_bone_study": {
+  "code": "2fc18670f256616fa642d95e12c96b16e4e14976fdca6af4c56f733813a88a75",
+  "source": "1227 / Godot 4.8 / greet / 736x456 / 45 deg / 62mm",
+  "screen_rows": [
+   "y",
+   "x_min",
+   "x_max",
+   "mean_dx_px"
+  ],
+  "percentiles": [
+   0,
+   5,
+   50,
+   95,
+   100
+  ],
+  "samples_per_second": 120,
+  "base_time": 0.5,
+  "items": {
+   "winter": {
+    "asset": "05200d64800d3b96fa19252dc1e33782e75b38c57c78d68d4ebc9b2efab42881",
+    "samples": {
+     "0": {
+      "iris": 10540,
+      "shine": 193,
+      "dx_px": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dy_max_px": 0.0,
+      "lidMask": [
+       0.1065688537835792,
+       0.1956660518648311,
+       0.8959016911650411
+      ],
+      "mask_z_mm": 0.0,
+      "rows": [
+       [
+        198,
+        312,
+        382,
+        0.0
+       ],
+       [
+        210,
+        312,
+        384,
+        0.0
+       ],
+       [
+        222,
+        312,
+        384,
+        0.0
+       ],
+       [
+        234,
+        312,
+        383,
+        0.0
+       ],
+       [
+        246,
+        313,
+        382,
+        0.0
+       ],
+       [
+        258,
+        313,
+        381,
+        0.0
+       ],
+       [
+        270,
+        314,
+        378,
+        0.0
+       ],
+       [
+        282,
+        316,
+        375,
+        0.0
+       ]
+      ],
+      "source": "5dbfc0cfb81c40aaa5e6762c7848af4a3ae36a80ac5bf7169dbb2e774e5ea0ca",
+      "mean_rgb": [
+       94.82,
+       44.43,
+       23.26
+      ]
+     },
+     "22": {
+      "iris": 5595,
+      "shine": 19,
+      "dx_px": [
+       11.05534,
+       13.18339,
+       18.2694,
+       26.49549,
+       30.84331
+      ],
+      "dy_max_px": 5.893470222446469e-05,
+      "lidMask": [
+       0.10215540693474202,
+       0.14156590775847208,
+       0.2053082232981002
+      ],
+      "mask_z_mm": -24.8146362304688,
+      "rows": [
+       [
+        198,
+        336,
+        357,
+        25.9094
+       ],
+       [
+        210,
+        332,
+        382,
+        25.2169
+       ],
+       [
+        222,
+        329,
+        402,
+        21.8832
+       ],
+       [
+        234,
+        327,
+        403,
+        18.7309
+       ],
+       [
+        246,
+        326,
+        398,
+        16.276
+       ],
+       [
+        258,
+        328,
+        393,
+        14.4146
+       ],
+       [
+        270,
+        334,
+        389,
+        15.0527
+       ],
+       [
+        282,
+        347,
+        390,
+        18.8639
+       ]
+      ],
+      "source": "b0fa19bcc2d85fff2114601ccd151aa33a945934656b6262cee5212c7d71f2aa",
+      "mean_rgb": [
+       113.21,
+       48.6,
+       23.45
+      ]
+     },
+     "30": {
+      "iris": 1,
+      "shine": 0
+     },
+     "36": {
+      "iris": 1625,
+      "shine": 0,
+      "dx_px": [
+       20.1755,
+       22.07907,
+       26.20214,
+       32.35276,
+       34.517
+      ],
+      "dy_max_px": 0.00019120340025007145,
+      "lidMask": [
+       0.09497562263851478,
+       0.11271148198381473,
+       0.1391690893830545
+      ],
+      "mask_z_mm": -44.7002983093262,
+      "rows": [
+       [
+        234,
+        339,
+        344,
+        27.8043
+       ],
+       [
+        246,
+        336,
+        376,
+        29.2799
+       ],
+       [
+        258,
+        342,
+        404,
+        25.9254
+       ],
+       [
+        270,
+        368,
+        398,
+        24.3405
+       ]
+      ],
+      "source": "3218ae79fa3f6a09e106bc866b3d8f135a5b934372e671a42b7fb5408269e646",
+      "mean_rgb": [
+       147.16,
+       57.68,
+       24.27
+      ]
+     }
+    }
+   },
+   "spring": {
+    "asset": "4ddc3dcf1f2c9110cc62731d15a985cc1e3777aeacb39a5ff411355cc52263fc",
+    "samples": {
+     "0": {
+      "iris": 10540,
+      "shine": 193,
+      "dx_px": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "dy_max_px": 0.0,
+      "lidMask": [
+       0.1065688537835792,
+       0.1956660518648311,
+       0.8959016911650411
+      ],
+      "mask_z_mm": 0.0,
+      "rows": [
+       [
+        198,
+        312,
+        382,
+        0.0
+       ],
+       [
+        210,
+        312,
+        384,
+        0.0
+       ],
+       [
+        222,
+        312,
+        384,
+        0.0
+       ],
+       [
+        234,
+        312,
+        383,
+        0.0
+       ],
+       [
+        246,
+        313,
+        382,
+        0.0
+       ],
+       [
+        258,
+        313,
+        381,
+        0.0
+       ],
+       [
+        270,
+        314,
+        378,
+        0.0
+       ],
+       [
+        282,
+        316,
+        375,
+        0.0
+       ]
+      ],
+      "source": "ad5428eab9d010ea30703b483295b168b0aae5fd87e98db232418c0c32ad57b7",
+      "mean_rgb": [
+       94.82,
+       44.43,
+       23.26
+      ]
+     },
+     "22": {
+      "iris": 5595,
+      "shine": 19,
+      "dx_px": [
+       11.05534,
+       13.18339,
+       18.2694,
+       26.49549,
+       30.84331
+      ],
+      "dy_max_px": 5.893470222446469e-05,
+      "lidMask": [
+       0.10215540693474202,
+       0.14156590775847208,
+       0.2053082232981002
+      ],
+      "mask_z_mm": -24.8146362304688,
+      "rows": [
+       [
+        198,
+        336,
+        357,
+        25.9094
+       ],
+       [
+        210,
+        332,
+        382,
+        25.2169
+       ],
+       [
+        222,
+        329,
+        402,
+        21.8832
+       ],
+       [
+        234,
+        327,
+        403,
+        18.7309
+       ],
+       [
+        246,
+        326,
+        398,
+        16.276
+       ],
+       [
+        258,
+        328,
+        393,
+        14.4146
+       ],
+       [
+        270,
+        334,
+        389,
+        15.0527
+       ],
+       [
+        282,
+        347,
+        390,
+        18.8639
+       ]
+      ],
+      "source": "c70c6f3ad299a57219544492469864504ef852ddf104ac99deac4b2f2066a493",
+      "mean_rgb": [
+       113.21,
+       48.6,
+       23.45
+      ]
+     },
+     "30": {
+      "iris": 1,
+      "shine": 0
+     },
+     "36": {
+      "iris": 1625,
+      "shine": 0,
+      "dx_px": [
+       20.1755,
+       22.07907,
+       26.20214,
+       32.35276,
+       34.517
+      ],
+      "dy_max_px": 0.00019120340025007145,
+      "lidMask": [
+       0.09497562263851478,
+       0.11271148198381473,
+       0.1391690893830545
+      ],
+      "mask_z_mm": -44.7002983093262,
+      "rows": [
+       [
+        234,
+        339,
+        344,
+        27.8043
+       ],
+       [
+        246,
+        336,
+        376,
+        29.2799
+       ],
+       [
+        258,
+        342,
+        404,
+        25.9254
+       ],
+       [
+        270,
+        368,
+        398,
+        24.3405
+       ]
+      ],
+      "source": "5028d0b0ec740b4c21a5351b72365fa2776d0dd2ac608e704d6d06a11f598eaa",
+      "mean_rgb": [
+       147.16,
+       57.68,
+       24.27
+      ]
+     }
+    }
+   }
+  },
+  "angular_motion_excluded": true
+ },
+ "limits": [
+  "三套场景经独立无画面引擎装载。两个快照中的三套模型、导入场景和六个脚本分别一致。",
+  "投影只含冬装手持糖衣和白色亮斑。以摄像机内的亮斑为准。分辨率 1280×720。每像素 4×4 和 8×8 采样。",
+  "问候取 1.125 秒，待机取 0.37 秒。指定跟随输入和相机投影是控制实验。没有测试连续光照、全部遮挡或闪烁。",
+  "1227 的眼部数字为独立正交机位的三角面估算。当前试玩使用材质虹膜。"
+ ]
+}

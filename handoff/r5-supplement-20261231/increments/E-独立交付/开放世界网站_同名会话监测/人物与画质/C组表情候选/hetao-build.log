@@ -1,0 +1,11 @@
+hetao 159168 vertices 310884 triangles
+Info: Saved as "hetao.blend"
+INFO Draco mesh compression is available, use library at C:\Users\神域\Documents\ChatGPT\开放世界网站\.tools\blender-4.5.16\blender-4.5.16-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+03:21:25 | INFO: Starting glTF 2.0 export
+03:21:25 | INFO: Extracting primitive: hetao
+03:21:25 | INFO: Primitives created: 9
+03:21:26 | INFO: Finished glTF 2.0 export in 1.7909162044525146 s
+
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+
+Blender quit

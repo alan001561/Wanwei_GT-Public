@@ -1,0 +1,147 @@
+--- a/jobs/17_characters/c/generate.py
++++ b/jobs/17_characters/c/generate.py
+@@ -4,6 +4,7 @@
+ sys.dont_write_bytecode=True
+ SRC=Path(__file__).resolve().parent
+ sys.path.insert(0,str(SRC))
++sys.path.insert(1,str(SRC.parent))
+ OUT=Path(os.environ.get('WANWEI_CAST_REVIEW',SRC.parents[2]/'build'/'characters-c')).resolve()
+ OUT.mkdir(exist_ok=True,parents=True)
+ from cast import *
+--- a/jobs/17_characters/c/motion.py
++++ b/jobs/17_characters/c/motion.py
+@@ -1,5 +1,6 @@
+ """Rest armature and local quaternion performances for the five dessert spirits."""
+ from cast import *
++import facial_c
+ 
+ def skeleton(c):
+     arm=bpy.data.armatures.new('Festival')
+@@ -19,6 +20,7 @@
+     joint('chest',(0,0,111),(0,0,130),'spine')
+     joint('neck',(0,0,130),(0,0,138),'chest')
+     joint('head',(0,0,138),(0,0,158),'neck')
++    facial_c.add_bones(joint,c)
+     joint('hem',(0,0,94),(0,0,43),'hips')
+     for s in [-1,1]:
+         t=side(s)
+@@ -33,8 +35,6 @@
+         joint('thigh'+t,e,f,'hips')
+         joint('shin'+t,f,r,'thigh'+t)
+         joint('foot'+t,r,r+D*14-Z*6,'shin'+t)
+-        a=c.head(V((4.4*s,9,146.19)))
+-        joint('blink'+t,a,a+Z*2,'head')
+         joint('hair'+t,(9*s,-9,146),(23*s,-14,111),'head')
+         joint('wave'+t,(23*s,-14,111),(34*s,-8,88),'hair'+t)
+         joint('tassel'+t,(11*s,10,94),(16*s,14,70),'hem')
+@@ -86,11 +86,7 @@
+                 rot('hair'+t,1.07*sway+1.24*bow,-s*.92*breath,.87*sway)
+                 rot('wave'+t,1.11*breath,s*1.22*sway,1.26*breath)
+                 rot('tassel'+t,.43*breath,s*.82*sway,1.53*breath)
+-                lid=poses['blink'+t]
+-                center=(.59 if name=='idle' else .412)*duration
+-                blink=max(0,1-abs(f-round(center/2)*2)/3.9)
+-                lid.scale=(1,1-.959*blink,1)
+-                lid.keyframe_insert(data_path='scale',frame=f,group=lid.name)
++            facial_c.animate(poses,c,name,f,duration)
+         for fc in action.fcurves:
+             for key in fc.keyframe_points:
+                 key.interpolation='LINEAR'
+--- a/jobs/17_characters/c/visage.py
++++ b/jobs/17_characters/c/visage.py
+@@ -1,5 +1,6 @@
+ """Facial contour loft, painted blush, relief eyes, brows and lip modelling."""
+ from cast import *
++import facial_c
+ 
+ def face(g,c):
+     i=c.i
+@@ -71,7 +72,8 @@
+         a=(u*2-1)*.999
+         l,h=lids(a)
+         return point(a,l+t*(h-l))
+-    g.bone='blink'+side(s)
++    close=facial_c.closing(4.39,r,lids,depth,s)
++    g.bone=close('white')
+     g.grid(almond,32,13,lambda t,u,p:blend('fffaf3','c38384',.7*smooth((t-.57)/.43)+.41*(2*u-1)**4),
+            'ink',closed=False,reverse=s>0)
+     off=-.078
+@@ -90,6 +92,7 @@
+         col=blend(col,LIGHT,.47*bell(dist-.71,.126)*clamp(-z*1.7))
+         col=tint(col,1+.12*sin(atan2(z,x)*26)*bell(dist-.67,.22))
+         return blend(col,edge,smooth((dist-.794)*5.1)+.92*smooth((z-.12)*2.2))
++    g.bone=close('iris')
+     g.grid(iris,32,24,pigment,'ink',closed=False,reverse=s>0)
+     def glint(x,z,rx,rz,lift,col='fffaf2',m='spark'):
+         def ring(t,u):
+@@ -103,13 +106,16 @@
+     glint(-s*.115,.46,.081,.066,.2)
+     glint(-s*.607,-.365,.046,.041,.2)
+     for j in [0,1]:
++        g.bone=close('upper' if j else 'lower')
+         arc=[point(a,lids(a)[j],.146) for a in [(.999*(x/18-1)) for x in range(37)]]
+         g.line(arc,(lambda t:.034+.192*sin(pi*t)**.71+.134*t) if j else (lambda t:.012+.065*t+.053*t**5),
+                '34171f' if j else '90403a','ink',8,hint=Z,aspect=.69)
++    g.bone=close('upper')
+     for j,a in enumerate([.653,.826,.959,.996]):
+         p=point(a,lids(a)[1],.174)
+         g.stroke([p-X*s*.21,p+V((s*.46,-.18,.14)),p+V((s*(.65+j*.183),-.71,.88-j*.108))],
+                  lambda t:.018+.19*(1-t),'2f121c','ink',7,6,hint=Z,aspect=.71)
++    g.bone=close('lower')
+     for a in (.69,.83):
+         p=point(a,lids(a)[0],.09)
+         g.rod(p,p+V((s*.32,-.21,-.25)),[.066,.012],'65282b','ink',6)
+@@ -138,10 +144,16 @@
+         else: z+=(t-1)*thick*f*(.78+.32*bell(abs(x)-.38,.29))
+         h=x*width
+         return V((h,depth(h,z)+.09+.18*f*(1 if 0<=t<=1 else abs(sin(t*2.64))+.28),z))
++    def lips(edge=None):
++        return facial_c.lips(width,lambda x:lip(x,1).z,lambda x:lip(x,0).z,edge=edge)
++    g.bone=lips()
+     for a,b,col in [(-1,0,'f8877e' if i!=1 else 'd44a50'),(0,1,'67202b'),(1,2,'ce605e' if i!=1 else 'a02f3e')]:
+         g.grid(lambda t,u:lip((2*u-1)*.999,a+(b-a)*t),28,5,col,'skin',closed=False,reverse=True)
+     if i==3:
+         for a,b,col in [(.065,.46,'ff918e'),(.765,.981,'fff6ef')]:
+             g.grid(lambda t,u:lip((2*u-1)*.834,a+(b-a)*t)+D*.053,21,4,col,'ink',closed=False,reverse=True)
++    g.bone=lips(1)
+     g.line([lip((x/14-1)*.999,1)+D*.062 for x in range(29)],lambda t:.016+.047*sin(pi*t),'892e38','ink',7)
++    g.bone=lips(0)
+     g.gem(lip(-.16,-.42)+D*.058,(.32,.041,.053),'ffe2cf','spark',10,5)
++    g.bone='head'
+diff --git a/jobs/17_characters/c/facial_c.py b/jobs/17_characters/c/facial_c.py
+new file mode 100644
+--- /dev/null
++++ b/jobs/17_characters/c/facial_c.py
+@@ -0,0 +1,32 @@
++"""C 组专用。面部网格在头型缩放前计算权重，绑定和运动均按各人头型、身高换算。"""
++from cast import V, Q, smooth
++from expressions import TRAVEL, closing, lips
++
++
++def add_bones(create, c):
++    def at(x,d,z):
++        return c.head(V((x,d,z)))
++    def place(name,x,z,length):
++        create(name,at(x,9,z),at(x,9,z+length),'head')
++    for j,key in enumerate(TRAVEL):
++        place(key,(j-1)*1.3,146.01,1.5)
++    for label,s in (('iris.L',1),('iris.R',-1)):
++        place(label,s*4.39,146.27,1.2)
++    place('lipUp',0,140.14,.55)
++    place('lipDown',0,139.48,.55)
++
++
++def amount(name,f,duration):
++    # 保留每个动作原先的闭眼时点。0 起帧，偶数帧采样。
++    center=2*round((.59 if name=='idle' else .412)*duration/2)
++    return smooth(1.-abs(f-center)/(3.2 if f<center else 4.5))
++
++
++def animate(poses,c,name,f,duration):
++    closed=amount(name,f,duration)
++    for key,(x,d,z) in TRAVEL.items():
++        b=poses[key]
++        move=Q((x*c.hx,d*c.hx,z*c.hz))*closed
++        b.location=b.bone.matrix_local.to_quaternion().inverted() @ move
++        b.keyframe_insert(data_path='location',frame=f,group=key)
++    # 追视和唇形留给当前游戏的 attention.gd，不与待机动画重复施加。

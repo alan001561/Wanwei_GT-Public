@@ -1,0 +1,18 @@
+--- a/expression.gd
++++ b/expression.gd
+@@ -66,8 +66,15 @@
+ 		# 糖葫芦空闲时看糖串。玩家走近时逐渐把视线交给目标。
+ 		target=authored*(1.-_engaged)+offset
+ 		target.x=clampf(target.x,-.0019,.0019)
+ 		target.y=clampf(target.y,-.0012,.0012)
++		# 闭眼时把动态眼位送回原点。只在眼罩和虹膜都由同一头骨带动时采用。
++		var mask:int=_map.get("lidMask",-1)
++		if mask>=0 and rig.get_bone_parent(mask)==parent:
++			var shift:=basis*(rig.get_bone_pose_position(mask)-rig.get_bone_rest(mask).origin)
++			var keep:=1.-smoothstep(.018,.047,-shift.z)
++			target.x*=keep
++			target.y*=keep
+ 	else:
+ 		# 保留已烘焙的微笑，让口型使用余下的行程，避免微笑与元音相加后张口过大。
+ 		var span:=.0009 if key=="lipUp" else .0039
+ 		var spare:=clampf(1.-absf(authored.y)/span,0.,1.)

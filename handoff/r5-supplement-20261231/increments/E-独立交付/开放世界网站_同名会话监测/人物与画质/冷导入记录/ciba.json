@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T15:39:37+08:00",
+  "verified": true,
+  "model": "ciba",
+  "sha256": "0125509b415379c7df0f26d2934cfcbebe5b8720f6546dce7fc393e8a34dd8d7",
+  "source_bytes": 5806684,
+  "import_size": 3106538,
+  "import_sha256": "5ab952b5b21785d4e14ca41a1f73c5fddf13867b43ddf33e2b76c21ee8b5a6e1",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.04166674613953,
+    "idle": true,
+    "idle_seconds": 4.04166650772095,
+    "joints": 66,
+    "mesh": 1,
+    "name": "ciba",
+    "peak_lid_bone_m": 0.066089540719986,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 9
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "ciba-游戏设置-输出.log",
+  "console": "f4804b6e2ae4964f8a6139468960d173d8dd9ae5fc81c2903f70e780cd7fccc3"
+}

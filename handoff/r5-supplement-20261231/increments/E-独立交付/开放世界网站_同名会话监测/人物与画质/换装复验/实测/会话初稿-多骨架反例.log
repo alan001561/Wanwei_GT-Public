@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+OUTFIT_MISS multiple 旧角色仍可见且名称未变
+OUTFIT_MISS multiple 无重影，追视保留
+OUTFIT_MISS multiple 失败解锁且保存不变
+OUTFIT_FAIL checks=44 misses=3 real=false

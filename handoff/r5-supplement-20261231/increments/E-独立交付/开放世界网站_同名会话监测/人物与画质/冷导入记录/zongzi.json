@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T12:18:02+08:00",
+  "verified": true,
+  "model": "zongzi",
+  "sha256": "e4a810f0cd1f8cb258296b13e29ae8e7c8ebbe530dd4519af087fbb5bc1f6d97",
+  "source_bytes": 8460824,
+  "import_size": 5094145,
+  "import_sha256": "15472c55f8b3422138d2039c62f5812f83518b19baf640f686a7521918da1df3",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.70833325386047,
+    "idle": true,
+    "idle_seconds": 4.04166650772095,
+    "joints": 35,
+    "mesh": 1,
+    "name": "zongzi",
+    "peak_lid_bone_m": 0.0702816545963287,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 10
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "zongzi-游戏设置-输出.log",
+  "console": "55c4b0f095933e7e44cf8fa252d148fb38651c40afffdcbbed9520a7bf4152f3"
+}

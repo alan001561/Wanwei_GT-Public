@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T15:38:48+08:00",
+  "verified": true,
+  "model": "taohua",
+  "sha256": "08828efff472177f0289ed7298606a3db4d02c252f7aaf14baeb31b634a65919",
+  "source_bytes": 7417252,
+  "import_size": 3953049,
+  "import_sha256": "7f535d9b4e1c11559f61f6a4a2b98f803c715b522c88958b1626f3233b2f87de",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.375,
+    "idle": true,
+    "idle_seconds": 4.04166650772095,
+    "joints": 66,
+    "mesh": 1,
+    "name": "taohua",
+    "peak_lid_bone_m": 0.0695448592305183,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 9
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "taohua-游戏设置-输出.log",
+  "console": "fd0053f56bbaa2986f880c73993b71fe0c85bb7475d00e11d9e903dfa6d9410f"
+}

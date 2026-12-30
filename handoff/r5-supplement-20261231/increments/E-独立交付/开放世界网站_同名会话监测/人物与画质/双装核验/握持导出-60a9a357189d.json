@@ -1,0 +1,88 @@
+{
+  "unique_vertices": {
+    "hand": 469,
+    "shaft": 37,
+    "trim": 183
+  },
+  "triangles": {
+    "hand": 898,
+    "shaft": 38,
+    "trim": 326
+  },
+  "intersections": {
+    "shaft": 0,
+    "trim": 0
+  },
+  "section_drift": {
+    "samples": 1998,
+    "min_mm": -0.055889815315202096,
+    "max_mm": 0.3006075833252808,
+    "absolute_max_mm": 0.3006075833252808
+  },
+  "mesh_distance_mm": {
+    "shaft": 0.42097,
+    "trim": 5.36872
+  },
+  "hand_inside": 0,
+  "hand_triangles_inside": 0,
+  "closest_approx_mm": 0.42024,
+  "contact_local_cm": [
+    [
+      -1.401913493025382,
+      -0.01860594685870831,
+      2.6100003024503735
+    ],
+    [
+      -1.1785918112633267,
+      -1.4657576651956623,
+      2.231579574771505
+    ],
+    [
+      -1.0384081150199627,
+      -1.4044523317656816,
+      2.6106391923501597
+    ]
+  ],
+  "multi_weight_near_grip": 0,
+  "prop_tracks": {
+    "greet": [
+      {
+        "component": "translation",
+        "count": 2,
+        "rest_error": 1.0038000831048905e-07
+      },
+      {
+        "component": "rotation",
+        "count": 2,
+        "rest_error": 1.1920928955078125e-07
+      },
+      {
+        "component": "scale",
+        "count": 2,
+        "rest_error": 1.3328003749250113e-07
+      }
+    ],
+    "idle-loop": [
+      {
+        "component": "translation",
+        "count": 2,
+        "rest_error": 1.0038000831048905e-07
+      },
+      {
+        "component": "rotation",
+        "count": 2,
+        "rest_error": 1.1920928955078125e-07
+      },
+      {
+        "component": "scale",
+        "count": 2,
+        "rest_error": 1.3328003749250113e-07
+      }
+    ]
+  },
+  "max_relative_change": 1.3328003749250113e-07,
+  "passed": false,
+  "sha256": "60a9a357189d0c9ddcc21319cdc985e3f1fa1c51454abe4f1de4096c44f9f7a5",
+  "when": "2026-12-28T03:01:03+08:00",
+  "scope": "读取简化后的 GLB 局部三角面。按实有杆身与装饰检查边穿面，对实际局部三角面计算点面、边边最小距离，并以手部范围内的111层截面、18个方向核对杆身尺寸与间隙。核查握持骨的父子关系和相对动画，不代替屏幕逐帧观察。"
+}

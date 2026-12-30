@@ -1,0 +1,1700 @@
+{
+  "time": "2026-12-28T02:02:04+08:00",
+  "models": {
+    "youtiao": {
+      "开发源件": {
+        "joints": 35,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 178370,
+        "vertices": 92995,
+        "materials": 8,
+        "minimum": 2.32108354758509e-09,
+        "maximum": 1.795676350593567,
+        "primitives": 8,
+        "has_color": true,
+        "affected": {
+          "lidRise": 768,
+          "lidFall": 904,
+          "lidDepth": 1562,
+          "lidMask": 2914,
+          "iris.L": 1138,
+          "iris.R": 1138,
+          "lipUp": 537,
+          "lipDown": 577
+        },
+        "max_weight_error": 1.043081283569336e-07,
+        "clips": {
+          "greet": {
+            "length": 2.66667,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 7678584,
+        "sha256": "64b64a590ef9483a9794da58d8be5d8b5a4821b1ed5f552909bcfe0fa34e32ae"
+      },
+      "旧组装": {
+        "joints": 27,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 177082,
+        "vertices": 92323,
+        "materials": 8,
+        "minimum": 2.32108354758509e-09,
+        "maximum": 1.795676350593567,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 7243204,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 27,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 177082,
+        "vertices": 92323,
+        "materials": 8,
+        "minimum": 2.32108354758509e-09,
+        "maximum": 1.795676350593567,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 7243204,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 27,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 177082,
+        "vertices": 92323,
+        "materials": 8,
+        "minimum": 2.32108354758509e-09,
+        "maximum": 1.795676350593567,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 7243204,
+        "sha256": null
+      }
+    },
+    "hongshu": {
+      "开发源件": {
+        "joints": 33,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 151748,
+        "vertices": 79060,
+        "materials": 9,
+        "minimum": 2.2230095542141726e-09,
+        "maximum": 1.7301034927368164,
+        "primitives": 9,
+        "has_color": true,
+        "affected": {
+          "lidRise": 768,
+          "lidFall": 904,
+          "lidDepth": 1566,
+          "lidMask": 2914,
+          "iris.L": 1138,
+          "iris.R": 1138,
+          "lipUp": 459,
+          "lipDown": 496
+        },
+        "max_weight_error": 1.1175870895385742e-07,
+        "clips": {
+          "greet": {
+            "length": 2.66667,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 6620472,
+        "sha256": "8d787bfd7427f096113c418040f116ff28517ec816e72bf51157d94450530a8e"
+      },
+      "旧组装": {
+        "joints": 25,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 150460,
+        "vertices": 78388,
+        "materials": 9,
+        "minimum": 2.2230095542141726e-09,
+        "maximum": 1.7301034927368164,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 6240780,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 25,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 150460,
+        "vertices": 78388,
+        "materials": 9,
+        "minimum": 2.2230095542141726e-09,
+        "maximum": 1.7301034927368164,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 6240780,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 25,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 150460,
+        "vertices": 78388,
+        "materials": 9,
+        "minimum": 2.2230095542141726e-09,
+        "maximum": 1.7301034927368164,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 6240780,
+        "sha256": null
+      }
+    },
+    "guokui": {
+      "开发源件": {
+        "joints": 33,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 192538,
+        "vertices": 100473,
+        "materials": 8,
+        "minimum": 2.4775348439476375e-09,
+        "maximum": 1.9566397666931152,
+        "primitives": 8,
+        "has_color": true,
+        "affected": {
+          "lidRise": 798,
+          "lidFall": 902,
+          "lidDepth": 1536,
+          "lidMask": 2914,
+          "iris.L": 1138,
+          "iris.R": 1138,
+          "lipUp": 357,
+          "lipDown": 411
+        },
+        "max_weight_error": 1.043081283569336e-07,
+        "clips": {
+          "greet": {
+            "length": 2.66667,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 8221876,
+        "sha256": "bdc94d02f411b31e4549b6bacef3712f423b39d1bc06539085e8cf1b917230ad"
+      },
+      "旧组装": {
+        "joints": 25,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 190914,
+        "vertices": 99598,
+        "materials": 8,
+        "minimum": 2.4775348439476375e-09,
+        "maximum": 1.9566397666931152,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 7742396,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 25,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 190914,
+        "vertices": 99598,
+        "materials": 8,
+        "minimum": 2.4775348439476375e-09,
+        "maximum": 1.9566397666931152,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 7742396,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 25,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 190914,
+        "vertices": 99598,
+        "materials": 8,
+        "minimum": 2.4775348439476375e-09,
+        "maximum": 1.9566397666931152,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 7742396,
+        "sha256": null
+      }
+    },
+    "zongzi": {
+      "开发源件": {
+        "joints": 35,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 202400,
+        "vertices": 104381,
+        "materials": 10,
+        "minimum": 2.3771258295113284e-09,
+        "maximum": 1.8904131650924683,
+        "primitives": 10,
+        "has_color": true,
+        "affected": {
+          "lidRise": 780,
+          "lidFall": 902,
+          "lidDepth": 1546,
+          "lidMask": 2914,
+          "iris.L": 1138,
+          "iris.R": 1138,
+          "lipUp": 359,
+          "lipDown": 419
+        },
+        "max_weight_error": 9.685754776000977e-08,
+        "clips": {
+          "greet": {
+            "length": 2.66667,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 8460824,
+        "sha256": "e4a810f0cd1f8cb258296b13e29ae8e7c8ebbe530dd4519af087fbb5bc1f6d97"
+      },
+      "旧组装": {
+        "joints": 27,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 200776,
+        "vertices": 103506,
+        "materials": 10,
+        "minimum": 2.3771258295113284e-09,
+        "maximum": 1.8904131650924683,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 7965736,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 27,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 200776,
+        "vertices": 103506,
+        "materials": 10,
+        "minimum": 2.3771258295113284e-09,
+        "maximum": 1.8904131650924683,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 7965736,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 27,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 200776,
+        "vertices": 103506,
+        "materials": 10,
+        "minimum": 2.3771258295113284e-09,
+        "maximum": 1.8904131650924683,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 7965736,
+        "sha256": null
+      }
+    },
+    "lvdou": {
+      "开发源件": {
+        "joints": 66,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 175164,
+        "vertices": 90626,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6574828624725342,
+        "primitives": 9,
+        "has_color": true,
+        "affected": {
+          "lidRise": 548,
+          "lidFall": 974,
+          "lidDepth": 1486,
+          "lidMask": 3456,
+          "iris.L": 1356,
+          "iris.R": 1356,
+          "lipUp": 330,
+          "lipDown": 376
+        },
+        "max_weight_error": 8.940696716308594e-08,
+        "clips": {
+          "greet": {
+            "length": 2.66667,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 6266280,
+        "sha256": "7b5df2f9c65866f900bd9f8c4a6577809efdd2c432e016f8f9564173c928507f"
+      },
+      "旧组装": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 174136,
+        "vertices": 90068,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6574828624725342,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 6213180,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 174136,
+        "vertices": 90068,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6574828624725342,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 6213180,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 174136,
+        "vertices": 90068,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6574828624725342,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 6213180,
+        "sha256": null
+      }
+    },
+    "taohua": {
+      "开发源件": {
+        "joints": 66,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 208056,
+        "vertices": 107708,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6437472105026245,
+        "primitives": 9,
+        "has_color": true,
+        "affected": {
+          "lidRise": 546,
+          "lidFall": 976,
+          "lidDepth": 1486,
+          "lidMask": 3456,
+          "iris.L": 1356,
+          "iris.R": 1356,
+          "lipUp": 634,
+          "lipDown": 673
+        },
+        "max_weight_error": 8.940696716308594e-08,
+        "clips": {
+          "greet": {
+            "length": 2.33333,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 7417252,
+        "sha256": "08828efff472177f0289ed7298606a3db4d02c252f7aaf14baeb31b634a65919"
+      },
+      "旧组装": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 207268,
+        "vertices": 107300,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6437472105026245,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 7374164,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 207268,
+        "vertices": 107300,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6437472105026245,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 7374164,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 207268,
+        "vertices": 107300,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6437472105026245,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 7374164,
+        "sha256": null
+      }
+    },
+    "ciba": {
+      "开发源件": {
+        "joints": 66,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 162904,
+        "vertices": 83803,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6512057781219482,
+        "primitives": 9,
+        "has_color": true,
+        "affected": {
+          "lidRise": 546,
+          "lidFall": 974,
+          "lidDepth": 1487,
+          "lidMask": 3456,
+          "iris.L": 1356,
+          "iris.R": 1356,
+          "lipUp": 635,
+          "lipDown": 675
+        },
+        "max_weight_error": 8.940696716308594e-08,
+        "clips": {
+          "greet": {
+            "length": 2.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 5806684,
+        "sha256": "0125509b415379c7df0f26d2934cfcbebe5b8720f6546dce7fc393e8a34dd8d7"
+      },
+      "旧组装": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 162116,
+        "vertices": 83395,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6512057781219482,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 5764196,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 162116,
+        "vertices": 83395,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6512057781219482,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 5764196,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 162116,
+        "vertices": 83395,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.6512057781219482,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 5764196,
+        "sha256": null
+      }
+    },
+    "guihua": {
+      "开发源件": {
+        "joints": 66,
+        "face": "眼睑、虹膜、唇部",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask",
+          "iris.L",
+          "iris.R",
+          "lipUp",
+          "lipDown"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 226534,
+        "vertices": 117445,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.7623251676559448,
+        "primitives": 9,
+        "has_color": true,
+        "affected": {
+          "lidRise": 550,
+          "lidFall": 978,
+          "lidDepth": 1480,
+          "lidMask": 3456,
+          "iris.L": 1356,
+          "iris.R": 1356,
+          "lipUp": 333,
+          "lipDown": 373
+        },
+        "max_weight_error": 8.940696716308594e-08,
+        "clips": {
+          "greet": {
+            "length": 3.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 8078108,
+        "sha256": "5ec43f1fc174b42ccfaa72120cacb2be9c3dd9979cef7b4bb7105f1c3dd733b6"
+      },
+      "旧组装": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 225506,
+        "vertices": 116887,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.7623251676559448,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 8024772,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 225506,
+        "vertices": 116887,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.7623251676559448,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 8024772,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 58,
+        "face": "无上述专骨",
+        "bones": [],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 225506,
+        "vertices": 116887,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.7623251676559448,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 8024772,
+        "sha256": null
+      }
+    },
+    "tangyuan": {
+      "开发源件": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 226022,
+        "vertices": 117943,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.5566922426223755,
+        "primitives": 9,
+        "has_color": true,
+        "affected": {
+          "blink.R": 2639,
+          "blink.L": 2639
+        },
+        "max_weight_error": 2.9802322387695312e-08,
+        "clips": {
+          "greet": {
+            "length": 2.5,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          }
+        },
+        "bytes": 8056276,
+        "sha256": "4286aabbb0c6094eb99f49987beaef8d60ca1ff7a7dcac4143fcffe08e75e80e"
+      },
+      "旧组装": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 226022,
+        "vertices": 117943,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.5566922426223755,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 8056276,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 226022,
+        "vertices": 117943,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.5566922426223755,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 8056276,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 226022,
+        "vertices": 117943,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.5566922426223755,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 8056276,
+        "sha256": null
+      }
+    },
+    "hetao": {
+      "开发源件": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 310884,
+        "vertices": 160840,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.8547437191009521,
+        "primitives": 9,
+        "has_color": true,
+        "affected": {
+          "blink.R": 2639,
+          "blink.L": 2639
+        },
+        "max_weight_error": 2.9802322387695312e-08,
+        "clips": {
+          "greet": {
+            "length": 2.5,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          }
+        },
+        "bytes": 10969136,
+        "sha256": "4797e0db70a06ec06f14b10ca350fb200ece16a36c1d30f59304e032b3429a65"
+      },
+      "旧组装": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 310884,
+        "vertices": 160840,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.8547437191009521,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 10969136,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 310884,
+        "vertices": 160840,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.8547437191009521,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 10969136,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 310884,
+        "vertices": 160840,
+        "materials": 9,
+        "minimum": 0,
+        "maximum": 1.8547437191009521,
+        "primitives": 9,
+        "has_color": true,
+        "bytes": 10969136,
+        "sha256": null
+      }
+    },
+    "xueli": {
+      "开发源件": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 266606,
+        "vertices": 144177,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.725738286972046,
+        "primitives": 10,
+        "has_color": true,
+        "affected": {
+          "blink.R": 2639,
+          "blink.L": 2639
+        },
+        "max_weight_error": 2.9802322387695312e-08,
+        "clips": {
+          "greet": {
+            "length": 2.5,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          }
+        },
+        "bytes": 9770688,
+        "sha256": "a02a60b8f802045b4fc24524005ef5d9167dea13c88fe3736eb82e773bd2b590"
+      },
+      "旧组装": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 266606,
+        "vertices": 144177,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.725738286972046,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 9770688,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 266606,
+        "vertices": 144177,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.725738286972046,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 9770688,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 266606,
+        "vertices": 144177,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.725738286972046,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 9770688,
+        "sha256": null
+      }
+    },
+    "tuanzi": {
+      "开发源件": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 234862,
+        "vertices": 120455,
+        "materials": 8,
+        "minimum": 0,
+        "maximum": 1.5536048412322998,
+        "primitives": 8,
+        "has_color": true,
+        "affected": {
+          "blink.R": 2639,
+          "blink.L": 2639
+        },
+        "max_weight_error": 2.9802322387695312e-08,
+        "clips": {
+          "greet": {
+            "length": 2.5,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          }
+        },
+        "bytes": 8248928,
+        "sha256": "cf7ec8e7878f7753d02cd077f392f712247d7deede94fb52012f4d116fd9a6c5"
+      },
+      "旧组装": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 234862,
+        "vertices": 120455,
+        "materials": 8,
+        "minimum": 0,
+        "maximum": 1.5536048412322998,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 8248928,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 234862,
+        "vertices": 120455,
+        "materials": 8,
+        "minimum": 0,
+        "maximum": 1.5536048412322998,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 8248928,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 234862,
+        "vertices": 120455,
+        "materials": 8,
+        "minimum": 0,
+        "maximum": 1.5536048412322998,
+        "primitives": 8,
+        "has_color": true,
+        "bytes": 8248928,
+        "sha256": null
+      }
+    },
+    "tangou": {
+      "开发源件": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 262700,
+        "vertices": 138370,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.7129948139190674,
+        "primitives": 10,
+        "has_color": true,
+        "affected": {
+          "blink.R": 2639,
+          "blink.L": 2639
+        },
+        "max_weight_error": 2.9802322387695312e-08,
+        "clips": {
+          "greet": {
+            "length": 2.5,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          },
+          "idle": {
+            "length": 4.0,
+            "moving_face": [
+              "blink.L",
+              "blink.R"
+            ]
+          }
+        },
+        "bytes": 9422124,
+        "sha256": "1a60ee835080fc62600f807ce76a91460692b3d209404ff94a674c253463003e"
+      },
+      "旧组装": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 262700,
+        "vertices": 138370,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.7129948139190674,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 9422124,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 262700,
+        "vertices": 138370,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.7129948139190674,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 9422124,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 30,
+        "face": "双侧眨眼",
+        "bones": [
+          "blink.L",
+          "blink.R"
+        ],
+        "actions": [
+          "greet",
+          "idle"
+        ],
+        "triangles": 262700,
+        "vertices": 138370,
+        "materials": 10,
+        "minimum": 0,
+        "maximum": 1.7129948139190674,
+        "primitives": 10,
+        "has_color": true,
+        "bytes": 9422124,
+        "sha256": null
+      }
+    },
+    "tanghulu_winter": {
+      "开发源件": {
+        "joints": 32,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 95078,
+        "vertices": 51923,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.832184076309204,
+        "primitives": 7,
+        "has_color": true,
+        "affected": {
+          "lidRise": 448,
+          "lidFall": 744,
+          "lidDepth": 1168,
+          "lidMask": 1656
+        },
+        "max_weight_error": 1.043081283569336e-07,
+        "clips": {
+          "greet": {
+            "length": 2.5,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle-loop": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 3584340,
+        "sha256": "25ab82c354badc2609e8ae5cc59a32065cdf9fad7a44c495105188328b74fd7f"
+      },
+      "旧组装": {
+        "joints": 32,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 95078,
+        "vertices": 51923,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.832184076309204,
+        "primitives": 7,
+        "has_color": true,
+        "bytes": 3584340,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 32,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 95078,
+        "vertices": 51923,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.832184076309204,
+        "primitives": 7,
+        "has_color": true,
+        "bytes": 3584340,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 32,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 95078,
+        "vertices": 51923,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.832184076309204,
+        "primitives": 7,
+        "has_color": true,
+        "bytes": 3584340,
+        "sha256": null
+      }
+    },
+    "tanghulu_spring": {
+      "开发源件": {
+        "joints": 31,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 72304,
+        "vertices": 38214,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.6734609603881836,
+        "primitives": 7,
+        "has_color": true,
+        "affected": {
+          "lidRise": 448,
+          "lidFall": 744,
+          "lidDepth": 1168,
+          "lidMask": 1656
+        },
+        "max_weight_error": 1.043081283569336e-07,
+        "clips": {
+          "greet": {
+            "length": 2.5,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          },
+          "idle-loop": {
+            "length": 4.0,
+            "moving_face": [
+              "lidDepth",
+              "lidFall",
+              "lidMask",
+              "lidRise"
+            ]
+          }
+        },
+        "bytes": 2678192,
+        "sha256": "c82f985959147454cf07e8c02cc94d26afc67ee731054a6257f289c92099251a"
+      },
+      "旧组装": {
+        "joints": 31,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 72304,
+        "vertices": 38214,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.6734609603881836,
+        "primitives": 7,
+        "has_color": true,
+        "bytes": 2678192,
+        "sha256": null
+      },
+      "R5 交付副本": {
+        "joints": 31,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 72304,
+        "vertices": 38214,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.6734609603881836,
+        "primitives": 7,
+        "has_color": true,
+        "bytes": 2678192,
+        "sha256": null
+      },
+      "写实版副本": {
+        "joints": 31,
+        "face": "四骨眼睑",
+        "bones": [
+          "lidRise",
+          "lidFall",
+          "lidDepth",
+          "lidMask"
+        ],
+        "actions": [
+          "greet",
+          "idle-loop"
+        ],
+        "triangles": 72304,
+        "vertices": 38214,
+        "materials": 7,
+        "minimum": 0,
+        "maximum": 1.6734609603881836,
+        "primitives": 7,
+        "has_color": true,
+        "bytes": 2678192,
+        "sha256": null
+      }
+    }
+  },
+  "attention": {
+    "开发源件": true,
+    "旧组装": false,
+    "R5 交付副本": false,
+    "写实版副本": false
+  }
+}

@@ -1,0 +1,24 @@
+--- a/atelier/make.py
++++ b/atelier/make.py
+@@ -33,8 +33,21 @@
+             keep.update(part)
+     for poly in mesh.data.polygons:
+         if poly.material_index in (5,6) or not poly.use_smooth:
+             keep.update(poly.vertices)
++    hold=mesh.vertex_groups.get('hand.L')
++    spear=mesh.vertex_groups.get('spear')
++    if spear is not None and hold is not None:
++        import costume
++        grip=Q(costume.GRIP)
++        axis=Q(costume.SHAFT).normalized()
++        for v in mesh.data.vertices:
++            for binding in v.groups:
++                if binding.weight<=.999:
++                    continue
++                if binding.group==hold.index or (binding.group==spear.index and abs((v.co-grip).dot(axis))<.145):
++                    keep.add(v.index)
++                    break
+     for v in mesh.data.vertices:
+         x,y,z=v.co
+         if z<.029 or (1.352<z<1.511 and y<-.05 and abs(x)<.093):
+             keep.add(v.index)

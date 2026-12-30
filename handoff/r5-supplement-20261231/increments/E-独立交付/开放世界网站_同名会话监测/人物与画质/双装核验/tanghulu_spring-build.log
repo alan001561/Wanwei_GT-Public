@@ -1,0 +1,12 @@
+tanghulu_spring 56548 vertices 108736 triangles
+Info: Saved as "tanghulu_spring.blend"
+Runtime triangles 84269
+INFO Draco mesh compression is available, use library at C:\Users\神域\Documents\ChatGPT\开放世界网站\.tools\blender-4.5.16\blender-4.5.16-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+03:19:45 | INFO: Starting glTF 2.0 export
+03:19:45 | INFO: Extracting primitive: tanghulu_spring
+03:19:45 | INFO: Primitives created: 8
+03:19:45 | INFO: Finished glTF 2.0 export in 0.5773844718933105 s
+
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+
+Blender quit

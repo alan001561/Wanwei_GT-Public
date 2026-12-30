@@ -1,0 +1,50 @@
+{
+  "cast.py": {
+    "base": "a1cfa9a1fa6c57a56f1902d121435097defdb4cac74be045fb73f46078dfa9d5",
+    "candidate": "a1cfa9a1fa6c57a56f1902d121435097defdb4cac74be045fb73f46078dfa9d5"
+  },
+  "coiffure.py": {
+    "base": "e9b2a77ddeb9572813034ea9713d5a71392bd702c78b6ec0792ba0562000db29",
+    "candidate": "e9b2a77ddeb9572813034ea9713d5a71392bd702c78b6ec0792ba0562000db29"
+  },
+  "embroidery.py": {
+    "base": "89d6f04dfd25b089f3a7f274c626f434a77d0c8497490f57dec4a5d4ab1e7b44",
+    "candidate": "89d6f04dfd25b089f3a7f274c626f434a77d0c8497490f57dec4a5d4ab1e7b44"
+  },
+  "generate.py": {
+    "base": "38b8786d78319d377e2c7f61368a712b478eaf868697f731028d07ec9a164759",
+    "candidate": "595e0fee14521b8ca29900692c095e9f7a0e6dc8116859562a3aa088b9fd6220"
+  },
+  "limbs.py": {
+    "base": "064544c26e9180b8dd276dd3bec9350c318b0e7ffa14c48fe153576770e61fbc",
+    "candidate": "064544c26e9180b8dd276dd3bec9350c318b0e7ffa14c48fe153576770e61fbc"
+  },
+  "loom.py": {
+    "base": "502716260263f91eb20dad09120b6205cceefeffb56d8797f0416ea58a5e333a",
+    "candidate": "502716260263f91eb20dad09120b6205cceefeffb56d8797f0416ea58a5e333a"
+  },
+  "motion.py": {
+    "base": "054b94e6a5ab574786151ff66dab8e4a19da459410178b49affe26c80192e448",
+    "candidate": "9aa48388bcac3163cb033c47cfa2b57f925dbb56f9b60d0d16e8f8d39ead741b"
+  },
+  "tailoring.py": {
+    "base": "e874175b2c0a7f484d9e193deb92bbd4d0d1011fac35aff4119a0c58985ed055",
+    "candidate": "e874175b2c0a7f484d9e193deb92bbd4d0d1011fac35aff4119a0c58985ed055"
+  },
+  "treasures.py": {
+    "base": "2e47db6930c981b5220c473a1e5999961b8aa3d4a8545d883a06d0ef509549ca",
+    "candidate": "2e47db6930c981b5220c473a1e5999961b8aa3d4a8545d883a06d0ef509549ca"
+  },
+  "visage.py": {
+    "base": "6b1548391fd5a5c39ff2a6b4ea645150b54fe69d7a293866da3fa1d912daaf2d",
+    "candidate": "03f6d6f16c536419e8bd22278fd98f985a4101d4d88e177a9d35327a53aa07bb"
+  },
+  "expressions.py": {
+    "base": "da098a59ac315199ec4795179cf89b2be0f72caa2e0dd9872487e05fbd85a300",
+    "candidate": "da098a59ac315199ec4795179cf89b2be0f72caa2e0dd9872487e05fbd85a300"
+  },
+  "facial_c.py": {
+    "base": null,
+    "candidate": "8b288551a32b10f968a0c037a93fdf67b44fe1de454ca0d1cb4cbdd6f8c144f6"
+  }
+}

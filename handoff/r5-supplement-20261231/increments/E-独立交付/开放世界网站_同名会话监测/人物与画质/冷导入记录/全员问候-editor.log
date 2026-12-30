@@ -1,0 +1,17 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+VISITED youtiao met=1 live=3 saves=1
+VISITED hongshu met=3 live=4 saves=2
+VISITED guokui met=7 live=4 saves=3
+VISITED zongzi met=15 live=3 saves=4
+VISITED lvdou met=31 live=2 saves=5
+VISITED taohua met=63 live=2 saves=6
+VISITED ciba met=127 live=1 saves=7
+VISITED guihua met=255 live=2 saves=8
+VISITED tangyuan met=511 live=2 saves=9
+VISITED hetao met=1023 live=2 saves=10
+VISITED xueli met=2047 live=1 saves=11
+VISITED tuanzi met=4095 live=2 saves=12
+VISITED tangou met=8191 live=1 saves=13
+VISITED tanghulu met=16383 live=4 saves=14
+VISIT_REPORT {"checks":264,"gap_frames":0,"met":16383,"misses":[],"mounts":32,"peak_live":4,"saves":16,"visits":["youtiao","hongshu","guokui","zongzi","lvdou","taohua","ciba","guihua","tangyuan","hetao","xueli","tuanzi","tangou","tanghulu"]}

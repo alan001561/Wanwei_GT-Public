@@ -1,0 +1,23 @@
+; 独立人物验收台，使用项目内的 15 个本地角色，不读取游戏存档。
+config_version=5
+
+[application]
+config/name="万味山海 · 人物验收台"
+run/main_scene="res://stage.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="WanweiCharacterReview"
+run/max_fps=30
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/size/window_width_override=1152
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.047,0.078,0.106,1)

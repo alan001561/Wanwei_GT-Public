@@ -1,0 +1,28 @@
+{
+  "time": "2026-12-28T03:05:11+08:00",
+  "source": "9738878ae1e240af810595bdb1710755ee9037483a7bcc731410b6ccb91d833c",
+  "candidate": "e0c593b9deb7160e1d3524ebd2f02cfd963a7e3af1f9f58ad8eccb6b4f1c689e",
+  "patch": "8ee21a280771ad6cff93a8023c1534f2fe3a4f3554542855ee1a33afef496831",
+  "records": {
+    "hawthorn-1227/atelier/make.py": {
+      "before": "9738878ae1e240af810595bdb1710755ee9037483a7bcc731410b6ccb91d833c",
+      "candidate": "e0c593b9deb7160e1d3524ebd2f02cfd963a7e3af1f9f58ad8eccb6b4f1c689e"
+    },
+    "hawthorn-1227/masters/tanghulu_winter.blend": {
+      "before": "ea249237b16fd0f4d0858fe165f324d15d888966bb394998230d0808f7153552",
+      "candidate": "dd70b5e52b61c7d0dcecae65694575fa4877645b6ab5003cbe42c521d554aa62"
+    },
+    "hawthorn-1227/studio/cast/tanghulu_winter.glb": {
+      "before": "60a9a357189d0c9ddcc21319cdc985e3f1fa1c51454abe4f1de4096c44f9f7a5",
+      "candidate": "d41448ef505bc699550144bcb3e446b7e22992250fd223890141b4112c8e4fa0"
+    },
+    "tanghulu_winter-核验.json": {
+      "before": "47406a6b8cd0671ca561101c79a0dba5ea74de1d3f7fa44aa52125b97275c173",
+      "candidate": "c1ae207ccf343d3e39e46f6830e07df155c371a3381a13d09d84f2349727db0e"
+    },
+    "tanghulu_winter-build.log": {
+      "before": "90d6f8372b103740943c09d5b42f03152f22a7a554de20a6a3536a8e0614e905",
+      "candidate": "e88e991863a7295e6cf5347bf1ab838f8d9181fdb35fc29fc67108d865200e55"
+    }
+  }
+}

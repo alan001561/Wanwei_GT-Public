@@ -1,0 +1,293 @@
+{
+  "models": [
+    {
+      "key": "youtiao",
+      "name": "油条",
+      "sha256": "64b64a590ef9483a9794da58d8be5d8b5a4821b1ed5f552909bcfe0fa34e32ae",
+      "triangles": 178370,
+      "parts": 8,
+      "images": 3,
+      "textures": 3,
+      "COLOR_0": 8,
+      "NORMAL": 8,
+      "TEXCOORD_0": 8,
+      "TANGENT": 0,
+      "textured": 3
+    },
+    {
+      "key": "hongshu",
+      "name": "烤红薯",
+      "sha256": "8d787bfd7427f096113c418040f116ff28517ec816e72bf51157d94450530a8e",
+      "triangles": 151748,
+      "parts": 9,
+      "images": 3,
+      "textures": 3,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 9,
+      "TANGENT": 0,
+      "textured": 3
+    },
+    {
+      "key": "guokui",
+      "name": "锅盔烧饼",
+      "sha256": "bdc94d02f411b31e4549b6bacef3712f423b39d1bc06539085e8cf1b917230ad",
+      "triangles": 192538,
+      "parts": 8,
+      "images": 3,
+      "textures": 3,
+      "COLOR_0": 8,
+      "NORMAL": 8,
+      "TEXCOORD_0": 8,
+      "TANGENT": 0,
+      "textured": 3
+    },
+    {
+      "key": "zongzi",
+      "name": "粽叶粽",
+      "sha256": "e4a810f0cd1f8cb258296b13e29ae8e7c8ebbe530dd4519af087fbb5bc1f6d97",
+      "triangles": 202400,
+      "parts": 10,
+      "images": 3,
+      "textures": 3,
+      "COLOR_0": 10,
+      "NORMAL": 10,
+      "TEXCOORD_0": 10,
+      "TANGENT": 0,
+      "textured": 3
+    },
+    {
+      "key": "lvdou",
+      "name": "绿豆糕",
+      "sha256": "7b5df2f9c65866f900bd9f8c4a6577809efdd2c432e016f8f9564173c928507f",
+      "triangles": 175164,
+      "parts": 9,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "taohua",
+      "name": "桃花酥",
+      "sha256": "08828efff472177f0289ed7298606a3db4d02c252f7aaf14baeb31b634a65919",
+      "triangles": 208056,
+      "parts": 9,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "ciba",
+      "name": "红糖糍粑",
+      "sha256": "0125509b415379c7df0f26d2934cfcbebe5b8720f6546dce7fc393e8a34dd8d7",
+      "triangles": 162904,
+      "parts": 9,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "guihua",
+      "name": "桂花糕",
+      "sha256": "5ec43f1fc174b42ccfaa72120cacb2be9c3dd9979cef7b4bb7105f1c3dd733b6",
+      "triangles": 226534,
+      "parts": 9,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "tangyuan",
+      "name": "芝麻汤圆",
+      "sha256": "7c4f6543c2324e96ad3edaea5386eeeff8868fcd7ded02a0e1ad15c56d70092f",
+      "triangles": 226022,
+      "parts": 9,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "hetao",
+      "name": "红枣核桃",
+      "sha256": "64591045a456a9871accc97b594b733817856b7e814c2fc45c39e8c107f339d4",
+      "triangles": 310884,
+      "parts": 9,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "xueli",
+      "name": "冰糖雪梨",
+      "sha256": "a9b880fdc27a959c5e5e0f7b6e65fabc251998ef4531f9e658cdc11c34b85be1",
+      "triangles": 266606,
+      "parts": 10,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 10,
+      "NORMAL": 10,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "tuanzi",
+      "name": "抹茶团子",
+      "sha256": "6458fb4e680df6e9ca27cd7b3a523990bd80727d41fafe4013b9425236838ac6",
+      "triangles": 234862,
+      "parts": 8,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 8,
+      "NORMAL": 8,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "tangou",
+      "name": "桂花糖藕",
+      "sha256": "2a8967e3174a78ec0f99c43a6aabdf2dc3061bbfed2a437b9a7a2b39a0b4218c",
+      "triangles": 262700,
+      "parts": 10,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 10,
+      "NORMAL": 10,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0
+    },
+    {
+      "key": "tanghulu_winter",
+      "name": "糖葫芦冬装",
+      "sha256": "d41448ef505bc699550144bcb3e446b7e22992250fd223890141b4112c8e4fa0",
+      "triangles": 127870,
+      "parts": 9,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 9,
+      "NORMAL": 9,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0,
+      "connectivity": {
+        "main_points": 3882,
+        "limits_mm": [
+          [
+            -104.924,
+            104.888
+          ],
+          [
+            1358.5,
+            1607.515
+          ],
+          [
+            -127.292,
+            111.978
+          ]
+        ],
+        "lid": {
+          "weighted_positions": 1216,
+          "on_main": 0,
+          "components": 10,
+          "largest": 232
+        },
+        "lip": {
+          "weighted_positions": 735,
+          "on_main": 0,
+          "components": 3,
+          "largest": 264
+        },
+        "eye": {
+          "weighted_positions": 2796,
+          "on_main": 0,
+          "components": 10,
+          "largest": 840
+        }
+      }
+    },
+    {
+      "key": "tanghulu_spring",
+      "name": "糖葫芦双髻红裙",
+      "sha256": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+      "triangles": 84269,
+      "parts": 8,
+      "images": 0,
+      "textures": 0,
+      "COLOR_0": 8,
+      "NORMAL": 8,
+      "TEXCOORD_0": 0,
+      "TANGENT": 0,
+      "textured": 0,
+      "connectivity": {
+        "main_points": 3941,
+        "limits_mm": [
+          [
+            -104.924,
+            104.848
+          ],
+          [
+            1358.5,
+            1607.515
+          ],
+          [
+            -127.292,
+            111.978
+          ]
+        ],
+        "lid": {
+          "weighted_positions": 1216,
+          "on_main": 0,
+          "components": 10,
+          "largest": 232
+        },
+        "lip": {
+          "weighted_positions": 735,
+          "on_main": 0,
+          "components": 3,
+          "largest": 264
+        },
+        "eye": {
+          "weighted_positions": 2796,
+          "on_main": 0,
+          "components": 10,
+          "largest": 840
+        }
+      }
+    }
+  ],
+  "summary": {
+    "parts": 134,
+    "with_uv": 35,
+    "without_uv": 99,
+    "models_no_uv": 11
+  },
+  "script": "fa6703566d006ade57a542a42e9fa741df3a640934e6889125e8aa91e9508672",
+  "reader": "5ff73d786a6dc2fc97e58f0589be2a1e2ff89ab4df9e1d48bd79d5483a8beab6",
+  "glb_reader": "234fd6baf35025e3932eea9ef79ff40ca98b1db33577e79679a50883e0106723"
+}

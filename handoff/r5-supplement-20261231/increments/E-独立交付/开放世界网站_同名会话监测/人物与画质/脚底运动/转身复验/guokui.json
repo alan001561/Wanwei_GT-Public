@@ -1,0 +1,33 @@
+{
+  "result": {
+    "actor": "guokui",
+    "base": {
+      "bind_error_mm": 0.000286267948013119,
+      "frames": 270,
+      "head_span": 2.53766176744116,
+      "peak_at": 84,
+      "peak_mm": 99.52662140131,
+      "vertical_mm": 0.0,
+      "vertices": 53
+    },
+    "candidate": {
+      "bind_error_mm": 0.000286267948013119,
+      "frames": 270,
+      "head_span": 2.53218667376481,
+      "peak_at": 0,
+      "peak_mm": 0.0,
+      "vertical_mm": 0.0,
+      "vertices": 53
+    },
+    "frames": 270,
+    "max_yaw_diff": 0.0052321230970378
+  },
+  "model": {
+    "model": "bdc94d02f411b31e4549b6bacef3712f423b39d1bc06539085e8cf1b917230ad",
+    "import": "ef6f9817cb710bb5efabeb43a569eb12dc898a90b7448b8f9ff979a85c1187b1"
+  },
+  "script": "0c83f389547da753c3c501f1f8d433a7d1ccd073a0d50e8846eb91b959a89229",
+  "time": "2026-12-28T12:17:56+08:00",
+  "log": "fbcafe66cf6ff72f8f5fbf0b7b24667619237a47b2b38a6c3a62c1f8929f5d83",
+  "patch": "e01d7552c6e2a47ff091e8abff9ce1d38b3989dadb84355898f68b6289e83417"
+}

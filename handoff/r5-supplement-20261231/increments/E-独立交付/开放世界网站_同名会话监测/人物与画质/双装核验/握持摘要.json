@@ -1,0 +1,7 @@
+{
+  "path": "atelier/costume.py",
+  "original": "005267d1725626c5bd2ce17a2b107074cec682472def04ce6294666901f475b5",
+  "candidate": "6ae2ff8969c71de0428b48358049278bc23df4c8784f9cc538ce60ac1fea9226",
+  "patch": "bc97f9fc4f8d1d94e11c430dbd30aef22725f3b08cadc5da69ea13c48fd98085",
+  "apply_check": true
+}

@@ -1,0 +1,58 @@
+{
+  "joints": 36,
+  "face": "眼睑、虹膜、唇部",
+  "bones": [
+    "lidRise",
+    "lidFall",
+    "lidDepth",
+    "lidMask",
+    "iris.L",
+    "iris.R",
+    "lipUp",
+    "lipDown"
+  ],
+  "actions": [
+    "greet",
+    "idle"
+  ],
+  "triangles": 310884,
+  "vertices": 160840,
+  "materials": 9,
+  "minimum": 0,
+  "maximum": 1.8547437191009521,
+  "primitives": 9,
+  "has_color": true,
+  "affected": {
+    "lidRise": 656,
+    "lidFall": 986,
+    "lidDepth": 1606,
+    "lidMask": 3654,
+    "iris.L": 1365,
+    "iris.R": 1365,
+    "lipUp": 513,
+    "lipDown": 375
+  },
+  "max_weight_error": 9.685754776000977e-08,
+  "clips": {
+    "greet": {
+      "length": 2.5,
+      "moving_face": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    },
+    "idle": {
+      "length": 4.0,
+      "moving_face": [
+        "lidDepth",
+        "lidFall",
+        "lidMask",
+        "lidRise"
+      ]
+    }
+  },
+  "bytes": 10980724,
+  "sha256": "64591045a456a9871accc97b594b733817856b7e814c2fc45c39e8c107f339d4"
+}

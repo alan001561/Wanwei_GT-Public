@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-28T03:40:51+08:00",
+  "verified": true,
+  "model": "tanghulu_spring",
+  "sha256": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+  "source_bytes": 3089508,
+  "import_size": 1653831,
+  "import_sha256": "312ac6e594654187eb6f53cf4a6f837252d3fd0b2f53a08a04ec1d8b80335a3f",
+  "engine": {
+    "face": 8,
+    "greet": true,
+    "greet_seconds": 2.5,
+    "idle": true,
+    "idle_seconds": 4.0,
+    "joints": 35,
+    "mesh": 1,
+    "name": "tanghulu_spring",
+    "peak_lid_bone_m": 0.0597476214170456,
+    "sampled": true,
+    "surfaces": 8
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "tested": "2026-12-28T02:06:56+08:00",
+  "mode": "标准库曲面与绑定数值复核",
+  "negative_cases": 4,
+  "rows": [
+    {
+      "id": "tangyuan",
+      "face_vertices": 15610,
+      "modified_bindings": 6045,
+      "eye_region": 5278,
+      "weights": {
+        "head": 12855,
+        "lidMask": 3654,
+        "iris.R": 1365,
+        "lidRise": 650,
+        "lidDepth": 1612,
+        "lidFall": 986,
+        "iris.L": 1365,
+        "lipDown": 387,
+        "lipUp": 514
+      },
+      "blink_peak_frame": {
+        "idle": 56,
+        "greet": 24
+      },
+      "max_quantization_error": 1e-05,
+      "max_closed_lid_gap_mm": 0.0,
+      "min_lid_depth_delta_mm": 1.13435,
+      "occluded_white_samples": 1010,
+      "white_samples": 1010,
+      "lid_pairs": 202
+    },
+    {
+      "id": "hetao",
+      "face_vertices": 15610,
+      "modified_bindings": 6045,
+      "eye_region": 5278,
+      "weights": {
+        "head": 12858,
+        "lidMask": 3654,
+        "iris.R": 1365,
+        "lidRise": 656,
+        "lidDepth": 1606,
+        "lidFall": 986,
+        "iris.L": 1365,
+        "lipDown": 375,
+        "lipUp": 515
+      },
+      "blink_peak_frame": {
+        "idle": 56,
+        "greet": 24
+      },
+      "max_quantization_error": 1e-05,
+      "max_closed_lid_gap_mm": 0.0,
+      "min_lid_depth_delta_mm": 1.10398,
+      "occluded_white_samples": 1010,
+      "white_samples": 1010,
+      "lid_pairs": 202
+    },
+    {
+      "id": "xueli",
+      "face_vertices": 15610,
+      "modified_bindings": 6045,
+      "eye_region": 5278,
+      "weights": {
+        "head": 12855,
+        "lidMask": 3654,
+        "iris.R": 1365,
+        "lidRise": 652,
+        "lidDepth": 1612,
+        "lidFall": 984,
+        "iris.L": 1365,
+        "lipDown": 379,
+        "lipUp": 514
+      },
+      "blink_peak_frame": {
+        "idle": 56,
+        "greet": 24
+      },
+      "max_quantization_error": 1e-05,
+      "max_closed_lid_gap_mm": 0.0,
+      "min_lid_depth_delta_mm": 1.10199,
+      "occluded_white_samples": 1010,
+      "white_samples": 1010,
+      "lid_pairs": 202
+    },
+    {
+      "id": "tuanzi",
+      "face_vertices": 15830,
+      "modified_bindings": 6265,
+      "eye_region": 5278,
+      "weights": {
+        "head": 13075,
+        "lidMask": 3654,
+        "iris.R": 1365,
+        "lidRise": 652,
+        "lidDepth": 1610,
+        "lidFall": 986,
+        "iris.L": 1365,
+        "lipDown": 595,
+        "lipUp": 735
+      },
+      "blink_peak_frame": {
+        "idle": 56,
+        "greet": 24
+      },
+      "max_quantization_error": 1e-05,
+      "max_closed_lid_gap_mm": 0.0,
+      "min_lid_depth_delta_mm": 1.13696,
+      "occluded_white_samples": 1010,
+      "white_samples": 1010,
+      "lid_pairs": 202
+    },
+    {
+      "id": "tangou",
+      "face_vertices": 15610,
+      "modified_bindings": 6045,
+      "eye_region": 5278,
+      "weights": {
+        "head": 12855,
+        "lidMask": 3654,
+        "iris.R": 1365,
+        "lidRise": 652,
+        "lidDepth": 1612,
+        "lidFall": 984,
+        "iris.L": 1365,
+        "lipDown": 379,
+        "lipUp": 515
+      },
+      "blink_peak_frame": {
+        "idle": 56,
+        "greet": 24
+      },
+      "max_quantization_error": 1e-05,
+      "max_closed_lid_gap_mm": 0.0,
+      "min_lid_depth_delta_mm": 1.10674,
+      "occluded_white_samples": 1010,
+      "white_samples": 1010,
+      "lid_pairs": 202
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "result": {
+    "actor": "zongzi",
+    "base": {
+      "bind_error_mm": 0.00131748890908057,
+      "frames": 270,
+      "head_span": 2.508737711085,
+      "peak_at": 84,
+      "peak_mm": 85.5329260230064,
+      "vertical_mm": 0.0,
+      "vertices": 57
+    },
+    "candidate": {
+      "bind_error_mm": 0.00131748890908057,
+      "frames": 270,
+      "head_span": 2.5025526347134,
+      "peak_at": 0,
+      "peak_mm": 0.0,
+      "vertical_mm": 0.0,
+      "vertices": 57
+    },
+    "frames": 270,
+    "max_yaw_diff": 0.00361225368785556
+  },
+  "model": {
+    "model": "e4a810f0cd1f8cb258296b13e29ae8e7c8ebbe530dd4519af087fbb5bc1f6d97",
+    "import": "15472c55f8b3422138d2039c62f5812f83518b19baf640f686a7521918da1df3"
+  },
+  "script": "0c83f389547da753c3c501f1f8d433a7d1ccd073a0d50e8846eb91b959a89229",
+  "time": "2026-12-28T12:23:53+08:00",
+  "log": "53857dffb0ca60e5f4006853977086aba60d5f18e88819cef76e52ddb39f4fb3",
+  "patch": "e01d7552c6e2a47ff091e8abff9ce1d38b3989dadb84355898f68b6289e83417"
+}

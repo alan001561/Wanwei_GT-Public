@@ -1,0 +1,1560 @@
+{
+  "time": "2026-12-28T11:50:13+08:00",
+  "patches": {
+    "街道铺装.patch": {
+      "patch": "31be473610dfea69d57ec120965f54abd85fb12435bf80e137d8deed54efcbfc",
+      "source": "4473375b9f37ac4b46649f41b683f4bc0ca3e53d9d6f38a7dd916639564d078d",
+      "candidate": "e50191bab221e3b00f71044dda2961ff73b5ab97c6daad896fdbd062123de567"
+    },
+    "来客原版.patch": {
+      "patch": "26e629d76919892d9df534f89c6510c74e27eb72d81abc960ad6607cb689561f",
+      "source": "8af039d834342366588bbd5c444cad21a011f6a6e9e6f9fa7bc5ac009ae88f7f",
+      "candidate": "5e05e24e1a72e61ba05eb328ca3a0fa0735b43a3796cb91322374ff4921b69b3"
+    },
+    "来客换装保护版.patch": {
+      "patch": "48dcc5ad8c742d848ca2d329c0a82e4649be627545f8e002f90fe37aed72ac80",
+      "source": "14a0d4b3ae78e563d431eb764ade7a606ce6e8a1ed6b1128684e64418ceb201c",
+      "candidate": "f03d2cf0f178209ab533bf0dd216488a954f55c0ab9e1fd1b894d0fc2481eadd"
+    }
+  },
+  "files": {
+    "harbor_walk.gd": "7aa4bf58552d511342fdc03c31b040a78b58afeda3e9fd47b2d8a2f9d8be66ba",
+    "soles.json": "51863591a3e1a33aac6c777544cec01ea25f9f18aa31aec84de658189b3303fd",
+    "输出.log": "e6670977c78d76200cf2df14471d794cf6caeb61662c03f2d8ada5e223d201d3",
+    "guest.gd": "06f952cc1db22ad516d6f074804e1bc5ddd8c26056cd9feabe780ef23f638a32"
+  },
+  "baseline": "d86a9783506f9640a988342b55ed86fef30bf5d6b06b86f599be7fb8a1952660",
+  "result": {
+    "fallback_count": 14,
+    "lights": 8,
+    "planes": 211,
+    "segments": 211,
+    "survey": {
+      "ciba": {
+        "five": [
+          {
+            "base": 2.61165588313543,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 3.80951241572392,
+            "x": 17.0,
+            "y": 3.79051236231816,
+            "z": 39.4799995422363
+          },
+          {
+            "base": 2.61269932204686,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 3.80098850655641,
+            "x": 16.75,
+            "y": 3.78198845315064,
+            "z": 39.4799995422363
+          },
+          {
+            "base": 2.61036168748342,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 3.81803632489144,
+            "x": 17.25,
+            "y": 3.79903627148568,
+            "z": 39.4799995422363
+          },
+          {
+            "base": 2.61129891091787,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 3.81150132798726,
+            "x": 17.0,
+            "y": 3.7925012745815,
+            "z": 39.2299995422363
+          },
+          {
+            "base": 2.61201285535299,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 3.80752350346058,
+            "x": 17.0,
+            "y": 3.78852345005482,
+            "z": 39.7299995422363
+          }
+        ],
+        "models": {
+          "ciba": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 24.694128036499,
+              "range": 5.19999980926514,
+              "x": 38.3199996948242,
+              "y": 8.13000011444092,
+              "z": 27.3700008392334
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 4.3808291960481,
+                "after_min_mm": 1.23176748066545,
+                "max_mm": -14.6194626282927,
+                "min_mm": -17.7685243436754,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              },
+              "foot.R": {
+                "after_max_mm": -1.23200585754546,
+                "after_min_mm": -4.38615320806068,
+                "max_mm": -20.2322976818863,
+                "min_mm": -23.3864450324015,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 19.0002918243408
+      },
+      "guihua": {
+        "five": [
+          {
+            "base": 2.50895062579275,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 4.53462432591276,
+            "x": 37.0,
+            "y": 4.515624272507,
+            "z": 34.0499992370605
+          },
+          {
+            "base": 2.510220551565,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 4.52610041674525,
+            "x": 36.75,
+            "y": 4.50710036333948,
+            "z": 34.0499992370605
+          },
+          {
+            "base": 2.50761804474951,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 4.54314823508028,
+            "x": 37.25,
+            "y": 4.52414818167451,
+            "z": 34.0499992370605
+          },
+          {
+            "base": 2.50901398709357,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 4.5366132381761,
+            "x": 37.0,
+            "y": 4.51761318477034,
+            "z": 33.7999992370605
+          },
+          {
+            "base": 2.50929710759283,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 4.53263541364942,
+            "x": 37.0,
+            "y": 4.51363536024366,
+            "z": 34.2999992370605
+          }
+        ],
+        "models": {
+          "guihua": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 7.12617778778076,
+              "range": 5.19999980926514,
+              "x": 38.3199996948242,
+              "y": 8.13000011444092,
+              "z": 27.3700008392334
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 4.70030591938464,
+                "after_min_mm": 1.31275350984872,
+                "max_mm": -14.3002243235353,
+                "min_mm": -17.6877767330712,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              },
+              "foot.R": {
+                "after_max_mm": -1.31292855583354,
+                "after_min_mm": -4.70606081863689,
+                "max_mm": -20.3134587987535,
+                "min_mm": -23.7065910615568,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 19.0005302429199
+      },
+      "guokui": {
+        "five": [
+          {
+            "base": 2.50407914972493,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.55233732169053,
+            "x": -47.0,
+            "y": 2.53333726828477,
+            "z": 59.0200004577637
+          },
+          {
+            "base": 2.50245367145726,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.55017788617395,
+            "x": -47.25,
+            "y": 2.53117783276819,
+            "z": 59.0200004577637
+          },
+          {
+            "base": 2.50570468759724,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.55449675720711,
+            "x": -46.75,
+            "y": 2.53549670380135,
+            "z": 59.0200004577637
+          },
+          {
+            "base": 2.5048594293612,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.55315790700289,
+            "x": -47.0,
+            "y": 2.53415785359713,
+            "z": 58.7700004577637
+          },
+          {
+            "base": 2.50329892492482,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.55151673637818,
+            "x": -47.0,
+            "y": 2.53251668297242,
+            "z": 59.2700004577637
+          }
+        ],
+        "models": {
+          "guokui": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 24.56640625,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 60.5300025939941
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 2.94993393541221,
+                "after_min_mm": 1.47089814173906,
+                "max_mm": -16.0501194703495,
+                "min_mm": -17.5291552640227,
+                "support": {
+                  "MainArrivalStreet": 17
+                }
+              },
+              "foot.R": {
+                "after_max_mm": -0.745388163470473,
+                "after_min_mm": -2.61147503984072,
+                "max_mm": -19.7454415692322,
+                "min_mm": -21.6115284456024,
+                "support": {
+                  "MainArrivalStreet": 17
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 19.0000534057617
+      },
+      "hetao": {
+        "five": [
+          {
+            "base": 3.07697994112823,
+            "buried_mm": 8.99982452392578,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "WarehouseLane",
+            "visible": 4.20899963378906,
+            "x": -37.0,
+            "y": 4.19999980926514,
+            "z": 96.5800018310547
+          },
+          {
+            "base": 3.07774353623245,
+            "buried_mm": 8.99982452392578,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "WarehouseLane",
+            "visible": 4.20899963378906,
+            "x": -37.25,
+            "y": 4.19999980926514,
+            "z": 96.5800018310547
+          },
+          {
+            "base": 3.0757470786557,
+            "buried_mm": 8.99982452392578,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "WarehouseLane",
+            "visible": 4.20899963378906,
+            "x": -36.75,
+            "y": 4.19999980926514,
+            "z": 96.5800018310547
+          },
+          {
+            "base": 3.07323665022705,
+            "buried_mm": 8.99982452392578,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "WarehouseLane",
+            "visible": 4.20899963378906,
+            "x": -37.0,
+            "y": 4.19999980926514,
+            "z": 96.3300018310547
+          },
+          {
+            "base": 3.08072323202941,
+            "buried_mm": 8.99982452392578,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "WarehouseLane",
+            "visible": 4.20899963378906,
+            "x": -37.0,
+            "y": 4.19999980926514,
+            "z": 96.8300018310547
+          }
+        ],
+        "models": {
+          "hetao": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 45.143871307373,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -8.99982452392578,
+                "min_mm": -8.99982452392578,
+                "support": {
+                  "WarehouseLane": 32
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -8.99982452392578,
+                "min_mm": -8.99982452392578,
+                "support": {
+                  "WarehouseLane": 32
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 8.99982452392578
+      },
+      "hongshu": {
+        "five": [
+          {
+            "base": 2.42865859613084,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.45794579929088,
+            "x": -58.0,
+            "y": 2.43894574588512,
+            "z": 58.8300018310547
+          },
+          {
+            "base": 2.42684369430208,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.4557863637743,
+            "x": -58.25,
+            "y": 2.43678631036854,
+            "z": 58.8300018310547
+          },
+          {
+            "base": 2.43038457393777,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.46010523480746,
+            "x": -57.75,
+            "y": 2.4411051814017,
+            "z": 58.8300018310547
+          },
+          {
+            "base": 2.42981790647173,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.45876638460324,
+            "x": -58.0,
+            "y": 2.43976633119747,
+            "z": 58.5800018310547
+          },
+          {
+            "base": 2.42746783289113,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.45712521397853,
+            "x": -58.0,
+            "y": 2.43812516057276,
+            "z": 59.0800018310547
+          }
+        ],
+        "models": {
+          "hongshu": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 13.6646327972412,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 60.5300025939941
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 1.34551611948108,
+                "after_min_mm": -1.4432797537145,
+                "max_mm": -17.6545372862806,
+                "min_mm": -20.4433331594762,
+                "support": {
+                  "MainArrivalStreet": 19
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 3.28647457165943,
+                "after_min_mm": 0.585076389097772,
+                "max_mm": -15.7135788341023,
+                "min_mm": -18.4149770166639,
+                "support": {
+                  "MainArrivalStreet": 19
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 19.0000534057617
+      },
+      "lvdou": {
+        "five": [
+          {
+            "base": 2.61044083070192,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.68579389104118,
+            "x": -35.0,
+            "y": 2.66679383763542,
+            "z": 49.939998626709
+          },
+          {
+            "base": 2.6088152928296,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.6836344555246,
+            "x": -35.25,
+            "y": 2.66463440211884,
+            "z": 49.939998626709
+          },
+          {
+            "base": 2.61206630896959,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.68795332655776,
+            "x": -34.75,
+            "y": 2.66895327315199,
+            "z": 49.939998626709
+          },
+          {
+            "base": 2.61122105550203,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.68661447635353,
+            "x": -35.0,
+            "y": 2.66761442294777,
+            "z": 49.689998626709
+          },
+          {
+            "base": 2.60966056060261,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.68497330572882,
+            "x": -35.0,
+            "y": 2.66597325232306,
+            "z": 50.189998626709
+          }
+        ],
+        "models": {
+          "lvdou": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 16.7850475311279,
+              "range": 5.19999980926514,
+              "x": -20.6800003051758,
+              "y": 5.93000030517578,
+              "z": 41.3699989318848
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": -0.362463268814839,
+                "after_min_mm": -1.22829225566701,
+                "max_mm": -19.3625166745766,
+                "min_mm": -20.2283456614287,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 1.23449950900234,
+                "after_min_mm": 0.363584419840191,
+                "max_mm": -17.7655538967594,
+                "min_mm": -18.6364689859215,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 19.0000534057617
+      },
+      "tanghulu": {
+        "five": [
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.0,
+            "y": 2.40000009536743,
+            "z": 64.8199996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.25,
+            "y": 2.40000009536743,
+            "z": 64.8199996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -61.75,
+            "y": 2.40000009536743,
+            "z": 64.8199996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.0,
+            "y": 2.40000009536743,
+            "z": 64.5699996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.0,
+            "y": 2.40000009536743,
+            "z": 65.0699996948242
+          }
+        ],
+        "models": {
+          "tanghulu_spring": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 9.95619964599609,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              }
+            }
+          },
+          "tanghulu_winter": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 9.95619964599609,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 19.0000534057617
+      },
+      "tangou": {
+        "five": [
+          {
+            "base": 3.08385084845031,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 5.21399974822998,
+            "x": -41.0,
+            "y": 5.19999980926514,
+            "z": 119.400001525879
+          },
+          {
+            "base": 3.08354269243682,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 5.21399974822998,
+            "x": -41.25,
+            "y": 5.19999980926514,
+            "z": 119.400001525879
+          },
+          {
+            "base": 3.08429120756591,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 5.21399974822998,
+            "x": -40.75,
+            "y": 5.19999980926514,
+            "z": 119.400001525879
+          },
+          {
+            "base": 3.08584074951614,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 5.21399974822998,
+            "x": -41.0,
+            "y": 5.19999980926514,
+            "z": 119.150001525879
+          },
+          {
+            "base": 3.08186094738448,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 5.21399974822998,
+            "x": -41.0,
+            "y": 5.19999980926514,
+            "z": 119.650001525879
+          }
+        ],
+        "models": {
+          "tangou": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 60.2424125671387,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -13.9999389648438,
+                "min_mm": -13.9999389648438,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -13.9999389648438,
+                "min_mm": -13.9999389648438,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 13.9999389648438
+      },
+      "tangyuan": {
+        "five": [
+          {
+            "base": 2.74926447868347,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 2.91601010608274,
+            "x": -14.0,
+            "y": 2.90201016711789,
+            "z": 53.0
+          },
+          {
+            "base": 2.7474262714386,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 2.91601010608274,
+            "x": -14.25,
+            "y": 2.90201016711789,
+            "z": 53.0
+          },
+          {
+            "base": 2.75111943483353,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 2.91601010608274,
+            "x": -13.75,
+            "y": 2.90201016711789,
+            "z": 53.0
+          },
+          {
+            "base": 2.74913430213928,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 2.90721613795212,
+            "x": -14.0,
+            "y": 2.89321619898728,
+            "z": 52.75
+          },
+          {
+            "base": 2.74958956241608,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 2.92480407421336,
+            "x": -14.0,
+            "y": 2.91080413524851,
+            "z": 53.25
+          }
+        ],
+        "models": {
+          "tangyuan": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 12.0462160110474,
+              "range": 5.19999980926514,
+              "x": -11.3199996948242,
+              "y": 5.93000030517578,
+              "z": 41.3699989318848
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": -1.1580881231299,
+                "after_min_mm": -4.06631618451847,
+                "max_mm": -15.1580270879736,
+                "min_mm": -18.0662551493622,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 4.06638676440352,
+                "after_min_mm": 1.15792028443584,
+                "max_mm": -9.93355220044023,
+                "min_mm": -12.8420186804079,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 13.9999389648438
+      },
+      "taohua": {
+        "five": [
+          {
+            "base": 2.75434036827937,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.94555169672287,
+            "x": -7.0,
+            "y": 2.92655164331711,
+            "z": 45.2200012207031
+          },
+          {
+            "base": 2.75455290551326,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.93702778755536,
+            "x": -7.25,
+            "y": 2.9180277341496,
+            "z": 45.2200012207031
+          },
+          {
+            "base": 2.74958189106837,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.95407560589039,
+            "x": -6.75,
+            "y": 2.93507555248463,
+            "z": 45.2200012207031
+          },
+          {
+            "base": 2.75671591877472,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.94754060898621,
+            "x": -7.0,
+            "y": 2.92854055558045,
+            "z": 44.9700012207031
+          },
+          {
+            "base": 2.751607733735,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.94356278445953,
+            "x": -7.0,
+            "y": 2.92456273105377,
+            "z": 45.4700012207031
+          }
+        ],
+        "models": {
+          "taohua": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 5.99689340591431,
+              "range": 5.19999980926514,
+              "x": -11.3199996948242,
+              "y": 5.93000030517578,
+              "z": 41.3699989318848
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 4.95216037347124,
+                "after_min_mm": 1.75104354776501,
+                "max_mm": -14.0481314508696,
+                "min_mm": -17.2492482765758,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              },
+              "foot.R": {
+                "after_max_mm": -1.75131356570102,
+                "after_min_mm": -4.95783356901924,
+                "max_mm": -20.7516053900418,
+                "min_mm": -23.9581253933601,
+                "support": {
+                  "MainArrivalStreet": 52
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 19.0002918243408
+      },
+      "tuanzi": {
+        "five": [
+          {
+            "base": 2.45545591758673,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.41400003433228,
+            "x": -56.0,
+            "y": 3.40000009536743,
+            "z": 84.5999984741211
+          },
+          {
+            "base": 2.44856395172064,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.41400003433228,
+            "x": -56.25,
+            "y": 3.40000009536743,
+            "z": 84.5999984741211
+          },
+          {
+            "base": 2.46743198083823,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.41400003433228,
+            "x": -55.75,
+            "y": 3.40000009536743,
+            "z": 84.5999984741211
+          },
+          {
+            "base": 2.45455582784598,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.41400003433228,
+            "x": -56.0,
+            "y": 3.40000009536743,
+            "z": 84.3499984741211
+          },
+          {
+            "base": 2.45635600732749,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.41400003433228,
+            "x": -56.0,
+            "y": 3.40000009536743,
+            "z": 84.8499984741211
+          }
+        ],
+        "models": {
+          "tuanzi": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 23.1067714691162,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -13.9999389648438,
+                "min_mm": -13.9999389648438,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 0.0,
+                "after_min_mm": 0.0,
+                "max_mm": -13.9999389648438,
+                "min_mm": -13.9999389648438,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 13.9999389648438
+      },
+      "xueli": {
+        "five": [
+          {
+            "base": 2.94290375709534,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.79540691914466,
+            "x": -18.0,
+            "y": 3.78140698017981,
+            "z": 78.0
+          },
+          {
+            "base": 2.94130003452301,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.79540691914466,
+            "x": -18.25,
+            "y": 3.78140698017981,
+            "z": 78.0
+          },
+          {
+            "base": 2.94719594717026,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.79540691914466,
+            "x": -17.75,
+            "y": 3.78140698017981,
+            "z": 78.0
+          },
+          {
+            "base": 2.94019973278046,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.78661295101404,
+            "x": -18.0,
+            "y": 3.7726130120492,
+            "z": 77.75
+          },
+          {
+            "base": 2.94543498754501,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 3.80420088727528,
+            "x": -18.0,
+            "y": 3.79020094831043,
+            "z": 78.25
+          }
+        ],
+        "models": {
+          "xueli": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 36.7327537536621,
+              "range": 5.19999980926514,
+              "x": -20.6800003051758,
+              "y": 5.93000030517578,
+              "z": 41.3699989318848
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 4.52060216150274,
+                "after_min_mm": 1.26016762723502,
+                "max_mm": -9.47933680334101,
+                "min_mm": -12.7397713376087,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              },
+              "foot.R": {
+                "after_max_mm": -1.26036913676586,
+                "after_min_mm": -4.52080367103402,
+                "max_mm": -15.2603081016096,
+                "min_mm": -18.5207426358778,
+                "support": {
+                  "LowerHarborLoop": 32
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 13.9999389648438
+      },
+      "youtiao": {
+        "five": [
+          {
+            "base": 1.84583330154419,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.0,
+            "y": 2.40000009536743,
+            "z": 66.379997253418
+          },
+          {
+            "base": 1.78989712397257,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.25,
+            "y": 2.40000009536743,
+            "z": 66.379997253418
+          },
+          {
+            "base": 1.86354172229767,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -70.75,
+            "y": 2.40000009536743,
+            "z": 66.379997253418
+          },
+          {
+            "base": 1.84583330154419,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.0,
+            "y": 2.40000009536743,
+            "z": 66.129997253418
+          },
+          {
+            "base": 1.84583330154419,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.0,
+            "y": 2.40000009536743,
+            "z": 66.629997253418
+          }
+        ],
+        "models": {
+          "youtiao": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 1,
+                "high1.0": 1,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 1.71756374835968,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 1.99103355407715,
+                "after_min_mm": 0.0,
+                "max_mm": 1.99103355407715,
+                "min_mm": 0.0,
+                "support": {
+                  "StonePlaza": 19
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 1.99127197265625,
+                "after_min_mm": 0.0,
+                "max_mm": 1.99127197265625,
+                "min_mm": 0.0,
+                "support": {
+                  "StonePlaza": 19
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 0.0
+      },
+      "zongzi": {
+        "five": [
+          {
+            "base": 2.76422595977783,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 4.21399974822998,
+            "x": -53.0,
+            "y": 4.19999980926514,
+            "z": 99.0
+          },
+          {
+            "base": 2.7575860619545,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 4.21399974822998,
+            "x": -53.25,
+            "y": 4.19999980926514,
+            "z": 99.0
+          },
+          {
+            "base": 2.77224600315094,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 4.21399974822998,
+            "x": -52.75,
+            "y": 4.19999980926514,
+            "z": 99.0
+          },
+          {
+            "base": 2.76585388183594,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 4.21399974822998,
+            "x": -53.0,
+            "y": 4.19999980926514,
+            "z": 98.75
+          },
+          {
+            "base": 2.76385277509689,
+            "buried_mm": 13.9999389648438,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "LowerHarborLoop",
+            "visible": 4.21399974822998,
+            "x": -53.0,
+            "y": 4.19999980926514,
+            "z": 99.25
+          }
+        ],
+        "models": {
+          "zongzi": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 36.5617485046387,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "after_max_mm": 0.637054443359375,
+                "after_min_mm": 0.0,
+                "max_mm": -13.3628845214844,
+                "min_mm": -13.9999389648438,
+                "support": {
+                  "LowerHarborLoop": 17
+                }
+              },
+              "foot.R": {
+                "after_max_mm": 0.637054443359375,
+                "after_min_mm": 0.0,
+                "max_mm": -13.3628845214844,
+                "min_mm": -13.9999389648438,
+                "support": {
+                  "LowerHarborLoop": 17
+                }
+              }
+            }
+          }
+        },
+        "rise_mm": 13.9999389648438
+      }
+    },
+    "unchanged": true,
+    "wrong_floor_count": 14
+  }
+}

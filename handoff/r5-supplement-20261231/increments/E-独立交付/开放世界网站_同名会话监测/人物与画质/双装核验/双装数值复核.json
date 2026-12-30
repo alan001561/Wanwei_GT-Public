@@ -1,0 +1,46 @@
+{
+  "time": "2026-12-28T02:33:44+08:00",
+  "same_face_shape": true,
+  "suits": {
+    "winter": {
+      "face_vertices": 12461,
+      "affected": {
+        "head": 10566,
+        "lidMask": 2796,
+        "iris.R": 936,
+        "lidFall": 784,
+        "lidDepth": 1212,
+        "lidRise": 436,
+        "iris.L": 936,
+        "lipUp": 448,
+        "lipDown": 444
+      },
+      "weight_error": 1e-05,
+      "grip": {
+        "skin_near_grip": 523,
+        "negative_samples": 11,
+        "minimum_signed_mm": -3.9964,
+        "within_2mm": 18,
+        "held_prop_vertices": 7880,
+        "hand_vertices": 773
+      }
+    },
+    "spring": {
+      "face_vertices": 12461,
+      "affected": {
+        "head": 10566,
+        "lidMask": 2796,
+        "iris.R": 936,
+        "lidFall": 784,
+        "lidDepth": 1212,
+        "lidRise": 436,
+        "iris.L": 936,
+        "lipUp": 448,
+        "lipDown": 444
+      },
+      "weight_error": 1e-05,
+      "grip": null
+    }
+  },
+  "scope": "初始面部曲面、权重与冬装皮肤顶点相对主杆近似间隙。未计布面、缠线、手指三角面、动作和简化误差。"
+}

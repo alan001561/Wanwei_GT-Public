@@ -1,0 +1,43 @@
+--- a/street_module.gd
++++ b/street_module.gd
+@@ -170,6 +170,32 @@
+ 
+ func wall(parent: Node3D,label: String,p: Vector3,size: Vector3) -> void:
+ 	solid(parent,label,Transform3D(Basis.IDENTITY,p),size)
++
++
++## 来客模型只补可见铺装与其站立面之间的高度差。碰撞、问候和航行仍使用原始地面。
++func actor_paving_lift(p: Vector3) -> float:
++	var best := 0.0
++	for seg in _street_segments:
++		if not seg.has("paving_lift"):
++			continue
++		var a: Vector3 = seg.a
++		var b: Vector3 = seg.b
++		var span := Vector2(b.x-a.x,b.z-a.z)
++		var length2 := span.length_squared()
++		if length2 < .000001:
++			continue
++		var at := Vector2(p.x-a.x,p.z-a.z)
++		var t := at.dot(span)/length2
++		if t < 0.0 or t > 1.0:
++			continue
++		var half_width: float = seg.width*.5
++		if (at-span*t).length_squared() > half_width*half_width:
++			continue
++		var y := lerpf(a.y,b.y,t)
++		if absf(y-p.y) > .001:
++			continue
++		best = maxf(best,y+float(seg.paving_lift)-p.y)
++	return best
+ 
+ 
+ func floor_height(p: Vector3) -> float:
+@@ -303,6 +329,7 @@
+ 			elevation = .019
+ 		elif label == "LowerHarborLoop" or label == "InnerCourtyardBridge":
+ 			elevation = .014
++		_street_segments.back()["paving_lift"] = elevation
+ 		var lift := Vector3.UP*elevation
+ 		stones.quad(a+half+lift,b+half+lift,b-half+lift,a-half+lift,color,style,width)
+ 		var high := maxf(a.y,b.y)>7.0 and a.distance_to(b)>8

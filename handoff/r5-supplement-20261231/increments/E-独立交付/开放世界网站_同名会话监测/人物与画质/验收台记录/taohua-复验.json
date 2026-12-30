@@ -1,0 +1,38 @@
+{
+  "time": "2026-12-28T15:38:49+08:00",
+  "subject": "taohua",
+  "model": "08828efff472177f0289ed7298606a3db4d02c252f7aaf14baeb31b634a65919",
+  "mode": 0,
+  "passed": true,
+  "scripts": {
+    "stage.gd": "8d098391a174218c8042219d78a1b2b2798009b53bea28b07cf19538d702b4ee",
+    "attention.gd": "99c6329e6724cea09ace2619bb4a439d9f21b5009675a71dc31af0f9fe517ed6",
+    "expression.gd": "e382e978b8bcbeec6523c4b39c68eb21d0ac8d1eece944475ce7a3213a0bcd2e",
+    "project.godot": "0e9716d7f0fdb9cdc73306d58eef0066d27a7000d56d9c6a85e8a052db8bd497"
+  },
+  "samples": [
+    {
+      "samples": 160
+    },
+    {
+      "iris.L": 0.00192329532001168,
+      "iris.L_X": 0.00189056247472763,
+      "iris.L_Y": 0.00067969411611557,
+      "iris.R": 0.00192329532001168,
+      "iris.R_X": 0.00189056247472763,
+      "iris.R_Y": 0.00067969411611557,
+      "lidFall": 0.0695449113845825,
+      "lidFall_X": 3.01282838677253e-08,
+      "lidFall_Y": 0.0668691024184227,
+      "lipDown": 0.00395206175744534,
+      "lipDown_X": 0.00123687158338726,
+      "lipDown_Y": 0.00390856992453337,
+      "lipUp": 0.000955171242821962,
+      "lipUp_X": 0.00012022779264953,
+      "lipUp_Y": 0.000912398099899292,
+      "samples": 160
+    }
+  ],
+  "file": "taohua-console.log",
+  "console_hash": "3275bdbc92d847e02823b75e8d66b1448cd6da07334f4225072c4c36c40788ee"
+}

@@ -1,0 +1,41 @@
+--- a/atelier/costume.py
++++ b/atelier/costume.py
+@@ -320,20 +320,21 @@
+     a=SHAFT
+     b=orth(a,X)
+     f=a.cross(b)
+     p=GRIP
+-    g.line([wrist-a*.24,(wrist+p)*.5+b*1.64,p+b*2.16,p+b*2.47+f*1.23],
+-           [2.42,3.27,3.96,3.42],'81182e','silk',12,hint=a,aspect=.7)
++    # Taper from the wrist, keeping the lined palm tangent to the grip.
++    g.line([wrist-a*.24,(wrist+p)*.5+b*1.64,p+b*3.21,p+b*3.15+f*1.23],
++           [2.42,3.27,3.96,3.42],'81182e','silk',12,hint=a,aspect=lambda t:.7-.235*smooth(t*2.4))
+     for j in range(4):
+         base=p+a*((j-1.5)*1.74)
+         pts=[base+b*(2.81-.19*i)+f*.62 for i in range(2)]
+         pts+=[base+b*1.89+f*1.81,base+b*.23+f*2.49,base-b*1.7+f*1.67,
+-              base-b*2.21+f*.12,base-b*1.52-f*1.62]
++              base-b*2.15+f*.12,base-b*1.52-f*1.62]
+         g.stroke(pts[1:],lambda t:.87-.12*t-.23*t**8,
+                  lambda t,u,q:blend('ffddcb','ee9382',t*.43),'skin',8,12,hint=a)
+         g.stroke(pts[:3],.98,'8b2639','silk',8,5,hint=a)
+-    g.stroke([wrist+a*1.07,p-f*2.48+a*2.76,p-f*1.2-b*1.61+a*3.47,
+-              p-b*2.1+f*1.41+a*2.37,p-b*.76+f*2.77+a*1.47],
++    g.stroke([wrist+a*1.07,p-b*0.04-f*2.82+a*3.46,p-f*1.93-b*1.96+a*4.12,
++              p-b*2.4+f*0.22+a*4.34,p-b*2.12+f*1.43+a*4.18],
+              lambda t:1.43-.68*t,lambda t,u,q:blend('841c32',SKIN,smooth(t*5-1.5)),'skin',9,12,hint=b)
+ 
+ def arms(g,s,winter):
+     a,b,c,d=joints(winter,s)
+@@ -416,9 +417,10 @@
+     for t,r in [(-111.4,2.95),(-28,1.94),(-11.39,1.91),(10.28,1.83)]:
+         g.line([at(t-r*1.49),at(t),at(t+r*1.49)],[.86,r+.29,.86],GOLD,'gold',6,hint=a,flat=True)
+         g.line([at(t-r*1.12,0,1.26),at(t,0,1.67),at(t+r*1.12,0,1.26)],[.29,r*.82,.29],
+                lambda f,y,p:blend('97152f','ff422f',cos(y*tau)*.52+.5),'syrup',4,hint=a,flat=True)
+-    for base,l in [(-102.7,17),(-23,8.42),(4.5,3.31)]:
++    # Leave the upper thumb clear while retaining the top end of the wrap.
++    for base,l in [(-102.7,17),(-23,8.42),(5.6,2.21)]:
+         for s in (-1,1):
+             g.line([at(base+l*i/34,1.52*sin(i*.53*s),1.52*cos(i*.53*s)) for i in range(35)],
+                    .31,'d51f31','silk',5)
+     g.stroke([at(-99),at(-98,3),at(-101,5),at(-104,6.31)],.29,RED,'silk',6,10)

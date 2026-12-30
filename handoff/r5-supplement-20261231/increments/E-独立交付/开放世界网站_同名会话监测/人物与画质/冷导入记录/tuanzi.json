@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T12:08:58+08:00",
+  "verified": true,
+  "model": "tuanzi",
+  "sha256": "6458fb4e680df6e9ca27cd7b3a523990bd80727d41fafe4013b9425236838ac6",
+  "source_bytes": 8260252,
+  "import_size": 4462731,
+  "import_sha256": "f8e428408f0434994c190994a4e469e8e7c9c4e482975f3f25c9b6d269af8c91",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.5,
+    "idle": true,
+    "idle_seconds": 4.0,
+    "joints": 36,
+    "mesh": 1,
+    "name": "tuanzi",
+    "peak_lid_bone_m": 0.0706097632646561,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 8
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "tuanzi-游戏设置-输出.log",
+  "console": "2e9ec5aecf44e766512863203915a6312a5d4fa2340b5d8c5dbaff5f45118d11"
+}

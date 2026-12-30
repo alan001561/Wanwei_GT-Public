@@ -1,0 +1,363 @@
+{
+  "time": "2026-12-28T11:37:22+08:00",
+  "files": {
+    "jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/harbor_module.gd": "7328dfee81a799d2ed234f6df4512ef0198acb055d4c51a251573229e635cb87",
+    "jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/terrain_profile.gd": "9638d69356904cdbbc58d40c7d917e29aa8830c355b2c87b9f3edfb56a660753",
+    "jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/pad_contact.gd": "8d1ee9d7cf0e785d0070827720a22b4e696d9f80b1f4e06395c3bda674b5147a",
+    "jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/reef_life.gd": "c2aef4182af6068e29c01330e256f0d02287e691fdd72902e51e32464a50ef2f",
+    "jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/tidal_stone.gdshader": "4143724b5d9ff975e867547506442d7444048d749a646fa2666af94bdc4e2d84",
+    "jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/cove_water.gdshader": "635d74dcf1ea0c0982a0630a6518b1ef7b52dea4d49800d392fc155bb534637a",
+    "jobs/02_harbor/project/districts/glass_tide/modules/02_harbor/reef_life.gdshader": "2cd997c9af77ff01bff98a854404d5dec1fa48a4d7dc38daa1fd39e34782f9bc",
+    "jobs/03_streets/project/districts/glass_tide/modules/03_streets/street_module.gd": "4473375b9f37ac4b46649f41b683f4bc0ca3e53d9d6f38a7dd916639564d078d",
+    "jobs/03_streets/project/districts/glass_tide/modules/03_streets/dockyard.gd": "a9e4e9bdaee4edf86deeb099d0ca36622f590d98d43aeb13c82dcd448144c611",
+    "jobs/03_streets/project/districts/glass_tide/modules/03_streets/joinery.gd": "8944ee5080fabdbdf97ef3930720ec3125703540fb7c55fa2fbda1c8e67222e5",
+    "jobs/03_streets/project/districts/glass_tide/modules/03_streets/market.gd": "7dd86fc2e06f3bdb2d52bf782974abba650e8ec2b6094c52c3cd81f05645cf42",
+    "jobs/03_streets/project/districts/glass_tide/modules/03_streets/shophouse.gd": "23d6b1085a577705cffaf079e80bf03eef5c9bfc07e2df27133feff76b9c002c",
+    "jobs/03_streets/project/districts/glass_tide/modules/03_streets/shells.json": "bac619994d9e8350757b32aae9e87c792483acb70e60731f439937426d6108bd",
+    "jobs/03_streets/project/districts/glass_tide/modules/03_streets/buildings.json": "50acf6c5942076bbe233c711d4afc5eee721cb4d4b9cd3f8ebb032d47f370da7",
+    "jobs/04_rooms/project/districts/glass_tide/modules/04_rooms/rooms.json": "bcb84b00bda309e2bee899a55c1fee51de48f13cf3089ed4428d023fe3dd52f7",
+    "jobs/04_rooms/project/districts/glass_tide/modules/04_rooms/room_module.gd": "5af0111343f3dce7ca0ea330eb5d817576af14ce77869b4a7d6b361d536951e3",
+    "jobs/01_assembly/project/voyage/neighbors.gd": "8af039d834342366588bbd5c444cad21a011f6a6e9e6f9fa7bc5ac009ae88f7f",
+    "jobs/01_assembly/project/districts/glass_tide/glass_tide_island.gd": "960ed1869620068e43697fbd9c0fc590ba1554e510884f8a6af84bbe20dd2423"
+  },
+  "result": {
+    "cold_hot": {
+      "16": {
+        "delta_mm": 0.0,
+        "points": 10,
+        "vertices": 42822
+      },
+      "4": {
+        "delta_mm": 0.0,
+        "points": 10,
+        "vertices": 43758
+      },
+      "8": {
+        "delta_mm": 0.0,
+        "points": 10,
+        "vertices": 43056
+      }
+    },
+    "lights": 8,
+    "planes": 211,
+    "segments": 211,
+    "survey": {
+      "tanghulu": {
+        "five": [
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.0,
+            "y": 2.40000009536743,
+            "z": 64.8199996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.25,
+            "y": 2.40000009536743,
+            "z": 64.8199996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -61.75,
+            "y": 2.40000009536743,
+            "z": 64.8199996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.0,
+            "y": 2.40000009536743,
+            "z": 64.5699996948242
+          },
+          {
+            "base": 2.40000009536743,
+            "buried_mm": 19.0000534057617,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "MainArrivalStreet",
+            "visible": 2.41900014877319,
+            "x": -62.0,
+            "y": 2.40000009536743,
+            "z": 65.0699996948242
+          }
+        ],
+        "models": {
+          "tanghulu_spring": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 9.95619964599609,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              },
+              "foot.R": {
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              }
+            }
+          },
+          "tanghulu_winter": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 0,
+                "high1.0": 0,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 9.95619964599609,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              },
+              "foot.R": {
+                "max_mm": -19.0000534057617,
+                "min_mm": -19.0000534057617,
+                "support": {
+                  "MainArrivalStreet": 40
+                }
+              }
+            }
+          }
+        },
+        "ring": {
+          "0.65": {
+            "angle_distance_pass": 18,
+            "clear": 47,
+            "max_dy_mm": 0.0,
+            "samples": 72
+          },
+          "1.0": {
+            "angle_distance_pass": 41,
+            "clear": 70,
+            "max_dy_mm": 0.0,
+            "samples": 72
+          },
+          "1.5": {
+            "angle_distance_pass": 43,
+            "clear": 72,
+            "max_dy_mm": 0.0,
+            "samples": 72
+          },
+          "2.0": {
+            "angle_distance_pass": 43,
+            "clear": 72,
+            "max_dy_mm": 1.37114524841309,
+            "samples": 72
+          },
+          "2.8": {
+            "angle_distance_pass": 43,
+            "clear": 72,
+            "max_dy_mm": 6.73460960388184,
+            "samples": 72
+          },
+          "3.0": {
+            "angle_distance_pass": 0,
+            "clear": 72,
+            "max_dy_mm": 8.66794586181641,
+            "samples": 72
+          }
+        }
+      },
+      "youtiao": {
+        "five": [
+          {
+            "base": 1.84583330154419,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.0,
+            "y": 2.40000009536743,
+            "z": 66.379997253418
+          },
+          {
+            "base": 1.78989712397257,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.25,
+            "y": 2.40000009536743,
+            "z": 66.379997253418
+          },
+          {
+            "base": 1.86354172229767,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -70.75,
+            "y": 2.40000009536743,
+            "z": 66.379997253418
+          },
+          {
+            "base": 1.84583330154419,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.0,
+            "y": 2.40000009536743,
+            "z": 66.129997253418
+          },
+          {
+            "base": 1.84583330154419,
+            "buried_mm": 0.0,
+            "has_room": false,
+            "has_street": true,
+            "owner": "03",
+            "paving": "StonePlaza",
+            "visible": 2.40000009536743,
+            "x": -71.0,
+            "y": 2.40000009536743,
+            "z": 66.629997253418
+          }
+        ],
+        "models": {
+          "youtiao": {
+            "eye_light": {
+              "cover": {
+                "high0.0": 0,
+                "high0.02": 0,
+                "high0.021": 1,
+                "high1.0": 1,
+                "low0.0": 0,
+                "low0.02": 0,
+                "low0.021": 0,
+                "low1.0": 0
+              },
+              "dist": 1.71756374835968,
+              "range": 5.19999980926514,
+              "x": -71.5,
+              "y": 5.22000026702881,
+              "z": 67.4700012207031
+            },
+            "feet": {
+              "foot.L": {
+                "max_mm": 1.99103355407715,
+                "min_mm": 0.0,
+                "support": {
+                  "StonePlaza": 19
+                }
+              },
+              "foot.R": {
+                "max_mm": 1.99127197265625,
+                "min_mm": 0.0,
+                "support": {
+                  "StonePlaza": 19
+                }
+              }
+            }
+          }
+        },
+        "ring": {
+          "0.65": {
+            "angle_distance_pass": 18,
+            "clear": 47,
+            "max_dy_mm": 0.0,
+            "samples": 72
+          },
+          "1.0": {
+            "angle_distance_pass": 39,
+            "clear": 68,
+            "max_dy_mm": 1.58810615539551,
+            "samples": 72
+          },
+          "1.5": {
+            "angle_distance_pass": 43,
+            "clear": 72,
+            "max_dy_mm": 9.24205780029297,
+            "samples": 72
+          },
+          "2.0": {
+            "angle_distance_pass": 43,
+            "clear": 67,
+            "max_dy_mm": 882.796168327332,
+            "samples": 72
+          },
+          "2.8": {
+            "angle_distance_pass": 43,
+            "clear": 72,
+            "max_dy_mm": 1199.84138011932,
+            "samples": 72
+          },
+          "3.0": {
+            "angle_distance_pass": 0,
+            "clear": 71,
+            "max_dy_mm": 1302.07341909409,
+            "samples": 72
+          }
+        }
+      }
+    }
+  },
+  "soles": "a12881755a4b9ed6e3905839461db7af53d4199d2a18fe0d1f16c4b644ab2345",
+  "output": "47719dfb59ae5526b367c5342aae182e166dbd6f8f6fb56b815d1858ba0a2011",
+  "script": "d69448f41e65f464482e406d00698c9ac35c2d0970d8541f24b1c061bcc8ad09"
+}

@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T12:10:44+08:00",
+  "verified": true,
+  "model": "tangou",
+  "sha256": "2a8967e3174a78ec0f99c43a6aabdf2dc3061bbfed2a437b9a7a2b39a0b4218c",
+  "source_bytes": 9433444,
+  "import_size": 4801501,
+  "import_sha256": "191bb1ceb8620b2fa9aed1bd481f71fa6828ab2331adbea97832614c8138db79",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.5,
+    "idle": true,
+    "idle_seconds": 4.0,
+    "joints": 36,
+    "mesh": 1,
+    "name": "tangou",
+    "peak_lid_bone_m": 0.0720081552863121,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 10
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "tangou-游戏设置-输出.log",
+  "console": "eb8f24bf23bab0dca24d0eb128ec7c8dc120371c532bc9478f477321d8437c08"
+}

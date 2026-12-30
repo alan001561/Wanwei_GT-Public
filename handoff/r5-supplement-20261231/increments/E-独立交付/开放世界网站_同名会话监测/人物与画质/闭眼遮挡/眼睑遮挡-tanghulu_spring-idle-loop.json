@@ -1,0 +1,337 @@
+{
+ "key": "tanghulu_spring",
+ "hash": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+ "triangles": {
+  "face": 4615,
+  "ink": 896,
+  "eyelid": 2392
+ },
+ "pose": {
+  "lidRise": [
+   -9.313225746154785e-07,
+   60.000136494636536,
+   17.00001209974289
+  ],
+  "lidFall": [
+   -3.6670826375484467e-06,
+   -59.999965131282806,
+   17.00001209974289
+  ],
+  "lidDepth": [
+   -4.656612873077393e-06,
+   2.2351741790771484e-05,
+   -39.99999910593033
+  ],
+  "lidMask": [
+   -7.450580596923828e-06,
+   -2.2351741790771484e-05,
+   -53.00000682473183
+  ],
+  "iris.R": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "iris.L": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "angles": {
+  "0": [
+   {
+    "dx": 0.0,
+    "dy": 0.0,
+    "base": {},
+    "uncovered": {},
+    "front": {},
+    "parts": {},
+    "peak": 0.0,
+    "projected_sample": null
+   },
+   {
+    "dx": -1.9,
+    "dy": 1.2,
+    "base": {
+     "vert": 86,
+     "center": 159
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 22,
+     "center": 52
+    },
+    "parts": {
+     "colored": 74
+    },
+    "peak": 0.38649630218411346,
+    "projected_sample": [
+     -53.419939332629234,
+     1458.9877575613311
+    ]
+   },
+   {
+    "dx": 1.9,
+    "dy": 1.2,
+    "base": {
+     "vert": 86,
+     "center": 159
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 22,
+     "center": 52
+    },
+    "parts": {
+     "colored": 74
+    },
+    "peak": 0.386495290752606,
+    "projected_sample": [
+     53.41993775226177,
+     1458.9877575613311
+    ]
+   },
+   {
+    "dx": -1.9,
+    "dy": -1.2,
+    "base": {
+     "vert": 67,
+     "center": 98
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 3,
+     "center": 5
+    },
+    "parts": {
+     "colored": 8
+    },
+    "peak": 0.17657799923803452,
+    "projected_sample": [
+     -53.41841300869982,
+     1455.371142033388
+    ]
+   },
+   {
+    "dx": 1.9,
+    "dy": -1.2,
+    "base": {
+     "vert": 67,
+     "center": 98
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 3,
+     "center": 5
+    },
+    "parts": {
+     "colored": 8
+    },
+    "peak": 0.17657694004077484,
+    "projected_sample": [
+     53.418411416361714,
+     1455.371142033388
+    ]
+   }
+  ],
+  "-30": [
+   {
+    "dx": 0.0,
+    "dy": 0.0,
+    "base": {},
+    "uncovered": {},
+    "front": {},
+    "parts": {},
+    "peak": 0.0,
+    "projected_sample": null
+   },
+   {
+    "dx": -1.9,
+    "dy": 1.2,
+    "base": {
+     "vert": 86,
+     "center": 159
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 18,
+     "center": 48
+    },
+    "parts": {
+     "colored": 66
+    },
+    "peak": 0.32464954259711476,
+    "projected_sample": [
+     -3.6646033462644922,
+     1458.9877575613311
+    ]
+   },
+   {
+    "dx": 1.9,
+    "dy": 1.2,
+    "base": {
+     "vert": 86,
+     "center": 160
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 36,
+     "center": 56
+    },
+    "parts": {
+     "colored": 92
+    },
+    "peak": 0.7078323933698769,
+    "projected_sample": [
+     88.86144434645803,
+     1458.9877575613311
+    ]
+   },
+   {
+    "dx": -1.9,
+    "dy": -1.2,
+    "base": {
+     "vert": 67,
+     "center": 98
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 3,
+     "center": 9
+    },
+    "parts": {
+     "colored": 12
+    },
+    "peak": 0.22867371233520828,
+    "projected_sample": [
+     -2.3777025004500487,
+     1455.2991821234423
+    ]
+   },
+   {
+    "dx": 1.9,
+    "dy": -1.2,
+    "base": {
+     "vert": 67,
+     "center": 99
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 2,
+     "center": 3
+    },
+    "parts": {
+     "colored": 5
+    },
+    "peak": 0.24689621454595567,
+    "projected_sample": [
+     88.39777629175803,
+     1455.1643494945763
+    ]
+   }
+  ],
+  "30": [
+   {
+    "dx": 0.0,
+    "dy": 0.0,
+    "base": {},
+    "uncovered": {},
+    "front": {},
+    "parts": {},
+    "peak": 0.0,
+    "projected_sample": null
+   },
+   {
+    "dx": -1.9,
+    "dy": 1.2,
+    "base": {
+     "vert": 86,
+     "center": 160
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 36,
+     "center": 56
+    },
+    "parts": {
+     "colored": 92
+    },
+    "peak": 0.7078342457184235,
+    "projected_sample": [
+     -88.86144571509641,
+     1458.9877575613311
+    ]
+   },
+   {
+    "dx": 1.9,
+    "dy": 1.2,
+    "base": {
+     "vert": 86,
+     "center": 159
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 18,
+     "center": 48
+    },
+    "parts": {
+     "colored": 66
+    },
+    "peak": 0.3246486803424773,
+    "projected_sample": [
+     3.6646019776261127,
+     1458.9877575613311
+    ]
+   },
+   {
+    "dx": -1.9,
+    "dy": -1.2,
+    "base": {
+     "vert": 67,
+     "center": 99
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 2,
+     "center": 3
+    },
+    "parts": {
+     "colored": 5
+    },
+    "peak": 0.24689822779208015,
+    "projected_sample": [
+     -88.39777768994838,
+     1455.1643494945763
+    ]
+   },
+   {
+    "dx": 1.9,
+    "dy": -1.2,
+    "base": {
+     "vert": 67,
+     "center": 98
+    },
+    "uncovered": {},
+    "front": {
+     "vert": 3,
+     "center": 9
+    },
+    "parts": {
+     "colored": 12
+    },
+    "peak": 0.22867283411045491,
+    "projected_sample": [
+     2.37770112996197,
+     1455.2991821234423
+    ]
+   }
+  ]
+ },
+ "clip": "idle-loop",
+ "vertices": 2796,
+ "centroids": 5048,
+ "script": "a17211aa5b35370d040e0054d5d51fca56590635f627784f9a90b77d692df38e",
+ "projector": "5ff73d786a6dc2fc97e58f0589be2a1e2ff89ab4df9e1d48bd79d5483a8beab6",
+ "time": "2026-12-28T13:03:39+08:00"
+}

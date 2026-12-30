@@ -1,0 +1,38 @@
+{
+  "time": "2026-12-28T15:44:34+08:00",
+  "subject": "guihua",
+  "model": "5ec43f1fc174b42ccfaa72120cacb2be9c3dd9979cef7b4bb7105f1c3dd733b6",
+  "mode": 0,
+  "passed": true,
+  "scripts": {
+    "stage.gd": "8d098391a174218c8042219d78a1b2b2798009b53bea28b07cf19538d702b4ee",
+    "attention.gd": "99c6329e6724cea09ace2619bb4a439d9f21b5009675a71dc31af0f9fe517ed6",
+    "expression.gd": "e382e978b8bcbeec6523c4b39c68eb21d0ac8d1eece944475ce7a3213a0bcd2e",
+    "project.godot": "0e9716d7f0fdb9cdc73306d58eef0066d27a7000d56d9c6a85e8a052db8bd497"
+  },
+  "samples": [
+    {
+      "samples": 160
+    },
+    {
+      "iris.L": 0.00190406898036599,
+      "iris.L_X": 0.00189436972141266,
+      "iris.L_Y": 0.000497244298458099,
+      "iris.R": 0.00190406898036599,
+      "iris.R_X": 0.00189436972141266,
+      "iris.R_Y": 0.000497244298458099,
+      "lidFall": 0.0735939666628838,
+      "lidFall_X": 1.1641537511764e-08,
+      "lidFall_Y": 0.0707623660564423,
+      "lipDown": 0.0039507495239377,
+      "lipDown_X": 0.000678143231198192,
+      "lipDown_Y": 0.00392718380317092,
+      "lipUp": 0.000954855117015541,
+      "lipUp_X": 0.000178261863766238,
+      "lipUp_Y": 0.000938732177019119,
+      "samples": 160
+    }
+  ],
+  "file": "guihua-console.log",
+  "console_hash": "6142e776f3b86c1008521f58ae6060dc8d50ffeed26be65f1f360ef4617030c4"
+}

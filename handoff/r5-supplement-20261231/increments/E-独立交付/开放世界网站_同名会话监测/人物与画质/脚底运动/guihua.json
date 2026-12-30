@@ -1,0 +1,69 @@
+{
+  "clips": {
+    "greet": {
+      "seconds": 3.0416667461395264,
+      "frames": 149,
+      "feet": {
+        "foot.L": {
+          "vertices": 286,
+          "pad_vertices": 52,
+          "lowest": -7.6e-05,
+          "highest": -7.6e-05,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        },
+        "foot.R": {
+          "vertices": 286,
+          "pad_vertices": 52,
+          "lowest": -8.1e-05,
+          "highest": -8.1e-05,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        }
+      }
+    },
+    "idle": {
+      "seconds": 4.041666507720947,
+      "frames": 196,
+      "feet": {
+        "foot.L": {
+          "vertices": 286,
+          "pad_vertices": 52,
+          "lowest": -7.6e-05,
+          "highest": -7.6e-05,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        },
+        "foot.R": {
+          "vertices": 286,
+          "pad_vertices": 52,
+          "lowest": -8.1e-05,
+          "highest": -8.1e-05,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        }
+      }
+    }
+  },
+  "units": "mm",
+  "fps": 48,
+  "residual_mm": 0.00051,
+  "root": "固定于原点，应用场景层级、动作与逆绑定矩阵",
+  "review": false,
+  "time": "2026-12-28T15:42:07+08:00",
+  "key": "guihua",
+  "sha256": "5ec43f1fc174b42ccfaa72120cacb2be9c3dd9979cef7b4bb7105f1c3dd733b6",
+  "script": "98fd2e98fe9bfa2f8a9de87ed57770b866be6631cd363bb30d24ac05c11b59d3"
+}

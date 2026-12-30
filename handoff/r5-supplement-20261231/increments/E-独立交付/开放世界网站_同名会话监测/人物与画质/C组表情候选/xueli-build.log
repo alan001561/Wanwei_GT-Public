@@ -1,0 +1,11 @@
+xueli 137743 vertices 266606 triangles
+Info: Saved as "xueli.blend"
+INFO Draco mesh compression is available, use library at C:\Users\神域\Documents\ChatGPT\开放世界网站\.tools\blender-4.5.16\blender-4.5.16-windows-x64\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+03:22:22 | INFO: Starting glTF 2.0 export
+03:22:22 | INFO: Extracting primitive: xueli
+03:22:23 | INFO: Primitives created: 10
+03:22:24 | INFO: Finished glTF 2.0 export in 1.4367470741271973 s
+
+Blender 4.5.16 LTS (hash 3f6797307da5 built 2026-11-10 01:34:06)
+
+Blender quit

@@ -1,0 +1,33 @@
+{
+  "result": {
+    "actor": "hetao",
+    "base": {
+      "bind_error_mm": 0.000181901384621597,
+      "frames": 270,
+      "head_span": 2.52399271345777,
+      "peak_at": 84,
+      "peak_mm": 75.083039700985,
+      "vertical_mm": 0.0,
+      "vertices": 64
+    },
+    "candidate": {
+      "bind_error_mm": 0.000181901384621597,
+      "frames": 270,
+      "head_span": 2.52557070342963,
+      "peak_at": 0,
+      "peak_mm": 0.0,
+      "vertical_mm": 0.0,
+      "vertices": 64
+    },
+    "frames": 270,
+    "max_yaw_diff": 0.00490780989051665
+  },
+  "model": {
+    "model": "64591045a456a9871accc97b594b733817856b7e814c2fc45c39e8c107f339d4",
+    "import": "3e3c4bf1a1a25b76dc0c2d9bb6ceb7c880000efe802bae1948928ae49100bd40"
+  },
+  "script": "0c83f389547da753c3c501f1f8d433a7d1ccd073a0d50e8846eb91b959a89229",
+  "time": "2026-12-28T12:04:53+08:00",
+  "log": "70b8b62474686987f54559c23acb3965e2063a0da56d5aa9691a60838726c287",
+  "patch": "e01d7552c6e2a47ff091e8abff9ce1d38b3989dadb84355898f68b6289e83417"
+}

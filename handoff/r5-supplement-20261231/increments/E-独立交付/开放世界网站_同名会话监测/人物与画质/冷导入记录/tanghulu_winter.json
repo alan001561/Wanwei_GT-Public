@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-28T03:28:01+08:00",
+  "verified": true,
+  "model": "tanghulu_winter",
+  "sha256": "d41448ef505bc699550144bcb3e446b7e22992250fd223890141b4112c8e4fa0",
+  "source_bytes": 4659012,
+  "import_size": 2543519,
+  "import_sha256": "c341b7f66455655e876aef947b1a515267c8ce7646e67b45e4f05064f51cdb18",
+  "engine": {
+    "face": 8,
+    "greet": true,
+    "greet_seconds": 2.5,
+    "idle": true,
+    "idle_seconds": 4.0,
+    "joints": 36,
+    "mesh": 1,
+    "name": "tanghulu_winter",
+    "peak_lid_bone_m": 0.0597476214170456,
+    "sampled": true,
+    "surfaces": 9
+  }
+}

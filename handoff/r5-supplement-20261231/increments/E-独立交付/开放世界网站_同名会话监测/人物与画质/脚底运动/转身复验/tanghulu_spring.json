@@ -1,0 +1,33 @@
+{
+  "result": {
+    "actor": "tanghulu_spring",
+    "base": {
+      "bind_error_mm": 0.000140774574219904,
+      "frames": 270,
+      "head_span": 2.54070695318229,
+      "peak_at": 84,
+      "peak_mm": 55.0669282674789,
+      "vertical_mm": 0.0,
+      "vertices": 80
+    },
+    "candidate": {
+      "bind_error_mm": 0.000140774574219904,
+      "frames": 270,
+      "head_span": 2.54155192918219,
+      "peak_at": 0,
+      "peak_mm": 0.0,
+      "vertical_mm": 0.0,
+      "vertices": 80
+    },
+    "frames": 270,
+    "max_yaw_diff": 0.00405363066443032
+  },
+  "model": {
+    "model": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+    "import": "312ac6e594654187eb6f53cf4a6f837252d3fd0b2f53a08a04ec1d8b80335a3f"
+  },
+  "script": "0c83f389547da753c3c501f1f8d433a7d1ccd073a0d50e8846eb91b959a89229",
+  "time": "2026-12-28T04:22:35+08:00",
+  "log": "50b134d235f6ff6694a3c1c416e7f7fc548d2f3b0305c69c1bb9cf865d80739a",
+  "patch": "e01d7552c6e2a47ff091e8abff9ce1d38b3989dadb84355898f68b6289e83417"
+}

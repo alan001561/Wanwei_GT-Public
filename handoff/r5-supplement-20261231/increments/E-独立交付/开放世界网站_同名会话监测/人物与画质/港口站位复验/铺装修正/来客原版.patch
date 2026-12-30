@@ -1,0 +1,29 @@
+--- a/neighbors.gd
++++ b/neighbors.gd
+@@ -95,6 +95,17 @@
+ 		talking=-1
+ 	set_process(true)
+ 
++func _model_origin(i:int) -> Vector3:
++	var base:Vector3=feet[i]
++	if not game.island or not game.island.has_method("get_module_by_id"):
++		return base
++	var street:Node=game.island.get_module_by_id("03")
++	if street and street.has_method("actor_paving_lift"):
++		var lift:float=street.actor_paving_lift(base)
++		if is_finite(lift) and lift>0. and lift<=.03:
++			return base+Vector3.UP*lift
++	return base
++
+ func mount(i:int,model:PackedScene) -> bool:
+ 	if not model or (live.has(i) and live[i].file==asset(i)):
+ 		return false
+@@ -110,7 +121,7 @@
+ 	if previous:
+ 		previous.node.name=IDS[i]+"_old"
+ 	node.name=IDS[i]
+-	node.position=feet[i]
++	node.position=_model_origin(i)
+ 	node.rotation.y=previous.node.rotation.y if previous else FACING[i]
+ 	add_child(node)
+ 	var rig:Skeleton3D=node.find_children("*","Skeleton3D",true,false)[0]

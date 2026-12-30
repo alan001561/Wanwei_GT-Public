@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T12:08:24+08:00",
+  "verified": true,
+  "model": "xueli",
+  "sha256": "a9b880fdc27a959c5e5e0f7b6e65fabc251998ef4531f9e658cdc11c34b85be1",
+  "source_bytes": 9782008,
+  "import_size": 4995440,
+  "import_sha256": "4811c7e018387e34f592892624a5cd3dac549d4fdc96e8ebd9bc22572fb459f8",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.5,
+    "idle": true,
+    "idle_seconds": 4.0,
+    "joints": 36,
+    "mesh": 1,
+    "name": "xueli",
+    "peak_lid_bone_m": 0.072491854429245,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 10
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "xueli-游戏设置-输出.log",
+  "console": "0c6ede615bc2091a8bad88dfac0cc4a0f6b52d386675e37627518d8fe8fe2848"
+}

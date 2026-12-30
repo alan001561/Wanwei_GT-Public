@@ -1,0 +1,43 @@
+--- a/attention.gd
++++ b/attention.gd
+@@ -50,19 +50,38 @@
+ 	var swing:=Basis.from_euler(Vector3(pitch,turn,roll))
+ 	var extra:=(basis.inverse()*swing*basis).get_rotation_quaternion()
+ 	rig.set_bone_pose_rotation(bone,(rig.get_bone_pose_rotation(bone)*extra).normalized())
+ 
++var _engaged:=0.
++
++# 在角色静止时的头部坐标中叠加表情。这样随头转身时，眼睛不会向眼窝内侧滑动。
+ func _shift(rig:Skeleton3D,key:String,offset:Vector3) -> void:
+ 	var bone:int=_map[key]
+ 	var parent:=rig.get_bone_parent(bone)
+-	var local:=rig.get_bone_global_pose(parent).basis.inverse()*offset
+-	rig.set_bone_pose_position(bone,rig.get_bone_pose_position(bone)+local)
++	if parent<0:return
++	var basis:=rig.get_bone_global_rest(parent).basis.orthonormalized()
++	var rest:=rig.get_bone_rest(bone).origin
++	var authored:=basis*(rig.get_bone_pose_position(bone)-rest)
++	var target:=authored
++	if key=="iris.L" or key=="iris.R":
++		# 糖葫芦空闲时看糖串。玩家走近时逐渐把视线交给目标。
++		target=authored*(1.-_engaged)+offset
++		target.x=clampf(target.x,-.0019,.0019)
++		target.y=clampf(target.y,-.0012,.0012)
++	else:
++		# 保留已烘焙的微笑，让口型使用余下的行程，避免微笑与元音相加后张口过大。
++		var span:=.0009 if key=="lipUp" else .0039
++		var spare:=clampf(1.-absf(authored.y)/span,0.,1.)
++		target+=offset*spare
++		target.y=clampf(target.y,-span,span)
++	rig.set_bone_pose_position(bone,rest+basis.inverse()*target)
+ 
+ func _process_modification_with_delta(delta:float) -> void:
+ 	if _map.is_empty() or delta<=0.:
+ 		return
+ 	var rig:=get_skeleton()
+ 	var dt:=minf(delta,.045)
++	_engaged=lerpf(_engaged,smoothstep(.12,.82,weight),1.-exp(-dt*12.))
+ 	var t:=_time
+ 	var breath:=sin(t*1.54+phase+.14*sin(.74*t+phase))
+ 	var aside:=sin(.83*t+phase+.22*sin(1.43*t))
+ 	var shoulder:=.026*sin(phase*3.3+1.5)+.022*aside+.009*breath

@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T12:02:49+08:00",
+  "verified": true,
+  "model": "tanghulu_spring",
+  "sha256": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+  "source_bytes": 3089508,
+  "import_size": 1653832,
+  "import_sha256": "c7b780b463a58c90ba780ffeb6b25d7a7bd89ab2c0f32dda4bd88a0af0d297ca",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 2.5,
+    "idle": true,
+    "idle_seconds": 4.0,
+    "joints": 35,
+    "mesh": 1,
+    "name": "tanghulu_spring",
+    "peak_lid_bone_m": 0.0597476214170456,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 1,
+    "sampled": true,
+    "surfaces": 8
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "tanghulu_spring-多人-游戏设置-输出.log",
+  "console": "51f1f9ac6e07b914b6b8014fb5912f5a3842be3aba940d2e2fed22330bd81c75"
+}

@@ -1,0 +1,229 @@
+{
+  "time": "2026-12-28T03:05:12+08:00",
+  "source": "005267d1725626c5bd2ce17a2b107074cec682472def04ce6294666901f475b5",
+  "candidate": "6ae2ff8969c71de0428b48358049278bc23df4c8784f9cc538ce60ac1fea9226",
+  "original": {
+    "parts": {
+      "cuff0": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.7539
+      },
+      "cuff1": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.7166
+      },
+      "cuff2": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.6794
+      },
+      "cuff3": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.6421
+      },
+      "finger0": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 1.4572,
+        "min_hull_gap_mm": 0.8391
+      },
+      "finger1": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 1.4199,
+        "min_hull_gap_mm": 0.8019
+      },
+      "finger2": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 1.3827,
+        "min_hull_gap_mm": 0.7647
+      },
+      "finger3": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 1.3454,
+        "min_hull_gap_mm": 0.7276
+      },
+      "glove": {
+        "vertices": 48,
+        "faces": 38,
+        "intersecting_hulls": 12,
+        "inside": 5,
+        "min_vertex_gap_mm": -10.8054,
+        "min_hull_gap_mm": -13.028
+      },
+      "thumb": {
+        "vertices": 117,
+        "faces": 110,
+        "intersecting_hulls": 19,
+        "inside": 10,
+        "min_vertex_gap_mm": -3.8381,
+        "min_hull_gap_mm": -4.1584
+      }
+    },
+    "near_accessories": {
+      "glove": 0,
+      "finger0": 0,
+      "cuff0": 0,
+      "finger1": 0,
+      "cuff1": 0,
+      "finger2": 0,
+      "cuff2": 0,
+      "finger3": 0,
+      "cuff3": 0,
+      "thumb": 0
+    },
+    "thumb_vs_fingers": {
+      "finger0": 0,
+      "finger1": 0,
+      "finger2": 35,
+      "finger3": 90
+    },
+    "thumb_to_glove": 46,
+    "cuffs_to_glove": {
+      "cuff0": 51,
+      "cuff1": 34,
+      "cuff2": 36,
+      "cuff3": 62
+    },
+    "overlaps": 31,
+    "inside": 15,
+    "held_vertices": 773,
+    "held_faces": 708,
+    "prop_vertices": 7880,
+    "prop_faces": 8139
+  },
+  "candidate_result": {
+    "parts": {
+      "cuff0": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.7539
+      },
+      "cuff1": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.7166
+      },
+      "cuff2": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.6794
+      },
+      "cuff3": {
+        "vertices": 48,
+        "faces": 42,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 2.6421
+      },
+      "finger0": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 0.912,
+        "min_hull_gap_mm": 0.4661
+      },
+      "finger1": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 0.8748,
+        "min_hull_gap_mm": 0.4289
+      },
+      "finger2": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 0.8375,
+        "min_hull_gap_mm": 0.3911
+      },
+      "finger3": {
+        "vertices": 104,
+        "faces": 98,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 0.8003,
+        "min_hull_gap_mm": 0.3539
+      },
+      "glove": {
+        "vertices": 48,
+        "faces": 38,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 0.7956,
+        "min_hull_gap_mm": 0.4937
+      },
+      "thumb": {
+        "vertices": 117,
+        "faces": 110,
+        "intersecting_hulls": 0,
+        "inside": 0,
+        "min_vertex_gap_mm": 0.6434,
+        "min_hull_gap_mm": 0.643
+      }
+    },
+    "near_accessories": {
+      "glove": 0,
+      "finger0": 0,
+      "cuff0": 0,
+      "finger1": 0,
+      "cuff1": 0,
+      "finger2": 0,
+      "cuff2": 0,
+      "finger3": 0,
+      "cuff3": 0,
+      "thumb": 0
+    },
+    "thumb_vs_fingers": {
+      "finger0": 0,
+      "finger1": 0,
+      "finger2": 0,
+      "finger3": 0
+    },
+    "thumb_to_glove": 40,
+    "cuffs_to_glove": {
+      "cuff0": 63,
+      "cuff1": 44,
+      "cuff2": 54,
+      "cuff3": 68
+    },
+    "overlaps": 0,
+    "inside": 0,
+    "held_vertices": 773,
+    "held_faces": 708,
+    "prop_vertices": 7880,
+    "prop_faces": 8139
+  },
+  "negative_restore_wrap": 32,
+  "scope": "源件握持局部。以十八边形截面裁切面片，间隙按截面各边向外平移量估计，单位毫米。局部装饰和指间用三角形边面穿越计数，不含共面或完整内含。手套与指套和拇指根须保留接缝。本结果不含导出简化、完整动作或实拍。"
+}

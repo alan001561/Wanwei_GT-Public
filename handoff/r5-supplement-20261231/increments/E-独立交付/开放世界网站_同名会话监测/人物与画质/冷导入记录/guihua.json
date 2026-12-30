@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T15:43:54+08:00",
+  "verified": true,
+  "model": "guihua",
+  "sha256": "5ec43f1fc174b42ccfaa72120cacb2be9c3dd9979cef7b4bb7105f1c3dd733b6",
+  "source_bytes": 8078108,
+  "import_size": 4328735,
+  "import_sha256": "a2ec6c724efe39a9de1793cd91295f12767b398a3386cfb4dd22ce007b4d6e2b",
+  "engine": {
+    "face": 8,
+    "game_greet_returned": true,
+    "game_idle_crossed": true,
+    "greet": true,
+    "greet_seconds": 3.04166674613953,
+    "idle": true,
+    "idle_seconds": 4.04166650772095,
+    "joints": 66,
+    "mesh": 1,
+    "name": "guihua",
+    "peak_lid_bone_m": 0.0726151317358017,
+    "raw_greet_loop": 0,
+    "raw_idle_loop": 0,
+    "sampled": true,
+    "surfaces": 9
+  },
+  "project": "万味山海-访客验证-90eb0345",
+  "script": "4d7d8cfb7952893d02ef9af75da1fd7c6b0507d4d64fb9b82aee0dd968ec8144",
+  "log": "guihua-游戏设置-输出.log",
+  "console": "fd4d98936bbe703577557309871c711ff077b994074e14db377323ad8adb71cb"
+}

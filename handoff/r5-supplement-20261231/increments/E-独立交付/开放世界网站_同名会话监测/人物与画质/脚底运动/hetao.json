@@ -1,0 +1,69 @@
+{
+  "clips": {
+    "greet": {
+      "seconds": 2.5,
+      "frames": 121,
+      "feet": {
+        "foot.L": {
+          "vertices": 440,
+          "pad_vertices": 32,
+          "lowest": 0.000229,
+          "highest": 0.000229,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        },
+        "foot.R": {
+          "vertices": 440,
+          "pad_vertices": 32,
+          "lowest": 0.000111,
+          "highest": 0.000111,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        }
+      }
+    },
+    "idle": {
+      "seconds": 4.0,
+      "frames": 193,
+      "feet": {
+        "foot.L": {
+          "vertices": 440,
+          "pad_vertices": 32,
+          "lowest": 0.000229,
+          "highest": 0.000229,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        },
+        "foot.R": {
+          "vertices": 440,
+          "pad_vertices": 32,
+          "lowest": 0.000111,
+          "highest": 0.000111,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        }
+      }
+    }
+  },
+  "units": "mm",
+  "fps": 48,
+  "residual_mm": 0.0002047,
+  "root": "固定于原点，应用场景层级、动作与逆绑定矩阵",
+  "review": false,
+  "time": "2026-12-28T12:04:44+08:00",
+  "key": "hetao",
+  "sha256": "64591045a456a9871accc97b594b733817856b7e814c2fc45c39e8c107f339d4",
+  "script": "98fd2e98fe9bfa2f8a9de87ed57770b866be6631cd363bb30d24ac05c11b59d3"
+}

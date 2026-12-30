@@ -1,0 +1,98 @@
+{
+  "at": "2026-12-28T15:47:05+08:00",
+  "report": {
+    "checks": 264,
+    "gap_frames": 0,
+    "met": 16383,
+    "misses": [],
+    "mounts": 32,
+    "peak_live": 4,
+    "saves": 16,
+    "visits": [
+      "youtiao",
+      "hongshu",
+      "guokui",
+      "zongzi",
+      "lvdou",
+      "taohua",
+      "ciba",
+      "guihua",
+      "tangyuan",
+      "hetao",
+      "xueli",
+      "tuanzi",
+      "tangou",
+      "tanghulu"
+    ]
+  },
+  "models": {
+    "youtiao": {
+      "model": "64b64a590ef9483a9794da58d8be5d8b5a4821b1ed5f552909bcfe0fa34e32ae",
+      "import": "17ee1540e4b42d64d429256ec0683b311b24942a0a1470d779a809fd27064c2e"
+    },
+    "hongshu": {
+      "model": "8d787bfd7427f096113c418040f116ff28517ec816e72bf51157d94450530a8e",
+      "import": "b6e74272e75399085231379d34eb619d9b44a4057f841c8f571da61a7d0ec06c"
+    },
+    "guokui": {
+      "model": "bdc94d02f411b31e4549b6bacef3712f423b39d1bc06539085e8cf1b917230ad",
+      "import": "ef6f9817cb710bb5efabeb43a569eb12dc898a90b7448b8f9ff979a85c1187b1"
+    },
+    "zongzi": {
+      "model": "e4a810f0cd1f8cb258296b13e29ae8e7c8ebbe530dd4519af087fbb5bc1f6d97",
+      "import": "15472c55f8b3422138d2039c62f5812f83518b19baf640f686a7521918da1df3"
+    },
+    "lvdou": {
+      "model": "7b5df2f9c65866f900bd9f8c4a6577809efdd2c432e016f8f9564173c928507f",
+      "import": "0cedb26803eba88ed43424dd4bf459e160e3d0787ccdb6e95947be77dbee0160"
+    },
+    "taohua": {
+      "model": "08828efff472177f0289ed7298606a3db4d02c252f7aaf14baeb31b634a65919",
+      "import": "7f535d9b4e1c11559f61f6a4a2b98f803c715b522c88958b1626f3233b2f87de"
+    },
+    "ciba": {
+      "model": "0125509b415379c7df0f26d2934cfcbebe5b8720f6546dce7fc393e8a34dd8d7",
+      "import": "5ab952b5b21785d4e14ca41a1f73c5fddf13867b43ddf33e2b76c21ee8b5a6e1"
+    },
+    "guihua": {
+      "model": "5ec43f1fc174b42ccfaa72120cacb2be9c3dd9979cef7b4bb7105f1c3dd733b6",
+      "import": "a2ec6c724efe39a9de1793cd91295f12767b398a3386cfb4dd22ce007b4d6e2b"
+    },
+    "tangyuan": {
+      "model": "7c4f6543c2324e96ad3edaea5386eeeff8868fcd7ded02a0e1ad15c56d70092f",
+      "import": "78bc980ceb2ed06ce58c56c0d1b91ea93dc94ee918aba7da6c1c41e804c921c7"
+    },
+    "hetao": {
+      "model": "64591045a456a9871accc97b594b733817856b7e814c2fc45c39e8c107f339d4",
+      "import": "3e3c4bf1a1a25b76dc0c2d9bb6ceb7c880000efe802bae1948928ae49100bd40"
+    },
+    "xueli": {
+      "model": "a9b880fdc27a959c5e5e0f7b6e65fabc251998ef4531f9e658cdc11c34b85be1",
+      "import": "4811c7e018387e34f592892624a5cd3dac549d4fdc96e8ebd9bc22572fb459f8"
+    },
+    "tuanzi": {
+      "model": "6458fb4e680df6e9ca27cd7b3a523990bd80727d41fafe4013b9425236838ac6",
+      "import": "f8e428408f0434994c190994a4e469e8e7c9c4e482975f3f25c9b6d269af8c91"
+    },
+    "tangou": {
+      "model": "2a8967e3174a78ec0f99c43a6aabdf2dc3061bbfed2a437b9a7a2b39a0b4218c",
+      "import": "191bb1ceb8620b2fa9aed1bd481f71fa6828ab2331adbea97832614c8138db79"
+    },
+    "tanghulu_winter": {
+      "model": "d41448ef505bc699550144bcb3e446b7e22992250fd223890141b4112c8e4fa0",
+      "import": "79879474b2f9d9bc00c97d253121bc53ffdb17233b69be99b69c9f1106698068"
+    },
+    "tanghulu_spring": {
+      "model": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+      "import": "c7b780b463a58c90ba780ffeb6b25d7a7bd89ab2c0f32dda4bd88a0af0d297ca"
+    }
+  },
+  "scripts": {
+    "threaded.gd": "6cb7c2ae888eb8100264413d3b4bbb661d1a6d0b65b184a794be20317f4c27b1",
+    "visit_cast.gd": "af784c12eab8d32accca95ae4a810101a0c6ede038e9229abe2a518f1a85f30f",
+    "voyage/neighbors.gd": "14a0d4b3ae78e563d431eb764ade7a606ce6e8a1ed6b1128684e64418ceb201c",
+    "voyage/attention.gd": "6dd75444fcf460550eccadc27d3ac6afd634dbc51446b7ac08fd82d5bc535b82",
+    "project.godot": "dd896f7d7795a127e668ea62f95a2d7bdeb588f4e456929f5019f8f36da4ca5f"
+  },
+  "log": "967e38e159feaa455ecda409df96dba5be185c30c31459527b566c41fc8ca2e0"
+}

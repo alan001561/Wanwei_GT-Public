@@ -1,0 +1,69 @@
+{
+  "clips": {
+    "greet": {
+      "seconds": 2.5,
+      "frames": 121,
+      "feet": {
+        "foot.L": {
+          "vertices": 476,
+          "pad_vertices": 32,
+          "lowest": -6e-06,
+          "highest": -6e-06,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        },
+        "foot.R": {
+          "vertices": 476,
+          "pad_vertices": 32,
+          "lowest": 7.9e-05,
+          "highest": 7.9e-05,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        }
+      }
+    },
+    "idle": {
+      "seconds": 4.0,
+      "frames": 193,
+      "feet": {
+        "foot.L": {
+          "vertices": 476,
+          "pad_vertices": 32,
+          "lowest": -6e-06,
+          "highest": -6e-06,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        },
+        "foot.R": {
+          "vertices": 476,
+          "pad_vertices": 32,
+          "lowest": 7.9e-05,
+          "highest": 7.9e-05,
+          "peak_xz": 0.0,
+          "peak_y": 0.0,
+          "peak_at": 0.0,
+          "end_gap": 0.0,
+          "review": false
+        }
+      }
+    }
+  },
+  "units": "mm",
+  "fps": 48,
+  "residual_mm": 0.0006474,
+  "root": "固定于原点，应用场景层级、动作与逆绑定矩阵",
+  "review": false,
+  "time": "2026-12-28T12:08:53+08:00",
+  "key": "tuanzi",
+  "sha256": "6458fb4e680df6e9ca27cd7b3a523990bd80727d41fafe4013b9425236838ac6",
+  "script": "98fd2e98fe9bfa2f8a9de87ed57770b866be6631cd363bb30d24ac05c11b59d3"
+}
