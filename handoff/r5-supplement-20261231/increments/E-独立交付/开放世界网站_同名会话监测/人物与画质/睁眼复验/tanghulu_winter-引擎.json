@@ -1,0 +1,71 @@
+{
+  "time": "2026-12-28T16:27:21+08:00",
+  "scripts": {
+    "surface_next.gd": "7c37fcad62a88569eaec17f660f3aa297da58956e279cafb512de7a3293494b7",
+    "surface_trial46.gd": "12074622fffa9a904efb61fd5fa28a663cbb3011bd5e5d08f72fbfb3c9784b48",
+    "blink_next.gd": "d82e51175ed52f692ec9143dbac9fa95113a0d8ee39deea72eebc8611ccba06e"
+  },
+  "log": "2e52db22e5aefe737a8dc8ee66ac6729c047e47a3606ad33809a134748834537",
+  "output": "眼白曲面-tanghulu_winter-输出.log",
+  "model": {
+    "model": "d41448ef505bc699550144bcb3e446b7e22992250fd223890141b4112c8e4fa0",
+    "import": "c341b7f66455655e876aef947b1a515267c8ce7646e67b45e4f05064f51cdb18"
+  },
+  "result": {
+    "clips": {
+      "greet": {
+        "closed_diff_mm": 0.0,
+        "frames": 301,
+        "lip_diff_mm": 0.0,
+        "missing_diff_mm": 0.0,
+        "open": 257,
+        "other_diff_mm": 0.0,
+        "sample": {
+          "iris.L": [
+            1.89999866485596,
+            -1.1999979019165,
+            -0.892996788024902
+          ],
+          "iris.R": [
+            1.89999866485596,
+            -1.1999979019165,
+            0.892996788024902
+          ]
+        },
+        "shut": 7,
+        "transition": 17,
+        "xy_diff_mm": 0.0,
+        "z_error_mm": 3.52501869205213e-06,
+        "z_travel_mm": 0.892996788024902
+      },
+      "idle": {
+        "closed_diff_mm": 0.0,
+        "frames": 481,
+        "lip_diff_mm": 0.0,
+        "missing_diff_mm": 0.0,
+        "open": 437,
+        "other_diff_mm": 0.0,
+        "sample": {
+          "iris.L": [
+            1.89999866485596,
+            -1.1999979019165,
+            -0.892996788024902
+          ],
+          "iris.R": [
+            1.89999866485596,
+            -1.1999979019165,
+            0.892996788024902
+          ]
+        },
+        "shut": 7,
+        "transition": 17,
+        "xy_diff_mm": 0.0,
+        "z_error_mm": 8.30739736557007e-06,
+        "z_travel_mm": 0.893004238605499
+      }
+    },
+    "errors": [],
+    "key": "tanghulu_winter",
+    "samples": 39100
+  }
+}

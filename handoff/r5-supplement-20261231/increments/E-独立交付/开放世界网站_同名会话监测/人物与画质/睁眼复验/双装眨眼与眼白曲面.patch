@@ -1,0 +1,42 @@
+--- a/expression.gd
++++ b/expression.gd
+@@ -18,8 +18,9 @@
+ var _respond:=0.
+ var _gaze:=Vector2.ZERO
+ var _has_lips:=false
+ var _has_iris:=false
++var _hawthorn_eyes:=false
+ var _rest_height:=1.45
+ 
+ func setup(identity:int) -> void:
+ 	var rig:=get_skeleton()
+@@ -27,8 +28,9 @@
+ 	for bone in rig.get_bone_count():
+ 		_map[String(rig.get_bone_name(bone))]=bone
+ 	_has_lips=_map.has("lipDown") and _map.has("lipUp")
+ 	_has_iris=_map.has("iris.L") and _map.has("iris.R")
++	_hawthorn_eyes=identity==13 and _has_iris and _map.has("lidMask")
+ 	_rest_height=rig.get_bone_global_rest(_map.head).origin.y+.073
+ 
+ func attend(diff:float,delta:Vector3,root_turn:float,time:float,speaking:float) -> void:
+ 	_time=time
+@@ -66,8 +68,19 @@
+ 		# 糖葫芦空闲时看糖串。玩家走近时逐渐把视线交给目标。
+ 		target=authored*(1.-_engaged)+offset
+ 		target.x=clampf(target.x,-.0019,.0019)
+ 		target.y=clampf(target.y,-.0012,.0012)
++		# 闭眼时把动态眼位送回原点。只在眼罩和虹膜都由同一头骨带动时采用。
++		var mask:int=_map.get("lidMask",-1)
++		if mask>=0 and rig.get_bone_parent(mask)==parent:
++			var shift:=basis*(rig.get_bone_pose_position(mask)-rig.get_bone_rest(mask).origin)
++			var keep:=1.-smoothstep(.018,.047,-shift.z)
++			target.x*=keep
++			target.y*=keep
++			# 糖葫芦双装的眼白向两侧弯曲。沿眼白切线追视，闭眼回中后深度补偿也归零。
++			if _hawthorn_eyes:
++				var side:=1. if key=="iris.L" else -1.
++				target.z-=side*.47*target.x
+ 	else:
+ 		# 保留已烘焙的微笑，让口型使用余下的行程，避免微笑与元音相加后张口过大。
+ 		var span:=.0009 if key=="lipUp" else .0039
+ 		var spare:=clampf(1.-absf(authored.y)/span,0.,1.)

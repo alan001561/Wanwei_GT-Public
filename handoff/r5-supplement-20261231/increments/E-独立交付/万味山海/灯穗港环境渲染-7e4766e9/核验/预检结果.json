@@ -1,0 +1,104 @@
+{
+  "layout": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "photo": [
+        1059,
+        596
+      ],
+      "overflow": []
+    },
+    {
+      "width": 1200,
+      "scroll": 1200,
+      "photo": [
+        836,
+        470
+      ],
+      "overflow": []
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "photo": [
+        721,
+        406
+      ],
+      "overflow": []
+    },
+    {
+      "width": 900,
+      "scroll": 900,
+      "photo": [
+        837,
+        471
+      ],
+      "overflow": []
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "photo": [
+        714,
+        402
+      ],
+      "overflow": []
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "photo": [
+        396,
+        223
+      ],
+      "overflow": []
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "photo": [
+        359,
+        202
+      ],
+      "overflow": []
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "photo": [
+        331,
+        186
+      ],
+      "overflow": []
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "photo": [
+        294,
+        166
+      ],
+      "overflow": []
+    }
+  ],
+  "mode": "preview",
+  "errors": [],
+  "external": [],
+  "shots": 5,
+  "tests": [
+    "mode",
+    "keyboard",
+    "drag",
+    "zoom",
+    "shot-select",
+    "open-prompt",
+    "collapse-prompt",
+    "copy-text-exact-mock",
+    "manual-fallback",
+    "no-network",
+    "images-loaded"
+  ],
+  "page_sha256": "419e8d1839734ebf90c0b7635e9d778873295763e6d521116e5e56ba08a60e04",
+  "version": "159.0.4402.78"
+}

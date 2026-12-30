@@ -1,0 +1,168 @@
+{
+  "first": [
+    {
+      "name": "栈桥尽头",
+      "median": [
+        1.4915,
+        2.759
+      ],
+      "p95": [
+        2.343,
+        6.414
+      ],
+      "count": 240
+    },
+    {
+      "name": "灯笼入口",
+      "median": [
+        2.261,
+        4.1945
+      ],
+      "p95": [
+        3.64,
+        8.805
+      ],
+      "count": 240
+    },
+    {
+      "name": "轻量画质",
+      "median": [
+        1.632,
+        2.2735
+      ],
+      "p95": [
+        2.657,
+        6.999
+      ],
+      "count": 240
+    }
+  ],
+  "paired": [
+    {
+      "name": "灯笼入口",
+      "median": [
+        2.3175,
+        2.138
+      ],
+      "p95": [
+        3.437,
+        3.101
+      ],
+      "count": "2 × 240",
+      "blocks": [
+        {
+          "variant": "before",
+          "median": 2.2405,
+          "p95": 3.244,
+          "draws": 286,
+          "triangles": 1634566
+        },
+        {
+          "variant": "after",
+          "median": 2.1765,
+          "p95": 3.139,
+          "draws": 286,
+          "triangles": 1639066
+        },
+        {
+          "variant": "after",
+          "median": 2.108,
+          "p95": 2.868,
+          "draws": 286,
+          "triangles": 1639066
+        },
+        {
+          "variant": "before",
+          "median": 2.4665,
+          "p95": 3.608,
+          "draws": 286,
+          "triangles": 1634578
+        }
+      ]
+    },
+    {
+      "name": "栈桥尽头",
+      "median": [
+        1.78,
+        1.8795
+      ],
+      "p95": [
+        2.776,
+        2.794
+      ],
+      "count": "2 × 240",
+      "blocks": [
+        {
+          "variant": "before",
+          "median": 1.685,
+          "p95": 2.91,
+          "draws": 171,
+          "triangles": 940883
+        },
+        {
+          "variant": "after",
+          "median": 1.9435,
+          "p95": 2.827,
+          "draws": 171,
+          "triangles": 945383
+        },
+        {
+          "variant": "after",
+          "median": 1.8559999999999999,
+          "p95": 2.634,
+          "draws": 171,
+          "triangles": 945383
+        },
+        {
+          "variant": "before",
+          "median": 1.83,
+          "p95": 2.438,
+          "draws": 171,
+          "triangles": 940883
+        }
+      ]
+    },
+    {
+      "name": "轻量画质",
+      "median": [
+        2.0,
+        2.0785
+      ],
+      "p95": [
+        2.979,
+        3.084
+      ],
+      "count": "2 × 240",
+      "blocks": [
+        {
+          "variant": "before",
+          "median": 2.126,
+          "p95": 3.168,
+          "draws": 220,
+          "triangles": 1291858
+        },
+        {
+          "variant": "after",
+          "median": 2.182,
+          "p95": 3.322,
+          "draws": 220,
+          "triangles": 1296358
+        },
+        {
+          "variant": "after",
+          "median": 1.9585,
+          "p95": 2.718,
+          "draws": 220,
+          "triangles": 1296370
+        },
+        {
+          "variant": "before",
+          "median": 1.9409999999999998,
+          "p95": 2.676,
+          "draws": 220,
+          "triangles": 1291870
+        }
+      ]
+    }
+  ]
+}

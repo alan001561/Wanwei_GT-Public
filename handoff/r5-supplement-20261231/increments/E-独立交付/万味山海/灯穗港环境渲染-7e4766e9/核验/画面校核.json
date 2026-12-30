@@ -1,0 +1,504 @@
+{
+  "size": "1280 × 720",
+  "pairs": [
+    {
+      "view": "landing",
+      "conditions": {
+        "draws": 269,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-69.8, 4.06, 62.2)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.4, 1.86, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 1522688,
+        "view": "landing",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "after": {
+        "draws": 269,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-69.8, 4.06, 62.2)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.4, 1.86, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 1527188,
+        "view": "landing",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "before_sha256": "e45a5a82000c3ea97f1cd33c53642c7cf33a8eef4e8b22babecedc909f5ac98e",
+      "after_sha256": "02256ef96ed73cff4d88d0c2bac08b60e67882efa5a7669a6277d5eb9d4e3f86"
+    },
+    {
+      "view": "harbor",
+      "conditions": {
+        "draws": 280,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 1631110,
+        "view": "harbor",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "after": {
+        "draws": 280,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 1635610,
+        "view": "harbor",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "before_sha256": "8d53d498b3b798bb93408e0ed222fde5aca5681f5c1fcb867374cbdda87e152d",
+      "after_sha256": "44ac0c00455b73e9cd90a2910b143ce567c774e1f4f22980ab20546af6957031"
+    },
+    {
+      "view": "mooring",
+      "conditions": {
+        "draws": 264,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-92.4, 2.91, 65.2)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.32, 2.48, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 986466,
+        "view": "mooring",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "after": {
+        "draws": 264,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-92.4, 2.91, 65.2)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.32, 2.48, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 989466,
+        "view": "mooring",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "before_sha256": "4cd29a1f93381a6a422c62cf7e579df05557d87203dba29da206a532e187703c",
+      "after_sha256": "9b1068dd20ccf2b9e4ace9d7741e5c7ed7e70792175aaee3ec9d0207464b1d07"
+    },
+    {
+      "view": "dock",
+      "conditions": {
+        "draws": 171,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-91.0, 2.91, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.18, 1.49, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 940883,
+        "view": "dock",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "after": {
+        "draws": 171,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-91.0, 2.91, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.18, 1.49, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 945383,
+        "view": "dock",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "before_sha256": "cf03dd335aff26a06a80c9c54de9a156601ba62a8a0f7a34d81abefbf9bba5a5",
+      "after_sha256": "f08c3d31347f404115266ce23677b847e76715fc3a5e68f43ad69fa2ecf73c55"
+    },
+    {
+      "view": "night_port",
+      "conditions": {
+        "draws": 317,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.900201, 0.224951, -0.372875)",
+        "triangles": 1668220,
+        "view": "night_port",
+        "warmup": 12,
+        "weather": 2,
+        "weather_name": "night_sailing"
+      },
+      "after": {
+        "draws": 317,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.900201, 0.224951, -0.372875)",
+        "triangles": 1672720,
+        "view": "night_port",
+        "warmup": 12,
+        "weather": 2,
+        "weather_name": "night_sailing"
+      },
+      "before_sha256": "f77b02c9d156896ca62e4e2f21aaeb95860e47faee29268ac59ad9c7d70f0db8",
+      "after_sha256": "a7e56546d68e490818ee37d77fbef83b4343d6cbabfc219f7088a37b09374d02"
+    },
+    {
+      "view": "rain",
+      "conditions": {
+        "draws": 283,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.269516, 0.615662, 0.740488)",
+        "triangles": 1614767,
+        "view": "rain",
+        "warmup": 12,
+        "weather": 4,
+        "weather_name": "local_shower"
+      },
+      "after": {
+        "draws": 283,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.269516, 0.615662, 0.740488)",
+        "triangles": 1619267,
+        "view": "rain",
+        "warmup": 12,
+        "weather": 4,
+        "weather_name": "local_shower"
+      },
+      "before_sha256": "a5f02d04b6531f31f907bc73fb0494258a024db2e8c0f2da9807ca7041baf468",
+      "after_sha256": "c2aa0ab1d1bf3e280a1098c665d6a98022455525da5b5456648bafd628e8650d"
+    },
+    {
+      "view": "waterfront",
+      "conditions": {
+        "draws": 2109,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-114.0, 2.7, 76.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.11, -0.94, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 4777983,
+        "view": "waterfront",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "after": {
+        "draws": 2109,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-114.0, 2.7, 76.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.11, -0.94, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 4785483,
+        "view": "waterfront",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "before_sha256": "a1eb63da071cc544b9324f4263a67c8e8e05619eb7d9ed1821909453fef36fbd",
+      "after_sha256": "b33742205b559827e44283e013ed9993bc4f5d5184af5298e7c6a27b4beb5b11"
+    },
+    {
+      "view": "night",
+      "conditions": {
+        "draws": 1075,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-21.9, 4.46, 46.6)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.12, 0.17, 0.0)",
+        "sun": "(-0.900201, 0.224951, -0.372875)",
+        "triangles": 2599856,
+        "view": "night",
+        "warmup": 12,
+        "weather": 2,
+        "weather_name": "night_sailing"
+      },
+      "after": {
+        "draws": 1075,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": false,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-21.9, 4.46, 46.6)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.12, 0.17, 0.0)",
+        "sun": "(-0.900201, 0.224951, -0.372875)",
+        "triangles": 2632928,
+        "view": "night",
+        "warmup": 12,
+        "weather": 2,
+        "weather_name": "night_sailing"
+      },
+      "before_sha256": "ac01055a0a68cb6dd092f1ea9b61af1c0ab08809e1754b8e3226cb0d8c2c7385",
+      "after_sha256": "07a46efc0b98616457b460dcde9d98781a64b731654f54d3f36b2792f1399f9a"
+    },
+    {
+      "view": "low",
+      "conditions": {
+        "draws": 220,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": true,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 1291858,
+        "view": "low",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "after": {
+        "draws": 222,
+        "fov": 69.0,
+        "godot": "4.8-stable (official)",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "low": true,
+        "method": "gl_compatibility",
+        "msaa": 2,
+        "position": "(-66.0, 4.06, 64.0)",
+        "resolution": "(1280.0, 720.0)",
+        "rotation": "(-0.08, 1.570796, 0.0)",
+        "sun": "(-0.361404, 0.731354, 0.578367)",
+        "triangles": 1297510,
+        "view": "low",
+        "warmup": 12,
+        "weather": 0,
+        "weather_name": "clear_day"
+      },
+      "before_sha256": "13cfb610af4607492d2a961a62ad0ffa7abd8ab7fcda2e5519c7ab5d00e66862",
+      "after_sha256": "9f64db041a2152fd69ca48c6d120c1d8fd8a2068b4492fe0d874a7c9381a5155"
+    }
+  ],
+  "stats": [
+    {
+      "name": "灯笼入口",
+      "median": [
+        2.3175,
+        2.138
+      ],
+      "p95": [
+        3.437,
+        3.101
+      ],
+      "count": "2 × 240",
+      "blocks": [
+        {
+          "variant": "before",
+          "median": 2.2405,
+          "p95": 3.244,
+          "draws": 286,
+          "triangles": 1634566
+        },
+        {
+          "variant": "after",
+          "median": 2.1765,
+          "p95": 3.139,
+          "draws": 286,
+          "triangles": 1639066
+        },
+        {
+          "variant": "after",
+          "median": 2.108,
+          "p95": 2.868,
+          "draws": 286,
+          "triangles": 1639066
+        },
+        {
+          "variant": "before",
+          "median": 2.4665,
+          "p95": 3.608,
+          "draws": 286,
+          "triangles": 1634578
+        }
+      ]
+    },
+    {
+      "name": "栈桥尽头",
+      "median": [
+        1.78,
+        1.8795
+      ],
+      "p95": [
+        2.776,
+        2.794
+      ],
+      "count": "2 × 240",
+      "blocks": [
+        {
+          "variant": "before",
+          "median": 1.685,
+          "p95": 2.91,
+          "draws": 171,
+          "triangles": 940883
+        },
+        {
+          "variant": "after",
+          "median": 1.9435,
+          "p95": 2.827,
+          "draws": 171,
+          "triangles": 945383
+        },
+        {
+          "variant": "after",
+          "median": 1.8559999999999999,
+          "p95": 2.634,
+          "draws": 171,
+          "triangles": 945383
+        },
+        {
+          "variant": "before",
+          "median": 1.83,
+          "p95": 2.438,
+          "draws": 171,
+          "triangles": 940883
+        }
+      ]
+    },
+    {
+      "name": "轻量画质",
+      "median": [
+        2.0,
+        2.0785
+      ],
+      "p95": [
+        2.979,
+        3.084
+      ],
+      "count": "2 × 240",
+      "blocks": [
+        {
+          "variant": "before",
+          "median": 2.126,
+          "p95": 3.168,
+          "draws": 220,
+          "triangles": 1291858
+        },
+        {
+          "variant": "after",
+          "median": 2.182,
+          "p95": 3.322,
+          "draws": 220,
+          "triangles": 1296358
+        },
+        {
+          "variant": "after",
+          "median": 1.9585,
+          "p95": 2.718,
+          "draws": 220,
+          "triangles": 1296370
+        },
+        {
+          "variant": "before",
+          "median": 1.9409999999999998,
+          "p95": 2.676,
+          "draws": 220,
+          "triangles": 1291870
+        }
+      ]
+    }
+  ],
+  "html_sha256": "f896f93360b460073a50c0c9fc9dca7af9da2153d8e333673d71aca06d19c7f9",
+  "prompt_sha256": "fbf5e37e6d7342c5ae91ce5de9383893edfad88b97d5a81f03348c3db7350d9e"
+}
