@@ -1,0 +1,16 @@
+{
+  "launch": "开始游戏.cmd --probe",
+  "first": "2026-12-29T13:24:58.5901155+08:00",
+  "finished": "2026-12-29T13:25:13.1621971+08:00",
+  "exitCode": 0,
+  "requestedFrames": 120,
+  "log": [
+    "Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org",
+    "OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+    ""
+  ],
+  "userData": "build/launch-probe/Godot/app_userdata/万味山海 · 琉璃潮洲 · 留火渡",
+  "gameManifest": "9bfb416106c393f7081e1bd097645815259c4bfe1791e7e16001d0f4a7bf07cd",
+  "launcherHash": "1ad7a516ecadeb5277681f2fef60c9b44c8682e35c4ce383ecf97693be6627a1",
+  "playerDirCreated": false
+}

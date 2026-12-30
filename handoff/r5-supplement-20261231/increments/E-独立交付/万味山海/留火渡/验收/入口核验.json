@@ -1,0 +1,14 @@
+[
+  {
+    "link": "01-万味山海 ｜ 13-留火渡 · 独立剧情试玩.lnk",
+    "target": "E:\\AI总控中心\\项目\\独立交付\\万味山海\\留火渡\\开始游戏.cmd",
+    "workingDirectory": "E:\\AI总控中心\\项目\\独立交付\\万味山海\\留火渡",
+    "fileSHA256": "1ad7a516ecadeb5277681f2fef60c9b44c8682e35c4ce383ecf97693be6627a1"
+  },
+  {
+    "link": "01-万味山海 ｜ 14-留火渡 · 故事与风物（HTML）.lnk",
+    "target": "E:\\AI总控中心\\项目\\独立交付\\万味山海\\留火渡\\留火渡.html",
+    "workingDirectory": "E:\\AI总控中心\\项目\\独立交付\\万味山海\\留火渡",
+    "fileSHA256": "78c6a6ce16ddb7b58ccac47a321ed9359f8800bf005c6a8cdfd1708672a32ec8"
+  }
+]
