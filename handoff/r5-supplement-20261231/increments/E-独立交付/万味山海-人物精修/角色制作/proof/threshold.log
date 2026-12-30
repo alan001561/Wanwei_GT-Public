@@ -1,0 +1,68 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+CAST zongzi ["greet", "idle"] 4.04166650772095 2.70833325386047 10
+POSE bias100 0.0 materials 3
+LOD zongzi bias100 primitives 597222
+POSE bias085 0.0 materials 3
+LOD zongzi bias085 primitives 590592
+POSE bias065 0.0 materials 3
+LOD zongzi bias065 primitives 590592
+POSE bias045 0.0 materials 3
+LOD zongzi bias045 primitives 585726
+POSE bias030 0.0 materials 3
+LOD zongzi bias030 primitives 545214
+POSE bias020 0.0 materials 3
+LOD zongzi bias020 primitives 523302
+CAST guihua ["greet", "idle"] 4.04166650772095 3.04166674613953 10
+POSE bias100 0.0 materials 2
+LOD guihua bias100 primitives 667842
+POSE bias085 0.0 materials 2
+LOD guihua bias085 primitives 667842
+POSE bias065 0.0 materials 2
+LOD guihua bias065 primitives 657366
+POSE bias045 0.0 materials 2
+LOD guihua bias045 primitives 653922
+POSE bias030 0.0 materials 2
+LOD guihua bias030 primitives 612084
+POSE bias020 0.0 materials 2
+LOD guihua bias020 primitives 502146
+CAST hetao ["greet", "idle"] 4.0 2.5 10
+POSE bias100 0.0 materials 2
+LOD hetao bias100 primitives 904920
+POSE bias085 0.0 materials 2
+LOD hetao bias085 primitives 904920
+POSE bias065 0.0 materials 2
+LOD hetao bias065 primitives 866028
+POSE bias045 0.0 materials 2
+LOD hetao bias045 primitives 858318
+POSE bias030 0.0 materials 2
+LOD hetao bias030 primitives 790224
+POSE bias020 0.0 materials 2
+LOD hetao bias020 primitives 513432
+CAST tanghulu_spring ["greet", "idle"] 4.0 2.5 8
+POSE bias100 0.0 materials 2
+LOD tanghulu_spring bias100 primitives 212784
+POSE bias085 0.0 materials 2
+LOD tanghulu_spring bias085 primitives 212784
+POSE bias065 0.0 materials 2
+LOD tanghulu_spring bias065 primitives 203310
+POSE bias045 0.0 materials 2
+LOD tanghulu_spring bias045 primitives 201246
+POSE bias030 0.0 materials 2
+LOD tanghulu_spring bias030 primitives 196536
+POSE bias020 0.0 materials 2
+LOD tanghulu_spring bias020 primitives 181602
+CAST tanghulu_winter ["greet", "idle"] 4.0 2.5 8
+POSE bias100 0.0 materials 2
+LOD tanghulu_winter bias100 primitives 285234
+POSE bias085 0.0 materials 2
+LOD tanghulu_winter bias085 primitives 281106
+POSE bias065 0.0 materials 2
+LOD tanghulu_winter bias065 primitives 271428
+POSE bias045 0.0 materials 2
+LOD tanghulu_winter bias045 primitives 267144
+POSE bias030 0.0 materials 2
+LOD tanghulu_winter bias030 primitives 262290
+POSE bias020 0.0 materials 2
+LOD tanghulu_winter bias020 primitives 247530
