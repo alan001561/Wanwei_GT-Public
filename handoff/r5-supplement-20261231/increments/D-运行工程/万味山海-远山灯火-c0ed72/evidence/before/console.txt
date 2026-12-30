@@ -1,0 +1,25 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+gate 346 draws 1951691 primitives
+pass 278 draws 931822 primitives
+pass-night 307 draws 903283 primitives
+deck-dusk 298 draws 1457495 primitives
+aerial 874 draws 2324296 primitives
+right 527 draws 2201453 primitives
+gate-night 405 draws 2140521 primitives
+west 91 draws 300746 primitives
+village 170 draws 746755 primitives
+channel 883 draws 1717611 primitives
+gate-fog 1341 draws 5719376 primitives
+pass-low 263 draws 841939 primitives
+gate-rain 346 draws 1931838 primitives
+tower-dusk 394 draws 1384392 primitives
+vista-night 449 draws 1369485 primitives
+deck-night 282 draws 1437112 primitives
+high 1375 draws 3031937 primitives
+east 1198 draws 2498480 primitives
+shore 491 draws 1488948 primitives
+long 305 draws 787966 primitives
+blue 27 draws 442455 primitives
+RIDGE VIEWS PASS 21

@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+gate peak_frame=695 seconds=11.5833333333333 first_240_max=0.0 peak=0.83566485378504 front=540
+deck peak_frame=708 seconds=11.8 first_240_max=0.0 peak=0.75964088003868 front=540
+pass peak_frame=766 seconds=12.7666666666667 first_240_max=0.0 peak=0.54639920915225 front=540
+shore peak_frame=718 seconds=11.9666666666667 first_240_max=0.0 peak=0.58698894071954 front=540
+ANGLE_VECTOR_ERROR=0.00000050576216 CLOSURE=0.0 STEPS=4320
+LIGHT TEST PASS

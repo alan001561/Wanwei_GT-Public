@@ -1,0 +1,21 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+RIDGE HAMLETS 22 homes 5 clusters
+RIDGE FOREST 6952 trees 32 batches 164 ms
+gate 402 draws 2537323 primitives
+pass 354 draws 1647458 primitives
+pass-night 386 draws 1517275 primitives
+aerial 984 draws 2989336 primitives
+village 197 draws 1398807 primitives
+village-night 224 draws 1244134 primitives
+deck-dusk 347 draws 2051033 primitives
+deck-night 341 draws 2044065 primitives
+right 578 draws 2806015 primitives
+gate-night 489 draws 2788275 primitives
+tower-dusk 455 draws 2011562 primitives
+gate-fog 1435 draws 6429603 primitives
+pass-low 339 draws 1103299 primitives
+channel 952 draws 2371940 primitives
+high 1467 draws 3790762 primitives
+RIDGE VIEWS PASS 15

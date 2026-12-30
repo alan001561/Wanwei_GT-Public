@@ -1,0 +1,110 @@
+[
+	{
+		"draws": 487,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": false,
+		"method": "gl_compatibility",
+		"name": "gate-night-peak",
+		"tower": "(866.1979, 241.9111)",
+		"tris": 2787123,
+		"view": "[X: (-0.0, 0.0, -1.0), Y: (-0.079915, 0.996802, 0.0), Z: (0.996802, 0.079915, -0.0), O: (-66.0, 4.06, 64.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 489,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": false,
+		"method": "gl_compatibility",
+		"name": "gate-night-cross",
+		"tower": "(866.1979, 241.9111)",
+		"tris": 2788275,
+		"view": "[X: (-0.0, 0.0, -1.0), Y: (-0.079915, 0.996802, 0.0), Z: (0.996802, 0.079915, -0.0), O: (-66.0, 4.06, 64.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 386,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": false,
+		"method": "gl_compatibility",
+		"name": "pass-night-peak",
+		"tower": "(597.6184, 277.6298)",
+		"tris": 1564573,
+		"view": "[X: (0.780869, 0.0, -0.624695), Y: (0.052146, 0.99651, 0.065182), Z: (0.622515, -0.083474, 0.778144), O: (-156.0, 6.1, 58.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 386,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": false,
+		"method": "gl_compatibility",
+		"name": "pass-night-cross",
+		"tower": "(597.6184, 277.6298)",
+		"tris": 1517275,
+		"view": "[X: (0.780869, 0.0, -0.624695), Y: (0.052146, 0.99651, 0.065182), Z: (0.622515, -0.083474, 0.778144), O: (-156.0, 6.1, 58.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 386,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": false,
+		"method": "gl_compatibility",
+		"name": "pass-night-back",
+		"tower": "(597.6184, 277.6298)",
+		"tris": 1517275,
+		"view": "[X: (0.780869, 0.0, -0.624695), Y: (0.052146, 0.99651, 0.065182), Z: (0.622515, -0.083474, 0.778144), O: (-156.0, 6.1, 58.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 341,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": false,
+		"method": "gl_compatibility",
+		"name": "deck-night-peak",
+		"tower": "(870.3353, 165.963)",
+		"tris": 2044065,
+		"view": "[X: (0.080708, 0.0, -0.996738), Y: (-0.178446, 0.983844, -0.014449), Z: (0.980634, 0.17903, 0.079404), O: (-91.0, 2.91, 64.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 341,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": false,
+		"method": "gl_compatibility",
+		"name": "deck-night-cross",
+		"tower": "(870.3353, 165.963)",
+		"tris": 2044065,
+		"view": "[X: (0.080708, 0.0, -0.996738), Y: (-0.178446, 0.983844, -0.014449), Z: (0.980634, 0.17903, 0.079404), O: (-91.0, 2.91, 64.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 404,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": true,
+		"method": "gl_compatibility",
+		"name": "gate-night-low-peak",
+		"tower": "(866.1979, 241.9111)",
+		"tris": 1969431,
+		"view": "[X: (-0.0, 0.0, -1.0), Y: (-0.079915, 0.996802, 0.0), Z: (0.996802, 0.079915, -0.0), O: (-66.0, 4.06, 64.0)]",
+		"weather": 2
+	},
+	{
+		"draws": 404,
+		"fov": 69.0,
+		"lens_behind": false,
+		"low": true,
+		"method": "gl_compatibility",
+		"name": "gate-night-low-cross",
+		"tower": "(866.1979, 241.9111)",
+		"tris": 1969431,
+		"view": "[X: (-0.0, 0.0, -1.0), Y: (-0.079915, 0.996802, 0.0), Z: (0.996802, 0.079915, -0.0), O: (-66.0, 4.06, 64.0)]",
+		"weather": 2
+	}
+]
