@@ -1,0 +1,139 @@
+﻿{
+    "handoff":  "handoff/r5-supplement-20261231",
+    "base_repo":  "alan001561/Wanwei_GT-Public",
+    "base_branch":  "handoff/r5-20261228",
+    "base_commit":  "268bbbfd36e17971c8b28e8292bbb52ca45671c3",
+    "branch":  "handoff/r5-supplement-20261231",
+    "generated_at":  "2026-12-31T02:22:11.5683308+08:00",
+    "content_files":  3506,
+    "content_bytes":  2059207247,
+    "content_unique_hashes":  2863,
+    "content_unique_bytes":  1838822541,
+    "item_digest_algorithm":  "SHA-256 over sorted lines: \"\u003cfile_sha256\u003e  \u003chandoff-relative-path\u003e\\n\" (UTF-8, forward slashes), one item at a time; excludes README/manifest files",
+    "external_reference_files":  35,
+    "external_reference_bytes":  2453733,
+    "external_reference_sha256":  "d64e3329f20aed5e8fb9fe8724e853bf153ad62e695539e4d9c89c13bf5d765d",
+    "item_count":  73,
+    "items":  [
+                  {
+                      "item_id":  "CHAR-01",
+                      "name":  "人物精修 · 灯穗港来客（正式候选，15 套造型）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  919,
+                      "bytes":  850247804,
+                      "item_sha256":  "6cd0b5c45c9a65be906c798bb0dc2f0037facdd47adffac5efc4f10d007b0fbd",
+                      "unresolved":  "未穷尽极端视角、帧间穿插与所有硬件表现；正式测试未见失败；发型实验另见 CHAR-04"
+                  },
+                  {
+                      "item_id":  "CHAR-02",
+                      "name":  "人物实验 · 灯下与转身 / 眼周与脸颊 / 双装眨眼 等",
+                      "final_bucket":  "测试未过",
+                      "in_branch":  "yes",
+                      "file_count":  650,
+                      "bytes":  144751923,
+                      "item_sha256":  "9028d7d203cdd5557e17cb8480f942b7f92f12ab4eb7c824c843334c40635d3b",
+                      "unresolved":  "眼周与脸颊：最小面积/低精度导入/远距减面需继续观察；眨眼受光：外眼角残留、未在完整地图/最终材质/移动设备实测；均未进正式游戏"
+                  },
+                  {
+                      "item_id":  "CHAR-03",
+                      "name":  "人物实机对照 · 69 组（2026-12-28 历史页）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  213,
+                      "bytes":  92209599,
+                      "item_sha256":  "fba22cb46ac2ee0a01978c09e0d9e2e59f8fd4092f24aca30c8a1506f34e8b63",
+                      "unresolved":  "页面写死本机 D 盘绝对路径，跨机不可直接打开；正式角色包以 CHAR-01 的 03 人物对照.html 为准"
+                  },
+                  {
+                      "item_id":  "CHAR-04",
+                      "name":  "发型精修（实验，仅源件与预览）",
+                      "final_bucket":  "测试未过",
+                      "in_branch":  "yes",
+                      "file_count":  36,
+                      "bytes":  3873210,
+                      "item_sha256":  "64433725bca08c97d06c0123905664882593e6fe2d218659f376858ae77c2b5b",
+                      "unresolved":  "未出覆盖件、未并入最终使用说明或正式测试"
+                  },
+                  {
+                      "item_id":  "ENV-01",
+                      "name":  "灯穗港与半月湾环境渲染（7e4766e9）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  466,
+                      "bytes":  191517585,
+                      "item_sha256":  "83c08e731585f52600d5240651e2e983ea6520e14be1ba830534183e54656787",
+                      "unresolved":  "未发现测试未过；原 D play/testing/页面缓存未入包"
+                  },
+                  {
+                      "item_id":  "ENV-02",
+                      "name":  "听潮灯楼（53f7）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  258,
+                      "bytes":  191266984,
+                      "item_sha256":  "b84436f31bf7f0da47d6aa78904d7ca69038439cb73ca724960aec9b5ad8b641",
+                      "unresolved":  "未发现测试未过；D 外部参考图不在本交件"
+                  },
+                  {
+                      "item_id":  "ENV-03",
+                      "name":  "远山灯火（c0ed72）",
+                      "final_bucket":  "测试未过",
+                      "in_branch":  "yes",
+                      "file_count":  154,
+                      "bytes":  90046626,
+                      "item_sha256":  "dee2d8b0f771ec70ee829d97070efd2fbada3d1948938e982c42319ae33af7a9",
+                      "unresolved":  "最新 15:16 坡面/村屋地基仅有 probe/views 记录；文档自述“正在校对”；最终 1,240 项未确认"
+                  },
+                  {
+                      "item_id":  "META",
+                      "name":  "交接目录元数据（.gitattributes）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  1,
+                      "bytes":  8,
+                      "item_sha256":  "b0af9548928769e242183cc08ec0f21acd4995642608a859dab4e9e9c7b948e3",
+                      "unresolved":  "无"
+                  },
+                  {
+                      "item_id":  "REF-01",
+                      "name":  "实作参考（人物、环境、留火渡）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  8,
+                      "bytes":  33102,
+                      "item_sha256":  "ed3033b42169e72e254c177dfdc591539cbb6485584c54d8547d39e8c56e24c1",
+                      "unresolved":  "仅参考材料，不是新版本"
+                  },
+                  {
+                      "item_id":  "REF-02",
+                      "name":  "GT22R-46–75 任务书与旧件对照（仅任务书）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  35,
+                      "bytes":  312685,
+                      "item_sha256":  "00f34b63b7849640b3c6fa09ac65aeec9210db5ee3922d8f9aeee5d0bd38742e",
+                      "unresolved":  "30 项交件的 payload/运行件/tests 均未找到；不得把任务书当交付"
+                  },
+                  {
+                      "item_id":  "REF-03",
+                      "name":  "R5 根 THIRD_PARTY.md（原样副本）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  1,
+                      "bytes":  5105,
+                      "item_sha256":  "1d5ef7d232d01b2fec46e51d8c4eb60a318cc48f4a95c48325c8087de624deda",
+                      "unresolved":  "副本仅用于离线查阅"
+                  },
+                  {
+                      "item_id":  "STORY-01",
+                      "name":  "留火渡（独立剧情试玩）",
+                      "final_bucket":  "已回读",
+                      "in_branch":  "yes",
+                      "file_count":  765,
+                      "bytes":  494942616,
+                      "item_sha256":  "e7fbfe89027b2b2772d1fcccc5204e64d5be9ba273fd477efbff51f24eab0e74",
+                      "unresolved":  "未发现测试未过；原 E engine/play/build 因超 100MB/重复底座未收录，需按覆盖层装配"
+                  }
+              ]
+}
