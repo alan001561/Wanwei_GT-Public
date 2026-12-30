@@ -1,0 +1,43 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+MAIN res://voyage/harbor.tscn automated=false display=headless save=user://journey_test_18436_154166_435477920.cfg pos=(-66.0, 2.4, 64.0)
+TASK feast-1 phase=1 meals=0 pos=(-93.9659, 1.25, 64.0) 鲜鱼入篓 · 回客栈
+TASK feast-1 phase=2 meals=0 pos=(-16.01928, 2.8, 41.44305) 热汤出锅 · 归船将至
+H01 feast-1 closed-stop/open/enter=(-15.99015, 2.8, 38.8309) exit/close=(-15.97667, 2.8, 41.36779)
+RESTORE H01 (-16.0, 2.8, 40.0) -> (-16.0, 2.8, 40.78) 原落点受阻 · 已安置到安全地面
+TASK feast-1 phase=3 meals=1 pos=(-93.97688, 1.25, 64.00219) 灯火长明 · 归灯宴开席
+TASK feast-1 phase=3 meals=1 pos=(-93.97733, 1.25, 64.00216) 灯火长明 · 归灯宴开席
+TASK feast-1 phase=0 meals=1 pos=(-93.97747, 1.25, 64.00216) 又一日启航
+TASK feast-2 phase=1 meals=1 pos=(-93.97747, 1.25, 64.00216) 鲜鱼入篓 · 回客栈
+TASK feast-2 phase=2 meals=1 pos=(-16.00358, 2.8, 41.43663) 热汤出锅 · 归船将至
+H01 feast-2 closed-stop/open/enter=(-16.02751, 2.8, 38.82513) exit/close=(-16.01235, 2.8, 41.36837)
+TASK feast-2 phase=3 meals=2 pos=(-93.95201, 1.25, 63.99841) 灯火长明 · 归灯宴开席
+TASK feast-2 phase=3 meals=2 pos=(-93.95244, 1.25, 63.99834) 灯火长明 · 归灯宴开席
+TASK feast-2 phase=0 meals=2 pos=(-93.95258, 1.25, 63.99832) 又一日启航
+SKY sunset lamp=0.30000001192093
+SKY night_sailing lamp=0.62999999523163
+SKY dawn_fog lamp=0.14599999785423
+SKY local_shower lamp=0.20100000500679
+SKY clear_day lamp=0.07999999821186
+LOCK 9 veil_peak=0.9980973493075 fade_out=true
+LOCK F9 veil_peak=0.9980973493075 fade_out=true
+SAVE walk-save F6 -> N/9 -> F9 pos=(-93.95258, 1.25, 63.99832) yaw=2.03746299346156 pitch=0.15333333333333 mode=0 weather=3 seen=1
+LOCK F veil_peak=0.9980973493075 fade_out=true
+LOCK 9 veil_peak=0.9980973493075 fade_out=true
+LOCK F9 veil_peak=0.9980973493075 fade_out=true
+SAVE sail-save F6 -> N/9 -> F9 pos=(-132.0945, 0.0, 64.0) yaw=1.5707963267949 pitch=-0.24 mode=1 weather=3 seen=1
+LAND 1 灯穗港 first_E=true landed=(-88.0, 0.233609, 84.0) walk=(-87.49433, 0.476129, 83.76247) seen=1
+LAND 2 青瓷汀 first_E=true landed=(-10246.0, 1.54, -124.5) walk=(-10245.84, 1.54, -123.9646) seen=3
+LAND 3 云笋岫 first_E=true landed=(-9562.0, 34.69766, -10281.0) walk=(-9561.585, 34.69704, -10281.37) seen=7
+LAND 4 凝酪峡 first_E=true landed=(-36.0, 4.045, -9649.0) walk=(-35.79895, 4.07, -9649.521) seen=15
+LAND 5 赤釉环 first_E=true landed=(10587.0, 13.52335, -10581.0) walk=(10586.86, 13.57199, -10581.54) seen=31
+LAND 6 鲸鸣石门 first_E=true landed=(10183.0, 1.5, 446.0) walk=(10183.2, 1.5, 447.2426) seen=63
+ARCH (10183.0, 1.5, 446.0) -> (10183.2, 1.5, 447.2426) -> (10183.0, 1.5, 446.0016)
+LAND 7 星盐渊 first_E=true landed=(9453.771, 1.7, 10156.85) walk=(9454.214, 1.7, 10157.19) seen=127
+LAND 8 莲糖湾 first_E=true landed=(-522.0, 1.7, 10073.0) walk=(-521.5695, 1.7, 10072.64) seen=255
+LAND 9 桂蜜台 first_E=true landed=(-10353.0, 1.0015, 10578.0) walk=(-10352.54, 1.198397, 10577.69) seen=511
+BLOCKED H01 (-16.05281, 30.0, 39.8925) -> (-14.66699, 2.8, 39.31848) 已落地 · 灯穗港
+LOCK 9 veil_peak=0.9980973493075 fade_out=true
+LOCK F9 veil_peak=0.9980973493075 fade_out=true
+SAVE view-save F6 -> N/9 -> F9 pos=(-534.0, 24.0, 10073.0) yaw=-0.87985313202821 pitch=-0.29495045877434 mode=2 weather=3 seen=511
+JOURNEY PASS failures=0 checks=303 events=2028 physics=6721 resumed=0

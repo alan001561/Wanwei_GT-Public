@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+MAIN res://voyage/harbor.tscn automated=false display=headless save=user://journey_test_25356_202676_289489623.cfg pos=(-66.0, 2.4, 64.0)
+LOCK J veil_peak=0.9980973493075 fade_out=true
+IMPRINT 1 绞糖桥灯市 mask=1
+IMPRINT 2 云笼蒸坊 mask=3
+IMPRINT 3 辣汤天池 mask=7
+IMPRINT 4 银耳莲亭 mask=15
+IMPRINT 5 一勺秋 mask=31
+FIVE FAIRS PASS imprints=31
+JOURNEY PASS failures=0 checks=183 events=1507 physics=7322 resumed=0

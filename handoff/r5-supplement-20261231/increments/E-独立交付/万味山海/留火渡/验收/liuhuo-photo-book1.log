@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+FRAME 01-港口 (1280, 720)
+FRAME 02-船票 (1280, 720)
+FRAME 03-登渡 (1280, 720)
+FRAME 04-余晚 (1280, 720)
+FRAME 05-指路 (1280, 720)
+FRAME work0 (1280, 720)
+FRAME work1 (1280, 720)
+FRAME work2 (1280, 720)
+FRAME work3 (1280, 720)
+FRAME work4 (1280, 720)
+FRAME work5 (1280, 720)
+FRAME work6 (1280, 720)
+FRAME work7 (1280, 720)
+FRAME 06-舆图 (1280, 720)
+FRAME menu0 (1280, 720)
+FRAME menu1 (1280, 720)
+FRAME menu2 (1280, 720)
+FRAME menu3 (1280, 720)
+FRAME 07-选席 (1280, 720)
+FRAME night0-0 (1280, 720)
+FRAME night0-1 (1280, 720)
+FRAME night0-2 (1280, 720)
+FRAME night0-3 (1280, 720)
+FRAME night1-0 (1280, 720)
+FRAME night1-1 (1280, 720)
+FRAME night1-2 (1280, 720)
+FRAME night1-3 (1280, 720)
+FRAME 08-回到渡口 (1280, 720)
+STORY INK overflow=0 modes=0 size=(1280.0, 720.0) scale=1.0
+PHOTO PASS failures=0

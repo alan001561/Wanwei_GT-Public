@@ -1,0 +1,49 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SOUND driver=Dummy rate=44100
+AUDIO solo_Ambience rms_dbfs={ &"Master": -34.94, &"Ambience": -28.94, &"Music": -36.51, &"SFX": -33.07 }
+GAIN Ambience target=-6.0 measured=-5.99999945658545
+AUDIO solo_Music rms_dbfs={ &"Master": -44.83, &"Ambience": -29.81, &"Music": -35.83, &"SFX": -32.33 }
+GAIN Music target=-9.0 measured=-9.00000053969923
+AUDIO solo_SFX rms_dbfs={ &"Master": -43.88, &"Ambience": -30.86, &"Music": -37.19, &"SFX": -31.88 }
+GAIN SFX target=-12.0 measured=-12.0000002544642
+AUDIO mute rms_dbfs={ &"Master": -140.0, &"Ambience": -32.19, &"Music": -36.36, &"SFX": -28.45 }
+AUDIO walk rms_dbfs={ &"Master": -28.1, &"Ambience": -30.33, &"Music": -32.4, &"SFX": -140.0 }
+AUDIO inn rms_dbfs={ &"Master": -30.11, &"Ambience": -38.43, &"Music": -30.92, &"SFX": -140.0 }
+AUDIO view rms_dbfs={ &"Master": -28.9, &"Ambience": -36.33, &"Music": -29.9, &"SFX": -140.0 }
+AUDIO moored rms_dbfs={ &"Master": -27.41, &"Ambience": -28.83, &"Music": -33.4, &"SFX": -140.0 }
+AUDIO slow rms_dbfs={ &"Master": -27.27, &"Ambience": -28.93, &"Music": -32.92, &"SFX": -45.62 }
+AUDIO fast rms_dbfs={ &"Master": -26.16, &"Ambience": -28.83, &"Music": -33.4, &"SFX": -32.17 }
+AUDIO reverse rms_dbfs={ &"Master": -26.2, &"Ambience": -28.83, &"Music": -33.4, &"SFX": -32.17 }
+AUDIO sunset rms_dbfs={ &"Master": -28.25, &"Ambience": -31.93, &"Music": -30.92, &"SFX": -140.0 }
+AUDIO night rms_dbfs={ &"Master": -29.14, &"Ambience": -34.33, &"Music": -30.9, &"SFX": -140.0 }
+AUDIO fog rms_dbfs={ &"Master": -30.28, &"Ambience": -33.43, &"Music": -33.42, &"SFX": -140.0 }
+AUDIO rain rms_dbfs={ &"Master": -28.85, &"Ambience": -30.61, &"Music": -33.92, &"SFX": -140.0 }
+AUDIO clear_again rms_dbfs={ &"Master": -27.97, &"Ambience": -30.43, &"Music": -31.92, &"SFX": -140.0 }
+AUDIO tap rms_dbfs={ &"Master": -28.34, &"Ambience": -31.55, &"Music": -34.36, &"SFX": -33.95 }
+CUE tap audible_ms=101.904761904762
+AUDIO pair rms_dbfs={ &"Master": -24.86, &"Ambience": -35.32, &"Music": -37.69, &"SFX": -25.41 }
+CUE pair audible_ms=283.015873015873
+AUDIO phone_pair rms_dbfs={ &"Master": -21.52, &"Ambience": -35.84, &"Music": -35.24, &"SFX": -22.02 }
+CUE phone_pair audible_ms=285.238095238095
+AUDIO muted_cue rms_dbfs={ &"Master": -29.53, &"Ambience": -36.58, &"Music": -30.66, &"SFX": -140.0 }
+AUDIO duck rms_dbfs={ &"Master": -26.08, &"Ambience": -39.21, &"Music": -33.52, &"SFX": -27.28 }
+DUCK measured_db=-5.47346649605764
+AUDIO wood rms_dbfs={ &"Master": -30.67, &"Ambience": -35.41, &"Music": -33.1, &"SFX": -41.16 }
+AUDIO wood_alt rms_dbfs={ &"Master": -28.22, &"Ambience": -29.88, &"Music": -33.36, &"SFX": -45.07 }
+AUDIO hard rms_dbfs={ &"Master": -29.3, &"Ambience": -31.1, &"Music": -34.87, &"SFX": -42.28 }
+AUDIO hard_alt rms_dbfs={ &"Master": -29.67, &"Ambience": -40.31, &"Music": -30.31, &"SFX": -44.21 }
+AUDIO water rms_dbfs={ &"Master": -31.76, &"Ambience": -40.7, &"Music": -34.03, &"SFX": -37.36 }
+AUDIO water_alt rms_dbfs={ &"Master": -30.37, &"Ambience": -34.59, &"Music": -33.49, &"SFX": -39.52 }
+AUDIO desktop rms_dbfs={ &"Master": -26.81, &"Ambience": -29.38, &"Music": -35.4, &"SFX": -32.17 }
+AUDIO burst rms_dbfs={ &"Master": -24.65, &"Ambience": -30.2, &"Music": -37.74, &"SFX": -26.36 }
+AUDIO reset_walk rms_dbfs={ &"Master": -28.1, &"Ambience": -30.33, &"Music": -32.4, &"SFX": -140.0 }
+AUDIO phone_wood rms_dbfs={ &"Master": -28.71, &"Ambience": -31.68, &"Music": -32.25, &"SFX": -43.31 }
+AUDIO phone_wood_alt rms_dbfs={ &"Master": -30.58, &"Ambience": -35.76, &"Music": -33.37, &"SFX": -39.1 }
+AUDIO phone_hard rms_dbfs={ &"Master": -32.66, &"Ambience": -35.57, &"Music": -37.03, &"SFX": -42.23 }
+AUDIO phone_hard_alt rms_dbfs={ &"Master": -29.29, &"Ambience": -37.86, &"Music": -30.22, &"SFX": -40.43 }
+AUDIO phone_water rms_dbfs={ &"Master": -29.85, &"Ambience": -36.02, &"Music": -32.58, &"SFX": -36.72 }
+AUDIO phone_water_alt rms_dbfs={ &"Master": -26.85, &"Ambience": -29.37, &"Music": -32.69, &"SFX": -34.69 }
+AUDIO phone rms_dbfs={ &"Master": -25.2, &"Ambience": -27.72, &"Music": -34.09, &"SFX": -30.52 }
+AUDIO phone_burst rms_dbfs={ &"Master": -22.07, &"Ambience": -27.55, &"Music": -36.62, &"SFX": -23.69 }
+SOUND PASS failures=0 peak=0.4740569293499

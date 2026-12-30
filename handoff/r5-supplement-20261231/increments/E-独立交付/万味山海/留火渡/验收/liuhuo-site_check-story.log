@@ -1,0 +1,37 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+LOCAL E:/AI总控中心/项目/独立交付/万味山海/留火渡/build/runtime/Godot/app_userdata/万味山海 · 琉璃潮洲 · 留火渡
+SITE present=Liuhuo:<Node3D#250668394036> guest_count=14 mode=0
+Z 76 max=-6.4 x=-303 mid -6.4
+Z 78 max=-6.4 x=-303 mid -6.4
+Z 80 max=-6.4 x=-303 mid -6.4
+Z 82 max=-6.4 x=-303 mid -6.4
+Z 84 max=-6.4 x=-303 mid -6.4
+Z 86 max=-6.4 x=-303 mid -6.4
+Z 88 max=-6.4 x=-303 mid -6.4
+Z 90 max=-6.4 x=-303 mid -6.4
+Z 92 max=-6.396 x=-197 mid -6.4
+Z 94 max=-6.319 x=-197 mid -6.4
+Z 96 max=-6.0 x=-197 mid -6.4
+Z 98 max=-5.401 x=-197 mid -6.4
+Z 100 max=-4.762 x=-197 mid -6.392
+Z 102 max=-4.308 x=-197 mid -6.332
+Z 104 max=-4.063 x=-197 mid -6.173
+Z 106 max=-3.741 x=-200 mid -5.94
+Z 108 max=-3.285 x=-200 mid -5.562
+Z 110 max=-2.617 x=-200 mid -4.918
+Z 112 max=-1.788 x=-200 mid -3.939
+Z 114 max=-0.911 x=-200 mid -2.723
+Z 116 max=-0.16 x=-197 mid -1.532
+Z 118 max=0.321 x=-208 mid -0.624
+Z 120 max=0.526 x=-208 mid -0.073
+Z 122 max=0.575 x=-197 mid 0.214
+Z 124 max=0.664 x=-197 mid 0.367
+Z 126 max=0.84 x=-197 mid 0.477
+Z 128 max=1.202 x=-197 mid 0.546
+Z 130 max=1.73 x=-197 mid 1.364
+Z 132 max=2.332 x=-264 mid 2.182
+Z 134 max=3.221 x=-264 mid 3.0
+SITE sea_max=-3.841 n=759 nearest_route=32.4997711181641
+SITE nominal_floor=1.41999995708466 blocked=false playable=(-255.0, 1.42, 100.0)
+SITE anchors=559

@@ -1,0 +1,27 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+MAIN res://voyage/harbor.tscn automated=false display=headless save=user://journey_test_50616_224186_3825629607.cfg pos=(-66.0, 2.4, 64.0)
+STREET youtiao 游双 油条 press steps=3 marks=1
+STREET tanghulu 唐小照 糖葫芦 order steps=3 marks=8193
+STREET hongshu 阿炭 烤红薯 roast steps=3 marks=8195
+STREET guokui 石砚 锅盔烧饼 fire steps=3 marks=8199
+STREET lvdou 桑青 绿豆糕 mould steps=2 marks=8215
+STREET taohua 陶枝 桃花酥 petal steps=5 marks=8247
+STREET ciba 杵哥 红糖糍粑 pound steps=3 marks=8311
+STREET guihua 桂阿圆 桂花糕 order steps=3 marks=8439
+STREET tangyuan 宁团团 芝麻汤圆 fill steps=2 marks=8695
+STREET xueli 雪笙 冰糖雪梨 fire steps=3 marks=9719
+STREET hetao 枣安 红枣核桃 fill steps=2 marks=10231
+STREET zongzi 叶回 粽叶粽 order steps=3 marks=10239
+STREET tangou 藕娘 桂花糖藕 lotus steps=3 marks=14335
+STREET tuanzi 茶丸 抹茶团子 order steps=3 marks=16383
+LOCK E veil_peak=0.9980973493075 fade_out=true
+TICKET PASS arrival=(-233.19, 1.42, 97.23) host_met=1 low=true
+TASK 归灯宴·等港灯亮 phase=1 meals=0 pos=(-94.0, 1.25, 64.0) 鲜鱼入篓 · 回客栈
+TASK 归灯宴·等港灯亮 phase=2 meals=0 pos=(-16.02148, 2.8, 41.47141) 热汤出锅 · 归船将至
+TASK 归灯宴·等港灯亮 phase=3 meals=1 pos=(-93.97253, 1.25, 64.02221) 灯火长明 · 归灯宴开席
+HOME PASS fish / inn / lamp meals=1 phase=3 weather=2
+ENDING 2 pages=4 skip=false mask=2 signatures=16383 returned=(-233.19, 1.42, 97.23)
+ENDING 1 pages=4 skip=true mask=3 signatures=16383 returned=(-233.19, 1.42, 97.23)
+LIUHUO STREET PASS cooked=23 stamps=14 endings=2 extra=1 outfit=2
+JOURNEY PASS failures=0 checks=554 events=3468 physics=11444 resumed=0

@@ -1,0 +1,21 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+MAIN res://voyage/harbor.tscn automated=false display=headless save=user://journey_test_13056_221899_829175102.cfg pos=(-66.0, 2.4, 64.0)
+LOCK E veil_peak=0.9980973493075 fade_out=true
+TICKET PASS arrival=(-233.19, 1.42, 97.23) host_met=1 low=true
+COOK 0 蒙小桥 过桥米线 steps=3 lights=1 pos=(-242.7327, 1.42, 96.58392)
+COOK 1 沈拢拢 南翔小笼馒头 steps=3 lights=3 pos=(-252.5536, 1.42, 96.6061)
+COOK 2 萨仁 奶豆腐 steps=2 lights=7 pos=(-262.3196, 1.42, 96.60847)
+COOK 3 杜小芹 麻婆豆腐 steps=3 lights=15 pos=(-272.1298, 1.42, 96.55988)
+COOK 4 郝一叶 刀削面 steps=3 lights=31 pos=(-272.1833, 1.42, 103.3829)
+COOK 5 林双喜 福州鱼丸 steps=2 lights=63 pos=(-262.3438, 1.42, 103.3702)
+COOK 6 汤莲生 排骨藕汤 steps=3 lights=127 pos=(-252.5783, 1.42, 103.4192)
+COOK 7 何照月 广式五仁月饼 steps=3 lights=255 pos=(-242.7411, 1.42, 103.4217)
+TASK 归灯宴·等港灯亮 phase=1 meals=0 pos=(-94.0, 1.25, 64.0) 鲜鱼入篓 · 回客栈
+TASK 归灯宴·等港灯亮 phase=2 meals=0 pos=(-16.02148, 2.8, 41.47141) 热汤出锅 · 归船将至
+TASK 归灯宴·等港灯亮 phase=3 meals=1 pos=(-93.97253, 1.25, 64.02221) 灯火长明 · 归灯宴开席
+HOME PASS fish / inn / lamp meals=1 phase=3 weather=2
+ENDING 1 pages=3 skip=false mask=1 signatures=0 returned=(-233.19, 1.42, 97.23)
+ENDING 2 pages=3 skip=true mask=3 signatures=0 returned=(-233.19, 1.42, 97.23)
+LIUHUO STORY PASS cooks=9 fire=8 choices=2 phase=3 stamps=0
+JOURNEY PASS failures=0 checks=366 events=1780 physics=6541 resumed=0

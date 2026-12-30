@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+MAIN res://voyage/harbor.tscn automated=false display=Windows save=user://journey_test_23636_1073732_1831447093.cfg pos=(-66.0, 2.4, 64.0)
+POINTER screen=(1440, 720) viewport=(1440.0, 720.0) zoom=1.0 offset=(80.0, 0.0) window=[X: (1.0, 0.0), Y: (0.0, 1.0), O: (0.0, 0.0)]
+TASK 归灯宴·等港灯亮 phase=1 meals=0 pos=(-94.0, 1.25, 64.0) 鲜鱼入篓 · 回客栈
+TASK 归灯宴·等港灯亮 phase=2 meals=0 pos=(-16.02148, 2.8, 41.47141) 热汤出锅 · 归船将至
+TASK 归灯宴·等港灯亮 phase=3 meals=1 pos=(-93.97253, 1.25, 64.02221) 灯火长明 · 归灯宴开席
+HOME PASS fish / inn / lamp meals=1 phase=3 weather=2
+LIUHUO POINTER PASS clicks=332 recipes=23 kinds=13 origins=23 overflow=0
+JOURNEY PASS failures=0 checks=359 events=710 physics=3382 resumed=0

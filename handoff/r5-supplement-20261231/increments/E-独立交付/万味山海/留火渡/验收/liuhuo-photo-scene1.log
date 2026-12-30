@@ -1,0 +1,29 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+RACK ["Pierveneer", "Gate", "String", "Banquet", "Lamp", "Bead", "Food0", "Store0", "Food1", "Store1", "Food2", "Store2", "Food3", "Store3", "Food4", "Store4", "Food5", "Store5", "Food6", "Store6", "Food7", "Store7", "Food8", "Store8"] actors=[8, 0, 7, 1, 6]
+MATERIAL Wood
+MATERIAL Brass
+MATERIAL Silk
+MATERIAL Coal
+MATERIAL Paper
+MATERIAL Water
+MATERIAL Food
+MATERIAL Ceramic
+FRAME 01-渡口 (1280, 720)
+FRAME 02-灶街 (1280, 720)
+FRAME 03-薄暮 (1280, 720)
+FRAME cook0 (1280, 720)
+FRAME cook1 (1280, 720)
+FRAME cook2 (1280, 720)
+FRAME cook3 (1280, 720)
+FRAME cook4 (1280, 720)
+FRAME cook5 (1280, 720)
+FRAME cook6 (1280, 720)
+FRAME cook7 (1280, 720)
+FRAME cook8 (1280, 720)
+FRAME 04-入夜 (1280, 720)
+FRAME 05-席面 (1280, 720)
+FRAME 06-全貌 (1280, 720)
+FRAME 07-雨中 (1280, 720)
+PHOTO PASS failures=0

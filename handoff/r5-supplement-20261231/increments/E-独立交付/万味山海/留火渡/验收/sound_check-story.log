@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SOUND driver=Dummy rate=44100
+AUDIO solo_Ambience rms_dbfs={ &"Master": -36.53, &"Ambience": -30.53, &"Music": -31.94, &"SFX": -35.31 }
+GAIN Ambience target=-6.0 measured=-5.99999945847641

@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "project": "01a2b229-3dde-79d3-a77f-d71561597f42",
+  "version": "2.2.0-liuhuo.1",
+  "base_snapshot": "01c74f8b3c67f4f60d277f3b4776192cc45f0c0bedd18705a02b6c533656c897",
+  "manifest_files": 1299,
+  "manifest_bytes": 379116869,
+  "imported_targets": 92,
+  "overlay": 80,
+  "new_files": 73,
+  "kinds": {
+    "order": 6,
+    "pleat": 1,
+    "mould": 2,
+    "cut": 1,
+    "fill": 3,
+    "fire": 3,
+    "moon": 1,
+    "scoop": 1,
+    "press": 1,
+    "roast": 1,
+    "petal": 1,
+    "pound": 1,
+    "lotus": 1
+  },
+  "cast": {
+    "蒙小桥": {
+      "seconds": 4,
+      "channels": 90,
+      "joints": 30
+    },
+    "沈拢拢": {
+      "seconds": 4,
+      "channels": 90,
+      "joints": 30
+    },
+    "萨仁": {
+      "seconds": 4,
+      "channels": 90,
+      "joints": 30
+    },
+    "杜小芹": {
+      "seconds": 4,
+      "channels": 174,
+      "joints": 58
+    },
+    "郝一叶": {
+      "seconds": 4,
+      "channels": 75,
+      "joints": 25
+    },
+    "林双喜": {
+      "seconds": 4,
+      "channels": 81,
+      "joints": 27
+    },
+    "汤莲生": {
+      "seconds": 4,
+      "channels": 90,
+      "joints": 30
+    },
+    "何照月": {
+      "seconds": 4,
+      "channels": 90,
+      "joints": 30
+    },
+    "余晚": {
+      "seconds": 4,
+      "channels": 174,
+      "joints": 58
+    }
+  },
+  "screenshot_counts": {
+    "九灶手艺": 61,
+    "终验画面": 70,
+    "读本选景": 37,
+    "八方来信": 28
+  },
+  "reading_sources": 19,
+  "evidence": {
+    "whole_story-final": "LIUHUO COMPLETE PASS",
+    "check-final": "VOYAGE PASS",
+    "liuhuo-story_test-final": "LIUHUO STORY PASS",
+    "liuhuo-street_test-final": "LIUHUO STREET PASS",
+    "liuhuo-archive_test-final": "LIUHUO ARCHIVE PASS",
+    "liuhuo-technique_test-final": "KITCHEN VIEWS PASS",
+    "liuhuo-letter_test-reply": "LIUHUO LETTERS PASS",
+    "liuhuo-pointer_test-final": "LIUHUO POINTER PASS",
+    "liuhuo-pointer_test-wide": "LIUHUO POINTER PASS",
+    "liuhuo-site_check-dock": "LIUHUO DECK PASS",
+    "liuhuo-photo-final": "PHOTO PASS",
+    "liuhuo-photo-folio": "PHOTO PASS",
+    "sea_trial-final": "SEA TRIAL PASS",
+    "journey-final": "JOURNEY PASS",
+    "fair_test-final": "FIVE FAIRS PASS",
+    "sound_check-final": "SOUND PASS",
+    "neighbor_test-final": "GUESTS PASS",
+    "recovery_test-final": "RECOVERY PASS"
+  },
+  "sha256": {
+    "开始游戏.cmd": "1ad7a516ecadeb5277681f2fef60c9b44c8682e35c4ce383ecf97693be6627a1",
+    "engine/Godot_v4.8-stable_win64.exe": "8c7728414c31641c0ce9411dc0e00f2f06915890d7fbf94e63b6592379ee491c",
+    "play/ready.json": "9bfb416106c393f7081e1bd097645815259c4bfe1791e7e16001d0f4a7bf07cd",
+    "play/voyage/liuhuo/tales.json": "7108d4d5fb8f43662479936bf306e70d950ac332df221cefa9e2fec66093a2cf",
+    "留火渡.md": "402364a75b75ea54508b493bb839f3468df3b8784d7154163f5ef58ac3b686b6",
+    "留火渡.html": "78c6a6ce16ddb7b58ccac47a321ed9359f8800bf005c6a8cdfd1708672a32ec8",
+    "初来人间那一天.md": "d3a4ad8cdc8e4dd396e443e296f7d23b3a2e58fe3a43edb2b35d358d26da1275",
+    "风物考据.md": "201739c3e8d76c789a7e036f491a27110416638313a3e752d21659601eb53645",
+    "THIRD_PARTY.md": "b41753fdb57f6dcc990e4d9e422b6189f68caffb828bcd6baa333d2763cfdcfb",
+    "README.md": "5bc3f1fbe4987ebfb5cab8c31058c780dd1e07c3401976d6e04314cf9626e980",
+    "tools/whole_story.gd": "dfdbbf02c2b2b44ca0002a9ed60a1a56cfa17e1193f64da0513bb2207a526fee",
+    "验收/whole_story-final.log": "bb5fc776328f65e3b4ba4b234ae2c0574f01d2bcc1dd94d5731eee94e28ca5b5",
+    "验收/读本/离线核验.json": "eafbe4f3c395afb50177b3ba4af73abc5ac05b0f53a7bc53c283215fe0325d5b"
+  }
+}

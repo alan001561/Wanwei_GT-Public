@@ -1,0 +1,43 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+HAND 0 t=0.58 tip=(-0.183914, 1.007055, 0.74791) food=(0.0, 0.0, 0.0)
+HAND 0 t=1.13 tip=(-0.143661, 1.163998, 0.746201) food=(0.0, 0.0, 0.0)
+HAND 0 t=1.83 tip=(-0.041977, 1.29825, 0.74379) food=(0.0, 0.0, 0.0)
+HAND 0 t=2.18 tip=(-0.000793, 1.303318, 0.747551) food=(0.0, 0.0, 0.0)
+HAND 0 t=2.5 tip=(0.082977, 1.23874, 0.762985) food=(0.0, 0.0, 0.0)
+HAND 0 t=2.9 tip=(0.125549, 1.107424, 0.793663) food=(0.0, 0.0, 0.0)
+HAND 0 t=3.42 tip=(0.14267, 1.060022, 0.798431) food=(0.0, 0.0, 0.0)
+SKILL 0 view=0 cues=0 frames=7
+TRAJECTORY 0 x=(-0.190643, 0.145218) y=(1.004395, 1.315982) support_drift=0.0 arcs=1 nearest=0.0 on_spoon=0
+SKILL 0 view=1 cues=0 frames=7
+TRAJECTORY 0 x=(-0.190643, 0.145218) y=(1.004395, 1.315982) support_drift=0.0 arcs=1 nearest=0.0 on_spoon=0
+HAND 4 t=0.52 tip=(0.0, 0.0, 0.0) food=(0.0, 0.0, 0.0)
+HAND 4 t=0.73 tip=(0.12674, 1.222359, 0.619339) food=(0.0, 0.0, 0.0)
+HAND 4 t=0.88 tip=(0.12851, 1.225538, 0.622681) food=(0.104556, 1.28759, 0.735995)
+HAND 4 t=1.1 tip=(0.12851, 1.225538, 0.622681) food=(0.0, 0.0, 0.0)
+HAND 4 t=1.58 tip=(0.128326, 1.225723, 0.622643) food=(0.125299, 1.262498, 0.788511)
+HAND 4 t=2.47 tip=(0.128326, 1.225723, 0.622643) food=(0.0, 0.0, 0.0)
+HAND 4 t=3.03 tip=(0.128601, 1.225529, 0.62249) food=(0.15047, 1.280343, 0.732193)
+SKILL 4 view=0 cues=3 frames=7
+TRAJECTORY 4 x=(0.128845, 0.130035) y=(1.064422, 1.064831) support_drift=0.00071232003393 arcs=3 nearest=0.0 on_spoon=0
+SKILL 4 view=1 cues=3 frames=7
+TRAJECTORY 4 x=(0.128845, 0.130035) y=(1.064422, 1.064831) support_drift=0.00071232003393 arcs=3 nearest=0.0 on_spoon=0
+HAND 5 t=0.42 tip=(0.019318, 1.194504, 0.618042) food=(0.099087, 1.218756, 0.536999)
+HAND 5 t=0.68 tip=(0.050232, 1.220775, 0.624908) food=(0.073572, 1.253006, 0.555838)
+HAND 5 t=0.85 tip=(0.083099, 1.221646, 0.615524) food=(0.081778, 1.22589, 0.607526)
+HAND 5 t=1.08 tip=(0.069244, 1.185476, 0.656693) food=(0.069244, 1.185476, 0.656693)
+HAND 5 t=1.38 tip=(0.047699, 1.08069, 0.692734) food=(0.03052, 1.152892, 0.801426)
+HAND 5 t=1.53 tip=(0.03772, 1.041062, 0.687012) food=(0.00031, 1.063576, 0.926809)
+HAND 5 t=2.72 tip=(0.080627, 1.212395, 0.625793) food=(0.080627, 1.212395, 0.625793)
+SKILL 5 view=0 cues=2 frames=7
+TRAJECTORY 5 x=(-0.009521, 0.084137) y=(1.0399, 1.221646) support_drift=0.0 arcs=2 nearest=0.0746376439929 on_spoon=7
+SKILL 5 view=1 cues=2 frames=7
+TRAJECTORY 5 x=(-0.009521, 0.084137) y=(1.0399, 1.221646) support_drift=0.0 arcs=2 nearest=0.0746376439929 on_spoon=7
+SKILL 1 view=0 cues=0 frames=3
+SKILL 2 view=0 cues=1 frames=3
+SKILL 3 view=0 cues=0 frames=3
+SKILL 6 view=0 cues=0 frames=3
+SKILL 7 view=0 cues=1 frames=3
+SKILL 8 view=0 cues=1 frames=4
+KITCHEN VIEWS PASS frames=61 errors=0

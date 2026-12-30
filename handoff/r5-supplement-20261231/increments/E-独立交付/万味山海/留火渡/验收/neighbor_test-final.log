@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+MAIN res://voyage/harbor.tscn automated=false display=headless save=user://journey_test_39804_217942_3657098381.cfg pos=(-66.0, 2.4, 64.0)
+GUEST youtiao (-71.0, 2.4, 66.38) blocked=false floor=2.40000009536743
+GUEST hongshu (-58.0, 2.438946, 58.83) blocked=false floor=2.43894574588512
+GUEST guokui (-47.0, 2.533337, 59.02) blocked=false floor=2.53333726828477
+GUEST zongzi (-53.0, 4.2, 99.0) blocked=false floor=4.19999980926514
+GUEST lvdou (-35.0, 2.666794, 49.94) blocked=false floor=2.66679383763542
+GUEST taohua (-7.0, 2.926552, 45.22) blocked=false floor=2.92655164331711
+GUEST ciba (17.0, 3.790512, 39.48) blocked=false floor=3.79051236231816
+GUEST guihua (37.0, 4.515624, 34.05) blocked=false floor=4.515624272507
+GUEST tangyuan (-14.0, 2.90201, 53.0) blocked=false floor=2.90201016711789
+GUEST hetao (-37.0, 4.2, 96.58) blocked=false floor=4.19999980926514
+GUEST xueli (-18.0, 3.781407, 78.0) blocked=false floor=3.78140698017981
+GUEST tuanzi (-56.0, 3.4, 84.6) blocked=false floor=3.40000009536743
+GUEST tangou (-41.0, 5.2, 119.4) blocked=false floor=5.19999980926514
+GUEST tanghulu (-62.0, 2.4, 64.82) blocked=false floor=2.40000009536743
+MET youtiao 1
+MET tanghulu 8193
+MET hongshu 8195
+MET guokui 8199
+MET lvdou 8215
+MET taohua 8247
+MET ciba 8311
+MET guihua 8439
+MET tangyuan 8695
+MET xueli 9719
+MET hetao 10231
+MET zongzi 10239
+MET tangou 14335
+MET tuanzi 16383
+GUESTS PASS met=14 styles=15
+JOURNEY PASS failures=0 checks=179 events=1160 physics=5139 resumed=0
