@@ -1,0 +1,9 @@
+--- a/districts/glass_tide/modules/03_streets/dockyard.gd
++++ b/districts/glass_tide/modules/03_streets/dockyard.gd
+@@ -165,5 +165,5 @@
+ 			if i>0:
+ 				var prev:=base+(i-1)*SIDES
+ 				var left:=prev+j
+ 				var right:=prev+(j+1)%SIDES
+-				indices.append_array([left,right,left+SIDES,right,right+SIDES,left+SIDES])
++				indices.append_array([left,left+SIDES,right,right,left+SIDES,right+SIDES])

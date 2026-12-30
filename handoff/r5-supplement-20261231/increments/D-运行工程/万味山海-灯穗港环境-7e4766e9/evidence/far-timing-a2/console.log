@@ -1,0 +1,9 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+VISUAL harbor p50=2.5825 p95=9.455 p99=12.002
+VISUAL dock p50=2.01 p95=5.879 p99=6.56
+VISUAL low p50=2.673 p95=7.022 p99=8.754
+VISUAL waterfront p50=7.1415 p95=12.333 p99=13.549
+VISUAL channel p50=1.4655 p95=5.025 p99=6.452
+VISUAL PASS perf views=5

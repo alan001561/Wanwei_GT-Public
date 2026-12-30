@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CAPE harbor_final.zip ca9ccbc934988f 6cb17e76cd5adb
+WINDING { "before": { "positive": 1500, "negative": 0, "degenerate": 0, "min": 0.97115761041641, "max": 0.98585736751556 }, "after": { "positive": 0, "negative": 1500, "degenerate": 0, "min": -0.98585736751556, "max": -0.97115761041641 }, "deck": { "positive": 0, "negative": 2, "degenerate": 0, "min": -1.0, "max": -1.0 }, "same_attributes_and_triangle_members": true }
+COIL { "min_height": 0.0, "max_height": 0.05999994277954, "boarding_margin": 0.29136657714844, "cargo_clearance": 0.12581050395966, "triangles": 1500, "degenerate": 0 }
+DOCK PASS failures=0 triangles=34012 collisions=20

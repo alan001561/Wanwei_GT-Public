@@ -1,0 +1,5 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CAPE cape.zip ca9ccbc934988f fa59079c545587
+FRAME [X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]
+GROUND PASS { "terrain_samples": 30719, "raised": 13522, "max_sampled_height": 139.9501953125, "unchanged_wet_or_low": 10056, "nearest_raised_to_channel": 50.5091209411621, "corridor_unchanged": 6412, "trees": 460, "total_instances": 1115, "instances_min_distance": 39.4450759887695, "max_root_error": 0.00000717793591, "mesh_batches": 10, "forest_triangles_full": 245344, "forest_triangles_low": 114760, "attempted": 580, "rays": 580, "ray_error": 0.00004714704119, "errors": [] }

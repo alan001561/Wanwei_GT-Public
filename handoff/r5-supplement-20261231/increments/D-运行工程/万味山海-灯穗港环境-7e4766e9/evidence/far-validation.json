@@ -1,0 +1,290 @@
+{
+  "before": "近景里程碑",
+  "after": "半月湾远景与盘绳修复",
+  "matching_views": [
+    "harbor",
+    "dock",
+    "waterfront",
+    "night",
+    "low",
+    "rain",
+    "mooring",
+    "landing",
+    "night_port",
+    "headland",
+    "ridge",
+    "channel",
+    "channel_low",
+    "view"
+  ],
+  "view_keys": [
+    "view",
+    "position",
+    "rotation",
+    "fov",
+    "weather",
+    "weather_name",
+    "low",
+    "sun",
+    "resolution",
+    "method",
+    "gpu",
+    "godot",
+    "msaa",
+    "warmup"
+  ],
+  "ground": {
+    "attempted": 580,
+    "corridor_unchanged": 6412,
+    "errors": [],
+    "forest_triangles_full": 245344,
+    "forest_triangles_low": 114760,
+    "instances_min_distance": 39.4450759887695,
+    "max_root_error": 7.17793591320515e-06,
+    "max_sampled_height": 139.9501953125,
+    "mesh_batches": 10,
+    "nearest_raised_to_channel": 50.5091209411621,
+    "raised": 13522,
+    "ray_error": 4.71470411866903e-05,
+    "rays": 580,
+    "terrain_samples": 30719,
+    "total_instances": 1115,
+    "trees": 460,
+    "unchanged_wet_or_low": 10056
+  },
+  "sea_trial": "SEA TRIAL PASS metres=398457 steps=415450 cells=794 gates=[\"WC\", \"W0\", \"NW\", \"CN\", \"NE\", \"CE\", \"ES\", \"CS\", \"SW\", \"NN\", \"EN\", \"SE\", \"WS\"] max_speed=29.9999999999999",
+  "play": "VOYAGE PASS failures=0",
+  "smoke": "65 frames in independent test profile",
+  "rope": {
+    "roi_xyxy_exclusive": [
+      651,
+      395,
+      766,
+      450
+    ],
+    "method": "Matched red-to-green FRONT_FACING pixels in diagnostic pair. UV2 linen ID, blue channel encodes vertex NORMAL.y. B>=208 upper, B<145 lower. Original material snapshots, mean 8-bit display Y prime, 0.2126R+0.7152G+0.0722B. No linear light assumption.",
+    "matched": 4248,
+    "upper_count": 1543,
+    "lower_count": 230,
+    "luma": {
+      "clear": {
+        "before": {
+          "upper": 71.81,
+          "lower": 165.71
+        },
+        "after": {
+          "upper": 173.85,
+          "lower": 73.07
+        }
+      },
+      "rain": {
+        "before": {
+          "upper": 53.91,
+          "lower": 109.64
+        },
+        "after": {
+          "upper": 98.45,
+          "lower": 55.69
+        }
+      }
+    },
+    "geometry": {
+      "boarding_margin": 0.291366577148438,
+      "cargo_clearance": 0.125810503959656,
+      "degenerate": 0,
+      "max_height": 0.059999942779541,
+      "min_height": 0.0,
+      "triangles": 1500
+    },
+    "orientation": {
+      "after": {
+        "degenerate": 0,
+        "max": -0.971157610416412,
+        "min": -0.985857367515564,
+        "negative": 1500,
+        "positive": 0
+      },
+      "before": {
+        "degenerate": 0,
+        "max": 0.985857367515564,
+        "min": 0.971157610416412,
+        "negative": 0,
+        "positive": 1500
+      },
+      "deck": {
+        "degenerate": 0,
+        "max": -1.0,
+        "min": -1.0,
+        "negative": 2,
+        "positive": 0
+      },
+      "same_attributes_and_triangle_members": true
+    }
+  },
+  "timing_ms": {
+    "harbor": {
+      "before": {
+        "median_ms": 2.363,
+        "p95_ms": 3.651,
+        "p99_ms": 4.562,
+        "draw_calls": [
+          286,
+          286
+        ],
+        "primitives": [
+          1639066,
+          1639066
+        ]
+      },
+      "final": {
+        "median_ms": 2.5085,
+        "p95_ms": 4.14,
+        "p99_ms": 5.014,
+        "draw_calls": [
+          301,
+          301
+        ],
+        "primitives": [
+          2407593,
+          2407593
+        ]
+      }
+    },
+    "dock": {
+      "before": {
+        "median_ms": 1.464,
+        "p95_ms": 2.483,
+        "p99_ms": 3.902,
+        "draw_calls": [
+          171,
+          171
+        ],
+        "primitives": [
+          945383,
+          945383
+        ]
+      },
+      "final": {
+        "median_ms": 1.653,
+        "p95_ms": 2.782,
+        "p99_ms": 3.683,
+        "draw_calls": [
+          187,
+          187
+        ],
+        "primitives": [
+          1716767,
+          1716767
+        ]
+      }
+    },
+    "low": {
+      "before": {
+        "median_ms": 1.5685,
+        "p95_ms": 2.539,
+        "p99_ms": 3.36,
+        "draw_calls": [
+          220,
+          220
+        ],
+        "primitives": [
+          1296358,
+          1296358
+        ]
+      },
+      "final": {
+        "median_ms": 1.627,
+        "p95_ms": 2.945,
+        "p99_ms": 5.653,
+        "draw_calls": [
+          223,
+          223
+        ],
+        "primitives": [
+          1387077,
+          1387077
+        ]
+      }
+    },
+    "waterfront": {
+      "before": {
+        "median_ms": 3.9045,
+        "p95_ms": 5.435,
+        "p99_ms": 6.502,
+        "draw_calls": [
+          2109,
+          2109
+        ],
+        "primitives": [
+          4785483,
+          4785483
+        ]
+      },
+      "final": {
+        "median_ms": 4.1265,
+        "p95_ms": 5.827,
+        "p99_ms": 6.85,
+        "draw_calls": [
+          2133,
+          2133
+        ],
+        "primitives": [
+          5481131,
+          5481131
+        ]
+      }
+    },
+    "channel": {
+      "before": {
+        "median_ms": 1.3515,
+        "p95_ms": 2.143,
+        "p99_ms": 2.891,
+        "draw_calls": [
+          97,
+          97
+        ],
+        "primitives": [
+          335412,
+          335412
+        ]
+      },
+      "final": {
+        "median_ms": 1.645,
+        "p95_ms": 2.656,
+        "p99_ms": 4.054,
+        "draw_calls": [
+          115,
+          115
+        ],
+        "primitives": [
+          1135116,
+          1135116
+        ]
+      }
+    }
+  },
+  "timing_order": [
+    "far-compare-a1",
+    "far-compare-b1",
+    "far-compare-b2",
+    "far-compare-a2"
+  ],
+  "timing_reference": "4 separate processes A B B A, 5 camera positions per run, warmup 48 + 240 frame_post_draw intervals each. 480 per variant/view. Nearest-rank P95. Earlier far-timing captures use terrain only, independent of final measurement.",
+  "launch": "play-far.cmd",
+  "overlay_sha256": "219e320b0134f6ae97991fd420a817840516dc8a75855494227d85a86a7dc46a",
+  "overlay_files": {
+    "districts\\glass_tide\\modules\\02_harbor\\terrain_profile.gd": "6928c1c0a6a780eee5bdba64120c51630f399ccaa0e8c04019d9bfc1d105b0ff",
+    "districts\\glass_tide\\modules\\02_harbor\\harbor_module.gd": "ca9ccbc934988fe35d8d547f4ab72ee4bbe999a06bdf510f8025d0f042ff75e2",
+    "districts\\glass_tide\\modules\\02_harbor\\tidal_stone.gdshader": "6049c680e392bf28a0c63c9c36fecbd9de40926623e243250aa1bdc2fd8ae8a5",
+    "districts\\glass_tide\\modules\\02_harbor\\headland.gd": "bc0fa58343e11bc06b31a44adcbee72ca0f9dec664ad8f64e47b238e307abfa7",
+    "districts\\glass_tide\\modules\\03_streets\\dockyard.gd": "6cb17e76cd5adb2ce270081820031d1bfe57c9f7677cb6d4c5222e6e41f9a3ac"
+  },
+  "source_files_checked": 1376,
+  "source_bytes_checked": 527667011,
+  "near_milestone_files": [
+    "districts/glass_tide/modules/03_streets/dockyard.gd",
+    "districts/glass_tide/modules/03_streets/joinery.gd",
+    "project.godot"
+  ],
+  "source_manifest_sha256": "e7c27d6d326479ab85931f8fd9f9b3e2a7be9e16047ff7d0f6cd54b31e659c35"
+}

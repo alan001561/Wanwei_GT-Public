@@ -1,0 +1,50 @@
+[
+  {
+    "time": "2026-12-28 14:59:06",
+    "cpu": 14,
+    "gpu": [
+      98,
+      99,
+      96
+    ],
+    "vram_mib": 1399,
+    "available_mib": 3318,
+    "commit_mib": 1105
+  },
+  {
+    "time": "2026-12-28 14:59:12",
+    "cpu": 15,
+    "gpu": [
+      98,
+      98,
+      97
+    ],
+    "vram_mib": 1400,
+    "available_mib": 2934,
+    "commit_mib": 536
+  },
+  {
+    "time": "2026-12-28 14:59:18",
+    "cpu": 18,
+    "gpu": [
+      98,
+      4,
+      4
+    ],
+    "vram_mib": 2062,
+    "available_mib": 4301,
+    "commit_mib": 7353
+  },
+  {
+    "time": "2026-12-28 14:59:23",
+    "cpu": 31,
+    "gpu": [
+      3,
+      4,
+      3
+    ],
+    "vram_mib": 6648,
+    "available_mib": 3471,
+    "commit_mib": 6005
+  }
+]

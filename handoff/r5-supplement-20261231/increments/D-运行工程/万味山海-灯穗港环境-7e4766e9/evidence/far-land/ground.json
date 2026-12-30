@@ -1,0 +1,20 @@
+{
+	"corridor_unchanged": 6412,
+	"errors": [
+		"ray contact 160.00004613489364"
+	],
+	"forest_triangles_full": 210784,
+	"forest_triangles_low": 143744,
+	"instances_min_distance": 39.870231628418,
+	"max_root_error": 0.00000692810863256454,
+	"max_sampled_height": 122.875465393066,
+	"mesh_batches": 14,
+	"nearest_raised_to_channel": 50.5091209411621,
+	"raised": 13290,
+	"ray_error": 0.0000461348936369177,
+	"rays": 16,
+	"terrain_samples": 30719,
+	"total_instances": 882,
+	"trees": 418,
+	"unchanged_wet_or_low": 10056
+}

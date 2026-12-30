@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+CAPE cape.zip ca9ccbc934988f fa59079c545587
+ROPE { "shot": "faces-before", "view": "mooring", "position": "(-92.4, 2.91, 65.2)", "rotation": "(-0.32, 2.48, 0.0)", "fov": 69.0, "sun": "(-0.361404, 0.731354, 0.578367)", "light": 1.14071905612946, "exposure": 0.81000000238419, "weather": "clear_day", "rain": 0.0, "shader": "FRONT_FACING", "flipped_faces": 0 }
+ROPE { "shot": "faces-after", "view": "mooring", "position": "(-92.4, 2.91, 65.2)", "rotation": "(-0.32, 2.48, 0.0)", "fov": 69.0, "sun": "(-0.361404, 0.731354, 0.578367)", "light": 1.14071905612946, "exposure": 0.81000000238419, "weather": "clear_day", "rain": 0.0, "shader": "FRONT_FACING", "flipped_faces": 1500 }
+ROPE { "shot": "clear-before", "view": "mooring", "position": "(-92.4, 2.91, 65.2)", "rotation": "(-0.32, 2.48, 0.0)", "fov": 69.0, "sun": "(-0.361404, 0.731354, 0.578367)", "light": 1.14093041419983, "exposure": 0.81000000238419, "weather": "clear_day", "rain": 0.0, "shader": "original", "flipped_faces": 0 }
+ROPE { "shot": "clear-after", "view": "mooring", "position": "(-92.4, 2.91, 65.2)", "rotation": "(-0.32, 2.48, 0.0)", "fov": 69.0, "sun": "(-0.361404, 0.731354, 0.578367)", "light": 1.14093041419983, "exposure": 0.81000000238419, "weather": "clear_day", "rain": 0.0, "shader": "original", "flipped_faces": 1500 }
+ROPE { "shot": "rain-before", "view": "mooring", "position": "(-92.4, 2.91, 65.2)", "rotation": "(-0.32, 2.48, 0.0)", "fov": 69.0, "sun": "(-0.269516, 0.615662, 0.740488)", "light": 0.3922992348671, "exposure": 0.84299999475479, "weather": "local_shower", "rain": 1.0, "shader": "original", "flipped_faces": 0 }
+ROPE { "shot": "rain-after", "view": "mooring", "position": "(-92.4, 2.91, 65.2)", "rotation": "(-0.32, 2.48, 0.0)", "fov": 69.0, "sun": "(-0.269516, 0.615662, 0.740488)", "light": 0.3922992348671, "exposure": 0.84299999475479, "weather": "local_shower", "rain": 1.0, "shader": "original", "flipped_faces": 1500 }
+VISUAL PASS rope views=6

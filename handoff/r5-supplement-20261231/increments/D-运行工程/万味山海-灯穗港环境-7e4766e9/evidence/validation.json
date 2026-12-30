@@ -1,0 +1,440 @@
+{
+  "as_of": "2026-12-28T16:53:12.494888+08:00",
+  "sources": {
+    "districts/glass_tide/modules/03_streets/dockyard.gd": {
+      "before": "b3644322c04364bbed6633ee85654099358609281627e57fb5ee005ba94fe5ae",
+      "after": "fa59079c545587513a2ad259b2c9cb28e867cfb4e3ad28993ad1e9f35d94a9da"
+    },
+    "districts/glass_tide/modules/03_streets/joinery.gd": {
+      "before": "8d438497c93f1a2e6f8844d7b262c885508acd35192b8f9c4be3e1226b684721",
+      "after": "3a47412e4a2ef2c85b28202b6c9db3476e9d1723faa2aa6c5a1e12cc000c841a"
+    },
+    "project.godot": {
+      "before": "73402c6d31bc3358146cf121f3e4124e721b63250ed38b1b7dc0ec21f939a52d",
+      "after": "075c518da702bbac67763b39f646877ed134eabe3bf8990dbb500a6718ce7462"
+    }
+  },
+  "captures": {
+    "harbor": {
+      "before": "8d53d498b3b798bb93408e0ed222fde5aca5681f5c1fcb867374cbdda87e152d",
+      "after": "44ac0c00455b73e9cd90a2910b143ce567c774e1f4f22980ab20546af6957031",
+      "draws": [
+        280,
+        280
+      ],
+      "triangles": [
+        1631110,
+        1635610
+      ],
+      "same_camera_light_quality": true
+    },
+    "dock": {
+      "before": "cf03dd335aff26a06a80c9c54de9a156601ba62a8a0f7a34d81abefbf9bba5a5",
+      "after": "f08c3d31347f404115266ce23677b847e76715fc3a5e68f43ad69fa2ecf73c55",
+      "draws": [
+        171,
+        171
+      ],
+      "triangles": [
+        940883,
+        945383
+      ],
+      "same_camera_light_quality": true
+    },
+    "waterfront": {
+      "before": "a1eb63da071cc544b9324f4263a67c8e8e05619eb7d9ed1821909453fef36fbd",
+      "after": "b33742205b559827e44283e013ed9993bc4f5d5184af5298e7c6a27b4beb5b11",
+      "draws": [
+        2109,
+        2109
+      ],
+      "triangles": [
+        4777983,
+        4785483
+      ],
+      "same_camera_light_quality": true
+    },
+    "night": {
+      "before": "ac01055a0a68cb6dd092f1ea9b61af1c0ab08809e1754b8e3226cb0d8c2c7385",
+      "after": "07a46efc0b98616457b460dcde9d98781a64b731654f54d3f36b2792f1399f9a",
+      "draws": [
+        1075,
+        1075
+      ],
+      "triangles": [
+        2599856,
+        2632928
+      ],
+      "same_camera_light_quality": true
+    },
+    "low": {
+      "before": "13cfb610af4607492d2a961a62ad0ffa7abd8ab7fcda2e5519c7ab5d00e66862",
+      "after": "9f64db041a2152fd69ca48c6d120c1d8fd8a2068b4492fe0d874a7c9381a5155",
+      "draws": [
+        220,
+        222
+      ],
+      "triangles": [
+        1291858,
+        1297510
+      ],
+      "same_camera_light_quality": true
+    },
+    "rain": {
+      "before": "a5f02d04b6531f31f907bc73fb0494258a024db2e8c0f2da9807ca7041baf468",
+      "after": "c2aa0ab1d1bf3e280a1098c665d6a98022455525da5b5456648bafd628e8650d",
+      "draws": [
+        283,
+        283
+      ],
+      "triangles": [
+        1614767,
+        1619267
+      ],
+      "same_camera_light_quality": true
+    },
+    "mooring": {
+      "before": "4cd29a1f93381a6a422c62cf7e579df05557d87203dba29da206a532e187703c",
+      "after": "9b1068dd20ccf2b9e4ace9d7741e5c7ed7e70792175aaee3ec9d0207464b1d07",
+      "draws": [
+        264,
+        264
+      ],
+      "triangles": [
+        986466,
+        989466
+      ],
+      "same_camera_light_quality": true
+    },
+    "landing": {
+      "before": "e45a5a82000c3ea97f1cd33c53642c7cf33a8eef4e8b22babecedc909f5ac98e",
+      "after": "02256ef96ed73cff4d88d0c2bac08b60e67882efa5a7669a6277d5eb9d4e3f86",
+      "draws": [
+        269,
+        269
+      ],
+      "triangles": [
+        1522688,
+        1527188
+      ],
+      "same_camera_light_quality": true
+    },
+    "night_port": {
+      "before": "f77b02c9d156896ca62e4e2f21aaeb95860e47faee29268ac59ad9c7d70f0db8",
+      "after": "a7e56546d68e490818ee37d77fbef83b4343d6cbabfc219f7088a37b09374d02",
+      "draws": [
+        317,
+        317
+      ],
+      "triangles": [
+        1668220,
+        1672720
+      ],
+      "same_camera_light_quality": true
+    }
+  },
+  "separate_runs": {
+    "before": {
+      "harbor": {
+        "count": 240,
+        "median_ms": 2.261,
+        "p95_ms": 3.64,
+        "p99_ms": 4.876,
+        "max_ms": 5.239,
+        "over_16_67": 0
+      },
+      "dock": {
+        "count": 240,
+        "median_ms": 1.4915,
+        "p95_ms": 2.343,
+        "p99_ms": 3.531,
+        "max_ms": 4.368,
+        "over_16_67": 0
+      },
+      "low": {
+        "count": 240,
+        "median_ms": 1.632,
+        "p95_ms": 2.657,
+        "p99_ms": 3.506,
+        "max_ms": 4.43,
+        "over_16_67": 0
+      }
+    },
+    "after": {
+      "harbor": {
+        "count": 240,
+        "median_ms": 4.1945,
+        "p95_ms": 8.805,
+        "p99_ms": 13.293,
+        "max_ms": 14.722,
+        "over_16_67": 0
+      },
+      "dock": {
+        "count": 240,
+        "median_ms": 2.759,
+        "p95_ms": 6.414,
+        "p99_ms": 10.622,
+        "max_ms": 12.869,
+        "over_16_67": 0
+      },
+      "low": {
+        "count": 240,
+        "median_ms": 2.2735,
+        "p95_ms": 6.999,
+        "p99_ms": 8.381,
+        "max_ms": 9.457,
+        "over_16_67": 0
+      }
+    }
+  },
+  "paired_runs": {
+    "harbor": {
+      "runs": [
+        {
+          "variant": "before",
+          "draws": 286,
+          "triangles": 1634566,
+          "expected_draws": 286,
+          "expected_triangles": 1634566,
+          "count": 240,
+          "median_ms": 2.2405,
+          "p95_ms": 3.244,
+          "p99_ms": 3.907,
+          "max_ms": 4.005,
+          "over_16_67": 0
+        },
+        {
+          "variant": "after",
+          "draws": 286,
+          "triangles": 1639066,
+          "expected_draws": 286,
+          "expected_triangles": 1639066,
+          "count": 240,
+          "median_ms": 2.1765,
+          "p95_ms": 3.139,
+          "p99_ms": 4.326,
+          "max_ms": 5.489,
+          "over_16_67": 0
+        },
+        {
+          "variant": "after",
+          "draws": 286,
+          "triangles": 1639066,
+          "expected_draws": 286,
+          "expected_triangles": 1639066,
+          "count": 240,
+          "median_ms": 2.108,
+          "p95_ms": 2.868,
+          "p99_ms": 3.593,
+          "max_ms": 4.504,
+          "over_16_67": 0
+        },
+        {
+          "variant": "before",
+          "draws": 286,
+          "triangles": 1634578,
+          "expected_draws": 286,
+          "expected_triangles": 1634566,
+          "count": 240,
+          "median_ms": 2.4665,
+          "p95_ms": 3.608,
+          "p99_ms": 4.402,
+          "max_ms": 5.132,
+          "over_16_67": 0
+        }
+      ],
+      "before": {
+        "count": 480,
+        "median_ms": 2.3175,
+        "p95_ms": 3.437,
+        "p99_ms": 4.06,
+        "max_ms": 5.132,
+        "over_16_67": 0
+      },
+      "after": {
+        "count": 480,
+        "median_ms": 2.138,
+        "p95_ms": 3.101,
+        "p99_ms": 3.873,
+        "max_ms": 5.489,
+        "over_16_67": 0
+      }
+    },
+    "dock": {
+      "runs": [
+        {
+          "variant": "before",
+          "draws": 171,
+          "triangles": 940883,
+          "expected_draws": 171,
+          "expected_triangles": 940883,
+          "count": 240,
+          "median_ms": 1.685,
+          "p95_ms": 2.91,
+          "p99_ms": 3.466,
+          "max_ms": 4.154,
+          "over_16_67": 0
+        },
+        {
+          "variant": "after",
+          "draws": 171,
+          "triangles": 945383,
+          "expected_draws": 171,
+          "expected_triangles": 945383,
+          "count": 240,
+          "median_ms": 1.9435,
+          "p95_ms": 2.827,
+          "p99_ms": 3.445,
+          "max_ms": 4.036,
+          "over_16_67": 0
+        },
+        {
+          "variant": "after",
+          "draws": 171,
+          "triangles": 945383,
+          "expected_draws": 171,
+          "expected_triangles": 945383,
+          "count": 240,
+          "median_ms": 1.856,
+          "p95_ms": 2.634,
+          "p99_ms": 3.344,
+          "max_ms": 4.345,
+          "over_16_67": 0
+        },
+        {
+          "variant": "before",
+          "draws": 171,
+          "triangles": 940883,
+          "expected_draws": 171,
+          "expected_triangles": 940883,
+          "count": 240,
+          "median_ms": 1.83,
+          "p95_ms": 2.438,
+          "p99_ms": 2.987,
+          "max_ms": 3.308,
+          "over_16_67": 0
+        }
+      ],
+      "before": {
+        "count": 480,
+        "median_ms": 1.78,
+        "p95_ms": 2.776,
+        "p99_ms": 3.344,
+        "max_ms": 4.154,
+        "over_16_67": 0
+      },
+      "after": {
+        "count": 480,
+        "median_ms": 1.8795,
+        "p95_ms": 2.794,
+        "p99_ms": 3.445,
+        "max_ms": 4.345,
+        "over_16_67": 0
+      }
+    },
+    "low": {
+      "runs": [
+        {
+          "variant": "before",
+          "draws": 220,
+          "triangles": 1291858,
+          "expected_draws": 220,
+          "expected_triangles": 1291858,
+          "count": 240,
+          "median_ms": 2.126,
+          "p95_ms": 3.168,
+          "p99_ms": 4.493,
+          "max_ms": 5.075,
+          "over_16_67": 0
+        },
+        {
+          "variant": "after",
+          "draws": 220,
+          "triangles": 1296358,
+          "expected_draws": 220,
+          "expected_triangles": 1296370,
+          "count": 240,
+          "median_ms": 2.182,
+          "p95_ms": 3.322,
+          "p99_ms": 4.115,
+          "max_ms": 4.855,
+          "over_16_67": 0
+        },
+        {
+          "variant": "after",
+          "draws": 220,
+          "triangles": 1296370,
+          "expected_draws": 220,
+          "expected_triangles": 1296370,
+          "count": 240,
+          "median_ms": 1.9585,
+          "p95_ms": 2.718,
+          "p99_ms": 3.325,
+          "max_ms": 3.851,
+          "over_16_67": 0
+        },
+        {
+          "variant": "before",
+          "draws": 220,
+          "triangles": 1291870,
+          "expected_draws": 220,
+          "expected_triangles": 1291858,
+          "count": 240,
+          "median_ms": 1.941,
+          "p95_ms": 2.676,
+          "p99_ms": 3.137,
+          "max_ms": 5.719,
+          "over_16_67": 0
+        }
+      ],
+      "before": {
+        "count": 480,
+        "median_ms": 2.0,
+        "p95_ms": 2.979,
+        "p99_ms": 4.433,
+        "max_ms": 5.719,
+        "over_16_67": 0
+      },
+      "after": {
+        "count": 480,
+        "median_ms": 2.0785,
+        "p95_ms": 3.084,
+        "p99_ms": 3.851,
+        "max_ms": 4.855,
+        "over_16_67": 0
+      }
+    }
+  },
+  "additional": {
+    "move-after": [
+      "turn",
+      "glide"
+    ],
+    "clay-before": [
+      "harbor",
+      "dock",
+      "night"
+    ],
+    "clay-after": [
+      "harbor",
+      "dock",
+      "night"
+    ]
+  },
+  "geometry": {
+    "unchanged_collisions": 20,
+    "rope": {
+      "boarding_margin": 0.291366577148438,
+      "cargo_clearance": 0.125810503959656,
+      "degenerate": 0,
+      "max_height": 0.059999942779541,
+      "min_height": 0.0,
+      "triangles": 1500
+    },
+    "triangles": [
+      32512,
+      34012
+    ]
+  },
+  "voyage": true
+}

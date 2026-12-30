@@ -1,0 +1,66 @@
+{
+  "roi_xyxy_exclusive": [
+    651,
+    395,
+    766,
+    450
+  ],
+  "method": "Matched red-to-green FRONT_FACING pixels in diagnostic pair. UV2 linen ID, blue channel encodes vertex NORMAL.y. B>=208 upper, B<145 lower. Original material snapshots, mean 8-bit display Y prime, 0.2126R+0.7152G+0.0722B. No linear light assumption.",
+  "matched": 4248,
+  "upper_count": 1543,
+  "lower_count": 230,
+  "luma": {
+    "clear": {
+      "before": {
+        "upper": 71.81,
+        "lower": 165.71
+      },
+      "after": {
+        "upper": 173.85,
+        "lower": 73.07
+      }
+    },
+    "rain": {
+      "before": {
+        "upper": 53.91,
+        "lower": 109.64
+      },
+      "after": {
+        "upper": 98.45,
+        "lower": 55.69
+      }
+    }
+  },
+  "geometry": {
+    "boarding_margin": 0.291366577148438,
+    "cargo_clearance": 0.125810503959656,
+    "degenerate": 0,
+    "max_height": 0.059999942779541,
+    "min_height": 0.0,
+    "triangles": 1500
+  },
+  "orientation": {
+    "after": {
+      "degenerate": 0,
+      "max": -0.971157610416412,
+      "min": -0.985857367515564,
+      "negative": 1500,
+      "positive": 0
+    },
+    "before": {
+      "degenerate": 0,
+      "max": 0.985857367515564,
+      "min": 0.971157610416412,
+      "negative": 0,
+      "positive": 1500
+    },
+    "deck": {
+      "degenerate": 0,
+      "max": -1.0,
+      "min": -1.0,
+      "negative": 2,
+      "positive": 0
+    },
+    "same_attributes_and_triangle_members": true
+  }
+}

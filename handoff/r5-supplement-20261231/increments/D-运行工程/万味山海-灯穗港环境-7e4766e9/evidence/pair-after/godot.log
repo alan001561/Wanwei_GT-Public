@@ -1,0 +1,16 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+PAIR harbor 0 before draws=286 tris=1634566 p50=2.2405 p95=3.244
+PAIR harbor 1 after draws=286 tris=1639066 p50=2.1765 p95=3.139
+PAIR harbor 2 after draws=286 tris=1639066 p50=2.108 p95=2.868
+PAIR harbor 3 before draws=286 tris=1634578 p50=2.4665 p95=3.608
+PAIR dock 0 before draws=171 tris=940883 p50=1.685 p95=2.91
+PAIR dock 1 after draws=171 tris=945383 p50=1.9435 p95=2.827
+PAIR dock 2 after draws=171 tris=945383 p50=1.856 p95=2.634
+PAIR dock 3 before draws=171 tris=940883 p50=1.83 p95=2.438
+PAIR low 0 before draws=220 tris=1291858 p50=2.126 p95=3.168
+PAIR low 1 after draws=220 tris=1296358 p50=2.182 p95=3.322
+PAIR low 2 after draws=220 tris=1296370 p50=1.9585 p95=2.718
+PAIR low 3 before draws=220 tris=1291870 p50=1.941 p95=2.676
+VISUAL PASS pair views=12

@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+GROUND FAIL { "terrain_samples": 30719, "raised": 13290, "max_sampled_height": 122.875465393066, "unchanged_wet_or_low": 10056, "nearest_raised_to_channel": 50.5091209411621, "corridor_unchanged": 6412, "trees": 418, "total_instances": 882, "instances_min_distance": 39.870231628418, "max_root_error": 0.00000692810863, "mesh_batches": 14, "forest_triangles_full": 210784, "forest_triangles_low": 143744, "rays": 16, "ray_error": 0.00004613489364, "errors": ["ray contact 160.00004613489364"] }

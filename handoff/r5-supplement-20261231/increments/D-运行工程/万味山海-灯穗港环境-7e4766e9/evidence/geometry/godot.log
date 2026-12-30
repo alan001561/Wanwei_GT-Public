@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+COIL { "min_height": 0.0, "max_height": 0.05999994277954, "boarding_margin": 0.29136657714844, "cargo_clearance": 0.12581050395966, "triangles": 1500, "degenerate": 0 }
+DOCK PASS failures=0 triangles=34012 collisions=20
