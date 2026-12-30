@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+CAPE cape.zip ca9ccbc934988f fa59079c545587
+WORLD ["02_harbor", "03_streets", "04_rooms", "05_celadon", "06_terrace", "07_glacier", "08_kiln", "09_arch", "10_abyss", "11_lagoon", "12_salt", "13_sailing", "14_skyline"] anchors=548 rejected=0
+FEAST finishes=18 steam=20
+SAIL (-120.0, 0.0, 64.0) -> (-153.4372, 0.0, 64.0)
+VOYAGE PASS failures=0
