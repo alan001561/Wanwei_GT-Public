@@ -1,0 +1,10 @@
+{
+  "tag": "neighbor_test",
+  "stage": "0ee71ebec9375732fc3079dd20cfd6fd2fed2637f5338bef5b2743206171df2a",
+  "result": "GUESTS PASS met=14 styles=15",
+  "actual": [
+    "MET tuanzi 16383",
+    "GUESTS PASS met=14 styles=15",
+    "JOURNEY PASS failures=0 checks=179 events=1160 physics=5145 resumed=0"
+  ]
+}

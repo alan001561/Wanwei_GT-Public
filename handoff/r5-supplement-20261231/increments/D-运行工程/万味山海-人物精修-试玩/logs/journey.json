@@ -1,0 +1,10 @@
+{
+  "tag": "journey",
+  "stage": "0ee71ebec9375732fc3079dd20cfd6fd2fed2637f5338bef5b2743206171df2a",
+  "result": "JOURNEY PASS failures=0",
+  "actual": [
+    "LOCK F9 veil_peak=0.9980973493075 fade_out=true",
+    "SAVE view-save F6 -> N/9 -> F9 pos=(-534.0, 24.0, 10073.0) yaw=-0.87985313202821 pitch=-0.29495045877434 mode=2 weather=3 seen=511",
+    "JOURNEY PASS failures=0 checks=303 events=2028 physics=6721 resumed=0"
+  ]
+}

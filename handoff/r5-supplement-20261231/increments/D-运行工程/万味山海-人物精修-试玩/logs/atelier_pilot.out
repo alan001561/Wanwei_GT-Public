@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+DISTANCE zongzi [{ "distance_m": 9.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [4, 1] }, { "distance_m": 12.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [0, 0] }]
+READY zongzi 0
+DISTANCE guihua [{ "distance_m": 9.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [121, 2] }, { "distance_m": 12.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [9, 2] }]
+READY guihua 0
+DISTANCE tanghulu_winter [{ "distance_m": 9.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [1636, 13] }, { "distance_m": 12.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [721, 10] }]
+READY tanghulu_winter 0
+DISTANCE tanghulu_spring [{ "distance_m": 9.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [222, 4] }, { "distance_m": 12.0, "different_pixels_and_max_channel": [0, 0], "forced_legacy_detail_1": [90, 3] }]
+READY tanghulu_spring 0
+WORKBENCH PASS shapes=4 captures=0 turns=4 errors=0

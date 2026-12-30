@@ -1,0 +1,18 @@
+{
+  "stage": "0ee71ebec9375732fc3079dd20cfd6fd2fed2637f5338bef5b2743206171df2a",
+  "webpage": "19c058d12457c5fedeb272555e4b64fc39f4c1642a7ac8267a9575ee1b18445c",
+  "decoded": 357,
+  "widths": [
+    1440,
+    1280,
+    1024,
+    820,
+    480,
+    390,
+    320
+  ],
+  "errors": [],
+  "external": [],
+  "frame_difference": true,
+  "range_control": true
+}

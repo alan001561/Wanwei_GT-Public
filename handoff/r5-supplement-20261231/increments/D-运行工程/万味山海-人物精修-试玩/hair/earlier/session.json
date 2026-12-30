@@ -1,0 +1,17 @@
+{
+  "views": [
+    "face",
+    "look",
+    "side",
+    "eyes"
+  ],
+  "cast": [
+    {
+      "id": "tanghulu_spring",
+      "eye": 1.5302,
+      "path": "E:\\AI总控中心\\项目\\独立交付\\万味山海-人物精修\\重制\\成品\\overlay\\voyage\\characters\\tanghulu_spring.glb"
+    }
+  ],
+  "script": "E:\\AI总控中心\\项目\\独立交付\\万味山海-人物精修\\重制\\成品\\overlay\\voyage\\portrait.gd",
+  "shader": "E:\\AI总控中心\\项目\\独立交付\\万味山海-人物精修\\重制\\成品\\overlay\\voyage\\portrait.gdshader"
+}

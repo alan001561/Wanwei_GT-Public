@@ -1,0 +1,97 @@
+{
+  "base": "2.2.0",
+  "files": {
+    "voyage/acting.gd": {
+      "old": null,
+      "new": "0e1f71f8743eb1f096a89ec6537c766631e01f64c3978993a3e444f4542a6792"
+    },
+    "voyage/characters/ciba.glb": {
+      "old": "7cb6f04a50f835aec86988c5529348522967efdc49e479cdfd18cec3ea5b4ea1",
+      "new": "ccb3e68ef5fce788b2535522d36910f478cae148ca1f66d7f54fee9338ae7d5c"
+    },
+    "voyage/characters/guihua.glb": {
+      "old": "18923cf3b0f96d8760ea336c86f920eec4f471b55b063b922aa8e8e11aa4298b",
+      "new": "7bb5818a8bf1dab423d8b34caa81829a7cf9e8b2bcde69bb5423a98c78bb6fa0"
+    },
+    "voyage/characters/guokui.glb": {
+      "old": "126090a121b2c194c5e7652b9e5ed998157683d34478d06c6aaff92c907ff97a",
+      "new": "5f16ab7e401a9615af0e8e98727626f4dd789c644da3bf766011cfa37c01ac88"
+    },
+    "voyage/characters/hetao.glb": {
+      "old": "4797e0db70a06ec06f14b10ca350fb200ece16a36c1d30f59304e032b3429a65",
+      "new": "6f2b17131e31e0cc60280c1aad117c7dbb4d46162711302bca9a0460d11d4570"
+    },
+    "voyage/characters/hongshu.glb": {
+      "old": "5edbdc7436c4765bffe2476171126b2bf1fa333a4b456611a35e4c4a78f4bbc5",
+      "new": "64d7a933e112f74c611a1fd09ed68cbdd9ca8c498a4decc9c23a18f0e2022e5c"
+    },
+    "voyage/characters/lvdou.glb": {
+      "old": "4afd396f94972fd1df8dd5afaeade09e866474367dfb940e8acdbc6fd7ed9cdb",
+      "new": "7112c1d0d30589513f9c86fb24ecdebfe51ff7ade5a4d01ad7b854bd334e77a5"
+    },
+    "voyage/characters/tanghulu_spring.glb": {
+      "old": "c82f985959147454cf07e8c02cc94d26afc67ee731054a6257f289c92099251a",
+      "new": "8fa525508b88fb5447a2401ac1c1ab1cee117c483390d286464bd329c309c1b1"
+    },
+    "voyage/characters/tanghulu_winter.glb": {
+      "old": "25ab82c354badc2609e8ae5cc59a32065cdf9fad7a44c495105188328b74fd7f",
+      "new": "b5ddc786bb2a7de5a3e1eb7277c84483306dd5311144e4103d27e924357ed5f5"
+    },
+    "voyage/characters/tangou.glb": {
+      "old": "1a60ee835080fc62600f807ce76a91460692b3d209404ff94a674c253463003e",
+      "new": "2f710c535cc5fcb875b1d35e4e0422f9a39e1035971592cdf407a9fa0a7a6450"
+    },
+    "voyage/characters/tangyuan.glb": {
+      "old": "4286aabbb0c6094eb99f49987beaef8d60ca1ff7a7dcac4143fcffe08e75e80e",
+      "new": "d501257dbebaf76e30d0c756682d0bb68a41df3c04e39460cc02f36315c7587d"
+    },
+    "voyage/characters/taohua.glb": {
+      "old": "1d25993652eb098e02e23b987785e5666c8c56b5990b49036200d7a58a026e2f",
+      "new": "9da708d11e7539d40257581ca97e2af10446988e086de8be11915eff0e52f223"
+    },
+    "voyage/characters/tuanzi.glb": {
+      "old": "cf7ec8e7878f7753d02cd077f392f712247d7deede94fb52012f4d116fd9a6c5",
+      "new": "403a6e162016d51b58e1bac35db9055e776b59f7f49202eab15465ad86962e94"
+    },
+    "voyage/characters/xueli.glb": {
+      "old": "a02a60b8f802045b4fc24524005ef5d9167dea13c88fe3736eb82e773bd2b590",
+      "new": "a8ccd7923b27ecebd8574178423d96d0d20f10b5152a5644645e8c25d0b246fd"
+    },
+    "voyage/characters/youtiao.glb": {
+      "old": "a76499b8dc356fac3de8d6971b9c67974c1536a59a788ca05e77bf9181d7a962",
+      "new": "4077bdd7a36669b8bfa3c0206ddc4d3aed17153aa46d51042a39b7e2b0b312b3"
+    },
+    "voyage/characters/zongzi.glb": {
+      "old": "dadcb6c09e2cd3570a8fd497c9dc3521eb4f4e34c8ce559e25df808acebd86ba",
+      "new": "0b8de9c9d08e88d3ff7eafa7ee781108c9896fbd85de8232e4a6f8118975a2d5"
+    },
+    "voyage/costume.gd": {
+      "old": null,
+      "new": "79e8da01fe6a3e2d87350418453589229f0455dd06c258aebd866bde6cdc3a2a"
+    },
+    "voyage/costume.gdshader": {
+      "old": null,
+      "new": "bec7b07f27d0083fc50db7505cef076974a5050c210df960ea096379682a11a7"
+    },
+    "voyage/neighbors.gd": {
+      "old": "d323038366621e6d39e622788bd0d5b6cdc5d841335692ea42d9ca3534d58c52",
+      "new": "71f93edf7126bfd2a4c1c92c382df7d8e2b60a75bdbe24a3eb43f58eeb48aa60"
+    },
+    "voyage/poise.gd": {
+      "old": null,
+      "new": "85e8c52a4d80d9072a653869416125cd846d5ee777c5b557ef8c3e688b5cdff2"
+    },
+    "voyage/portrait.gd": {
+      "old": null,
+      "new": "9a62b6e4fa217c5617cff21f0a7cad0ade1a4e24f5986a8d52076732d07d75aa"
+    },
+    "voyage/portrait.gdshader": {
+      "old": null,
+      "new": "c643555f9437ce5f34c0a00a906f2003583e1691907a9dcad51ac2c56f379955"
+    },
+    "voyage/studio.gd": {
+      "old": null,
+      "new": "9ac8aac88c43bdf92323c86a390936501e5c44d82309d1e9e0f0dc67d618377a"
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "captures": 0,
+  "errors": [],
+  "routes": {
+    "guihua": {
+      "calls": 10,
+      "path": [
+        [
+          12.0,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          8.49,
+          1.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "pixels": [
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 9.0,
+          "forced_legacy_detail_1": [
+            121,
+            2
+          ]
+        },
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 12.0,
+          "forced_legacy_detail_1": [
+            9,
+            2
+          ]
+        }
+      ],
+      "sections": 5
+    },
+    "tanghulu_spring": {
+      "calls": 10,
+      "path": [
+        [
+          12.0,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          8.49,
+          1.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "pixels": [
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 9.0,
+          "forced_legacy_detail_1": [
+            222,
+            4
+          ]
+        },
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 12.0,
+          "forced_legacy_detail_1": [
+            90,
+            3
+          ]
+        }
+      ],
+      "sections": 3
+    },
+    "tanghulu_winter": {
+      "calls": 10,
+      "path": [
+        [
+          12.0,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          8.49,
+          1.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "pixels": [
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 9.0,
+          "forced_legacy_detail_1": [
+            1636,
+            13
+          ]
+        },
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 12.0,
+          "forced_legacy_detail_1": [
+            721,
+            10
+          ]
+        }
+      ],
+      "sections": 3
+    },
+    "zongzi": {
+      "calls": 10,
+      "path": [
+        [
+          12.0,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          8.49,
+          1.0
+        ],
+        [
+          8.5,
+          0.0
+        ],
+        [
+          9.0,
+          0.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ],
+        [
+          12.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "pixels": [
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 9.0,
+          "forced_legacy_detail_1": [
+            4,
+            1
+          ]
+        },
+        {
+          "different_pixels_and_max_channel": [
+            0,
+            0
+          ],
+          "distance_m": 12.0,
+          "forced_legacy_detail_1": [
+            0,
+            0
+          ]
+        }
+      ],
+      "sections": 6
+    }
+  },
+  "turns": [
+    {
+      "callbacks": 15,
+      "chest_deg": 15.5115252371863,
+      "foot_delta_mm": 0.0,
+      "hand_prop_delta_mm": 0.000146000971312787,
+      "head_deg": 44.3274735058029,
+      "id": "zongzi",
+      "return_error_deg": 0.0101328474353984
+    },
+    {
+      "callbacks": 15,
+      "chest_deg": 15.5113220390585,
+      "foot_delta_mm": 0.0,
+      "hand_prop_delta_mm": 0.000382817773925126,
+      "head_deg": 44.3273949586275,
+      "id": "guihua",
+      "return_error_deg": 0.010132373857829
+    },
+    {
+      "callbacks": 15,
+      "chest_deg": 15.5098706238599,
+      "foot_delta_mm": 0.0,
+      "hand_prop_delta_mm": 0.000171201307352931,
+      "head_deg": 44.3062042967275,
+      "id": "tanghulu_winter",
+      "return_error_deg": 0.0101325047586713
+    },
+    {
+      "callbacks": 15,
+      "chest_deg": 15.5106697559928,
+      "foot_delta_mm": 0.0,
+      "hand_prop_delta_mm": 0.0,
+      "head_deg": 44.3070034288604,
+      "id": "tanghulu_spring",
+      "return_error_deg": 0.0101327357111127
+    }
+  ]
+}

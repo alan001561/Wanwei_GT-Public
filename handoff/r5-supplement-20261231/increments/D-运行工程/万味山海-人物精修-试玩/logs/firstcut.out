@@ -1,0 +1,42 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 591.66 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+SHOT zongzi-street.jpg idle@0.37 draws=920 prim=1258697
+SHOT zongzi-front.jpg idle@0.37 draws=713 prim=1108215
+SHOT zongzi-three.jpg idle@0.37 draws=1065 prim=1411021
+SHOT zongzi-side.jpg idle@0.37 draws=873 prim=1269609
+SHOT zongzi-back.jpg idle@0.37 draws=349 prim=665438
+SHOT zongzi-day.jpg idle@0.37 draws=754 prim=1313169
+SHOT zongzi-profile.jpg idle@0.37 draws=974 prim=1445784
+SHOT zongzi-night.jpg idle@0.37 draws=1233 prim=1313169
+SHOT zongzi-greet.jpg greet@1.2187 draws=548 prim=842992
+FRAME_SAMPLE zongzi [38.23,38.65,38.42,38.63,38.3,38.51,38.53,38.55,38.72,38.22,38.28,38.4]
+SHOT guihua-street.jpg idle@0.37 draws=464 prim=727754
+SHOT guihua-front.jpg idle@0.37 draws=340 prim=673391
+SHOT guihua-three.jpg idle@0.37 draws=379 prim=625456
+SHOT guihua-side.jpg idle@0.37 draws=924 prim=1048193
+SHOT guihua-back.jpg idle@0.37 draws=777 prim=1002830
+SHOT guihua-day.jpg idle@0.37 draws=339 prim=624200
+SHOT guihua-profile.jpg idle@0.37 draws=461 prim=821559
+SHOT guihua-night.jpg idle@0.37 draws=795 prim=624200
+SHOT guihua-greet.jpg greet@1.3688 draws=337 prim=723802
+FRAME_SAMPLE guihua [38.8,38.52,38.24,38.92,37.77,38.56,38.51,38.94,37.77,38.59,38.51,38.71]
+SHOT tanghulu_winter-street.jpg idle@0.37 draws=533 prim=919068
+SHOT tanghulu_winter-front.jpg idle@0.37 draws=442 prim=774319
+SHOT tanghulu_winter-three.jpg idle@0.37 draws=586 prim=977699
+SHOT tanghulu_winter-side.jpg idle@0.37 draws=1011 prim=1355457
+SHOT tanghulu_winter-back.jpg idle@0.37 draws=588 prim=853976
+SHOT tanghulu_winter-day.jpg idle@0.37 draws=432 prim=813068
+SHOT tanghulu_winter-profile.jpg idle@0.37 draws=832 prim=1277044
+SHOT tanghulu_winter-night.jpg idle@0.37 draws=813 prim=813068
+SHOT tanghulu_winter-greet.jpg greet@1.125 draws=375 prim=747641
+SHOT tanghulu_spring-street.jpg idle@0.37 draws=533 prim=885479
+SHOT tanghulu_spring-front.jpg idle@0.37 draws=444 prim=740968
+SHOT tanghulu_spring-three.jpg idle@0.37 draws=586 prim=944348
+SHOT tanghulu_spring-side.jpg idle@0.37 draws=1014 prim=1322106
+SHOT tanghulu_spring-back.jpg idle@0.37 draws=581 prim=820625
+SHOT tanghulu_spring-day.jpg idle@0.37 draws=432 prim=779465
+SHOT tanghulu_spring-profile.jpg idle@0.37 draws=832 prim=1243441
+SHOT tanghulu_spring-night.jpg idle@0.37 draws=813 prim=779465
+SHOT tanghulu_spring-greet.jpg greet@1.125 draws=375 prim=714038
+HARBOR_REVIEW PASS shots=36 errors=0
