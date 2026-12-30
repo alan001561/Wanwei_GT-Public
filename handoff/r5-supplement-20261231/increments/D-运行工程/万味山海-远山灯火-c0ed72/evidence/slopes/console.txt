@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+RIDGE HAMLETS 22 homes 5 clusters
+RIDGE FOREST 7695 trees 32 batches 171 ms
+SKY PARENT GlassTideIsland materials 0
+clear_day (0.451467, 0.707198, 0.780504) 0.9416
+sunset (0.700324, 0.559029, 0.509851) 1.1462
+night_sailing (0.264809, 0.35068, 0.505783) 1.1927
+local_shower (0.373911, 0.52333, 0.594072) 1.4996
+dawn_fog (0.539454, 0.702075, 0.732307) 1.6298
+RIDGE PROBE PASS

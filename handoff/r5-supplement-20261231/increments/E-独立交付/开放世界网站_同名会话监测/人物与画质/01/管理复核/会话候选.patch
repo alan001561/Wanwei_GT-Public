@@ -1,0 +1,200 @@
+--- a/attention.gd
++++ b/attention.gd
+@@ -20,16 +20,23 @@
+ var _has_lips:=false
+ var _has_iris:=false
+ var _rest_height:=1.45
+ 
+-func setup(identity:int) -> void:
+-	var rig:=get_skeleton()
++func setup(identity:int) -> bool:
++	_map.clear()
++	var rig:=get_parent() as Skeleton3D
++	if not rig:
++		return false
+ 	phase=fposmod(identity*2.39996+.71,TAU)
+ 	for bone in rig.get_bone_count():
+ 		_map[String(rig.get_bone_name(bone))]=bone
++	if not _map.has_all(["head","neck","chest","spine"]):
++		_map.clear()
++		return false
+ 	_has_lips=_map.has("lipDown") and _map.has("lipUp")
+ 	_has_iris=_map.has("iris.L") and _map.has("iris.R")
+ 	_rest_height=rig.get_bone_global_rest(_map.head).origin.y+.073
++	return true
+ 
+ func attend(diff:float,delta:Vector3,root_turn:float,time:float,speaking:float) -> void:
+ 	_time=time
+ 	var d:=Vector2(delta.x,delta.z).length()
+--- a/neighbors.gd
++++ b/neighbors.gd
+@@ -41,8 +41,10 @@
+ var lock_until:=0.
+ var incoming:=""
+ var loaded:=0
+ var _focus:=Vector3.INF
++var _last_radius:=-1.
++var _inflight:=-1
+ var changing:=false
+ var changed_at:=-10.
+ var spoken:=""
+ 
+@@ -70,39 +72,68 @@
+ 		if absf(d.x)<.87 and d.z>0. and d.z<.58:
+ 			return true
+ 	return false
+ 
+-func refresh() -> void:
+-	if not game:
+-		return
+-	_focus=game.pos
++func _radius() -> float:
+ 	var max_d:=19. if game.low else 34.
+ 	if game.mode==game.VIEW:
+ 		max_d*=1.3
+ 	if game.mode==game.SAIL:
+ 		max_d=0.
++	return max_d
++
++func refresh() -> void:
++	if not game:
++		return
++	_focus=game.pos
++	var max_d:=_radius()
++	_last_radius=max_d
+ 	pending.clear()
+ 	for i in feet.size():
+ 		var d:=feet[i].distance_to(_focus)
++		if i==13 and changing and (max_d==0. or d>max_d or not live.has(i)):
++			changing=false
+ 		if live.has(i) and (d>max_d+4. or max_d==0.):
+ 			live[i].node.hide()
+ 			live[i].node.queue_free()
+ 			live.erase(i)
+-			if i==13:
+-				changing=false
+ 		if (not live.has(i) or live[i].file!=asset(i)) and d<=max_d and max_d>0.:
+ 			pending[i]=d
++	if _inflight>=0 and (not pending.has(_inflight) or asset(_inflight)!=incoming):
++		_inflight=-1
+ 	if talking>=0 and feet[talking].distance_to(_focus)>4.5:
+ 		talking=-1
+ 	set_process(true)
+ 
+ func mount(i:int,model:PackedScene) -> bool:
+-	if not model or (live.has(i) and live[i].file==asset(i)):
+-		return false
+-	var node:=model.instantiate() as Node3D
++	pending.erase(i)
++	if _try_mount(i,model):
++		return true
++	load_failed(i)
++	return false
++
++func _try_mount(i:int,model:PackedScene) -> bool:
++	if not model or not model.can_instantiate() or (live.has(i) and live[i].file==asset(i)):
++		return false
++	var raw:=model.instantiate()
++	if not (raw is Node3D):
++		if raw:
++			raw.free()
++		return false
++	var node:=raw as Node3D
+ 	var anim:=node.get_node_or_null("AnimationPlayer") as AnimationPlayer
+ 	if not anim or not anim.has_animation("idle") or not anim.has_animation("greet"):
+-		push_error("角色动作缺失 "+asset(i))
++		node.free()
++		return false
++	var rigs:=node.find_children("*","Skeleton3D",true,false)
++	if rigs.is_empty():
++		node.free()
++		return false
++	var rig:=rigs[0] as Skeleton3D
++	var attention:=Attention.new()
++	attention.name="听潮"
++	rig.add_child(attention)
++	if not attention.setup(i):
+ 		node.free()
+ 		return false
+ 	anim.get_animation("idle").loop_mode=Animation.LOOP_LINEAR
+ 	anim.get_animation("greet").loop_mode=Animation.LOOP_NONE
+@@ -112,20 +143,17 @@
+ 	node.name=IDS[i]
+ 	node.position=feet[i]
+ 	node.rotation.y=previous.node.rotation.y if previous else FACING[i]
+ 	add_child(node)
+-	var rig:Skeleton3D=node.find_children("*","Skeleton3D",true,false)[0]
+-	var attention:=Attention.new()
+-	attention.name="听潮"
+-	rig.add_child(attention)
+-	attention.setup(i)
+ 	anim.play("idle")
+ 	anim.seek(fposmod(i*.71,anim.get_animation("idle").length),true)
+ 	live[i]={"node":node,"anim":anim,"file":asset(i),"attention":attention}
+ 	if previous:
+ 		previous.node.hide()
+ 		previous.node.queue_free()
+ 		if i==13 and changing:
++			if talking==i:
++				talking=-1
+ 			game.winter=not game.winter
+ 			changing=false
+ 			changed_at=game.running_time
+ 			node.scale=Vector3(1.025,.935,1.025)
+@@ -163,14 +191,13 @@
+ 
+ func change_outfit() -> void:
+ 	if changing or game.running_time-changed_at<.44:
+ 		return
+-	if current!=13 or (game.met & (1<<13))==0:
++	if current!=13 or not live.has(13) or (game.met & (1<<13))==0:
+ 		game.chart.flash("先到糖葫芦面前按 Q 问候")
+ 		return
+ 	changing=true
+ 	game.score.cue()
+-	talking=-1
+ 	refresh()
+ 
+ func load_failed(i:int) -> void:
+ 	if i==13 and changing:
+@@ -193,23 +220,21 @@
+ 		count+=int((game.met & (1<<i))!=0)
+ 	return count
+ 
+ func _process(dt:float) -> void:
+-	if game.pos.distance_squared_to(_focus)>2.25:
++	if _radius()!=_last_radius or game.pos.distance_squared_to(_focus)>2.25 or (changing and feet[13].distance_to(game.pos)>_last_radius):
+ 		refresh()
+ 	if incoming!="":
+ 		var state:=ResourceLoader.load_threaded_get_status(incoming)
+ 		if state!=ResourceLoader.THREAD_LOAD_IN_PROGRESS:
+ 			var file:=incoming
++			var slot:=_inflight
++			_inflight=-1
+ 			incoming=""
+ 			var model:=ResourceLoader.load_threaded_get(file) as PackedScene
+-			for i:int in pending.keys():
+-				if asset(i)==file:
+-					pending.erase(i)
+-					if not mount(i,model):
+-						load_failed(i)
+-						push_error("未能装入 "+file)
+-					break
++			if slot>=0 and pending.has(slot) and asset(slot)==file:
++				if not mount(slot,model):
++					push_warning("未能装入 "+file)
+ 	if incoming=="" and not pending.is_empty():
+ 		var pick:int=pending.keys()[0]
+ 		for i:int in pending:
+ 			if pending[i]<pending[pick]:
+@@ -219,8 +244,10 @@
+ 			load_failed(pick)
+ 			push_error("无法读取 "+incoming)
+ 			incoming=""
+ 			pending.erase(pick)
++		else:
++			_inflight=pick
+ 	current=-1
+ 	if game.mode!=game.WALK or game.traveling:
+ 		return
+ 	var best:=2.86

@@ -1,0 +1,8 @@
+config_version=5
+[application]
+config/name="万味山海 · 阴影距离复核"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="WanweiShadowAudit"
+[rendering]
+renderer/rendering_method="gl_compatibility"

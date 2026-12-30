@@ -1,0 +1,197 @@
+{
+  "asof": "2026-12-28T02:57:55+08:00",
+  "originals": {
+    "module.gd": "33e87a215d7c09cf0a524a2510c1729527eafbb7f21c1144066b6b7003cf221f",
+    "banks.gdshader": "05ae642608629b394d9924db4ab4957f3aa2d5e2201d238b9a276c4306b3dc12",
+    "air_layers.gd": "971b2759accb295dd6ff214113f9f550cf24c6c802caca7db0dc8a18b517331b",
+    "anchors.json": "1843056b472c2dd3f449194cf7882bead200709566ce79b577be4a1bea418d15",
+    "weather_profiles.json": "50b99d13a313b500e2c407127a5c19862bc8cf41524ed1564b5c18d917212572",
+    "harbor.gd": "6c472c390caa5d61199454d84a025c4d2fcc47fe6460b771562fcbf63873728c",
+    "neighbors.gd": "8af039d834342366588bbd5c444cad21a011f6a6e9e6f9fa7bc5ac009ae88f7f",
+    "atelier.py": "7d5209defa1f41597116e9630a7c6572e69c040f4414c0c1a6d72e25a3cfd376"
+  },
+  "patches": {
+    "cloud": "4adf289ebb769348ad8a4ed722e9af6dc58d39b5cf7398ae829ecbfc87ab62e7",
+    "sample_only": "70394f86c1878086cd78e973043320e0679b43dc3a11404ef1898ba5d78b2447"
+  },
+  "port": {
+    "character": [
+      -62.0,
+      2.43,
+      64.82
+    ],
+    "lamp_distance_xz": {
+      "dock": 34.00989,
+      "spawn": 4.08319,
+      "summit": 1130.53822
+    },
+    "shop_distance_xz": 44.534845,
+    "shop_radius": 2.9,
+    "scanned_scripts": 171,
+    "references": [
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        107
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        110
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        111
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        114
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        116
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        119
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        121
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        122
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        123
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        130
+      ],
+      [
+        "jobs/14_skyline/project/tools/smoke_skyline.gd",
+        138
+      ],
+      [
+        "jobs/14_skyline/project/districts/glass_tide/modules/14_skyline/module.gd",
+        212
+      ]
+    ],
+    "unresolved_consumers": []
+  },
+  "materials": {
+    "silk": [
+      "01_Brocade",
+      0.65,
+      0.015
+    ],
+    "skin": [
+      "02_Peach",
+      0.71,
+      0
+    ],
+    "hair": [
+      "03_InkSilk",
+      0.68,
+      0.0
+    ],
+    "gold": [
+      "04_Gilt",
+      0.36,
+      0.394
+    ],
+    "syrup": [
+      "05_HardCandy",
+      0.254,
+      0.08
+    ],
+    "ink": [
+      "06_PorcelainInk",
+      0.78,
+      0
+    ],
+    "spark": [
+      "07_Spark",
+      0.25,
+      0.0
+    ],
+    "lacquer": [
+      "08_IrisLight",
+      0.33,
+      0.0
+    ],
+    "down": [
+      "09_SnowDown",
+      0.95,
+      0.0
+    ]
+  },
+  "profile_pairs": {
+    "clear_day": {
+      "profile_sample_at_dock": [
+        0.12,
+        0.12
+      ],
+      "host_night": 0.0,
+      "shop_energy": 0.08,
+      "cloud_multiplier": 1.0
+    },
+    "sunset": {
+      "profile_sample_at_dock": [
+        0.70122,
+        0.70122
+      ],
+      "host_night": 0.4,
+      "shop_energy": 0.3,
+      "cloud_multiplier": 1.0
+    },
+    "night_sailing": {
+      "profile_sample_at_dock": [
+        1.58107,
+        1.58107
+      ],
+      "host_night": 1.0,
+      "shop_energy": 0.63,
+      "cloud_multiplier": 0.44
+    },
+    "dawn_fog": {
+      "profile_sample_at_dock": [
+        1.207,
+        1.207
+      ],
+      "host_night": 0.12,
+      "shop_energy": 0.146,
+      "cloud_multiplier": 1.0
+    },
+    "local_shower": {
+      "profile_sample_at_dock": [
+        1.42442,
+        1.07105
+      ],
+      "host_night": 0.22,
+      "shop_energy": 0.201,
+      "cloud_multiplier": 0.48
+    }
+  },
+  "artificial_night_rain": {
+    "dock": [
+      2.1027139853704733,
+      1.5810682979909592
+    ],
+    "character": [
+      2.1027139853704733,
+      2.1027139853704733
+    ],
+    "at_dock_reduction_pct": 24.8082,
+    "distance_sweep": 34643
+  },
+  "cloud": {
+    "samples": 10201,
+    "before_negative": 125,
+    "after_negative": 0,
+    "min_before": -0.08,
+    "min_after": 0.2112
+  },
+  "scope": "标准天气参数和额外组合的源公式。灯强未被来客照明直接消费，出港角色在候选作用范围之外。游戏中的灯光、曝光、材质显示、画面与性能另验。"
+}

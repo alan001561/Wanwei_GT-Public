@@ -1,0 +1,96 @@
+--- a/jobs/14_skyline/project/districts/glass_tide/modules/14_skyline/module.gd
++++ b/jobs/14_skyline/project/districts/glass_tide/modules/14_skyline/module.gd
+@@ -26,8 +26,9 @@
+ var _focus := Vector3(-96.0, 1.25, 64.0)
+ var _current_preset := "clear_day"
+ var _night_amount := 0.0
+ var _low_detail := false
++var _view_shadow_limit := 188.0
+ var _wetness_override := -1.0
+ var _rain_film := 0.0
+ var _rain_center := Vector2.ZERO
+ var _shower := 0.0
+@@ -75,8 +76,10 @@
+ 
+ 
+ ## 仅借用现有资源，传入 null 可解除绑定。
+ func bind_environment(world_env: WorldEnvironment, sun: DirectionalLight3D) -> void:
++	if _sun != sun:
++		_view_shadow_limit = 188.0
+ 	_world_environment = world_env
+ 	_sun = sun
+ 	_apply_state()
+ 
+@@ -115,8 +118,21 @@
+ 		return
+ 	_night_amount = n
+ 	_apply_state()
+ 	weather_changed.emit(_current_preset, n)
++
++
++## 宿主给出当前视角的精细距离。轻量档始终保留近景的 72 米范围。
++func set_view_shadow_limit(metres: float) -> void:
++	if not is_finite(metres) or metres <= 0.0:
++		return
++	_view_shadow_limit = clampf(metres, 72.0, 650.0)
++	_sync_shadow_limit()
++
++
++func _sync_shadow_limit() -> void:
++	if is_instance_valid(_sun):
++		_sun.directional_shadow_max_distance = 72.0 if _low_detail else _view_shadow_limit
+ 
+ 
+ func set_low_detail(enabled: bool) -> void:
+ 	if enabled == _low_detail:
+@@ -274,9 +290,9 @@
+ 		_sun.light_specular = lerpf(0.34, 0.14, smoothstep(0.0, 0.4, _night_amount))
+ 		_sun.shadow_enabled = true
+ 		_sun.shadow_blur = 1.0 if _low_detail else 1.47
+ 		_sun.directional_shadow_blend_splits = not _low_detail
+-		_sun.directional_shadow_max_distance = 72.0 if _low_detail else 188.0
++		_sync_shadow_limit()
+ 		_modulate_sun()
+ 	if _air.is_node_ready():
+ 		# 所有云边和水汽都认宿主主光的实际方位。解绑后不绘制日月。
+ 		var direction := Vector3.ZERO
+--- a/jobs/01_assembly/project/voyage/harbor.gd
++++ b/jobs/01_assembly/project/voyage/harbor.gd
+@@ -324,8 +324,9 @@
+ 		KEY_N: change_sky((weather+1)%SKIES.size())
+ 		KEY_L:
+ 			low = not low
+ 			island.set_low_detail(low)
++			_sync_view_shadows()
+ 			neighbors.refresh()
+ 			chart.flash("轻量画质" if low else "精细画质")
+ 		KEY_Q:
+ 			if mode==WALK and not chart.help:
+@@ -397,8 +398,9 @@
+ 	fair_return=false
+ 	fair_index=0
+ 	shore_party=false
+ 	mode = kind
++	_sync_view_shadows()
+ 	guided = false
+ 	course.clear()
+ 	course_index=0
+ 	inbound=false
+@@ -647,9 +649,16 @@
+ 	lamp.light_energy = .08 + LIGHT[index]*.55
+ 	second_lamp.light_energy = lamp.light_energy
+ 	stall_paper.emission_energy_multiplier = .08 + LIGHT[index]*.53
+ 	$World.environment.tonemap_mode = Environment.TONE_MAPPER_ACES
+-	$Sun.directional_shadow_max_distance = 185.0 if mode != VIEW else 650.0
++	_sync_view_shadows()
++
++func _sync_view_shadows() -> void:
++	var limit := 650.0 if mode == VIEW else 185.0
++	if is_instance_valid(sky) and sky.has_method("set_view_shadow_limit"):
++		sky.call("set_view_shadow_limit", limit)
++	else:
++		$Sun.directional_shadow_max_distance = 72.0 if low else limit
+ 
+ func _physics_process(dt: float) -> void:
+ 	if automated or traveling or chart.roster:
+ 		return

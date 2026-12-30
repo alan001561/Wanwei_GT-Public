@@ -1,0 +1,38 @@
+--- a/module.gd
++++ b/module.gd
+@@ -21,6 +21,7 @@
+ var _distant := DISTANT.new()
+ var _anchor_records: Array = []
+ var _lantern_count := 0
++var _dock_lamp := Vector3.INF
+ var _profiles: Dictionary
+ var _profile: Dictionary
+ var _focus := Vector3(-96.0, 1.25, 64.0)
+@@ -49,6 +50,8 @@
+ 	for anchor in _anchor_records:
+ 		var p: Array = anchor.position
+ 		anchor.position = Vector3(p[0], p[1], p[2])
++		if anchor.id == "14_skyline_lantern_dock":
++			_dock_lamp = anchor.position
+ 		if anchor.kind == "lantern":
+ 			_lantern_count += 1
+ 	_air.name = "WeatherBanks"
+@@ -204,12 +207,17 @@
+ 	var wind := _wind_at(p)
+ 	var tint := SEA_COLOR.lerp(SEA_DARK_COLOR, _night_amount).lightened(route*0.055)
+ 	var boost := smoothstep(0.32, 0.85, mist)*near
++	var spill := boost
++	if rain > 0.0 and _dock_lamp.is_finite():
++		var mask := 1.0 - smoothstep(3.5, 7.0, p.distance_to(_dock_lamp))
++		var cap := smoothstep(0.32, 0.85, _profiles.night_sailing.mist) * near
++		spill = lerpf(boost, minf(boost, cap), mask)
+ 	return {
+ 		"sea_tint": tint.darkened(shadow*0.18), "route_gradient": route, "near_focus": near,
+ 		"sea_highlight": sample.sun_color, "ambient_fill": sample.ambient_color,
+ 		"fog_factor": mist, "wetness": _effective_wetness(p), "rain": rain,
+ 		"wind": Vector3(wind.x, 0.0, wind.y), "cloud_shadow": shadow,
+-		"lantern_color": AMBER_COLOR, "lantern_strength": sample.lantern_boost*(1.0 + boost*0.42),
++		"lantern_color": AMBER_COLOR, "lantern_strength": sample.lantern_boost*(1.0 + spill*0.42),
+ 		"mast_fog_boost": boost
+ 	}
+ 

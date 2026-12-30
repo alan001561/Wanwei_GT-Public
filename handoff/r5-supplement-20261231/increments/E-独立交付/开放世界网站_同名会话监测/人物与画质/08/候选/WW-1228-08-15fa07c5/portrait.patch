@@ -1,0 +1,51 @@
+--- a/atelier/portrait.py
++++ b/atelier/portrait.py
+@@ -57,16 +57,17 @@ def face(g,winter):
+         p.y=d+rd*sin(a)
+         p.y+=sculpt(p.x,p.z)*smooth(3*sin(a))
+         return p
+-    g.lathe(lines,skin_tone,'skin',96,warp=warp)
++    import orbit08
++    orbits=orbit08.head(g,lines,warp,V,skin_tone,skin_d,blend)
+     for s in (-1,1):
+         g.gem((s*9.81,0,143.62),(1.6,1.04,2.67),'ffbaa0','skin',14,10)
+         g.gem((s*10.25,.77,143.72),(.87,.5,1.58),'d86a58','skin')
+         g.loop((s*10.16,.88,143.86),.92,1.89,.28,'ffc5a8','skin',b=Z,k=16)
+         g.gem((s*.49,skin_d(.49,142.08),142.08),(.095,.032,.041),'ce8978','ink',9,5)
+-        eye(g,s,winter)
++        eye(g,s,winter,orbits[s])
+     mouth(g,winter)
+ 
+-def eye(g,s,winter):
++def eye(g,s,winter,rings):
+     # Curved almond-shaped sclera, iris clipped by the upper and lower lids.
+     # Three weighted translations span the depth/height plane. The upper line
+     # retains its thickness while the colored eye layers retract under the lid.
+@@ -135,23 +136,14 @@ def eye(g,s,winter,rings):
+     spot(0,.05,(.428,.664,.144),'341829','ink')
+     spot(0,-.405,(.256,.184,.173),'793427','ink')
+     spot(-s*.52,.445,(.185,.216,.204),'fff8e4','lacquer')
+-    for upper in (True,False):
+-        g.bone=closing('upper' if upper else 'lower')
+-        pts=[]
+-        for i in range(29):
+-            a=(i/14-1)*.999
+-            pts.append(point(a,lids(a)[int(upper)],.131))
+-        rad=(lambda t:.028+.136*sin(pi*t)**.67+.087*t) if upper else (lambda t:.014+.023*t+.037*t**5)
+-        g.line(pts,rad,'391725' if upper else '995048','ink',8,hint=Z,aspect=.53)
+-    g.bone=closing('upper')
+-    for j,(a,length) in enumerate(((.77,.48),(.925,.64),(.988,.72))):
+-        p=point(a,lids(a)[1],.15)
+-        g.stroke([p-X*s*.19,p+V((s*.33,-.14,.125)),p+V((s*length,-.37,.58-j*.089))],
++    import orbit08
++    for j,length in enumerate((.48,.64,.72)):
++        p,g.bone=orbit08.lash(g,rings,j,V)
++        g.stroke([p,p+V((s*.52,-.14,.125)),p+V((s*(length+.19),-.37,.58-j*.089))],
+                  lambda t:.011+.137*(1-t),'361825','ink',6,7)
+     g.bone='head'
+     def mark(coords,r,c):
+         g.stroke([(x*s,skin_d(x,z)+.095,z) for x,z in coords],lambda t:.014+r*sin(pi*t)**.56,c,'ink',6,15,hint=Z,aspect=.56)
+-    mark([(2.25,147.09),(3.55,147.58),(5.17,147.65),(6.65,147.06)],.035,'bf7064')
+     mark([(1.98,148.66),(3.25,149.08),(4.62,149.34),(6.08,149.21),(7.11,148.68)],.155,'562634')
+ 
+ def mouth(g,winter):

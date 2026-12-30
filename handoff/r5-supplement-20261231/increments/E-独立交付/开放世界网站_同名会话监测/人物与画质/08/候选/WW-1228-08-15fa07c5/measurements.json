@@ -1,0 +1,1006 @@
+{
+  "job": "WW-1228-08-15fa07c5",
+  "python": "3.14.10",
+  "numpy": "2.5.4",
+  "scope": "只读原模型、母网复算、局部内存三角替换及头骨局部蒙皮；未重导、未渲染、未进引擎。",
+  "files": {
+    "orbit08.py": "275a107ee156aa31f08eea7658e697971db9975e5f7f89be6a2c60b942317afb",
+    "portrait.patch": "a5ac8e6eb80fdf5aae70ad27b645f662531076a4948d25c2b1f522a11423c78f",
+    "cast08.py": "969089ba5636945c3c62b218dfad1955e5e254c8fdee6681331f3675a62725e8",
+    "mother08.py": "dea160a2a0ca7c6d29d536879400102b7b0bd5462bb5c102c1641548bd54b78e",
+    "section08.py": "4b8284cb0c7af7cbe12ec890b785e01eabc7983d854c735008e71af434a4922b",
+    "transfer08.py": "7dde0a9fc3388751bf1374d1666cd0f1c5b587d37f16d48c6cae5fe8a72201d6",
+    "verify08.py": "54a6d468d2cc61d28f1ef93fe796273d3b8a9320b1ab724f3839fd6f249f6f43"
+  },
+  "reverse_patch_source_lines_identical": true,
+  "winter": {
+    "original_glb": {
+      "style": "winter",
+      "input_sha256": "d41448ef505bc699550144bcb3e446b7e22992250fd223890141b4112c8e4fa0",
+      "triangles": 127870,
+      "bones": 36,
+      "head_positions": 3882,
+      "lid_positions": 1216,
+      "lids_connected": 0,
+      "eye_positions": 2796,
+      "eyes_connected": 0,
+      "lid_pieces": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        232,
+        232,
+        232,
+        232
+      ],
+      "animations": {
+        "idle-loop": {
+          "keys": 97,
+          "peak_key": 42,
+          "peak_s": 1.75,
+          "peak_offsets_cm": {
+            "lidRise": [
+              -9.313225746154785e-08,
+              1.700001209974289,
+              6.000013649463654
+            ],
+            "lidFall": [
+              -3.6670826375484467e-07,
+              1.700001209974289,
+              -5.999996513128281
+            ],
+            "lidDepth": [
+              -4.6566128730773926e-07,
+              -3.999999910593033,
+              2.2351741790771484e-06
+            ],
+            "lidMask": [
+              -7.450580596923828e-07,
+              -5.300000682473183,
+              -2.2351741790771484e-06
+            ]
+          }
+        },
+        "greet": {
+          "keys": 61,
+          "peak_key": 18,
+          "peak_s": 0.75,
+          "peak_offsets_cm": {
+            "lidRise": [
+              -9.313225746154785e-08,
+              1.7000019550323486,
+              5.99999874830246
+            ],
+            "lidFall": [
+              -1.0011717677116394e-06,
+              1.700001209974289,
+              -5.999994277954102
+            ],
+            "lidDepth": [
+              -1.30385160446167e-06,
+              -3.999999910593033,
+              7.450580596923828e-07
+            ],
+            "lidMask": [
+              -7.450580596923828e-07,
+              -5.299999937415123,
+              1.862645149230957e-06
+            ]
+          }
+        }
+      }
+    },
+    "control_net": {
+      "before": {
+        "vertices": 6624,
+        "quads": 6528,
+        "caps96": 2,
+        "edges": 13152,
+        "open_edges": 0,
+        "degenerate_faces": 0
+      },
+      "after": {
+        "vertices": 7190,
+        "quads": 7016,
+        "caps96": 2,
+        "edges": 14208,
+        "open_edges": 160,
+        "degenerate_faces": 0
+      },
+      "before_eye_loops": 0,
+      "retained_original_vertices": 5910,
+      "new_quads_each": 640,
+      "mirror_error_mm": 5.3290705182007514e-14,
+      "in_original_face_keep_box": 1440,
+      "topology": {
+        "loops_including_original": 18,
+        "new_loops_each": 8,
+        "edges_per_loop": 80,
+        "radial_edges": 1280,
+        "interface_shared_edges": 160,
+        "shared_index_gap_mm": 0,
+        "open_eye_edges": 160,
+        "extra_borders": 0,
+        "wrong_edge_orientation": 0,
+        "nonmanifold_edges": 0,
+        "two_face_edges_in_scope": 14048
+      },
+      "two_diagonals": [
+        {
+          "samples": 101,
+          "triangles_per_sample": 2560,
+          "min_area_mm2": 0.05396636208991472,
+          "min_front_normal": 0.00017305447938966313,
+          "min_dot_with_rest": 0.04988674530093923,
+          "degenerate": 0,
+          "rear_facing": 0,
+          "normals_reversed": 0
+        },
+        {
+          "samples": 101,
+          "triangles_per_sample": 2560,
+          "min_area_mm2": 0.053966362089914545,
+          "min_front_normal": 0.00017305447938966364,
+          "min_dot_with_rest": 0.04988674530093934,
+          "degenerate": 0,
+          "rear_facing": 0,
+          "normals_reversed": 0
+        }
+      ],
+      "eye": {
+        "eye_ball_points_unchanged": 2796,
+        "brow_points_unchanged": 192,
+        "lashes_reanchored": 288,
+        "lash_transfer_max_error_mm": 0.0002586849858977557,
+        "removed_piping_positions": 928,
+        "removed_static_crease_positions": 192
+      }
+    },
+    "in_memory_only": {
+      "style": "winter",
+      "input_sha256": "d41448ef505bc699550144bcb3e446b7e22992250fd223890141b4112c8e4fa0",
+      "triangles": 126630,
+      "bones": 36,
+      "head_positions": 4448,
+      "lid_positions": 1408,
+      "lids_connected": 1120,
+      "eye_positions": 2796,
+      "eyes_connected": 0,
+      "lid_pieces": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        1120
+      ],
+      "topology": {
+        "loops_including_original": 18,
+        "new_loops_each": 8,
+        "edges_per_loop": 80,
+        "radial_edges": 1280,
+        "interface_shared_edges": 160,
+        "shared_index_gap_mm": 0,
+        "open_eye_edges": 160,
+        "extra_borders": 0,
+        "wrong_edge_orientation": 0,
+        "nonmanifold_edges": 0,
+        "two_face_edges_in_scope": 3840
+      },
+      "transfer": {
+        "mapped": 874,
+        "coordinate_error_mm": 0.00016689300537109375,
+        "skin_tri_removed": 1584,
+        "skin_tri_new": 2560,
+        "unchanged_outer_skin_vertices": 5483
+      },
+      "numeric_motion": {
+        "idle-loop": {
+          "blink": [
+            {
+              "max_closure_distance_mm": 0.0031284838534536047,
+              "min_signed_opening_mm": 0.0019846717776772493,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.4842581856172408
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.7295507369678482
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.35151147751802
+              ],
+              "upper_vertical_mm": [
+                -15.958787909549415,
+                -15.674541713951555,
+                -15.439785713222705,
+                -10.702789811950879,
+                -4.987145732822285,
+                -2.4317733982400114,
+                -0.944408608567926,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.2090178032070185,
+                7.083619508811694,
+                6.550818135422958,
+                4.849812845927488,
+                2.263805657577791,
+                1.107002693742345,
+                0.43140101209871773,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "max_closure_distance_mm": 0.0031284838534536047,
+              "min_signed_opening_mm": 0.0019846717776772493,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.4842581877051049
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.7295507438141424
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.35150864075956
+              ],
+              "upper_vertical_mm": [
+                -15.958787909549415,
+                -15.674541713951555,
+                -15.439785713222705,
+                -10.702789811950879,
+                -4.987145732822285,
+                -2.4317733982400114,
+                -0.944408608567926,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.2090178032070185,
+                7.083619508811694,
+                6.550818135422958,
+                4.849812845927488,
+                2.263805657577791,
+                1.107002693742345,
+                0.43140101209871773,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "motion": {
+            "samples": 97,
+            "triangles_per_sample": 2560,
+            "min_area_mm2": 0.05407871987546041,
+            "min_front_normal": 0.00012495365049362906,
+            "min_dot_with_rest": 0.049555138865529647,
+            "degenerate": 0,
+            "rear_facing": 0,
+            "normals_reversed": 0,
+            "central_upper_width_range_mm": [
+              1.4604420530807083,
+              1.4931402631637527
+            ]
+          },
+          "min_white_coverage_mm": 0.3182602952924185,
+          "eye_depth": {
+            "probed_eye_vertices": 2796,
+            "min_skin_lead_at_samples_mm": 0.1337699781961632
+          },
+          "lashes": {
+            "anchored_roots": 6,
+            "checked_samples": 10,
+            "min_distal_lead_mm": 0.12205334548620606
+          },
+          "oblique": {
+            "angles_deg": [
+              -65,
+              -55,
+              -45,
+              45,
+              55,
+              65,
+              90
+            ],
+            "samples": 10,
+            "probes": 27300,
+            "no_front_hit": 0
+          },
+          "profiles": {
+            "angles_deg": [
+              0,
+              45,
+              90
+            ],
+            "sections": 107,
+            "z_cm": [
+              143.6,
+              148.84
+            ],
+            "cheek_plate_fold_brow_xz_cm": [
+              [
+                5.12,
+                144.2
+              ],
+              [
+                4.13,
+                147.6
+              ],
+              [
+                4.13,
+                147.75
+              ],
+              [
+                4.4,
+                148.35
+              ]
+            ],
+            "original_front_mm": [
+              87.7638181253448,
+              94.60666586153712,
+              95.05958979130726,
+              95.41561798951953
+            ],
+            "open": {
+              "max_outline_delta_mm": [
+                0.0,
+                1.990562756732217,
+                0.0
+              ],
+              "profile_offset_mm": [
+                0.826405777587766,
+                2.002487177416299,
+                0.0023637913089800122,
+                1.2108823368386368
+              ]
+            },
+            "shut": {
+              "max_outline_delta_mm": [
+                0.0,
+                1.105161991013432,
+                0.0
+              ],
+              "profile_offset_mm": [
+                0.7467612962851575,
+                0.6135403677685503,
+                0.7895125244040457,
+                1.0040124996105249
+              ]
+            }
+          },
+          "ablation_numerical_only": {
+            "idle_frame": 40,
+            "side": 1,
+            "degrees": 45,
+            "probes": 195,
+            "without_return_misses": 22,
+            "with_return_misses": 0
+          }
+        },
+        "greet": {
+          "blink": [
+            {
+              "max_closure_distance_mm": 0.003138509293752306,
+              "min_signed_opening_mm": 0.0019917815188819077,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.484257927488382
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.729550064664608
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.35151561149127
+              ],
+              "upper_vertical_mm": [
+                -15.958784052383521,
+                -15.674539257769027,
+                -15.439783520144204,
+                -10.702788374734098,
+                -4.987144876014042,
+                -2.431773037710059,
+                -0.9444084732641045,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.208998958155632,
+                7.083599663296241,
+                6.550799847227324,
+                4.8497996062457105,
+                2.263799733471785,
+                1.106999803215274,
+                0.4313999122442169,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "max_closure_distance_mm": 0.003138509293752306,
+              "min_signed_opening_mm": 0.0019917815188819077,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.4842579333860073
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.7295500838556843
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.351507733346534
+              ],
+              "upper_vertical_mm": [
+                -15.958784052383521,
+                -15.674539257769027,
+                -15.439783520144204,
+                -10.702788374734098,
+                -4.987144876014042,
+                -2.431773037710059,
+                -0.9444084732641045,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.208998958155632,
+                7.083599663296241,
+                6.550799847227324,
+                4.8497996062457105,
+                2.263799733471785,
+                1.106999803215274,
+                0.4313999122442169,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "motion": {
+            "samples": 61,
+            "triangles_per_sample": 2560,
+            "min_area_mm2": 0.05407895742274453,
+            "min_front_normal": 0.0001251346220542756,
+            "min_dot_with_rest": 0.0495586407266142,
+            "degenerate": 0,
+            "rear_facing": 0,
+            "normals_reversed": 0,
+            "central_upper_width_range_mm": [
+              1.4604407698440762,
+              1.4931399451109095
+            ]
+          },
+          "min_white_coverage_mm": 0.31823475402938395,
+          "eye_depth": {
+            "probed_eye_vertices": 2796,
+            "min_skin_lead_at_samples_mm": 0.1339090186632852
+          },
+          "lashes": {
+            "anchored_roots": 6,
+            "checked_samples": 10,
+            "min_distal_lead_mm": 0.1220538556622408
+          },
+          "oblique": {
+            "angles_deg": [
+              -65,
+              -55,
+              -45,
+              45,
+              55,
+              65,
+              90
+            ],
+            "samples": 10,
+            "probes": 27300,
+            "no_front_hit": 0
+          }
+        }
+      }
+    }
+  },
+  "spring": {
+    "original_glb": {
+      "style": "spring",
+      "input_sha256": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+      "triangles": 84269,
+      "bones": 35,
+      "head_positions": 3941,
+      "lid_positions": 1216,
+      "lids_connected": 0,
+      "eye_positions": 2796,
+      "eyes_connected": 0,
+      "lid_pieces": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        232,
+        232,
+        232,
+        232
+      ],
+      "animations": {
+        "idle-loop": {
+          "keys": 97,
+          "peak_key": 42,
+          "peak_s": 1.75,
+          "peak_offsets_cm": {
+            "lidRise": [
+              -9.313225746154785e-08,
+              1.700001209974289,
+              6.000013649463654
+            ],
+            "lidFall": [
+              -3.6670826375484467e-07,
+              1.700001209974289,
+              -5.999996513128281
+            ],
+            "lidDepth": [
+              -4.6566128730773926e-07,
+              -3.999999910593033,
+              2.2351741790771484e-06
+            ],
+            "lidMask": [
+              -7.450580596923828e-07,
+              -5.300000682473183,
+              -2.2351741790771484e-06
+            ]
+          }
+        },
+        "greet": {
+          "keys": 61,
+          "peak_key": 18,
+          "peak_s": 0.75,
+          "peak_offsets_cm": {
+            "lidRise": [
+              -9.313225746154785e-08,
+              1.7000019550323486,
+              5.99999874830246
+            ],
+            "lidFall": [
+              -1.0011717677116394e-06,
+              1.700001209974289,
+              -5.999994277954102
+            ],
+            "lidDepth": [
+              -1.30385160446167e-06,
+              -3.999999910593033,
+              7.450580596923828e-07
+            ],
+            "lidMask": [
+              -7.450580596923828e-07,
+              -5.299999937415123,
+              1.862645149230957e-06
+            ]
+          }
+        }
+      }
+    },
+    "control_net": {
+      "before": {
+        "vertices": 6624,
+        "quads": 6528,
+        "caps96": 2,
+        "edges": 13152,
+        "open_edges": 0,
+        "degenerate_faces": 0
+      },
+      "after": {
+        "vertices": 7190,
+        "quads": 7016,
+        "caps96": 2,
+        "edges": 14208,
+        "open_edges": 160,
+        "degenerate_faces": 0
+      },
+      "before_eye_loops": 0,
+      "retained_original_vertices": 5910,
+      "new_quads_each": 640,
+      "mirror_error_mm": 5.3290705182007514e-14,
+      "in_original_face_keep_box": 1440,
+      "topology": {
+        "loops_including_original": 18,
+        "new_loops_each": 8,
+        "edges_per_loop": 80,
+        "radial_edges": 1280,
+        "interface_shared_edges": 160,
+        "shared_index_gap_mm": 0,
+        "open_eye_edges": 160,
+        "extra_borders": 0,
+        "wrong_edge_orientation": 0,
+        "nonmanifold_edges": 0,
+        "two_face_edges_in_scope": 14048
+      },
+      "two_diagonals": [
+        {
+          "samples": 101,
+          "triangles_per_sample": 2560,
+          "min_area_mm2": 0.05396636208991472,
+          "min_front_normal": 0.00017305447938966313,
+          "min_dot_with_rest": 0.04988674530093923,
+          "degenerate": 0,
+          "rear_facing": 0,
+          "normals_reversed": 0
+        },
+        {
+          "samples": 101,
+          "triangles_per_sample": 2560,
+          "min_area_mm2": 0.053966362089914545,
+          "min_front_normal": 0.00017305447938966364,
+          "min_dot_with_rest": 0.04988674530093934,
+          "degenerate": 0,
+          "rear_facing": 0,
+          "normals_reversed": 0
+        }
+      ],
+      "eye": {
+        "eye_ball_points_unchanged": 2796,
+        "brow_points_unchanged": 192,
+        "lashes_reanchored": 288,
+        "lash_transfer_max_error_mm": 0.0002586849858977557,
+        "removed_piping_positions": 928,
+        "removed_static_crease_positions": 192
+      }
+    },
+    "in_memory_only": {
+      "style": "spring",
+      "input_sha256": "9e9737d46259183ab023340dba3a62e733fcb5c9946b44b56e85745d5a3b241f",
+      "triangles": 83029,
+      "bones": 35,
+      "head_positions": 4507,
+      "lid_positions": 1408,
+      "lids_connected": 1120,
+      "eye_positions": 2796,
+      "eyes_connected": 0,
+      "lid_pieces": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48,
+        1120
+      ],
+      "topology": {
+        "loops_including_original": 18,
+        "new_loops_each": 8,
+        "edges_per_loop": 80,
+        "radial_edges": 1280,
+        "interface_shared_edges": 160,
+        "shared_index_gap_mm": 0,
+        "open_eye_edges": 160,
+        "extra_borders": 0,
+        "wrong_edge_orientation": 0,
+        "nonmanifold_edges": 0,
+        "two_face_edges_in_scope": 3840
+      },
+      "transfer": {
+        "mapped": 874,
+        "coordinate_error_mm": 0.00016689300537109375,
+        "skin_tri_removed": 1584,
+        "skin_tri_new": 2560,
+        "unchanged_outer_skin_vertices": 5956
+      },
+      "numeric_motion": {
+        "idle-loop": {
+          "blink": [
+            {
+              "max_closure_distance_mm": 0.0031284838534536047,
+              "min_signed_opening_mm": 0.0019846717776772493,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.4842581856172408
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.7295507369678482
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.35151147751802
+              ],
+              "upper_vertical_mm": [
+                -15.958787909549415,
+                -15.674541713951555,
+                -15.439785713222705,
+                -10.702789811950879,
+                -4.987145732822285,
+                -2.4317733982400114,
+                -0.944408608567926,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.2090178032070185,
+                7.083619508811694,
+                6.550818135422958,
+                4.849812845927488,
+                2.263805657577791,
+                1.107002693742345,
+                0.43140101209871773,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "max_closure_distance_mm": 0.0031284838534536047,
+              "min_signed_opening_mm": 0.0019846717776772493,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.4842581877051049
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.7295507438141424
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.35150864075956
+              ],
+              "upper_vertical_mm": [
+                -15.958787909549415,
+                -15.674541713951555,
+                -15.439785713222705,
+                -10.702789811950879,
+                -4.987145732822285,
+                -2.4317733982400114,
+                -0.944408608567926,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.2090178032070185,
+                7.083619508811694,
+                6.550818135422958,
+                4.849812845927488,
+                2.263805657577791,
+                1.107002693742345,
+                0.43140101209871773,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "motion": {
+            "samples": 97,
+            "triangles_per_sample": 2560,
+            "min_area_mm2": 0.05407871987546041,
+            "min_front_normal": 0.00012495365049362906,
+            "min_dot_with_rest": 0.049555138865529647,
+            "degenerate": 0,
+            "rear_facing": 0,
+            "normals_reversed": 0,
+            "central_upper_width_range_mm": [
+              1.4604420530807083,
+              1.4931402631637527
+            ]
+          },
+          "min_white_coverage_mm": 0.3182602952924185,
+          "eye_depth": {
+            "probed_eye_vertices": 2796,
+            "min_skin_lead_at_samples_mm": 0.13396416932399902
+          },
+          "lashes": {
+            "anchored_roots": 6,
+            "checked_samples": 10,
+            "min_distal_lead_mm": 0.12205334548620606
+          },
+          "oblique": {
+            "angles_deg": [
+              -65,
+              -55,
+              -45,
+              45,
+              55,
+              65,
+              90
+            ],
+            "samples": 10,
+            "probes": 27300,
+            "no_front_hit": 0
+          },
+          "profiles": {
+            "angles_deg": [
+              0,
+              45,
+              90
+            ],
+            "sections": 107,
+            "z_cm": [
+              143.6,
+              148.84
+            ],
+            "cheek_plate_fold_brow_xz_cm": [
+              [
+                5.12,
+                144.2
+              ],
+              [
+                4.13,
+                147.6
+              ],
+              [
+                4.13,
+                147.75
+              ],
+              [
+                4.4,
+                148.35
+              ]
+            ],
+            "original_front_mm": [
+              87.7638181253448,
+              94.60666586153712,
+              95.05958979130726,
+              95.41561798951953
+            ],
+            "open": {
+              "max_outline_delta_mm": [
+                0.0,
+                1.990562756732217,
+                0.0
+              ],
+              "profile_offset_mm": [
+                0.826405777587766,
+                2.002487177416299,
+                0.0023637913089800122,
+                1.2108823368386368
+              ]
+            },
+            "shut": {
+              "max_outline_delta_mm": [
+                0.0,
+                1.105161991013432,
+                0.0
+              ],
+              "profile_offset_mm": [
+                0.7467612962851575,
+                0.6135403677685503,
+                0.7895125244040457,
+                1.0040124996105249
+              ]
+            }
+          },
+          "ablation_numerical_only": {
+            "idle_frame": 40,
+            "side": 1,
+            "degrees": 45,
+            "probes": 195,
+            "without_return_misses": 22,
+            "with_return_misses": 0
+          }
+        },
+        "greet": {
+          "blink": [
+            {
+              "max_closure_distance_mm": 0.003138509293752306,
+              "min_signed_opening_mm": 0.0019917815188819077,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.484257927488382
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.729550064664608
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.35151561149127
+              ],
+              "upper_vertical_mm": [
+                -15.958784052383521,
+                -15.674539257769027,
+                -15.439783520144204,
+                -10.702788374734098,
+                -4.987144876014042,
+                -2.431773037710059,
+                -0.9444084732641045,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.208998958155632,
+                7.083599663296241,
+                6.550799847227324,
+                4.8497996062457105,
+                2.263799733471785,
+                1.106999803215274,
+                0.4313999122442169,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "max_closure_distance_mm": 0.003138509293752306,
+              "min_signed_opening_mm": 0.0019917815188819077,
+              "upper_rim_to_lash_base_mm": [
+                1.4931382547190126,
+                1.4842579333860073
+              ],
+              "inner_return_length_mm": [
+                5.106939200234582,
+                1.7295500838556843
+              ],
+              "fold_angle_deg": [
+                72.19895759802596,
+                19.351507733346534
+              ],
+              "upper_vertical_mm": [
+                -15.958784052383521,
+                -15.674539257769027,
+                -15.439783520144204,
+                -10.702788374734098,
+                -4.987144876014042,
+                -2.431773037710059,
+                -0.9444084732641045,
+                0.0,
+                0.0
+              ],
+              "lower_vertical_mm": [
+                7.208998958155632,
+                7.083599663296241,
+                6.550799847227324,
+                4.8497996062457105,
+                2.263799733471785,
+                1.106999803215274,
+                0.4313999122442169,
+                0.0,
+                0.0
+              ]
+            }
+          ],
+          "motion": {
+            "samples": 61,
+            "triangles_per_sample": 2560,
+            "min_area_mm2": 0.05407895742274453,
+            "min_front_normal": 0.0001251346220542756,
+            "min_dot_with_rest": 0.0495586407266142,
+            "degenerate": 0,
+            "rear_facing": 0,
+            "normals_reversed": 0,
+            "central_upper_width_range_mm": [
+              1.4604407698440762,
+              1.4931399451109095
+            ]
+          },
+          "min_white_coverage_mm": 0.31823475402938395,
+          "eye_depth": {
+            "probed_eye_vertices": 2796,
+            "min_skin_lead_at_samples_mm": 0.1339090186632852
+          },
+          "lashes": {
+            "anchored_roots": 6,
+            "checked_samples": 10,
+            "min_distal_lead_mm": 0.1220538556622408
+          },
+          "oblique": {
+            "angles_deg": [
+              -65,
+              -55,
+              -45,
+              45,
+              55,
+              65,
+              90
+            ],
+            "samples": 10,
+            "probes": 27300,
+            "no_front_hit": 0
+          }
+        }
+      }
+    }
+  }
+}

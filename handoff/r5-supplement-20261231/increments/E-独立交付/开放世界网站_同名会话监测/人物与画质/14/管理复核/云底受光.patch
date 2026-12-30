@@ -1,0 +1,11 @@
+--- a/banks.gdshader
++++ b/banks.gdshader
+@@ -100,7 +100,7 @@
+ 	float light = clamp(0.33 + (n - occlusion) * 1.40 + h * 0.52 + facing * 0.13, 0.0, 1.0);
+ 	float edge = 1.0 - smoothstep(cut - 0.015, cut + 0.086, n);
+ 	light = mix(light, 1.0, edge * (0.18 + 0.45 * facing));
+-	light *= 1.0 - 0.52 * shower - 0.56 * moon;
++	light *= (1.0 - 0.52 * shower) * (1.0 - 0.56 * moon);
+ 	vec3 tint = mix(shade.rgb, lining.rgb * (1.07 + glint * 0.46), light);
+ 	tint += warm * glint * (0.15 + 0.45 * edge);
+ 	sky = over(sky, tint, cloud * (0.91 - glint * 0.49));

@@ -1,0 +1,181 @@
+{
+	"contract": "GT-1.1",
+	"generated_at": "2026-12-26T12:08:43",
+	"owner": "14_skyline",
+	"proxies": [
+		{
+			"biome": "sea_cliff",
+			"features": [
+				"sea_arch",
+				"tower_tip",
+				"salt_reflect"
+			],
+			"id": "14_skyline_02_dengsui_port",
+			"name": "02_dengsui_port",
+			"position": [
+				0.0,
+				18.0,
+				0.0
+			],
+			"scale": [
+				920.0,
+				185.0,
+				760.0
+			]
+		},
+		{
+			"biome": "salt_basin",
+			"features": [
+				"salt_reflect",
+				"terrace_ridge"
+			],
+			"id": "14_skyline_05_qingci_ting",
+			"name": "05_qingci_ting",
+			"position": [
+				-10150.0,
+				24.0,
+				0.0
+			],
+			"scale": [
+				2200.0,
+				260.0,
+				1900.0
+			]
+		},
+		{
+			"biome": "ice",
+			"features": [
+				"ice_layer",
+				"tower_tip"
+			],
+			"id": "14_skyline_06_yunsun_xiu",
+			"name": "06_yunsun_xiu",
+			"position": [
+				-10150.0,
+				130.0,
+				-10150.0
+			],
+			"scale": [
+				2500.0,
+				620.0,
+				2100.0
+			]
+		},
+		{
+			"biome": "sea_cliff",
+			"features": [
+				"sea_arch",
+				"terrace_ridge"
+			],
+			"id": "14_skyline_07_ninglao_xia",
+			"name": "07_ninglao_xia",
+			"position": [
+				0.0,
+				42.0,
+				-10150.0
+			],
+			"scale": [
+				1850.0,
+				330.0,
+				1500.0
+			]
+		},
+		{
+			"biome": "volcanic",
+			"features": [
+				"volcanic_notch",
+				"tower_tip"
+			],
+			"id": "14_skyline_08_chiyou_huan",
+			"name": "08_chiyou_huan",
+			"position": [
+				10150.0,
+				82.0,
+				-10150.0
+			],
+			"scale": [
+				3000.0,
+				780.0,
+				2400.0
+			]
+		},
+		{
+			"biome": "sea_cliff",
+			"features": [
+				"sea_arch",
+				"tower_tip"
+			],
+			"id": "14_skyline_09_jingming_shimen",
+			"name": "09_jingming_shimen",
+			"position": [
+				10150.0,
+				32.0,
+				0.0
+			],
+			"scale": [
+				2400.0,
+				260.0,
+				1700.0
+			]
+		},
+		{
+			"biome": "salt_basin",
+			"features": [
+				"salt_reflect",
+				"terrace_ridge"
+			],
+			"id": "14_skyline_10_xingyan_yuan",
+			"name": "10_xingyan_yuan",
+			"position": [
+				10150.0,
+				18.0,
+				10150.0
+			],
+			"scale": [
+				2700.0,
+				230.0,
+				2200.0
+			]
+		},
+		{
+			"biome": "sea_cliff",
+			"features": [
+				"sea_arch",
+				"salt_reflect"
+			],
+			"id": "14_skyline_11_liantang_wan",
+			"name": "11_liantang_wan",
+			"position": [
+				0.0,
+				22.0,
+				10150.0
+			],
+			"scale": [
+				2050.0,
+				260.0,
+				1900.0
+			]
+		},
+		{
+			"biome": "salt_basin",
+			"features": [
+				"terrace_ridge",
+				"tower_tip"
+			],
+			"id": "14_skyline_12_guimi_tai",
+			"name": "12_guimi_tai",
+			"position": [
+				-10150.0,
+				56.0,
+				10150.0
+			],
+			"scale": [
+				2300.0,
+				430.0,
+				1800.0
+			]
+		}
+	],
+	"proxy_count": 9,
+	"source": "res://districts/glass_tide/modules/14_skyline/data/proxy_manifest.json"
+}

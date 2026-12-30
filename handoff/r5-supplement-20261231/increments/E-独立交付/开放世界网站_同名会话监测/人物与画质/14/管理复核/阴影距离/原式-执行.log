@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SHADOW_RESULT {"checks":121,"examples":[["N-L",188.0,185.0],["focus",188.0,185.0],["return",188.0,185.0],["N-L",188.0,185.0]],"fixed":false,"mismatches":60}
+SHADOW_PASS
