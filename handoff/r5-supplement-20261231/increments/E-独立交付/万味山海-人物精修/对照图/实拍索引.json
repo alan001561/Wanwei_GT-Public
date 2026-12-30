@@ -1,0 +1,221 @@
+[
+  {
+    "id": "zongzi",
+    "name": "粽叶粽",
+    "phrase": "我给归船留了一条粽叶，结要朝着家。",
+    "waist": 19.2,
+    "cheek": 8.2,
+    "rise": 4.6,
+    "views": [
+      "street",
+      "front",
+      "three",
+      "side",
+      "back",
+      "day",
+      "profile",
+      "night",
+      "greet"
+    ]
+  },
+  {
+    "id": "guihua",
+    "name": "桂花糕",
+    "phrase": "第一屉桂花糕，给走得最远的人。",
+    "waist": 22.8,
+    "cheek": 8.9,
+    "rise": 5.9,
+    "views": [
+      "street",
+      "front",
+      "three",
+      "side",
+      "back",
+      "day",
+      "profile",
+      "night",
+      "greet"
+    ]
+  },
+  {
+    "id": "tanghulu_winter",
+    "name": "糖葫芦·冬",
+    "phrase": "冰壳照得见港灯。想看看我另一身行头吗？",
+    "waist": 22.8,
+    "cheek": 8.9,
+    "rise": 5.7,
+    "views": [
+      "street",
+      "front",
+      "three",
+      "side",
+      "back",
+      "day",
+      "profile",
+      "night",
+      "greet"
+    ]
+  },
+  {
+    "id": "tanghulu_spring",
+    "name": "糖葫芦·春",
+    "phrase": "冰壳照得见港灯。想看看我另一身行头吗？",
+    "waist": 21.4,
+    "cheek": 8.5,
+    "rise": 5.7,
+    "views": [
+      "street",
+      "front",
+      "three",
+      "side",
+      "back",
+      "day",
+      "profile",
+      "night",
+      "greet"
+    ]
+  },
+  {
+    "id": "youtiao",
+    "name": "油条",
+    "phrase": "趁着船还没靠岸，先来半根脆的？",
+    "waist": 17.8,
+    "cheek": 7.7,
+    "rise": 4.5,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "hongshu",
+    "name": "烤红薯",
+    "phrase": "把热薯揣在袖里，海风就吹不透了。",
+    "waist": 17.2,
+    "cheek": 7.5,
+    "rise": 4.3,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "guokui",
+    "name": "锅盔烧饼",
+    "phrase": "这炉烧饼敲起来，比驿站的铜铃还响。",
+    "waist": 14.6,
+    "cheek": 6.9,
+    "rise": 4.8,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "lvdou",
+    "name": "绿豆糕",
+    "phrase": "绿豆淘了三遍，才有这么细的一口。",
+    "waist": 21.2,
+    "cheek": 8.6,
+    "rise": 5.7,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "taohua",
+    "name": "桃花酥",
+    "phrase": "花瓣落进酥皮，春天就多住了一晚。",
+    "waist": 21.4,
+    "cheek": 8.5,
+    "rise": 5.5,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "ciba",
+    "name": "红糖糍粑",
+    "phrase": "你听，一杵一声，隔着雾都找得到我。",
+    "waist": 21.4,
+    "cheek": 8.5,
+    "rise": 5.5,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "tangyuan",
+    "name": "芝麻汤圆",
+    "phrase": "别咬得太急，芝麻还烫着呢。",
+    "waist": 21.3,
+    "cheek": 8.6,
+    "rise": 5.3,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "hetao",
+    "name": "红枣核桃",
+    "phrase": "一枣藏一仁，航路上的口粮就齐了。",
+    "waist": 21.5,
+    "cheek": 8.3,
+    "rise": 6.1,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "xueli",
+    "name": "冰糖雪梨",
+    "phrase": "夜里喊过船号，回来喝盏梨汤吧。",
+    "waist": 22.3,
+    "cheek": 8.8,
+    "rise": 6.0,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "tuanzi",
+    "name": "抹茶团子",
+    "phrase": "茶末过了细筛，团子才有这一抹青。",
+    "waist": 22.5,
+    "cheek": 8.9,
+    "rise": 5.1,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  },
+  {
+    "id": "tangou",
+    "name": "桂花糖藕",
+    "phrase": "藕孔灌满糯米，封好，慢火等一潮。",
+    "waist": 21.8,
+    "cheek": 8.4,
+    "rise": 5.7,
+    "views": [
+      "street",
+      "day",
+      "night"
+    ]
+  }
+]
